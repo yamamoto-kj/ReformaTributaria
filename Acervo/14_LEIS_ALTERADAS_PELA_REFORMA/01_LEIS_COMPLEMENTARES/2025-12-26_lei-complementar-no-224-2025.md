@@ -6,7 +6,10 @@ aplicacao_pratica: "Advocacia tributária (contencioso e consultivo), contabilid
 otimizado_para_ia: true
 ementa: "Dispõe sobre a redução e os critérios de concessão de incentivos e benefícios de natureza tributária, financeira ou creditícia concedidos exclusivamente no âmbito da União; estabelece a responsabilidade solidária de terceiros pelo recolhimento de tributos incidentes sobre a exploração de apostas de quota fixa; e altera as Leis Complementares nºs 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal), 105, de 10 de janeiro de 2001, e 215, de 21 de março de 2025, e as Leis nºs 7.689, de 15 de dezembro de 1988, 9.249, de 26 de dezembro de 1995, 13.756, de 12 de dezembro de 2018, e 8.137, de 27 de dezembro de 1990."
 fonte: "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp224.htm"
-versao_texto: "compilada (texto vigente, Planalto)"
+conferido_fonte: "2026-12-27"
+versao_texto: "compilada (texto vigente, Planalto); atualizada em 27/12/2026 pelo Planalto com a redação de: LC 239/2026"
+aviso:
+  - "O art. 4º já traz a redação da LC 239/2026 (corte de 20%), que só produz efeitos em 01/01/2027 (IRPJ e Imposto de Importação) ou 01/03/2027 (CSLL, PIS/Pasep, Cofins, IPI e contribuição previdenciária patronal). Até lá vale a redação anterior (corte de 10%), transcrita na nota logo antes do art. 4º."
 impacto_da_reforma:
   - "LC 235/2026, art. 11 (altera; efeito: 2026-08-28 (publicação))"
 compilacao_com_a_reforma: "completa"
@@ -108,6 +111,26 @@ Seção I
 
 Da Redução dos Incentivos e Benefícios Tributários
 
+> **Desde quando vale o corte de 20%.** A redação da Lei Complementar nº 239, de 24 de novembro de 2026, neste artigo, produz efeitos (art. 15 daquela lei): em 1º de janeiro de 2027 para o IRPJ e o Imposto de Importação; em 1º de março de 2027 (primeiro dia do quarto mês após a publicação) para a CSLL, o PIS/Pasep, a Cofins, o IPI e a contribuição previdenciária patronal. Até essas datas vale a redação anterior:
+>
+> § 2º, I - discriminados no demonstrativo de gastos tributários a que se refere o § 6º do art. 165 da Constituição Federal anexo à Lei Orçamentária Anual de 2026; ou
+>
+> § 4º, I - isenção e alíquota 0 (zero): aplicação de alíquota correspondente a 10% (dez por cento) da alíquota do sistema padrão de tributação;
+>
+> II - alíquota reduzida: aplicação de alíquota correspondente à soma de 90% (noventa por cento) da alíquota reduzida e 10% (dez por cento) da alíquota do sistema padrão de tributação;
+>
+> III - redução de base de cálculo: aplicação de 90% (noventa por cento) da redução da base de cálculo prevista na legislação específica do benefício;
+>
+> IV - crédito financeiro ou tributário, incluído crédito presumido ou fictício: aproveitamento limitado a 90% (noventa por cento) do valor original do crédito, cancelando-se o valor não aproveitado;
+>
+> V - redução de tributo devido: aplicação de 90% (noventa por cento) da redução do tributo prevista na legislação específica do benefício;
+>
+> VI - regimes especiais ou favorecidos opcionais em que os tributos são cobrados como porcentagem da receita bruta: elevação em 10% (dez por cento) da porcentagem da receita bruta; e
+>
+> VII - regimes de tributação em que a base de cálculo seja presumida: acréscimo de 10% (dez por cento) nos percentuais de presunção.
+>
+> **Fora do corte desde 1º de janeiro de 2027** (art. 7º da Lei Complementar nº 242, de 18 de dezembro de 2026): as deduções dos arts. 18 e 26 da Lei nº 8.313/1991 e dos arts. 1º, 1º-A, 3º e 3º-A da Lei nº 8.685/1993 (cultura e audiovisual) e os incentivos da Lei Complementar nº 222/2025 (esporte).
+
 **Art. 4º** Os incentivos e benefícios federais de natureza tributária são reduzidos na forma deste artigo. Produção de efeitos
 
 **§ 1º** A redução a que se refere o caput deste artigo aplica-se aos incentivos e benefícios relativos aos seguintes tributos federais:
@@ -126,7 +149,7 @@ VI - contribuição previdenciária do empregador, da empresa e da entidade a el
 
 **§ 2º** O disposto neste artigo abrange os incentivos e benefícios tributários federais relativos aos tributos especificados no § 1º deste artigo:
 
-I - discriminados no demonstrativo de gastos tributários a que se refere o § 6º do art. 165 da Constituição Federal anexo à Lei Orçamentária Anual de 2026; ou
+I – discriminados no demonstrativo de gastos tributários a que se refere o § 6º do art. 165 da Constituição Federal, anexo à lei orçamentária anual do respectivo exercício; ou (Redação dada pela Lei Complementar nº 239, de 2026) Produção de efeitos
 
 II - instituídos por meio dos seguintes regimes:
 
@@ -182,19 +205,19 @@ VI - para a contribuição previdenciária do empregador, as normas que estabele
 
 **§ 4º** A redução dos incentivos e benefícios a que se refere este artigo será implementada cumulativamente, nos termos a seguir:
 
-I - isenção e alíquota 0 (zero): aplicação de alíquota correspondente a 10% (dez por cento) da alíquota do sistema padrão de tributação;
+I – isenção e alíquota 0 (zero): aplicação de alíquota correspondente a 20% (vinte por cento) da alíquota do sistema padrão de tributação; (Redação dada pela Lei Complementar nº 239, de 2026) Produção de efeitos
 
-II - alíquota reduzida: aplicação de alíquota correspondente à soma de 90% (noventa por cento) da alíquota reduzida e 10% (dez por cento) da alíquota do sistema padrão de tributação;
+II – alíquota reduzida: aplicação de alíquota correspondente à soma de 80% (oitenta por cento) da alíquota reduzida e 20% (vinte por cento) da alíquota do sistema padrão de tributação; (Redação dada pela Lei Complementar nº 239, de 2026) Produção de efeitos
 
-III - redução de base de cálculo: aplicação de 90% (noventa por cento) da redução da base de cálculo prevista na legislação específica do benefício;
+III – redução de base de cálculo: aplicação de 80% (oitenta por cento) da redução da base de cálculo prevista na legislação específica do benefício; (Redação dada pela Lei Complementar nº 239, de 2026) Produção de efeitos
 
-IV - crédito financeiro ou tributário, incluído crédito presumido ou fictício: aproveitamento limitado a 90% (noventa por cento) do valor original do crédito, cancelando-se o valor não aproveitado;
+IV – crédito financeiro ou tributário, incluído crédito presumido ou fictício: aproveitamento limitado a 80% (oitenta por cento) do valor original do crédito, cancelando-se o valor não aproveitado; (Redação dada pela Lei Complementar nº 239, de 2026) Produção de efeitos
 
-V - redução de tributo devido: aplicação de 90% (noventa por cento) da redução do tributo prevista na legislação específica do benefício;
+V – redução de tributo devido: aplicação de 80% (oitenta por cento) da redução do tributo prevista na legislação específica do benefício; (Redação dada pela Lei Complementar nº 239, de 2026) Produção de efeitos
 
-VI - regimes especiais ou favorecidos opcionais em que os tributos são cobrados como porcentagem da receita bruta: elevação em 10% (dez por cento) da porcentagem da receita bruta; e
+VI – regimes especiais ou favorecidos opcionais em que os tributos são cobrados como porcentagem da receita bruta: elevação em 20% (vinte por cento) da porcentagem da receita bruta, exceto quanto à contribuição de que tratam os arts. 7º e 8º da Lei nº 12.546, de 14 de dezembro de 2011; e (Redação dada pela Lei Complementar nº 239, de 2026) Produção de efeitos
 
-VII - regimes de tributação em que a base de cálculo seja presumida: acréscimo de 10% (dez por cento) nos percentuais de presunção.
+VII – regimes de tributação em que a base de cálculo seja presumida: acréscimo de 20% (vinte por cento) nos percentuais de presunção. (Redação dada pela Lei Complementar nº 239, de 2026) Produção de efeitos
 
 **§ 5º** No caso do regime do lucro presumido, previsto nos arts. 25 e 26 da Lei nº 9.430, de 27 de dezembro de 1996, o acréscimo previsto no inciso VII do § 4º deste artigo somente se aplica aos percentuais de presunção incidentes sobre a parcela da receita bruta total que exceda o valor de R$ 5.000.000,00 (cinco milhões de reais) no ano-calendário, aplicando-se:
 
@@ -233,6 +256,8 @@ XI - compensações fiscais pela cessão de horário gratuito previstas no art. 
 XII - a Contribuição Previdenciária sobre a Receita Bruta (CPRB), nos termos dos arts. 7º a 10 da Lei nº 12.546, de 14 de dezembro de 2011; e
 
 XIII - benefícios relativos à política industrial para o setor de tecnologias da informação e comunicação e para o setor de semicondutores.
+
+XIV – incentivos, isenções ou benefícios tributários federais relativos à aquisição de veículos automotores por pessoas com deficiência ou com transtorno do espectro autista, observados os requisitos e as condições estabelecidos na legislação específica. (Incluído pela Lei Complementar nº 239, de 2026) Produção de efeitos
 
 **§ 9º** O Poder Executivo federal regulamentará o disposto neste artigo, inclusive para orientar os contribuintes acerca de cada incentivo e benefício reduzidos.
 

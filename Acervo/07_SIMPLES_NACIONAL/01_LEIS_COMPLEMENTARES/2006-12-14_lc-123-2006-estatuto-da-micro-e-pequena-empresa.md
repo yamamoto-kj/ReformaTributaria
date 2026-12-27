@@ -30,6 +30,7 @@ dispositivos_sem_nota_da_reforma_na_legis:
   - "LC 227/2026, art. 169 -> art. 21"
 extincao_pela_reforma: "PIS/Pasep e Cofins (inclusive importação): revogação com efeito em 1º/1/2027 (LC 214/2025, art. 542; ADCT, art. 126, II)"
 aviso:
+  - "Em 27/12/2026 a página do Planalto ainda não tinha incorporado a LC 238/2026, arts. 1º, 2º e 8º: o limite de receita do MEI (art. 18-A, §§ 1º e 2º), aqui ainda de R$ 81.000,00, passa a R$ 110.000,00 no ano-calendário de 2027 e a R$ 140.000,00 desde 01/01/2028; mudam também, desde 01/01/2027, os arts. 18-A, § 3º, V, 18-C, 48 e 49. Falta também o art. 169 da LC 227/2026, que muda os arts. 18, § 4º, 18-A, § 7º, 21, § 4º, 33, § 1º-C, e 38-B desde 01/01/2027. Leia nessas duas leis."
   - "Selo divergente: a Legis registra que parte deste texto não fechou na comparação com a fonte oficial (detalhe em divergente_fonte). Confira esses dispositivos na fonte antes de citar."
   - "Parte dos dispositivos que a reforma alterou ou revogou ainda não traz, neste texto da Legis, a nota da reforma (lista em dispositivos_sem_nota_da_reforma_na_legis). Para eles, leia junto o dispositivo da reforma em impacto_da_reforma."
 palavras_chave:

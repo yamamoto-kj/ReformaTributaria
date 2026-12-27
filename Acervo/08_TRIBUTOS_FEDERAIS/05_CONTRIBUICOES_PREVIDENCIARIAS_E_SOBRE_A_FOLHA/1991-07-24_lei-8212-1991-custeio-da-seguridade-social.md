@@ -9,6 +9,8 @@ fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:lei:1991-07-24;8212"
 conferido_url: "https://normas.leg.br/api/public/binario/17b8c031-2d56-4045-ace8-2e1e1b73b934/texto"
 conferido_fonte: "2026-11-03"
 versao_texto: "compilada (texto vigente)"
+aviso:
+  - "Esta página ainda não traz o art. 7º da Lei 15.371/2026, que inclui o salário-paternidade no art. 28, § 9º, alínea a, e no art. 89, § 11, desde 01/01/2027. Leia em 2026-03-31_lei-15371-2026-licenca-paternidade-e-salario-paternidade.md."
 palavras_chave:
   - contribuicao previdenciaria patronal
   - salario de contribuicao

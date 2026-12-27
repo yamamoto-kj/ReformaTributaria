@@ -7,8 +7,8 @@ otimizado_para_ia: true
 ementa: "Estabelece normas de finanças públicas voltadas para a responsabilidade na gestão fiscal e dá outras providências."
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:lei.complementar:2000-05-04;101"
 conferido_url: "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm"
-conferido_fonte: "2026-11-04"
-versao_texto: "compilada (texto vigente)"
+conferido_fonte: "2026-12-27"
+versao_texto: "compilada (texto vigente); atualizada em 27/12/2026 pelo Planalto com a redação de: LC 237/2026"
 impacto_da_reforma:
   - "LC 214/2025, art. 535 (altera; efeito: 2026-01-01)"
 compilacao_com_a_reforma: "completa"
@@ -531,6 +531,8 @@ d) previsão orçamentária de contrapartida.
 **§ 2º** É vedada a utilização de recursos transferidos em finalidade diversa da pactuada.
 
 **§ 3º** Para fins da aplicação das sanções de suspensão de transferências voluntárias constantes desta Lei Complementar, excetuam-se aquelas relativas a ações de educação, saúde e assistência social.
+
+**§ 4º** As exigências previstas na alínea “a” do inciso IV do § 1º deste artigo ficam dispensadas para os Municípios com até 65.000 (sessenta e cinco mil) habitantes. (Incluído pela Lei Complementar nº 237, de 2026)
 
 #### CAPÍTULO VI — DA DESTINAÇÃO DE RECURSOS PÚBLICOS PARA O SETOR PRIVADO
 

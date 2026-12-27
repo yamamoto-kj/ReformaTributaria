@@ -20,6 +20,7 @@ dispositivos_com_nota_da_reforma_na_legis: "138/139"
 dispositivos_sem_nota_da_reforma_na_legis:
   - "LC 227/2026, art. 174 -> art. 517"
 aviso:
+  - "Em 27/12/2026 a página do Planalto ainda não tinha incorporado o art. 3º da LC 242/2026, que muda os arts. 10-A, 12, 80, 170, 170-A, 283, 284 e 287 e entra em vigor em 01/01/2027. Leia esses artigos em 2026-12-18_lc-242-2026.md."
   - "Selo divergente: a Legis registra que parte deste texto não fechou na comparação com a fonte oficial (detalhe em divergente_fonte). Confira esses dispositivos na fonte antes de citar."
   - "Parte dos dispositivos que a reforma alterou ou revogou ainda não traz, neste texto da Legis, a nota da reforma (lista em dispositivos_sem_nota_da_reforma_na_legis). Para eles, leia junto o dispositivo da reforma em impacto_da_reforma."
 palavras_chave:

@@ -11,6 +11,7 @@ conferido_fonte: "2026-11-04"
 versao_texto: "compilada (texto vigente)"
 divergente_fonte: "4 artigo(s) que não fecham na comparação por código com a página buscada em 2026-11-04 (https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/lei/l11457.htm): art. 9: a troca pela página repetiria parágrafo que a Legis já tem em outro ponto do ato; art. 12: a troca pela página repetiria parágrafo que a Legis já tem em outro ponto do ato; art. 13: a régua da auditoria lê 4 palavras de diferença em relação à página (as duas leituras da página divergem entre si); art. 14: a página mostra texto tachado que a Legis traz como vigente"
 aviso:
+  - "Em 27/12/2026 a página do Planalto ainda não tinha incorporado o art. 35 da Lei 15.588/2026, que acrescenta ao art. 3º o § 1º-A: retribuição de 7% na cobrança das contribuições de SESI, SENAI, SESC, SENAC, SEST, SENAT, SENAR e SESCOOP, a partir do exercício de 2027. Leia em 2026-12-15_lei-15588-2026-imposto-seletivo-2027.md."
   - "Selo divergente: a Legis registra que parte deste texto não fechou na comparação com a fonte oficial (detalhe em divergente_fonte). Confira esses dispositivos na fonte antes de citar."
 palavras_chave:
   - receita federal do brasil
