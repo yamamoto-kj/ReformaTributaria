@@ -19,7 +19,7 @@ palavras_chave:
 
 # Índice da pasta de pessoal, trabalho e previdência
 
-**Situação em 26/12/2026:** eSocial, DCTFWeb, EFD-Reinf, imposto de renda na folha, FGTS, consignado, registro de ponto, jornada, segurança do trabalho, DET, transparência salarial, seguro-desemprego e leis de base. São 110 documentos em vigor nesta pasta e 10 em outras pastas do acervo. O que ainda não entrou está em [O que falta](#o-que-falta). Só entram páginas públicas de órgãos oficiais.
+**Situação em 26/12/2026:** eSocial, DCTFWeb, EFD-Reinf, imposto de renda na folha, FGTS, consignado, registro de ponto, jornada, segurança do trabalho, DET, transparência salarial, seguro-desemprego e leis de base. São 111 documentos em vigor nesta pasta e 10 em outras pastas do acervo. O que ainda não entrou está em [O que falta](#o-que-falta). Só entram páginas públicas de órgãos oficiais.
 
 **Convenção e acordo coletivo ficam fora deste acervo.** Podem mudar jornada, escala, adicional, piso, banco de horas e trabalho em domingo e feriado: confira os da categoria e da cidade antes de aplicar uma regra daqui.
 
@@ -163,11 +163,17 @@ A antiga procuração eletrônica do e-CAC agora se chama autorização de acess
 | [Nota Orientativa FGTS Digital nº 12/2026 (FGTS em processos trabalhistas)](03_FGTS/2026-11-16_fgts-digital-nota-orientativa-12-2026-processos-trabalhistas.md) | Ministério do Trabalho e Emprego | assinada em 16/11/2026, publicada em 17/11/2026; revoga a Nota Orientativa 08/2025 | orientação | 26/12/2026 | [oficial](https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/fgtsdigital/manual-e-documentacao-tecnica/nota-orientativa-fd-12-2026-reclamatoria-trabalhista.pdf) | nada anunciado; FGTS Digital obrigatório para decisão ou acordo desde 01/05/2026 |
 | [Nota Orientativa FGTS Digital nº 13/2026 (13º salário e desligamento em dezembro e janeiro)](03_FGTS/2026-11-19_fgts-digital-nota-orientativa-13-2026-decimo-terceiro.md) | Ministério do Trabalho e Emprego | 19/11/2026; revoga a Nota Orientativa 11/2025 | orientação | 26/12/2026 | [oficial](https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/fgtsdigital/manual-e-documentacao-tecnica/nota-orientativa-13-2026-recolhimento-fgts-no-13o-salario.pdf) | Quem sai em dezembro ou janeiro com direito a saque: o FGTS do 13º vence com a rescisão, se for antes de 20/01 |
 | [FGTS Digital: relação oficial da legislação e dos editais](03_FGTS/2026-12-26_fgts-digital-legislacao-e-editais.md) | Ministério do Trabalho e Emprego | página oficial consultada em 26/12/2026 | orientação | 26/12/2026 | [oficial](https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/fgtsdigital/legislacao) | nada anunciado |
+| [Manual de Orientação do FGTS Digital v. 1.70](03_FGTS/2026-06-12_fgts-digital-manual-de-orientacao-v-1-70.md) | Ministério do Trabalho e Emprego | v. 1.70, de 12/06/2026 | orientação | 26/12/2026 | [oficial](https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/fgtsdigital/manual-e-documentacao-tecnica/manual-de-orientacao-do-fgts-digital-versao-1-70-12-06-2026.pdf) | nada anunciado |
 | [Edital SIT nº 13/2024 (restituição de FGTS da Conta Virtual do Empregador)](03_FGTS/2024-12-16_edital-sit-13-2024-restituicao-da-conta-virtual-do-empregador.md) | Ministério do Trabalho e Emprego | publicação original (DOU de 16/12/2024, seção 3, p. 157) | vigente | 26/12/2026 | [oficial](https://www.in.gov.br/en/web/dou/-/edital-n-13/2024-601869682) | nada anunciado |
 | [Edital SIT nº 1/2026 (FGTS de processo trabalhista pelo FGTS Digital)](03_FGTS/2026-05-05_edital-sit-1-2026-fgts-de-processo-trabalhista.md) | Ministério do Trabalho e Emprego | publicação original (DOU de 05/05/2026, seção 3, p. 274) | vigente | 26/12/2026 | [oficial](https://www.in.gov.br/web/dou/-/edital-n-1/2026-703418412) | nada anunciado |
 | [Edital SIT nº 2/2026 (suspensão do FGTS em Juiz de Fora, Matias Barbosa e Ubá, MG)](03_FGTS/2026-05-07_edital-sit-2-2026-suspensao-juiz-de-fora-matias-barbosa-e-uba.md) | Ministério do Trabalho e Emprego | publicação original (DOU de 07/05/2026, seção 3, p. 159) | suspensão encerrada em 01/11/2026 | 26/12/2026 | [oficial](https://www.in.gov.br/en/web/dou/-/edital-n-2/2026-704037874) | Só quem parcelou: 3ª a 6ª parcelas em 20/01, 19/02, 19/03 e 20/04/2027 |
 | [Edital SIT nº 3/2026 (valores mínimos do parcelamento do FGTS)](03_FGTS/2026-06-23_edital-sit-3-2026-valores-do-parcelamento-do-fgts.md) | Ministério do Trabalho e Emprego | publicação original (DOU de 23/06/2026, seção 3, p. 139) | vigente | 26/12/2026 | [oficial](https://www.in.gov.br/web/dou/-/edital-n-3/2026-714040658) | Os valores mudam todo ano, por edital |
 | [Edital SIT nº 4/2026 (suspensão do FGTS em Tupanciretã, RS)](03_FGTS/2026-12-21_edital-sit-4-2026-suspensao-tupancireta.md) | Ministério do Trabalho e Emprego | publicação original (DOU de 21/12/2026, seção 3, p. 200 e 201) | vigente | 26/12/2026 | [oficial](https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=530&pagina=200&totalArquivos=320) | Só estabelecimento em Tupanciretã (RS): pagar até 13/06/2027 ou pedir o parcelamento de 01/04 a 26/05/2027 |
+
+Dois cuidados do FGTS Digital para quem envia remunerações por arquivo:
+
+- **Confissão de débito.** Concluir o histórico de remunerações declara e reconhece os créditos: vale como confissão de débito e serve para a cobrança do FGTS ([Lei nº 8.036/1990](05_BASE_LEGAL/1990-05-11_lei-8036-1990-fgts.md), art. 17-A, § 1º; [manual v. 1.70](03_FGTS/2026-06-12_fgts-digital-manual-de-orientacao-v-1-70.md)).
+- **Arquivo do histórico.** Aceita .csv ou .txt separado por ponto e vírgula, até 5.000 linhas ou 130 KB. Um erro em um trabalhador recusa o arquivo inteiro (manual, p. 303 do PDF; [leiaute v. 1.2](03_FGTS/2025-10-03_fgts-digital-leiaute-de-importacao-remuneracoes-para-fins-rescisorios-v-1-2.md)).
 
 ## 04. Ministério do Trabalho
 
@@ -245,7 +251,6 @@ Loja em shopping: o Anexo I da NR-24 dispensa banheiro, vestiário e refeitório
 
 | Assunto | Situação em 26/12/2026 |
 |---|---|
-| Manual do FGTS Digital v1.70 (12/06/2026) | Baixado: 316 páginas, com 478 telas para passar para texto. [Página oficial](https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/fgtsdigital/manual-e-documentacao-tecnica) |
 | Demais editais do FGTS Digital (1 e 3/2025; 3, 5 e 7/2024; 1, 3 e 4/2023) | Fora do acervo: valores de parcelamento já trocados pelo Edital 3/2026, suspensões por calamidade de 2024 e 2025, contingência e cronograma de implantação. A relação oficial está em `03_FGTS/` |
 | Portaria MTE 2.196/2026 (suspensão do FGTS em Tupanciretã, RS) | Texto não localizado no DOU por busca; o Edital SIT 4/2026, que a detalha, já entrou |
 | Cartilha operacional do empregador, da Caixa | O endereço oficial devolveu arquivo vazio |

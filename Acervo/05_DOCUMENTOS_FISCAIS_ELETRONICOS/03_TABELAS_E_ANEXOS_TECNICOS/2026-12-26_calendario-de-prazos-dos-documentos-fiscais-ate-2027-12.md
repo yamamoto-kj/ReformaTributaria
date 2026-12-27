@@ -357,7 +357,7 @@ Em 2027, 20/12 é segunda-feira.
 [d4552]: ../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/05_BASE_LEGAL/2002-12-27_decreto-4552-2002-regulamento-da-inspecao-do-trabalho.md
 [no12]: ../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/03_FGTS/2026-11-16_fgts-digital-nota-orientativa-12-2026-processos-trabalhistas.md
 [no13]: ../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/03_FGTS/2026-11-19_fgts-digital-nota-orientativa-13-2026-decimo-terceiro.md
-[mfgts]: https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/fgtsdigital/manual-e-documentacao-tecnica
+[mfgts]: ../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/03_FGTS/2026-06-12_fgts-digital-manual-de-orientacao-v-1-70.md
 [mdaj7]: ../../06_CONFAZ/01_AJUSTES_SINIEF/2005-09-30_ajuste-sinief-7-2005-nf-e-texto-consolidado.md
 [nr24]: ../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/06_SEGURANCA_E_SAUDE_NO_TRABALHO/2026-09-11_nr-24-condicoes-sanitarias-e-de-conforto.md
 [ed1]: ../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/03_FGTS/2026-05-05_edital-sit-1-2026-fgts-de-processo-trabalhista.md
