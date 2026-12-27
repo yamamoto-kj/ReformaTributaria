@@ -13485,7 +13485,9 @@ na data de vencimento desta, bem como da limitação de horário para geração 
 
 7. ESTORNO
 
-§ Inclusão do item. LEGISLAÇÃO
+§ Inclusão do item.
+
+LEGISLAÇÃO
 
 § Atualização das normas legais atinentes aos FGTS Digital.
 
