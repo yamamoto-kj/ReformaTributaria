@@ -28,6 +28,8 @@ palavras_chave:
 
 # Lei Complementar (codigo tributario municipal: ISS, IPTU, taxas, processo administrativo tributario) nº 40, de 2001-12-18 (curitiba-pr)
 
+> **Texto riscado sem marca.** A página original risca cerca de 2.500 palavras que aqui ainda aparecem sem marca, como se valessem: em geral é redação antiga ou revogada. Antes de usar qualquer artigo, confira na página (endereço em `fonte`). Verificado em 27/12/2026.
+
 voltar para pesquisa
 
 Opções Texto alterado Texto original

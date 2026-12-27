@@ -20,6 +20,8 @@ palavras_chave:
 
 # Decreto (Regulamento do ISS, RISQN) nº 2154/2003, de 2003-11-28 (florianopolis-sc)
 
+> **Texto riscado sem marca.** O arquivo original risca cerca de 5.800 palavras que aqui ainda aparecem sem marca, como se valessem: em geral é redação antiga ou revogada. Antes de usar qualquer artigo, confira no arquivo (endereço em `fonte`). Verificado em 27/12/2026.
+
 DECRETO Nº 2154/2003
 
 APROVA O REGULAMENTO DO IMPOSTO SOBRE SERVIÇOS DE QUALQUER NATUREZA - RISQN, E DÁ OUTRAS PROVIDÊNCIAS.

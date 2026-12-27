@@ -24,6 +24,8 @@ palavras_chave:
 
 # Anexo do Regulamento do ICMS (Decreto 18.930/1997) nº 18.930 / Anexo 115, de 1997-06-19 (PB)
 
+> **Texto riscado sem marca.** A página original risca cerca de 310 palavras que aqui ainda aparecem sem marca, como se valessem: em geral é redação antiga ou revogada. Antes de usar qualquer artigo, confira na página (endereço em `fonte`). Verificado em 27/12/2026.
+
 Anexo 115 - MEDICAMENTOS DESTINADOS AO TRATAMENTO DO CÂNCER
 
 ATUALIZADO EM 19.11.2025 ATÉ O DECRETO Nº 47.464, DE 18.11.2025 PUBLICADO NO DOE DE 19.11.2025

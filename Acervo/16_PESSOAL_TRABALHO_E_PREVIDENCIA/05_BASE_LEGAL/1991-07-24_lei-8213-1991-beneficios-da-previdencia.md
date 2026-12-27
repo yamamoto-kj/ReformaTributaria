@@ -19,6 +19,8 @@ palavras_chave:
 
 # Lei nº 8.213/1991 (benefícios da Previdência; acidente de trabalho e cota de PcD)
 
+> **Texto riscado sem marca.** A página original risca cerca de 120 palavras que aqui ainda aparecem sem marca, como se valessem: em geral é redação antiga ou revogada. Antes de usar qualquer artigo, confira na página (endereço em `fonte`). Verificado em 27/12/2026.
+
 LEI nº 8.213, DE 24 DE JULHO DE 1991
 
 Texto compilado Mensagem de veto (Vide Decreto nº 357, de 1991) (Vide Lei nº 8.222, de 1991) (Vide Decreto nº 611, de 1992) (Vide Decreto nº 2.172, de 1997) (Vide Decreto nº 2.346, de 1997) (Vide Decreto nº 3.048, de 1999) (Vide Medida Provisória nº 291, de 2006) (Vide Lei nº 13.135, de 2015) Vide Lei nº 15.371, de 2026 Vigência

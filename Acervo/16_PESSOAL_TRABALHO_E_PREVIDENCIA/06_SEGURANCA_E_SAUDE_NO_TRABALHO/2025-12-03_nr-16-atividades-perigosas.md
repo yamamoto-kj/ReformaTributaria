@@ -20,8 +20,6 @@ palavras_chave:
 
 > **Tabelas: leia no PDF.** Na conversão, linhas de tabela se partiram ou células se juntaram (página 15): a linha com o código pode trazer só o começo da regra, e a exceção, a condição ou o valor fica nas linhas de baixo, sem o código. Páginas contadas pelo arquivo PDF; verificado em 26/12/2026.
 
-> **Texto riscado sem marca.** O que o PDF risca foi retirado e não vale. Na conversão, parte desse texto ficou sem a marca ~~assim~~ (página 17) e parece vigente. Confira na linha "Riscado no original", no fim da página: ela traz o que o PDF risca ali. Na dúvida, vale o PDF. Páginas contadas pelo arquivo PDF; verificado em 26/12/2026.
-
 <!-- página 1 -->
 
 NR 16 - ATIVIDADES E OPERAÇÕES PERIGOSAS
@@ -512,7 +510,7 @@ a dar acesso a propriedades lindeiras ou em caminhos que ligam povoações cont�
 
 d) as atividades com uso de motocicleta de forma eventual, assim considerado o fortuito, ou o que, sendo habitual, dá-se por tempo extremamente reduzido. 4. Laudo técnico para caracterização ou descaracterização da atividade perigosa 4.1 É responsabilidade da organização a caracterização ou descaracterização da periculosidade, nas hipóteses dos itens 3.1 e 3.2 deste anexo, que deve ser feita mediante laudo técnico elaborado por Médico do Trabalho ou Engenheiro de Segurança do Trabalho, nos termos do artigo 195 da CLT e do item 16.3 da NR-16.
 
-ANEXO V ~~ATIVIDADES PERIGOSAS EM MOTOCICLETA~~ (Aprovado pela Portaria MTE nº 1.565, de 13 e outubro de 2014)
+~~ANEXO V ATIVIDADES PERIGOSAS EM MOTOCICLETA~~ (Aprovado pela Portaria MTE nº 1.565, de 13 e outubro de 2014)
 
 ANULADO POR DECISÃO JUDICIAL
 
@@ -522,7 +520,7 @@ ANULADO POR DECISÃO JUDICIAL
 
 ~~de habilitação para conduzi-los; c) as atividades em motocicleta ou motoneta em locais privados. d) as atividades com uso de motocicleta ou motoneta de forma eventual, assim considerado o fortuito,~~
 
-ou o que, sendo habitual, dá-se por tempo extremamente reduzido.
+~~ou o que, sendo habitual, dá-se por tempo extremamente reduzido.~~
 
 ANEXO VI ATIVIDADES PERIGOSAS DOS AGENTES DAS AUTORIDADES DE TRÂNSITO
 

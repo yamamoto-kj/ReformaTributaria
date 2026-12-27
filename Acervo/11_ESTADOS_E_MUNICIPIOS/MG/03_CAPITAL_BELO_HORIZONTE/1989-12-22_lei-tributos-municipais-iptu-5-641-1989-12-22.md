@@ -21,6 +21,8 @@ palavras_chave:
 
 # Lei (tributos municipais; IPTU) nº 5.641, de 1989-12-22 (belo-horizonte-mg)
 
+> **Texto riscado sem marca.** A página original risca cerca de 8.100 palavras que aqui ainda aparecem sem marca, como se valessem: em geral é redação antiga ou revogada. Antes de usar qualquer artigo, confira na página (endereço em `fonte`). Verificado em 27/12/2026.
+
 Legislação Consolidada e Consultas Formais
 
  | | 

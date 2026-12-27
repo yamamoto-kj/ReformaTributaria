@@ -18,8 +18,6 @@ palavras_chave:
 
 # NR-9: avaliação e controle das exposições a agentes físicos, químicos e biológicos
 
-> **Texto riscado sem marca.** O que o PDF risca foi retirado e não vale. Na conversão, parte desse texto ficou sem a marca ~~assim~~ (página 9) e parece vigente. Confira na linha "Riscado no original", no fim da página: ela traz o que o PDF risca ali. Na dúvida, vale o PDF. Páginas contadas pelo arquivo PDF; verificado em 26/12/2026.
-
 <!-- página 1 -->
 
 NR-09 - AVALIAÇÃO E CONTROLE DAS EXPOSIÇÕES OCUPACIONAIS A AGENTES FÍSICOS,
@@ -263,9 +261,9 @@ Este texto não substitui o publicado no DOU
 
 ~~e) caracterização básica das instalações, atividades de risco e pontos de possíveis emissões de~~
 
-benzeno;
+~~benzeno;~~
 
-f) ~~dispositivos legais sobre o benzeno.~~
+~~f) dispositivos legais sobre o benzeno.~~
 
 ~~5.1.1.1 A capacitação referida no item 5.1 deve enfatizar a identificação das situações de risco de exposição ao benzeno e as medidas de prevenção nas atividades de maior risco abaixo elencadas:~~
 

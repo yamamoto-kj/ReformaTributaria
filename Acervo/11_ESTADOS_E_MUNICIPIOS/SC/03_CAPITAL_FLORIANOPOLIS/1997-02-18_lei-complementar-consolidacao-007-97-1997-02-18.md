@@ -24,6 +24,8 @@ palavras_chave:
 
 # Lei Complementar (Consolidacao das Leis Tributarias, codigo tributario municipal: ISS, IPTU, ITBI, taxas, processo) nº 007/97, de 1997-02-18 (florianopolis-sc)
 
+> **Texto riscado sem marca.** O arquivo original risca cerca de 7.300 palavras que aqui ainda aparecem sem marca, como se valessem: em geral é redação antiga ou revogada. Antes de usar qualquer artigo, confira no arquivo (endereço em `fonte`). Verificado em 27/12/2026.
+
 CONSOLIDAÇÃO
 
 DAS LEIS

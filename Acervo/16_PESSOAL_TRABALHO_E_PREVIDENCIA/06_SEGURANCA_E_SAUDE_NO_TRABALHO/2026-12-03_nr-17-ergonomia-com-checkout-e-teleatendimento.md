@@ -705,11 +705,11 @@ Este texto não substitui o publicado no DOU
 
 6.2.1 O contingente de operadores em cada estabelecimento deve ser suficiente para garantir que todos possam usufruir as pausas e intervalos previstos neste Anexo.
 
-6.3 O tempo de trabalho em efetiva atividade de teleatendimento/telemarketing é de, no máximo, ~~6 (seis) horas diárias, nele incluídas as pausas, sem prejuízo da remuneração~~.
+6.3 ~~O tempo de trabalho em efetiva atividade de teleatendimento/telemarketing é de, no máximo, 6 (seis) horas diárias, nele incluídas as pausas, sem prejuízo da remuneração~~.
 
 6.3 O tempo de trabalho em efetiva atividade de teleatendimento/telemarketing é de, no máximo, 6 (seis) horas diárias e 30 (trinta) horas semanais, nele incluídas as pausas, sem prejuízo da remuneração. (Alterado pelo Portaria MTE nº 2.141, de 03 de dezembro de 2026)
 
-6.3.1 ~~A prorrogação do tempo previsto no presente item só será admissível nos termos da~~ ~~legislação, sem prejuízo das pausas previstas neste Anexo, respeitado o limite de 36 (trinta e seis)~~ horas semanais de tempo efetivo em atividade de teleatendimento/telemarketing.
+6.3.1 ~~A prorrogação do tempo previsto no presente item só será admissível nos termos da legislação, sem prejuízo das pausas previstas neste Anexo, respeitado o limite de 36 (trinta e seis) horas semanais de tempo efetivo em atividade de teleatendimento/telemarketing~~.
 
 6.3.1 A prorrogação do tempo previsto no item 6.3 só será admissível nos termos da legislação, sem prejuízo das pausas previstas neste Anexo, respeitado o limite de 30 (trinta) horas semanais de tempo efetivo em atividade de teleatendimento/telemarketing. (Alterado pelo Portaria MTE nº 2.141, de 03 de dezembro de 2026)
 

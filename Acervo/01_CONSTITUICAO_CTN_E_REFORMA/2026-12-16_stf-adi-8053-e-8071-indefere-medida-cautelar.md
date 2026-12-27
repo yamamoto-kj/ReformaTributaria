@@ -19,6 +19,8 @@ palavras_chave:
 
 # STF, ADIs 8.053 e 8.071: medida cautelar, 16/12/2026
 
+> **Texto riscado sem marca.** O PDF original risca cerca de 160 palavras que aqui ainda aparecem sem marca: é o trecho retirado das normas que o texto cita. Antes de usar a citação, confira no PDF (endereço em `fonte`). Verificado em 27/12/2026.
+
                         MEDIDA CAUTELAR NA AÇÃO DIRETA DE INCONSTITUCIONALIDADE
                         8.053 DISTRITO FEDERAL
 

@@ -599,7 +599,7 @@ XXVII - país de origem.
 
 <!-- página 16 -->
 
-Art. 50. O valor do benefício do seguro-desemprego do trabalhador resgatado corresponderá a ~~um salário-mínimo e será concedido por um período máximo de três meses, a cada período aquisitivo~~ de doze meses a contar da última parcela recebida.
+~~Art. 50. O valor do benefício do seguro-desemprego do trabalhador resgatado corresponderá a um salário-mínimo e será concedido por um período máximo de três meses, a cada período aquisitivo de doze meses a contar da última parcela recebida~~.
 
 Art. 50. O valor do benefício do seguro-desemprego do trabalhador resgatado corresponderá a um salário-mínimo por parcela, sendo devidas até 6 (seis) parcelas, a cada período aquisitivo de doze meses a contar da última parcela recebida. (Redação dada pela Resolução Codefat/MTE nº 1.043, de 2026)
 
@@ -611,7 +611,7 @@ Art. 50. O valor do benefício do seguro-desemprego do trabalhador resgatado cor
 
 ~~Art. 51. O vínculo de emprego encerrado por ação de fiscalização da inspeção do trabalho somente poderá ser utilizado para habilitação ao seguro-desemprego do trabalhador resgatado.~~
 
-~~Parágrafo único. O vínculo de emprego que deu origem ao seguro-desemprego do trabalhador resgatado será reconhecido como reemprego para fins de cancelamento do benefício nas demais~~ modalidades, oportunidade em que as parcelas recebidas indevidamente serão objeto de restituição ~~nos termos do art. 25-A, da Lei nº 7.998, de 1990.~~
+~~Parágrafo único. O vínculo de emprego que deu origem ao seguro-desemprego do trabalhador resgatado será reconhecido como reemprego para fins de cancelamento do benefício nas demais modalidades, oportunidade em que as parcelas recebidas indevidamente serão objeto de restituição nos termos do art. 25-A, da Lei nº 7.998, de 1990.~~
 
 Art. 51. A relação de trabalho encerrada por ação de fiscalização da Inspeção do Trabalho em que houver constatação de trabalho análogo ao de escravizado será utilizada para habilitação ao seguro- desemprego do trabalhador resgatado, resguardado o direito adquirido do trabalhador que comprovadamente atenda aos critérios e requisitos para a concessão de outra modalidade do benefício. (Redação dada pela Resolução Codefat/MTE nº 1.031/2025)
 

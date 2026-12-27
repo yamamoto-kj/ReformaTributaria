@@ -18,8 +18,6 @@ palavras_chave:
 
 # NR-15: atividades e operações insalubres, com os anexos
 
-> **Texto riscado sem marca.** O que o PDF risca foi retirado e não vale. Na conversão, parte desse texto ficou sem a marca ~~assim~~ (página 84) e parece vigente. Confira na linha "Riscado no original", no fim da página: ela traz o que o PDF risca ali. Na dúvida, vale o PDF. Páginas contadas pelo arquivo PDF; verificado em 26/12/2026.
-
 <!-- página 1 -->
 
 NR 15 - ATIVIDADES E OPERAÇÕES INSALUBRES
@@ -2323,7 +2321,7 @@ Este texto não substitui o publicado no DOU
 | Argônio |  |  | Asfixante |  | simples | - |
 | --- | --- | --- | --- | --- | --- | --- |
 | Arsina (arsenamina) |  |  | 0,04 |  | 0,16 | máximo |
-| Benzeno | (Excluído pela Portaria nº 03, de 10 de março de 1994) |  |  |  |  |  |
+| ~~Benzeno~~ | (Excluído pela Portaria nº 03, de 10 de março de 1994) |  |  |  |  |  |
 | Brometo de etila |  |  | 156 |  | 695 | máximo |
 | Brometo de metila |  | + | 12 |  | 47 | máximo |
 | Bromo |  |  | 0,08 |  | 0,6 | máximo |

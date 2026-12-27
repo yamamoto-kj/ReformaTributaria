@@ -23,6 +23,8 @@ palavras_chave:
 
 # Lei Complementar (Fundo de Combate à Pobreza) nº 210, de 2023-07-21 (RJ)
 
+> **Texto riscado sem marca.** A página original risca cerca de 61 palavras que aqui ainda aparecem sem marca, como se valessem: em geral é redação antiga ou revogada. Antes de usar qualquer artigo, confira na página (endereço em `fonte`). Verificado em 27/12/2026.
+
 LEI COMPLEMENTAR Nº 210, DE 21 DE JULHO DE 2023.
 
 DISPÕE SOBRE O FUNDO ESTADUAL DE COMBATE À POBREZA E ÀS DESIGUALDADES SOCIAIS – FECP, E DÁ OUTRAS PROVIDÊNCIAS.

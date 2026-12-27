@@ -21,6 +21,8 @@ palavras_chave:
 
 # Processo Administrativo Fiscal — Decreto nº 70.235 de 06/03/1972 (texto consolidado)
 
+> **Texto riscado sem marca.** A página original risca cerca de 46 palavras que aqui ainda aparecem sem marca, como se valessem: em geral é redação antiga ou revogada. Antes de usar qualquer artigo, confira na página (endereço em `fonte`). Verificado em 27/12/2026.
+
 **Presidência da República Casa Civil Subchefia para Assuntos Jurídicos**
 
 **DECRETO Nº 70.235, DE 6 DE MARÇO DE 1972.**

@@ -20,6 +20,8 @@ palavras_chave:
 
 # Decreto (Regulamento do ISSQN) nº 17.174, de 2019-09-27 (belo-horizonte-mg)
 
+> **Texto riscado sem marca.** A página original risca cerca de 820 palavras que aqui ainda aparecem sem marca, como se valessem: em geral é redação antiga ou revogada. Antes de usar qualquer artigo, confira na página (endereço em `fonte`). Verificado em 27/12/2026.
+
 Legislação Consolidada e Consultas Formais
 
  | | 

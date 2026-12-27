@@ -23,8 +23,6 @@ palavras_chave:
 
 > **Tabelas: leia no PDF.** Na conversão, linhas de tabela se partiram ou células se juntaram (páginas 23, 24, 40, 152, 153, 186, 197, 198, 345, 371 a 376, 403 a 405 e 416): a linha com o código pode trazer só o começo da regra, e a exceção, a condição ou o valor fica nas linhas de baixo, sem o código. Páginas contadas pelo arquivo PDF; verificado em 26/12/2026.
 
-> **Texto riscado sem marca.** O que o PDF risca foi retirado e não vale. Na conversão, parte desse texto ficou sem a marca ~~assim~~ (página 339) e parece vigente. Confira na linha "Riscado no original", no fim da página: ela traz o que o PDF risca ali. Na dúvida, vale o PDF. Páginas contadas pelo arquivo PDF; verificado em 26/12/2026.
-
 <!-- página 1 -->
 
 MANUAL DE ORIENTAÇÃO DO eSOCIAL
@@ -20788,9 +20786,9 @@ a) o(s) campo(s) {indCateg} e/ou {indNatAtiv} deve(m) ser preenchido(s) com [S];
 
 b) o grupo [mudCategAtiv] deve ser preenchido, informando o(s) novo(s) código(s) da categoria
 
-{codCateg}, a e/ou da nova natureza de atividade {natAtividade}, que deve(m) ser diferente(s) do que
+{codCateg}~~, a~~ e/ou da nova natureza de atividade {natAtividade}, que deve(m) ser diferente(s) do que
 
-está(ão) informado(s) no contrato original, e bem como a data a partir da qual foi reconhecida a nova
+está(ão) informado(s) no contrato original, ~~e~~ bem como a data a partir da qual foi reconhecida a nova
 
 categoria e/ou a nova natureza de atividade {dtMudCategAtiv}.
 

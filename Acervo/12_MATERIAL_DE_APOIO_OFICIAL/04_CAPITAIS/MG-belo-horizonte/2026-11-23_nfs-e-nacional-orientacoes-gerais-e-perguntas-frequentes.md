@@ -23,6 +23,8 @@ palavras_chave:
 
 # NFS-e Nacional: orientações gerais e perguntas frequentes
 
+> **Texto riscado sem marca.** O PDF original risca cerca de 27 palavras que aqui ainda aparecem sem marca: é o trecho retirado das normas que o texto cita. Antes de usar a citação, confira no PDF (endereço em `fonte`). Verificado em 27/12/2026.
+
 <!-- página 1 -->
 1 
  

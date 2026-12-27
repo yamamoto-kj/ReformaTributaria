@@ -24,6 +24,8 @@ palavras_chave:
 
 # Decreto (Regulamento) nº 9.203, de 1998-09-18 (MS), parte 58: Subanexo_15_ao_Anexo_015_atual
 
+> **Texto riscado sem marca.** A página original risca cerca de 710 palavras que aqui ainda aparecem sem marca, como se valessem: em geral é redação antiga ou revogada. Antes de usar qualquer artigo, confira na página (endereço em `fonte`). Verificado em 27/12/2026.
+
 (*) ESTE TEXTO NÃO SUBSTITUI O ORIGINAL PUBLICADO NO DIÁRIO OFICIAL DO ESTADO.
 
 Subanexo 15 ao Anexo 015 (Versão Atual) DO REGISTRO ADUANEIRO ESTADUAL E DA VISTORIA FISCAL EM OPERAÇÕES RELATIVAS À EXPORTAÇÃO OU DESTINADAS À ZONA FRANCA DE MANAUS OU ÀS ÁREAS DE LIVRE COMÉRCIO

@@ -16,6 +16,8 @@ palavras_chave:
 
 # Decreto nº 99.684/1990 (Regulamento do FGTS)
 
+> **Texto riscado sem marca.** A página original risca cerca de 64 palavras que aqui ainda aparecem sem marca, como se valessem: em geral é redação antiga ou revogada. Antes de usar qualquer artigo, confira na página (endereço em `fonte`). Verificado em 27/12/2026.
+
 DECRETO nº 99.684, DE 8 DE NOVEMBRO DE 1990.
 
 Consolida as normas regulamentares do Fundo de Garantia do Tempo de Serviço (FGTS).

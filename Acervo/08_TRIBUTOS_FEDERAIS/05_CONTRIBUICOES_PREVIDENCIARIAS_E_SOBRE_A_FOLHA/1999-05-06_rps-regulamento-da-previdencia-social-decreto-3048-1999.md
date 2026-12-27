@@ -20,6 +20,8 @@ palavras_chave:
 
 # Regulamento da Previdência Social — Decreto nº 3.048 de 06/05/1999
 
+> **Texto riscado sem marca.** A página original risca cerca de 490 palavras que aqui ainda aparecem sem marca, como se valessem: em geral é redação antiga ou revogada. Antes de usar qualquer artigo, confira na página (endereço em `fonte`). Verificado em 27/12/2026.
+
 **Presidência da República Casa Civil Subchefia para Assuntos Jurídicos**
 
 **DECRETO No 3.048, DE 6 DE MAIO DE 1999.**
