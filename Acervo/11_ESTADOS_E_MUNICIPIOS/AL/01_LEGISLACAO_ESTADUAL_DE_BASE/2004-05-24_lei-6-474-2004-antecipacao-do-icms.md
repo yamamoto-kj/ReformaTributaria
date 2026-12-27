@@ -20,7 +20,8 @@ palavras_chave:
   - lei 6474 2004
 aviso:
   - "Texto de 2004, sem as mudanças posteriores. Leia junto: Lei 6.518/2004 (art. 1º, §§ 4º, 5º e 7º; art. 3º, §§ 1º e 3º), Lei 6.667/2005 (art. 1º, § 5º), Lei 7.741/2015 (art. 1º, caput; art. 2º, §§ 1º e 3º; art. 3º, § 1º) e Lei 9.440/2024 (art. 1º, § 1º; art. 2º, § 5º; art. 3º, § 3º, III). Todas estão nesta pasta"
-  - "A antecipação desta lei não vale para mercadoria sujeita à substituição tributária (art. 1º, § 2º, II), que segue o Decreto 90.309/2023"
+  - "A antecipação desta lei não vale para mercadoria sujeita à substituição tributária (art. 1º, § 2º, II), que segue o Decreto 90.309/2023, na publicação de 26/05/2023, nesta pasta"
+  - "O Regulamento do ICMS detalha esta lei nos arts. 591-A a 591-G: Decreto 11.972/2011, com mudanças nos Decretos 100.384/2024, 114.271/2026 e 114.321/2026, todos nesta pasta"
   - "Página escaneada com letra falhada: o número do decreto de 2002 no art. 1º, § 5º, I (545) e o ano do decreto revogado no art. 4º, I (1996) são a leitura mais provável, conferida só numa cópia não oficial"
 ---
 
