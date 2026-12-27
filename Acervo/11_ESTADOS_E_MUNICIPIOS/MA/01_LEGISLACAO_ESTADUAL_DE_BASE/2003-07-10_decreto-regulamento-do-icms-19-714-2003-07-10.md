@@ -22,7 +22,7 @@ palavras_chave:
 
 # Decreto (Regulamento do ICMS) nº 19.714, de 2003-07-10 (MA)
 
-> **Texto riscado:** o que está ~~assim~~ foi retirado e não vale. A lista completa do que o original risca está no fim de cada página, em "Riscado no original". Quando a mesma frase aparece duas vezes na página (redação antiga e nova), a antiga pode estar sem o risco no corpo: confira nessa lista.
+> **Texto riscado:** o que está ~~assim~~ foi retirado e não vale. A lista completa do que o original risca está no fim de cada página, em "Riscado no original". Quando a mesma frase aparece duas vezes na página (redação antiga e nova), só a antiga leva a marca. Marcas do corpo conferidas palavra a palavra com o PDF em 27/12/2026.
 
 <!-- página 1 -->
 
@@ -776,11 +776,11 @@ c) nas operações internas e de importação do exterior, quando realizadas com
 
 7. ~~joystick;~~
 
-8. microcomputadores;
+8. ~~microcomputadores;~~
 
 9. ~~monitores de vídeo;~~
 
-10. mouse;
+10. ~~mouse;~~
 
 11. ~~scaners;~~
 
@@ -918,7 +918,7 @@ f) ~~nas operações internas, no fornecimento de energia elétrica, para consum
 
 23
 
-V ~~- de 26% (vinte e seis por cento), nas operações internas e de importação do exterior de gasolina e álcool anidro e hidratado;~~
+~~V - de 26% (vinte e seis por cento), nas operações internas e de importação do exterior de gasolina e álcool anidro e hidratado;~~
 
 ~~(AC - Lei Nº 10.542/2016)~~
 
@@ -1527,7 +1527,7 @@ Subseção II Do Regime de Antecipação
 
 ~~Art. 63. Nas operações e prestações realizadas por estabelecimentos não inscritos no CAD/ICMS ou de existência transitória, bem como por contribuintes inscritos cuja inscrição esteja suspensa do CAD/ICMS, o imposto será devido sem nenhuma dedução de crédito fiscal.~~
 
-Art. 63. Nas operações e prestações realizadas por estabelecimentos não inscritos no CAD/ICMS ou de existência transitória, bem como por contribuintes inscritos cuja inscrição esteja suspensa do CAD/ICMS, o imposto será devido com dedução de crédito fiscal destacado na nota fiscal.
+~~Art. 63. Nas operações e prestações realizadas por estabelecimentos não inscritos no CAD/ICMS ou de existência transitória, bem como por contribuintes inscritos cuja inscrição esteja suspensa do CAD/ICMS, o imposto será devido com dedução de crédito fiscal destacado na nota fiscal.~~
 
 ~~(NR Lei Nº 10.541/2016)~~
 
@@ -1668,7 +1668,7 @@ Art. 72. O pagamento do ICMS, pelos contribuintes sujeitos ao Regime de Antecipa
 
 44
 
-§ 2º O disposto no caput aplica-se também nas operações internas com mercadorias fornecidas por qualquer contribuinte a contribuinte não cadastrado, identificado pelo volume ou habitualidade de suas compras, observado:
+~~§ 2º O disposto no caput aplica-se também nas operações internas com mercadorias fornecidas por qualquer contribuinte a contribuinte não cadastrado, identificado pelo volume ou habitualidade de suas compras, observado:~~
 
 ~~(NR - Lei Nº 10.541/2016)~~
 
@@ -1678,13 +1678,13 @@ Art. 72. O pagamento do ICMS, pelos contribuintes sujeitos ao Regime de Antecipa
 
 ~~I - o valor indicado na nota fiscal será acrescido do percentual de 30% (trinta por cento);~~
 
-I - o valor indicado na nota fiscal será acrescido do percentual de 50% (cinquenta por cento);
+~~I - o valor indicado na nota fiscal será acrescido do percentual de 50% (cinquenta por cento);~~
 
-~~(NR Lei Nº 10.541/2016) I - o valor indicado na nota fiscal será acrescido do percentual de 50% (cinquenta por cento);~~
+~~(NR Lei Nº 10.541/2016)~~ I - o valor indicado na nota fiscal será acrescido do percentual de 50% (cinquenta por cento);
 
 (NR Lei Nº 10.554/2016) II ~~- o imposto a recolher será o valor resultante da aplicação da alíquota vigente para as operações internas, sobre a base de cálculo definida no inciso anterior;~~
 
-II - o imposto a recolher será o valor resultante da aplicação da alíquota vigente para as operações internas sobre a base de cálculo definida no inciso anterior, deduzido o valor do crédito da nota fiscal;
+~~II - o imposto a recolher será o valor resultante da aplicação da alíquota vigente para as operações internas sobre a base de cálculo definida no inciso anterior, deduzido o valor do crédito da nota fiscal;~~
 
 ~~(NR Lei Nº 10.541/2016)~~
 
@@ -2093,9 +2093,9 @@ Art. 76 O crédito tributário e os honorários advocatícios poderão ser parce
 
 Parágrafo único. O disposto no caput aplica-se, também, às penalidades pecuniárias por descumprimento de obrigações acessórias.
 
-Art. 77. Não será autorizado parcelamento:
+~~Art. 77. Não será autorizado parcelamento:~~
 
-I - ao contribuinte que estiver inadimplente em relação a parcelamento anterior;
+I - ~~ao contribuinte que estiver inadimplente em relação a parcelamento anterior;~~
 
 II ~~– de crédito tributário cuja parcela mínima seja inferior a:~~
 
@@ -2550,7 +2550,7 @@ Parágrafo único. A inscrição no cadastro de contribuintes do ICMS será real
 
 I – Quando o agente fiscal da Receita Estadual, no exercício de suas funções, constatar a existência de entidade não inscrita no CAD/ICMS e não for atendida, pelo representante da entidade, a intimação para providenciar sua inscrição no prazo de 10 (dez) dias, ou,
 
-II – No interesse da administração tributária, à vista de documentos comprobatórios. III ~~- Quando da inscrição no Cadastro de Contribuintes do ICMS o produtor rural~~ pessoa física ou jurídica, que possua a qualquer título, imóvel rural com área igual ou superior a ~~mil hectares, fracionada ou não, deverá apresentar junto às informações que comprovem a posse~~ ~~ou a propriedade do imóvel rural, os arquivos magnéticos no formato shapefile da área total do~~ ~~imóvel e da área cultivada.~~
+II – No interesse da administração tributária, à vista de documentos comprobatórios. III ~~- Quando da inscrição no Cadastro de Contribuintes do ICMS o produtor rural pessoa física ou jurídica, que possua a qualquer título, imóvel rural com área igual ou superior a mil hectares, fracionada ou não, deverá apresentar junto às informações que comprovem a posse~~ ~~ou a propriedade do imóvel rural, os arquivos magnéticos no formato shapefile da área total do~~ ~~imóvel e da área cultivada.~~
 
 ~~(AC Resolução Administrativa nº 08/2016)~~ (Revogado – Resolução Administrativa nº 15/2016)
 
@@ -4088,7 +4088,7 @@ Art. 155. A Nota Fiscal/Conta de Energia Elétrica será emitida pelo fornecimen
 
 ~~Subseção II~~ ~~Emissão de Documentos Fiscais nas Operações Internas Sujeitas a Faturamento sob o~~
 
-Sistema de Compensação de Energia Elétrica
+~~Sistema de Compensação de Energia Elétrica~~
 
 ~~(Conv. ICMS 6/13)~~ ~~(AC Resolução Administrativa 66/13)~~ ~~Art. 155-A. A emissão de documentos fiscais nas operações internas relativas à~~ ~~circulação de energia elétrica, sujeitas a faturamento sob o Sistema de Compensação de Energia~~ ~~Elétrica de que trata a Resolução Normativa Nº 482, da Agência Nacional de Energia Elétrica –~~ ~~ANEEL, deve ser efetuada de acordo com a disciplina prevista nesta Subseção, observadas as~~ ~~demais disposições da legislação aplicável.~~
 
@@ -6009,7 +6009,7 @@ soltas, Formulário de Segurança para Impressão Autônoma FS-IA, Formulário d
 
 §6º O DANFE deverá conter código de barras, conforme padrão estabelecido no MOC.
 
-(NR – RA 13/22) ~~§ 6º-A Na hipótese de venda ocorrida fora do estabelecimento, o DANFE poderá ser~~ impresso em qualquer tipo de papel, exceto papel jornal, em tamanho inferior ao A4 (210 x 297 mm), caso em que será denominado “DANFE Simplificado”, devendo ser observadas as definições constantes no MOC.
+(NR – RA 13/22) ~~§ 6º-A Na hipótese de venda ocorrida fora do estabelecimento, o DANFE poderá ser impresso em qualquer tipo de papel, exceto papel jornal, em tamanho inferior ao A4 (210 x 297 mm), caso em que será denominado “DANFE Simplificado”, devendo ser observadas as definições constantes no MOC.~~
 
 ~~(AC – RA 13/22)~~ §6º-A Na hipótese de venda ocorrida fora do estabelecimento, o DANFE poderá ser impresso em qualquer tipo de papel, exceto papel jornal, em tamanho inferior ao A4 (210 x 297 mm), caso em que será denominado “DANFE Simplificado”, exceto na hipótese prevista no § 18 deste artigo, observadas as definições constantes no MOC.
 
@@ -6041,9 +6041,9 @@ soltas, Formulário de Segurança para Impressão Autônoma FS-IA, Formulário d
 
 (AC – RA 13/22) § 14. No trânsito de mercadorias realizado no modal ferroviário, acobertado por NF- e, fica dispensada a impressão do respectivo Documento Auxiliar da Nota Fiscal Eletrônica - DANFE, desde que emitido o MDF-e e sempre apresentados quando solicitado pelo fisco.
 
-~~(AC – RA 13/22) § 15. Nas operações de venda a varejo para consumidor final, por meio eletrônico, venda por telemarketing ou processos semelhantes, o DANFE poderá ser impresso em qualquer tipo de papel, exceto papel jornal, em tamanho inferior ao A4 (210 x 297 mm), caso em que será denominado “DANFE Simplificado - Etiqueta”, devendo ser observadas as definições constantes no MOC.~~
+(AC – RA 13/22) ~~§ 15. Nas operações de venda a varejo para consumidor final, por meio eletrônico, venda por telemarketing ou processos semelhantes, o DANFE poderá ser impresso em qualquer tipo de papel, exceto papel jornal, em tamanho inferior ao A4 (210 x 297 mm), caso em que será denominado “DANFE Simplificado - Etiqueta”, devendo ser observadas as definições constantes no MOC.~~
 
-(AC – RA 13/22) § 15. O DANFE poderá ser impresso em qualquer tipo de papel, exceto papel jornal, em tamanho inferior ao A4 (210 x 297 mm), caso em que será denominado “DANFE Simplificado - Etiqueta”, devendo ser observadas as definições constantes no MOC.
+~~(AC – RA 13/22) § 15. O DANFE poderá ser impresso em qualquer tipo de papel, exceto papel jornal, em tamanho inferior ao A4 (210 x 297 mm), caso em que será denominado “DANFE Simplificado - Etiqueta”, devendo ser observadas as definições constantes no MOC.~~
 
 ~~(NR – RA 88/22)~~ § 15. O DANFE poderá ser impresso em qualquer tipo de papel, exceto papel jornal, em tamanho inferior ao A4 (210 x 297 mm), caso em que será denominado “DANFE Simplificado - Etiqueta”, exceto nas hipóteses previstas nos §§ 6º-A e 18 deste artigo, observadas as definições constantes no MOC
 
@@ -6075,7 +6075,7 @@ soltas, Formulário de Segurança para Impressão Autônoma FS-IA, Formulário d
 
 (AC – RA 23/25) § 17. Nas operações de que tratam os §§ 15 e 16, o emissor do documento deverá enviar o DANFE em arquivo eletrônico ao consumidor final, seguindo a disposição gráfica especificada no MOC.
 
-(AC – RA 88/22, com efeitos a partir de 01.02.23) ~~§18. Na hipótese de operações de varejo presenciais e entrega em domicílio, nas quais~~ ~~o adquirente precise ser identificado pelo Cadastro Nacional da Pessoa Jurídica - CNPJ, o~~ ~~DANFE poderá ser impresso em qualquer tipo de papel, exceto papel jornal, em tamanho inferior~~ ~~ao A4 (210 x 297 mm), caso em que será denominado “DANFE Simplificado - Varejo”, devendo~~ ser observadas as definições constantes no MOC.
+(AC – RA 88/22, com efeitos a partir de 01.02.23) ~~§18. Na hipótese de operações de varejo presenciais e entrega em domicílio, nas quais~~ ~~o adquirente precise ser identificado pelo Cadastro Nacional da Pessoa Jurídica - CNPJ, o~~ ~~DANFE poderá ser impresso em qualquer tipo de papel, exceto papel jornal, em tamanho inferior~~ ~~ao A4 (210 x 297 mm), caso em que será denominado “DANFE Simplificado - Varejo”, devendo ser observadas as definições constantes no MOC.~~
 
 ~~(AC – RA 23/25, com efeitos a partir de 01.11.25)~~ §18. Na hipótese em que o contribuinte opte pela emissão de uma NF-e nas operações previstas para emissão de uma NFC-e, o DANFE poderá ser impresso conforme o disposto no § 2º do art. Art. 231-N-J, caso em que será denominado “DANFE Simplificado - Tipo 2”, devendo ser observadas as definições constantes no MOC.
 
@@ -7084,7 +7084,7 @@ II ~~- Cupom Fiscal emitido por equipamento Emissor de Cupom Fiscal – ECF.~~
 
 ~~(NR RA 19/2016)~~
 
-I ~~- 1º de março de 2017, com faturamento anual igual ou superior a R$~~ 10.000.000,00 (dez milhões reais); II ~~- 1º de maio de 2017, com faturamento anual igual ou superior a R$ 7.500.000,00~~ ~~(sete milhões e quinhentos mil de reais) e inferior a R$ 10.000.000,00 (dez milhões reais);~~
+I ~~- 1º de março de 2017, com faturamento anual igual ou superior a R$ 10.000.000,00 (dez milhões reais);~~ II ~~- 1º de maio de 2017, com faturamento anual igual ou superior a R$ 7.500.000,00~~ ~~(sete milhões e quinhentos mil de reais) e inferior a R$ 10.000.000,00 (dez milhões reais);~~
 
 III ~~- 1º de setembro de 2017, com faturamento anual igual ou superior a R$~~ ~~3.600.000,00 (três milhões e seiscentos mil reais) e inferior a R$ 7.500.000,00 (sete milhões e~~ ~~quinhentos mil reais);~~
 
@@ -7208,7 +7208,7 @@ Art. 231-N-A. Fica instituída a Nota Fiscal de Consumidor Eletrônica- NFC-e, m
 
 197
 
-I - à Nota Fiscal de Venda a Consumidor, modelo 2; II - ao Cupom Fiscal emitido por equipamento Emissor de Cupom Fiscal (ECF). ~~§ 1º Considera-se Nota Fiscal de Consumidor Eletrônica - NFC-e o documento~~ emitido e armazenado eletronicamente, de existência apenas digital, com o intuito de documentar ~~operações e prestações, cuja validade jurídica é garantida pela assinatura digital do emitente e~~ ~~autorização de uso pela administração tributária da unidade federada do contribuinte, antes da~~ ocorrência do fato gerador.
+I - à Nota Fiscal de Venda a Consumidor, modelo 2; II - ao Cupom Fiscal emitido por equipamento Emissor de Cupom Fiscal (ECF). ~~§ 1º Considera-se Nota Fiscal de Consumidor Eletrônica - NFC-e o documento emitido e armazenado eletronicamente, de existência apenas digital, com o intuito de documentar operações e prestações, cuja validade jurídica é garantida pela assinatura digital do emitente e~~ ~~autorização de uso pela administração tributária da unidade federada do contribuinte, antes da ocorrência do fato gerador.~~
 
 § 1º Considera-se NFC-e o documento emitido e armazenado eletronicamente, de existência apenas digital, com o intuito de documentar operações e prestações, cuja validade jurídica é garantida por uma assinatura eletrônica qualificada e pela autorização de uso por parte da administração tributária, antes da ocorrência do fato gerador.
 
@@ -7281,11 +7281,11 @@ h) vUnTrib: Conversão do valor unitário comercial à unidade de medida da apre
 
 i) os valores obtidos pela multiplicação entre os campos das alíneas “c” e “e” e as alíneas “f” e “h” devem produzir o mesmo resultado;
 
-VII - identificação do destinatário, a qual será feita pelo CNPJ ou CPF ou, tratando-se de estrangeiro, documento de identificação admitido na legislação civil, nas seguintes situações:
+~~VII - identificação do destinatário, a qual será feita pelo CNPJ ou CPF ou, tratando-se de estrangeiro, documento de identificação admitido na legislação civil, nas seguintes situações:~~
 
 ~~VII - identificação do destinatário, a qual será feita pelo CPF ou, tratando-se de estrangeiro, documento de identificação admitido na legislação civil, nas seguintes situações:~~
 
-~~(NR – RA 19/25) VII - identificação do destinatário, a qual será feita pelo CNPJ ou CPF ou, tratando-se de estrangeiro, documento de identificação admitido na legislação civil, nas seguintes situações:~~
+~~(NR – RA 19/25)~~ VII - identificação do destinatário, a qual será feita pelo CNPJ ou CPF ou, tratando-se de estrangeiro, documento de identificação admitido na legislação civil, nas seguintes situações:
 
 (NR – RA 11/26) a) nas operações com valor igual ou superior a R$ 5.000,00 (cinco mil reais); b) nas operações com valor inferior a R$ 5.000,00 (cinco mil reais), quando solicitado pelo adquirente;
 
@@ -7438,13 +7438,13 @@ II - conter um código bidimensional com mecanismo de autenticação digital que
 
 III - conter a impressão do número do protocolo de concessão da Autorização de Uso, conforme definido no “Manual de Especificações Técnicas do DANFE-NFC-e e QR Code”, ressalvadas as hipóteses previstas no art. 231-N-J-A.
 
-§ 3º Se o adquirente concordar, o DANFE-NFC-e poderá: ~~I - ter sua impressão substituída pelo envio em formato eletrônico ou pelo envio da~~ chave de acesso do documento fiscal a qual ele se refere;
+§ 3º Se o adquirente concordar, o DANFE-NFC-e poderá: ~~I - ter sua impressão substituída pelo envio em formato eletrônico ou pelo envio da chave de acesso do documento fiscal a qual ele se refere;~~
 
 I - ter sua impressão substituída: a) pelo envio em formato eletrônico ou pelo envio da chave de acesso do documento fiscal a qual ele se refere; ou
 
 b) por consulta disponibilizada pelas administrações tributárias, em programas de cidadania fiscal ou em plataformas eletrônicas específicas, desde que:
 
-1. o adquirente informe o CPF ou CNPJ; ~~1. o adquirente informe o CPF;~~ ~~(NR-RA 19/25)~~ 1. o adquirente informe o CPF ou CNPJ; (NR – RA 11/26) 2. a NFC-e não seja emitida em contingência; 3. se o adquirente solicitar, haja o envio do DANFE-NFC-e em formato eletrônico ou da respectiva chave de acesso.
+~~1. o adquirente informe o CPF ou CNPJ; 1. o adquirente informe o CPF;~~ ~~(NR-RA 19/25)~~ 1. o adquirente informe o CPF ou CNPJ; (NR – RA 11/26) 2. a NFC-e não seja emitida em contingência; 3. se o adquirente solicitar, haja o envio do DANFE-NFC-e em formato eletrônico ou da respectiva chave de acesso.
 
 ( Inciso I / NR-RA 13/25) II - ser impresso de forma resumida, sem identificação detalhada das mercadorias adquiridas, conforme especificado no “Manual de Especificações Técnicas do DANFE - NFC-e e QR Code”.
 
@@ -7462,7 +7462,7 @@ b) por consulta disponibilizada pelas administrações tributárias, em programa
 
 206
 
-I - efetuar geração prévia do documento fiscal eletrônico em contingência e ~~autorização posterior, conforme definições constantes no MOC;~~
+~~I - efetuar geração prévia do documento fiscal eletrônico em contingência e autorização posterior, conforme definições constantes no MOC;~~
 
 I - efetuar geração prévia do documento fiscal eletrônico em contingência e autorização posterior, na hipótese de operações a que se referem o § 18 do art. 231-D.
 
@@ -7529,7 +7529,7 @@ Art. 231-N-J-D. O Evento Prévio de Emissão em Contingência - EPEC deverá ser
 
 I - o arquivo digital do EPEC deverá ser elaborado no padrão XML (Extended Markup Language);
 
-II - a transmissão do arquivo digital do EPEC deverá ser efetuada via Internet; III - o EPEC deverá ser assinado pelo emitente com assinatura digital, certificada por entidade credenciada pela Infraestrutura de Chaves Públicas Brasileira - ICP-Brasil, contendo o ~~número do CNPJ de qualquer dos estabelecimentos do contribuinte, a fim de garantir a autoria do~~ documento digital.
+II - a transmissão do arquivo digital do EPEC deverá ser efetuada via Internet; ~~III - o EPEC deverá ser assinado pelo emitente com assinatura digital, certificada por entidade credenciada pela Infraestrutura de Chaves Públicas Brasileira - ICP-Brasil, contendo o número do CNPJ de qualquer dos estabelecimentos do contribuinte, a fim de garantir a autoria do documento digital.~~
 
 III - o EPEC deverá ser assinado pelo emitente com assinatura digital, certificada por entidade credenciada pela Infraestrutura de Chaves Públicas Brasileira - ICP-Brasil, contendo o número do CPF ou CNPJ de qualquer dos estabelecimentos do contribuinte, a fim de garantir a autoria do documento digital.
 
@@ -7557,7 +7557,7 @@ I - da regular recepção do arquivo do EPEC; II - da rejeição do arquivo do E
 
 Art. 231-N-J-E. O emitente poderá solicitar o cancelamento da NFC-e, desde que não tenha havido a saída da mercadoria, em prazo não superior a 30 (trinta) minutos, contado do momento em que foi concedida a Autorização de Uso da NFC-e, de que trata o inciso I do art. 231-N-H. § 1º O cancelamento de que trata o caput será efetuado por meio do registro de evento correspondente.
 
-§ 2º O Pedido de Cancelamento de NFC-e deverá: I - atender ao leiaute estabelecido no MOC; II - ser assinado pelo emitente com assinatura digital, certificada por entidade credenciada pela Infraestrutura de Chaves Públicas Brasileira - ICP-Brasil, contendo o número do ~~CNPJ de qualquer dos estabelecimentos do contribuinte, a fim de garantir a autoria do documento~~ ~~digital.~~
+§ 2º O Pedido de Cancelamento de NFC-e deverá: I - atender ao leiaute estabelecido no MOC; ~~II - ser assinado pelo emitente com assinatura digital, certificada por entidade credenciada pela Infraestrutura de Chaves Públicas Brasileira - ICP-Brasil, contendo o número do CNPJ de qualquer dos estabelecimentos do contribuinte, a fim de garantir a autoria do documento~~ ~~digital.~~
 
 II - ser assinado pelo emitente com assinatura digital, certificada por entidade credenciada pela Infraestrutura de Chaves Públicas Brasileira - ICP-Brasil, contendo o número do
 
@@ -7583,7 +7583,7 @@ Art. 231-N-J-F. Na hipótese prevista no inciso I do art. 231-N-J-B, o emitente 
 
 § 1º O cancelamento de que trata o caput deste artigo será efetuado por meio do registro de evento correspondente.
 
-§ 2º O Pedido de Cancelamento de NFC-e deverá: I - atender ao leiaute estabelecido no MOC; II - ser assinado pelo emitente com assinatura digital, certificada por entidade ~~credenciada pela Infraestrutura de Chaves Públicas Brasileira – ICP-Brasil, contendo o número do~~ CNPJ de qualquer dos estabelecimentos do contribuinte, a fim de garantir a autoria do documento ~~digital;~~
+§ 2º O Pedido de Cancelamento de NFC-e deverá: I - atender ao leiaute estabelecido no MOC; ~~II - ser assinado pelo emitente com assinatura digital, certificada por entidade credenciada pela Infraestrutura de Chaves Públicas Brasileira – ICP-Brasil, contendo o número do CNPJ de qualquer dos estabelecimentos do contribuinte, a fim de garantir a autoria do documento digital;~~
 
 II - ser assinado pelo emitente com assinatura digital, certificada por entidade credenciada pela Infraestrutura de Chaves Públicas Brasileira - ICP-Brasil, contendo o número do CPF ou CNPJ de qualquer dos estabelecimentos do contribuinte, a fim de garantir a autoria do documento digital.
 
@@ -7878,7 +7878,7 @@ IV - Conhecimento de Transporte Ferroviário de Cargas, modelo 11;
 
 V - Nota Fiscal de Serviço de Transporte Ferroviário de Cargas, modelo 27;
 
-VI - Nota Fiscal de Serviço de Transporte, modelo 7, quando utilizada em transporte de cargas.
+VI - ~~Nota Fiscal de Serviço de Transporte, modelo 7, quando utilizada em transporte de cargas.~~
 
 VI ~~- Nota Fiscal de Serviço de Transporte, modelo 7.~~ ~~(NR RA 16/2017)~~ VI - Nota Fiscal de Serviço de Transporte, modelo 7, quando utilizada em transporte de cargas.
 
@@ -7902,7 +7902,7 @@ VI ~~- Nota Fiscal de Serviço de Transporte, modelo 7.~~ ~~(NR RA 16/2017)~~ VI
 
 ~~§1º Considera-se Conhecimento de Transporte Eletrônico - CT-e o documento emitido e armazenado eletronicamente, de existência apenas digital, com o intuito de documentar prestações de serviço de transporte de cargas, cuja validade jurídica é garantida pela assinatura digital do emitente e autorização de uso pela administração tributária da unidade federada do contribuinte, antes da ocorrência do fato gerador.~~
 
-(NR – RA 14/22) § 1º Considera-se Conhecimento de Transporte Eletrônico - CT-e - o documento emitido e armazenado eletronicamente, de existência apenas digital, com o intuito de documentar operações e prestações, cuja validade jurídica é garantida por uma assinatura eletrônica qualificada e pela autorização de uso por parte da administração tributária, antes da ocorrência do fato gerador.
+~~(NR – RA 14/22)~~ § 1º Considera-se Conhecimento de Transporte Eletrônico - CT-e - o documento emitido e armazenado eletronicamente, de existência apenas digital, com o intuito de documentar operações e prestações, cuja validade jurídica é garantida por uma assinatura eletrônica qualificada e pela autorização de uso por parte da administração tributária, antes da ocorrência do fato gerador.
 
 (NR – RA 56/22 - efeitos a partir de 01.09.22) § 1º-A A assinatura eletrônica qualificada e a assinatura digital do contribuinte, referidas na presente seção, devem pertencer:
 
@@ -7910,7 +7910,7 @@ I - ao Cadastro de Pessoas Físicas - CPF - do contribuinte ou Cadastro Nacional
 
 II - a Provedor de Serviços de Pedido de Autorização de Uso contratado pelo contribuinte, nos termos do Ajuste SINIEF nº 9, de 7 de abril de 2022.
 
-(§ 1º-A - AC pela RA 56/22) (efeitos a partir de 01.09.22) ~~§ 2º O documento constante do caput também poderá ser utilizado na prestação de~~ serviço de transporte de cargas efetuada por meio de dutos.
+(§ 1º-A - AC pela RA 56/22) (efeitos a partir de 01.09.22) ~~§ 2º O documento constante do caput também poderá ser utilizado na prestação de serviço de transporte de cargas efetuada por meio de dutos.~~
 
 ~~§ 2º O CT-e, quando em substituição ao documento previsto no inciso VI do caput,~~ ~~poderá ser utilizado:~~
 
@@ -8024,9 +8024,9 @@ VI - ser assinado digitalmente pelo emitente. (§ 3º e incisos I, II, III, IV, 
 
 224
 
-I - expedidor, aquele que entregar a carga ao transportador para efetuar o serviço de transporte;
+~~I - expedidor, aquele que entregar a carga ao transportador para efetuar o serviço de transporte;~~
 
-II - recebedor, aquele que deve receber a carga do transportador.
+~~II - recebedor, aquele que deve receber a carga do transportador.~~
 
 Art. 231 - P. Para efeito da emissão do CT-e, modelo 57,observado o disposto em Manual de Orientação do Contribuinte - MOC que regule a matéria, é facultado ao emitente indicar também as seguintes pessoas:
 
@@ -8036,9 +8036,9 @@ II - recebedor, aquele que deve receber a carga do transportador. (Art. 231-P e 
 
 ~~§ 1º Ocorrendo subcontratação ou redespacho, para efeito de aplicação desta legislação, considera-se:~~
 
-I - expedidor, o transportador ou remetente que entregar a carga ao transportador para efetuar o serviço de transporte;
+~~I - expedidor, o transportador ou remetente que entregar a carga ao transportador para efetuar o serviço de transporte;~~
 
-II - recebedor, a pessoa que receber a carga do transportador subcontratado ou redespachado.
+~~II - recebedor, a pessoa que receber a carga do transportador subcontratado ou redespachado.~~
 
 § 1º Ocorrendo subcontratação ou redespacho, para efeito de aplicação desta legislação, na emissão do CT-e, modelo 57, considera-se:
 
@@ -8143,13 +8143,13 @@ a) falha na recepção ou no processamento do arquivo; b) falha no reconheciment
 
 h) irregularidade fiscal do emitente do CT-e. (alínea “h” AC – RA 69/22, com efeitos a partir de 03.04.23)
 
-II - da denegação da Autorização de Uso do CT-e, em virtude de irregularidade fiscal:
+~~II - da denegação da Autorização de Uso do CT-e, em virtude de irregularidade fiscal:~~
 
 ~~a) do emitente do CT-e;~~ ~~b) do tomador do serviço de transporte;~~ ~~c) do remetente da carga.~~
 
-II - da denegação da Autorização de Uso do CT-e, em virtude de irregularidade fiscal do emitente do CT-e.
+II - ~~da denegação da Autorização de Uso do CT-e, em virtude de irregularidade fiscal do emitente do CT-e.~~
 
-(NR RA 16/2017) (Revogado – RA 69/22, com efeitos a partir de 03.04.23)
+~~(NR RA 16/2017)~~ (Revogado – RA 69/22, com efeitos a partir de 03.04.23)
 
 III - da concessão da Autorização de Uso do CT-e.
 
@@ -8203,7 +8203,7 @@ II - identifica de forma única um CT-e através do conjunto de informações fo
 
 ~~§ 16. Após o prazo previsto no § 16, a consulta poderá ser substituída pela prestação~~ ~~de informações parciais que identifiquem o CT-e (número, data de emissão, CNPJ do emitente e~~ ~~do tomador, valor e sua situação), que ficarão disponíveis pelo prazo de cinco anos.~~
 
-(Renumerado pela RA16/2017)
+~~(Renumerado pela RA16/2017)~~
 
 228
 
@@ -8215,7 +8215,7 @@ II - identifica de forma única um CT-e através do conjunto de informações fo
 
 229
 
-§ 16. Após o prazo previsto no § 15, a consulta poderá ser substituída pela prestação de informações parciais que identifiquem o CT-e (número, data de emissão, CNPJ do emitente e do tomador, valor e sua situação), que ficarão disponíveis pelo prazo de cinco anos. NR - RA Nº 16/18. ~~§ 17. A consulta prevista no § 16 poderá ser efetuada pelo interessado, mediante~~ informação da “chave de acesso” do CT-e.
+§ 16. Após o prazo previsto no § 15, a consulta poderá ser substituída pela prestação de informações parciais que identifiquem o CT-e (número, data de emissão, CNPJ do emitente e do tomador, valor e sua situação), que ficarão disponíveis pelo prazo de cinco anos. NR - RA Nº 16/18. ~~§ 17. A consulta prevista no § 16 poderá ser efetuada pelo interessado, mediante informação da “chave de acesso” do CT-e.~~
 
 ~~(Renumerado pela RA 16/2017)~~
 
@@ -8235,7 +8235,7 @@ Subseção III Do Documento Auxiliar de CT-e – DACTE
 
 ~~Art. 231-R. Para acompanhar a carga durante o transporte ou para facilitar a consulta do CT-e, prevista no § 16 do art. 231-Q, utiliza-se o Documento Auxiliar do CT- e - DACTE, instituído pelo Ajuste SINIEF 09/07, conforme leiaute estabelecido no Manual de Orientação do~~
 
-Contribuinte - DACTE (MOC-DACTE)."
+~~Contribuinte - DACTE (MOC-DACTE)."~~
 
 (~~NR Resolução Administrativa 16/2017)~~
 
@@ -8417,7 +8417,7 @@ III ~~- ser mantida em arquivo pelo tomador no prazo estabelecido na legislaçã
 
 ~~§ 2º Presume-se inábil o DACTE impresso nos termos do § 1º, quando não houver a~~ ~~regular recepção do EPEC pela SVC, nos termos do Art. 231-T-A.~~
 
-~~(AC e Renumerado pela RA 16/2017)~~ (§ 2° - Revogado pela RA 21/26, com efeitos a partir de 05.10.26) ~~§ 1º Na hipótese do inciso I e II do caput, o Formulário de Segurança ou Formulário~~ ~~de Segurança para Impressão de Documento Auxiliar de Documento Fiscal Eletrônico (FS-DA)~~ deverá ser utilizado para impressão de no mínimo três vias do DACTE, constando no corpo a ~~expressão “DACTE em Contingência – impresso em decorrência de problemas técnicos”, tendo a~~ seguinte destinação:
+~~(AC e Renumerado pela RA 16/2017)~~ (§ 2° - Revogado pela RA 21/26, com efeitos a partir de 05.10.26) ~~§ 1º Na hipótese do inciso I e II do caput, o Formulário de Segurança ou Formulário~~ ~~de Segurança para Impressão de Documento Auxiliar de Documento Fiscal Eletrônico (FS-DA) deverá ser utilizado para impressão de no mínimo três vias do DACTE, constando no corpo a expressão “DACTE em Contingência – impresso em decorrência de problemas técnicos”, tendo a seguinte destinação:~~
 
 ~~I - acompanhar o trânsito de cargas;~~
 
@@ -8461,7 +8461,7 @@ III - ser mantida em arquivo pelo tomador pelo prazo estabelecido na legislaçã
 
 ~~§ 6º Na hipótese dos incisos I ou III do caput, imediatamente após a cessação dos problemas técnicos que impediram a transmissão ou recepção do retorno da autorização do CT-e, e até o prazo limite definido no MOC, contado a partir da emissão do CT-e de que trata o § 13, o emitente deverá transmitir à administração tributária de sua vinculação os CT-e gerados em contingência.~~
 
-(NR e Renumerado pela RA 16/2017) (§6° - Revogado pela RA 21/26, com efeitos a partir de 05.10.26)
+~~(NR e Renumerado pela RA 16/2017)~~ (§6° - Revogado pela RA 21/26, com efeitos a partir de 05.10.26)
 
 ~~§ 5º Se o CT-e transmitido nos termos do § 4º vier a ser rejeitado pela administração tributária, o contribuinte deverá:~~
 
@@ -8501,7 +8501,7 @@ III ~~- imprimir o DACTE ou DACTE OS correspondente ao CT-e autorizado, no mesmo
 
 IV ~~- providenciar, junto ao tomador, a entrega do CT-e autorizado bem como do novo DACTE impresso nos termos do inciso III, caso a geração saneadora da irregularidade do CT-e tenha promovido alguma alteração no DACTE.~~
 
-IV ~~- providenciar, junto ao tomador, a entrega do CT-e autorizado bem como do novo DACTE ou DACTE OS impresso nos termos do inciso III, caso a geração saneadora da irregularidade do CT-e tenha promovido alguma alteração no DACTE ou DACTE OS.~~
+~~IV - providenciar, junto ao tomador, a entrega do CT-e autorizado bem como do novo DACTE ou DACTE OS impresso nos termos do inciso III, caso a geração saneadora da irregularidade do CT-e tenha promovido alguma alteração no DACTE ou DACTE OS.~~
 
 ~~(NR - RA 16/2017) IV - providenciar, junto ao tomador, a entrega do CT-e autorizado bem como do novo DACTE impresso nos termos do inciso III, caso a geração saneadora da irregularidade do CT-e tenha promovido alguma alteração no DACTE.~~
 
@@ -8541,7 +8541,7 @@ IV - providenciar, junto ao tomador, a entrega do CT-e autorizado bem como do no
 
 (NR e Renumerado pela RA 16/2017)
 
-~~§ 9º Após a concessão da Autorização de Uso do CT-e, conforme disposto no § 8o, a~~ ~~unidade federada cuja infraestrutura foi utilizada deverá transmitir o CT-e para a unidade~~ federada ~~do emitente, sem prejuízo do disposto no § 3º da cláusula sétima do Ajuste SINIEF~~ 09/07.
+~~§ 9º Após a concessão da Autorização de Uso do CT-e, conforme disposto no § 8o, a~~ ~~unidade federada cuja infraestrutura foi utilizada deverá transmitir o CT-e para a unidade federada do emitente, sem prejuízo do disposto no § 3º da cláusula sétima do Ajuste SINIEF~~ 09/07.
 
 § 11 Após a concessão da Autorização de Uso do CT-e, conforme disposto no § 10º, a unidade federada cuja infraestrutura foi utilizada deverá transmitir o CT-e para o Ambiente Nacional da RFB, que disponibilizará para as UF interessadas.
 
@@ -8681,7 +8681,7 @@ Art. 231-U. Após a concessão da Autorização de Uso do CT-e, de que trata o i
 
 241
 
-de qualquer dos estabelecimentos do contribuinte, a fim de garantir a autoria do documento digital.
+~~de qualquer dos estabelecimentos do contribuinte, a fim de garantir a autoria do documento digital.~~
 
 § 1º A Carta de Correção Eletrônica - CC-e deverá atender ao leiaute estabelecido no Manual de Orientações do Contribuinte - MOC e ser assinada pelo emitente com assinatura digital certificada por entidade credenciada pela Infraestrutura de Chaves Públicas Brasileira - ICP-Brasil, contendo o número do CNPJ de qualquer dos estabelecimentos do contribuinte, a fim de garantir a autoria do documento digital.
 
@@ -8801,7 +8801,7 @@ c) ~~após a emissão do documento referido na alínea "b", o transportador emit
 
 Art. 231-V-A Para a alteração de tomador de serviço informado indevidamente no CT-e, em virtude de erro devidamente comprovado, deverá ser observado:
 
-I - o tomador indicado no CT-e original deverá registrar o evento XV do §1º do Art. 231-X; II - após o registro do evento referido no inciso I, o transportador deverá emitir um ~~CT-e de anulação para cada CT-e emitido com erro, referenciando-o, adotando os mesmos~~ ~~valores totais do serviço e do tributo, consignando como natureza da operação "Anulação de~~ ~~valor relativo à prestação de serviço de transporte", informando o número do CT-e emitido com~~ ~~erro e o motivo;~~
+I - o tomador indicado no CT-e original deverá registrar o evento XV do §1º do Art. 231-X; II - ~~após o registro do evento referido no inciso I, o transportador deverá emitir um CT-e de anulação para cada CT-e emitido com erro, referenciando-o, adotando os mesmos~~ ~~valores totais do serviço e do tributo, consignando como natureza da operação "Anulação de~~ ~~valor relativo à prestação de serviço de transporte", informando o número do CT-e emitido com~~ ~~erro e o motivo;~~
 
 (Revogado - RA 69/22, com efeitos a partir de 03.04.23) III ~~- após a emissão do documento referido no inciso II, o transportador deverá emitir~~ ~~um CT-e substituto, referenciando o CT-e emitido com erro e consignando a expressão "Este~~ ~~documento substitui o CT-e "número" de "data" em virtude de tomador informado~~ ~~erroneamente".~~
 
@@ -9037,11 +9037,11 @@ III - a Superintendência da Zona Franca de Manaus - SUFRAMA, se a prestação d
 
 §5º O registro dos eventos deve ser realizado:
 
-I - pelo emitente do CT-e, modelo 57: a) Carta de Correção Eletrônica; b) Cancelamento; c) EPEC;
+I - pelo emitente do CT-e, modelo 57: a) Carta de Correção Eletrônica; b) Cancelamento; c) ~~EPEC;~~
 
 (Revogada – RA 21/26, com efeitos a partir de 05.10.26) d) Registros do Multimodal; e) Comprovante de Entrega do CT-e; (AC – RA 14/22) f) Cancelamento do Comprovante de Entrega do CT-e (AC – RA 14/22)
 
-~~II - pelo emitente do CT-e OS, modelo 67:~~ a) Carta de Correção Eletrônica; b) Cancelamento; c) ~~Informações da GTV;~~ (Revogado pela RA 14/22)
+~~II - pelo emitente do CT-e OS, modelo 67:~~ a) ~~Carta de Correção Eletrônica;~~ b) ~~Cancelamento;~~ c) ~~Informações da GTV;~~ (Revogado pela RA 14/22)
 
 ~~III - pelo tomador do serviço do CT-e, modelos 57 e 67, o evento "prestação de serviço em desacordo com o informado no CT-e.~~
 
@@ -9724,9 +9724,9 @@ I - Nota Fiscal de Serviço de Comunicação, modelo 21; II - Nota Fiscal de Ser
 
 ~~§ 4º A critério da SEFAZ, poderá ser dispensada a emissão da NFCom na veiculação~~ ~~de textos, desenhos e outros materiais de propaganda e publicidade em livros, jornais, periódicos~~ ~~e nas modalidades de serviços de radiodifusão sonora e de sons e imagens de recepção livre e~~ ~~gratuita.~~
 
-(Revogado – RA 15/25) Art. 231-X-W-B. Para emissão da NFCom, o contribuinte deve estar previamente credenciado na unidade federada em cujo cadastro de contribuintes do ICMS estiver inscrito.
+(Revogado – RA 15/25) ~~Art. 231-X-W-B. Para emissão da NFCom, o contribuinte deve estar previamente credenciado na unidade federada em cujo cadastro de contribuintes do ICMS estiver inscrito.~~
 
-~~Parágrafo único. O credenciamento a que se refere o “caput” pode ser: I - voluntário, quando solicitado pelo contribuinte; II - de ofício, quando efetuado pela administração tributária. Art. 231-X-W-B. Para emissão da NFCom, o contribuinte deve estar previamente credenciado na unidade federada em cujo cadastro de contribuintes do ICMS estiver inscrito.~~
+~~Parágrafo único. O credenciamento a que se refere o “caput” pode ser: I - voluntário, quando solicitado pelo contribuinte; II - de ofício, quando efetuado pela administração tributária.~~ Art. 231-X-W-B. Para emissão da NFCom, o contribuinte deve estar previamente credenciado na unidade federada em cujo cadastro de contribuintes do ICMS estiver inscrito.
 
 § 1º O credenciamento a que se refere o “caput” pode ser: I - voluntário, quando solicitado pelo contribuinte; II - de ofício, quando efetuado pela administração tributária. § 2° Até a data de obrigatoriedade de uso da NFCom, o contribuinte poderá, concomitantemente, emitir a Nota Fiscal de Serviço de Comunicação - NFSC, modelo 21 e a Nota Fiscal de Serviço de Telecomunicações - NFST, modelo 22.
 
@@ -9918,7 +9918,7 @@ Art. 231-X-W-O. O emitente pode solicitar o cancelamento da NFCom até 120 (cent
 
 Art. 231-X-W-Q. Nas hipóteses de estorno de débito admitidas em cada unidade federada, para recuperação do imposto destacado em NFCom anteriormente emitida, deverá ser observado o seguinte:
 
-I - caso a NFCom não seja cancelada e ocorra ressarcimento ao tomador do serviço e mediante dedução dos valores indevidamente pagos, nas NFCom subsequentes, o contribuinte ~~efetuará a recuperação do imposto direta e exclusivamente no documento fiscal em que ocorrer o~~ ressarcimento ao tomador do serviço, referenciando o número do item e a chave de acesso da NFCom que gerou os valores indevidamente pagos;
+~~I - caso a NFCom não seja cancelada e ocorra ressarcimento ao tomador do serviço e mediante dedução dos valores indevidamente pagos, nas NFCom subsequentes, o contribuinte efetuará a recuperação do imposto direta e exclusivamente no documento fiscal em que ocorrer o ressarcimento ao tomador do serviço, referenciando o número do item e a chave de acesso da NFCom que gerou os valores indevidamente pagos;~~
 
 I - caso a NFCom não seja cancelada e ocorra ressarcimento ao tomador do serviço e mediante dedução dos valores indevidamente pagos, nas NFCom subsequentes, o contribuinte efetuará a recuperação do imposto diretamente no documento fiscal em que ocorrer o ressarcimento ao tomador do serviço, referenciando o número do item e a chave de acesso da NFCom que gerou os valores indevidamente pagos;
 
@@ -10225,7 +10225,7 @@ II - da concessão da Autorização de Uso do MDF-e.
 
 Subseção III Do Documento Auxiliar de MDF-e – DAMDFE
 
-Art. 231-Z-C. Para acompanhar a carga durante o transporte e possibilitar ao Estado o controle dos documentos fiscais vinculados ao MDF-e, utiliza-se Documento Auxiliar do MDF-e - ~~DAMDFE, instituído pelo Ajuste SINIEF 21/10, com leiaute estabelecido no Manual de~~ ~~Integração MDF-e - Contribuinte.~~
+~~Art. 231-Z-C. Para acompanhar a carga durante o transporte e possibilitar ao Estado o controle dos documentos fiscais vinculados ao MDF-e, utiliza-se Documento Auxiliar do MDF-e - DAMDFE, instituído pelo Ajuste SINIEF 21/10, com leiaute estabelecido no Manual de~~ ~~Integração MDF-e - Contribuinte.~~
 
 ~~§ 1º O DAMDFE é documento fiscal válido para acompanhar o veículo durante o~~ ~~transporte somente após a concessão da Autorização de Uso do MDF-e.~~
 
@@ -10283,7 +10283,7 @@ I – ao modal aéreo, em até três horas após a decolagem da aeronave, ficand
 
 § 5º Exceto no caso de MDF-e emitido em contingência, o DAMDFE poderá ser apresentado em meio eletrônico, seguindo a disposição gráfica especificada no MOC.
 
-(NR – RA 04/23) Art. 231-Z-D. Quando em decorrência de problemas técnicos não for possível transmitir o arquivo do MDF-e para a unidade federada do emitente, ou obter resposta à solicitação de Autorização de Uso do MDF-e, o contribuinte poderá operar em contingência, gerando novo arquivo indicando o tipo de emissão como contingência, conforme definições ~~constantes no Manual de Integração MDF-e - Contribuinte, e adotar as seguintes medidas:~~
+(NR – RA 04/23) ~~Art. 231-Z-D. Quando em decorrência de problemas técnicos não for possível transmitir o arquivo do MDF-e para a unidade federada do emitente, ou obter resposta à solicitação de Autorização de Uso do MDF-e, o contribuinte poderá operar em contingência, gerando novo arquivo indicando o tipo de emissão como contingência, conforme definições constantes no Manual de Integração MDF-e - Contribuinte, e adotar as seguintes medidas:~~
 
 Art. 231-Z-D. Quando em decorrência de problemas técnicos não for possível transmitir o arquivo do MDF-e para a unidade federada do emitente, ou obter resposta à solicitação de Autorização de Uso do MDF-e, o contribuinte poderá operar em contingência, gerando novo arquivo indicando o tipo de emissão como contingência, conforme definições constantes no MOC - MDF-e, e adotar as seguintes medidas:
 
@@ -10297,7 +10297,7 @@ II - transmitir o MDF-e imediatamente após a cessação dos problemas técnicos
 
 (NR – RA nº 09/15) III - se o MDF-e transmitido nos termos do inciso II vier a ser rejeitado pela administração tributária, o contribuinte deverá:
 
-a) sanar a irregularidade que motivou a rejeição e regerar o arquivo com a mesma ~~numeração e série;~~
+~~a) sanar a irregularidade que motivou a rejeição e regerar o arquivo com a mesma numeração e série;~~
 
 a) sanar a irregularidade que motivou a rejeição e regerar o arquivo com a mesma numeração e série (mantendo o mesmo tipo de emissão do documento original);
 
@@ -10823,7 +10823,7 @@ III - o CNPJ de qualquer dos estabelecimentos do contribuinte, quando se tratar 
 
 ~~Art. 231-Z-G. O contribuinte deverá solicitar, mediante Pedido de Inutilização de Número da NF-e, do CT-e ou do CT-eOS até o 10º (décimo) dia do mês subsequente, a inutilização de números de NF-e, de CT-e ou CT-eOS não utilizados, na eventualidade de quebra de sequência da numeração de cada um destes Documentos Fiscais Eletrônicos.~~
 
-(NR – RA 16/18) Art. 231-Z-G. O contribuinte deverá solicitar, mediante Pedido de Inutilização de Número da NF-e até o 10º (décimo) dia do mês subsequente, a inutilização de números de NF-e não utilizados, na eventualidade de quebra de sequência da numeração da NF-e.
+~~(NR – RA 16/18)~~ Art. 231-Z-G. O contribuinte deverá solicitar, mediante Pedido de Inutilização de Número da NF-e até o 10º (décimo) dia do mês subsequente, a inutilização de números de NF-e não utilizados, na eventualidade de quebra de sequência da numeração da NF-e.
 
 (NR – RA 69/22, com efeitos a partir de 01.06.23)
 
@@ -10847,7 +10847,7 @@ III - o CNPJ de qualquer dos estabelecimentos do contribuinte, quando se tratar 
 
 ~~§ 2º O Pedido de Inutilização de Número do CT-e e do CT-eOS, deverá atender ao~~ ~~leiaute estabelecido no MOC.~~
 
-(NR – RA 16/18) (Revogado – RA 69/22, com efeitos a partir de 01.06.23)
+~~(NR – RA 16/18)~~ (Revogado – RA 69/22, com efeitos a partir de 01.06.23)
 
 302
 
@@ -11983,7 +11983,7 @@ IV - por total diário, por espécie de documento fiscal, nos demais casos.
 
 ~~§ 7º A Nota Fiscal do Produtor, modelo 4, emitida em contingência deverá ser~~ ~~informada eletronicamente à SEFAZ, até o último dia do mês subsequente à sua emissão.~~
 
-(AC RA 10/14)
+~~(AC RA 10/14)~~
 
 ~~§ 8º A Nota Fiscal do Produtor, modelo 4, emitida em contingência até 30 de abril de 2014, poderá ser informada até 31 de maio de 2014. (AC RA 10/14)~~
 
@@ -12548,7 +12548,7 @@ III - pedido de autorização com a expressão: “Solicito autorização para I
 
 V - identificação pessoal do responsável pelo estabelecimento que fizer o pedido; VI - data e assinatura do responsável pelo estabelecimento que fizer o pedido; VII - identificação do estabelecimento gráfico: nome, endereço, número de inscrição estadual e no CNPJ;
 
-VIII - data e assinatura do responsável pelo estabelecimento gráfico; IX - espécie do documento fiscal, série e subsérie, número inicial e final dos documentos a serem impressos, quantidade de documentos, quantidade de blocos e número da ~~AIDF (etiqueta);~~
+VIII - data e assinatura do responsável pelo estabelecimento gráfico; IX - ~~espécie do documento fiscal, série e subsérie, número inicial e final dos documentos a serem impressos, quantidade de documentos, quantidade de blocos e número da AIDF (etiqueta);~~
 
 IX - espécie do documento fiscal, série e subsérie, número inicial e final dos documentos a serem impressos, quantidade de documentos, quantidade de blocos e número da AIDF, dispostos na prova zero;
 
@@ -12558,7 +12558,7 @@ IX - espécie do documento fiscal, série e subsérie, número inicial e final d
 
 (Revogado - RA 31/12) XIII ~~- data da entrega dos documentos impressos, números e série do~~ ~~documento fiscal do estabelecimento gráfico correspondente à operação, bem como a identidade e~~ ~~assinatura da pessoa a quem tenha sido feita a entrega;~~
 
-(Revogado pela RA 31/12) XIV ~~- autorização para utilização dos documentos fiscais, com a expressão:~~ ~~"Autorizo a utilização dos Documentos Fiscais acima especificados, por estarem de acordo com a~~ legislação em vigor;
+(Revogado pela RA 31/12) XIV ~~- autorização para utilização dos documentos fiscais, com a expressão:~~ ~~"Autorizo a utilização dos Documentos Fiscais acima especificados, por estarem de acordo com a legislação em vigor;~~
 
 (Revogado pela RA 31/12) XV ~~- data, local, assinatura e carimbo do funcionário que autorizar a utilização~~ ~~dos documentos fiscais e carimbo da repartição;~~
 
@@ -12584,7 +12584,7 @@ IX - espécie do documento fiscal, série e subsérie, número inicial e final d
 
 (NR RA 31/12)
 
-~~§ 3° As etiquetas de numeração da AIDF, em jogos de 04 (quatro) vias cada, serão~~ ~~previamente fornecidas mediante recibo, aos estabelecimentos gráficos credenciados pela~~ Receita ~~Estadual, em lotes de 50 (cinquenta) unidades.~~ Revogado - Resolução Administrativa 31/12
+~~§ 3° As etiquetas de numeração da AIDF, em jogos de 04 (quatro) vias cada, serão~~ ~~previamente fornecidas mediante recibo, aos estabelecimentos gráficos credenciados pela Receita Estadual, em lotes de 50 (cinquenta) unidades.~~ Revogado - Resolução Administrativa 31/12
 
 ~~§ 4° A emissão e apresentação da Autorização para Impressão de Documentos~~ ~~Fiscais – AIDF poderão ser em meio magnético, observado o seguinte:~~
 
@@ -12862,7 +12862,7 @@ I ~~– até o dia 10(dez) do mês subsequente ao do período de referência, pe
 
 (Revogado – RA 30/26) II ~~– até o dia 15(quinze) do mês subsequente ao do período de referência, pelos~~ ~~contribuintes sujeitos ao regime normal.(Alterado prazo para até o dia 20 (vinte) do mês~~ ~~subsequente, conforme Portaria nº 119 de 03.04.09).~~
 
-II – até o último dia útil do mês subsequente ao do período de referência, pelos contribuintes sujeitos ao regime normal.
+~~II – até o último dia útil do mês subsequente ao do período de referência, pelos contribuintes sujeitos ao regime normal.~~
 
 ~~(NR – RA 23/26)~~ II – até o último dia útil do mês subsequente ao do período de referência, pelos contribuintes enquadrados no regime tributário do regime do Simples Nacional.
 
@@ -12979,7 +12979,7 @@ Art. 316. O código de Situação Tributária é composto de três dígitos na f
 
 364
 
-~~0 – Nacional~~ 1 - Estrangeira - Importação direta 2 - Estrangeira - Adquirida no mercado interno Tabela A - Origem da Mercadoria ou Serviço 0 - Nacional, exceto as indicadas nos códigos 3 a 5;
+~~0 – Nacional 1 - Estrangeira - Importação direta 2 - Estrangeira - Adquirida no mercado interno~~ Tabela A - Origem da Mercadoria ou Serviço 0 - Nacional, exceto as indicadas nos códigos 3 a 5;
 
 1 - Estrangeira - Importação direta, exceto a indicada no código 6;
 
@@ -12999,7 +12999,7 @@ produtivos básicos de que tratam o Decreto-Lei nº 288/67, e as Leis Federais n
 
 40% (quarenta por cento);
 
-6 - Estrangeira - Importação direta, sem similar nacional, constante em lista de
+6 - ~~Estrangeira - Importação direta, sem similar nacional, constante em lista de~~
 
 ~~Resolução CAMEX;~~
 
@@ -13009,7 +13009,7 @@ Resolução CAMEX e gás natural;
 
 (NR RA 36/13)
 
-7 - Estrangeira - Adquirida no mercado interno, sem similar nacional, constante em
+7 - ~~Estrangeira - Adquirida no mercado interno, sem similar nacional, constante em~~
 
 ~~lista de Resolução CAMEX.~~
 
@@ -13206,7 +13206,7 @@ II - o Microempreendedor Individual - MEI optante pelo Sistema de Recolhimento e
 
 (§ 5º e incisos - NR Decreto nº 33.623/2017)
 
-~~§ 6º O contribuinte obrigado à EFD está dispensado de entregar os arquivos~~ ~~estabelecidos no Convênio ICMS 57/95 (SINTEGRA) a partir do mês de competência janeiro de~~ 2012. § 6º O contribuinte obrigado à EFD está dispensado de entregar: I - o arquivo estabelecido no Convênio ICMS 57/95 (SINTEGRA), a partir do período de apuração referente a janeiro de 2012; e
+~~§ 6º O contribuinte obrigado à EFD está dispensado de entregar os arquivos~~ ~~estabelecidos no Convênio ICMS 57/95 (SINTEGRA) a partir do mês de competência janeiro de 2012.~~ § 6º O contribuinte obrigado à EFD está dispensado de entregar: I - o arquivo estabelecido no Convênio ICMS 57/95 (SINTEGRA), a partir do período de apuração referente a janeiro de 2012; e
 
 II - a DIEF, nos termos do disposto no inciso IV do §2º do art. 308. (§ 6º - NR/RA 24/22)
 
@@ -13385,7 +13385,7 @@ III - a obrigatoriedade relativa à EFD será restabelecida a partir da data em 
 
 (AC – RA 10/15)
 
-~~Art. 321-N. O contribuinte poderá retificar a EFD até o prazo de que trata o artigo~~ 321-M. Art. 321-N. O contribuinte poderá retificar a EFD: (NR- RA 12/13)
+~~Art. 321-N. O contribuinte poderá retificar a EFD até o prazo de que trata o artigo 321-M.~~ Art. 321-N. O contribuinte poderá retificar a EFD: (NR- RA 12/13)
 
 I - até o prazo de que trata o art. 321-M;
 
@@ -13431,7 +13431,7 @@ III - transmitida em desacordo com as disposições deste artigo. (AC - RA 12/13
 
 ~~§ 8º A EFD de período de apuração anterior a janeiro de 2013 poderá ser retificada até~~ ~~o dia 30 de abril de 2013, independentemente de autorização do fisco.~~
 
-(AC - RA 12/13)
+~~(AC - RA 12/13)~~
 
 ~~§ 8º A EFD de período de apuração anterior a agosto de 2013 poderá ser retificada até~~ ~~o dia 20 de setembro de 2013, independentemente de autorização do fisco.~~
 
@@ -13780,7 +13780,7 @@ Art. 321-A-G. Os estabelecimentos que exerçam a atividade de venda ou revenda d
 
 ~~§ 1º O comprovante da transação, impresso ou emitido por meio digital, relativo ao uso dos instrumentos de pagamento, deverá conter no mínimo:~~
 
-I - dados do beneficiário do pagamento: a) no caso de Pessoa Jurídica, o CNPJ e o nome empresarial; ~~b) no caso de Pessoa Física, o CPF e o respectivo nome cadastral;~~ ~~II - número da autorização junto a instituição de pagamento;~~ ~~III - identificador do terminal em que ocorreu a transação;~~ ~~IV - data e hora da operação; V - valor da operação.~~ Art. 321-A-H. A emissão do comprovante de transação ou intermediação de vendas ou serviços efetuada com cartões de débito, crédito, de loja (private label), transferência de recursos, transações eletrônicas do Sistema de Pagamento Instantâneo, e demais instrumentos de pagamento eletrônico devem estar vinculados ao documento fiscal emitido na operação ou prestação respectiva, conforme disposto na legislação pertinente.
+~~I - dados do beneficiário do pagamento: a) no caso de Pessoa Jurídica, o CNPJ e o nome empresarial; b) no caso de Pessoa Física, o CPF e o respectivo nome cadastral;~~ ~~II - número da autorização junto a instituição de pagamento;~~ ~~III - identificador do terminal em que ocorreu a transação;~~ ~~IV - data e hora da operação; V - valor da operação.~~ Art. 321-A-H. A emissão do comprovante de transação ou intermediação de vendas ou serviços efetuada com cartões de débito, crédito, de loja (private label), transferência de recursos, transações eletrônicas do Sistema de Pagamento Instantâneo, e demais instrumentos de pagamento eletrônico devem estar vinculados ao documento fiscal emitido na operação ou prestação respectiva, conforme disposto na legislação pertinente.
 
 § 1º O comprovante da transação, impresso ou emitido por meio digital, relativo ao uso dos instrumentos de que trata este convênio deverá conter, no mínimo:
 
@@ -15039,7 +15039,7 @@ Art.362. Os requisitos de hardware, de software e gerais a serem observados no d
 
 ~~§ 5° O fabricante do formulário de segurança enviará ao fisco desta unidade federada,~~ ~~até o quinto dia útil do mês subsequente ao fornecimento do formulário, as seguintes informações:~~
 
-~~I - número do PAFS;~~ ~~II- nome ou razão social, número de inscrição no CNPJ e número de inscrição~~ estadual do fabricante;
+~~I - número do PAFS;~~ ~~II- nome ou razão social, número de inscrição no CNPJ e número de inscrição estadual do fabricante;~~
 
 ~~III - nome ou razão social, número de inscrição no CNPJ e número de inscrição~~ ~~estadual do estabelecimento solicitante;~~
 
@@ -16167,7 +16167,7 @@ IV – unidade federada do destino da mercadoria ou bem.
 
 ~~Art. 397. Em qualquer hipótese de recolhimento ou exoneração do ICMS uma das~~ ~~vias do comprovante de recolhimento ou da GLME deverá acompanhar a mercadoria ou bem em~~ ~~seu trânsito.~~
 
-(NR RA 07/12
+~~(NR RA 07/12~~
 
 ~~Art. 397. A RFB exigirá, antes da entrega da mercadoria ou bem ao importador, a~~ ~~exibição do comprovante de pagamento do ICMS ou da GLME, de acordo com o art. 12, §§ 2º e~~ ~~3º da Lei Complementar 87/96, de 13 de setembro de 1996.~~ ~~(NR RA 22/13)~~
 
@@ -16443,7 +16443,7 @@ Art. 399-E-A. Portaria do Secretário de Estado da Fazenda poderá aprovar outro
 
 ~~2 - o valor da parcela importada contida na industrialização antecedente, o~~ ~~contribuinte poderá considerar a mercadoria como de origem nacional.~~
 
-(AC RA 02/13) (Revogado pela RA 43/13)
+~~(AC RA 02/13)~~ (Revogado pela RA 43/13)
 
 Art. 399-N. Na operação interestadual com bem ou mercadoria importados do exterior, ou com conteúdo de importação, sujeitos à alíquota do ICMS de 4% (quatro por cento) prevista na Resolução do Senado Federal nº 13, de 25 de abril de 2012, não se aplica benefício fiscal, anteriormente concedido, exceto se: (Conv. ICMS 123/12)
 
@@ -17183,7 +17183,7 @@ II - à não concessão de credenciamento de natureza tributária.
 
 ~~§ 2º Ato normativo do Secretário da Fazenda publicará a lista de empresas obrigadas~~ ~~e o período de início da obrigação, relativamente ao envio dos arquivos de que trata o art. 417-A~~
 
-(AC – RA nº 19/20) § 2º Considera-se obrigado a emitir nota fiscal modelo 21, 22, 62 ou demais modelos que os substituam, o contribuinte que possua como atividade econômica principal do CNAE a Seção J Divisão 61.
+~~(AC – RA nº 19/20)~~ § 2º Considera-se obrigado a emitir nota fiscal modelo 21, 22, 62 ou demais modelos que os substituam, o contribuinte que possua como atividade econômica principal do CNAE a Seção J Divisão 61.
 
 (NR – RA 26/24)
 
@@ -17267,7 +17267,7 @@ I - a emissão dos correspondentes documentos fiscais seja feita individualmente
 
 II ~~- ao menos uma das empresas envolvidas esteja relacionada em Ato Cotepe,~~ ~~podendo uma das partes ser empresa prestadora de Serviço Móvel Especializado - SME ou~~ ~~Serviço de Comunicação Multimídia - SCM; (Conv. ICMS nº 22/08)~~
 
-(NR Dec. 21.609/05)
+~~(NR Dec. 21.609/05)~~
 
 486
 
@@ -17345,7 +17345,7 @@ IV - nome do responsável pela apresentação das informações, seu cargo, tele
 
 ~~§ 6º O arquivo texto definido no § 4º deste artigo, poderá ser substituído por planilha~~ ~~eletrônica com a mesma formatação de campos e leiaute definido no Ato Cotepe.~~
 
-(AC RA 32/12) (Revogado pela RA nº 17/15)
+~~(AC RA 32/12)~~ (Revogado pela RA nº 17/15)
 
 488
 
@@ -18001,7 +18001,7 @@ DAS OBRIGAÇÕES ACESSÓRIAS DAS CONCESSIONÁRIAS DE SERVIÇO
 
 PÚBLICO DE ENERGIA ELÉTRICA
 
-~~Art. 462. As empresas concessionárias de serviço público de energia elétrica,~~ ~~nominadas no Anexo 78 SINIEF, doravante denominadas simplesmente concessionárias, gozam~~ ~~de regime especial para apuração e escrituração do ICMS, nos termos deste Capítulo (Ajuste~~ SINIEF 28/89).
+~~Art. 462. As empresas concessionárias de serviço público de energia elétrica,~~ ~~nominadas no Anexo 78 SINIEF, doravante denominadas simplesmente concessionárias, gozam~~ ~~de regime especial para apuração e escrituração do ICMS, nos termos deste Capítulo (Ajuste SINIEF 28/89).~~
 
 507
 
@@ -18532,7 +18532,7 @@ CAPÍTULO XXI DAS OPERAÇÕES RELACIONADAS AO PROGRAMA FOME ZERO
 
 (AC Resolução Administrativa 62/13)
 
-Seção I
+~~Seção I~~
 
 ~~Dos Mecanismos de Controle e Procedimentos nas Doações de Mercadorias e de Prestações de~~
 
@@ -18689,7 +18689,7 @@ Art. 497-R. A Prefeitura Municipal, devidamente inscrita no Cadastro de Contribu
 
 (Capítulo XXI, Seções I, II e III - AC RA 62/13)
 
-TÍTULO VI DO REGIME DE SUBSTITUIÇÃO TRIBUTÁRIA
+~~TÍTULO VI DO REGIME DE SUBSTITUIÇÃO TRIBUTÁRIA~~
 
 TÍTULO VI DO REGIME DE SUBSTITUIÇÃO TRIBUTÁRIA E DE ANTECIPAÇÃO COM
 
@@ -19213,7 +19213,7 @@ Seção VI Da Suspensão do Regime
 
 ~~Art. 520. Constatado o não recolhimento do ICMS por parte do sujeito passivo por~~ ~~substituição, sendo este Estado o de destino da mercadoria, a Receita Estadual – MA suspenderá~~ ~~a aplicação do respectivo Convênio ou Protocolo, em relação ao inadimplente, enquanto perdurar~~ ~~a situação, sujeitando-o à exigência do imposto no momento da entrada da mercadoria no~~ ~~território maranhense, pelo Posto Fiscal de divisa interestadual por onde transitar. (Convênio~~ ~~ICMS 81/93)~~
 
-~~Parágrafo único. O pagamento do imposto poderá ocorrer na saída da mercadoria do~~ ~~estabelecimento remetente, devendo ser acompanhada da 3ª via da GNRE. (Convênio ICMS~~ 27/95) (Revogado pela RA 27/20)
+~~Parágrafo único. O pagamento do imposto poderá ocorrer na saída da mercadoria do~~ ~~estabelecimento remetente, devendo ser acompanhada da 3ª via da GNRE. (Convênio ICMS 27/95)~~ (Revogado pela RA 27/20)
 
 ~~Seção VII~~ ~~Dos Documentos Fiscais~~
 
