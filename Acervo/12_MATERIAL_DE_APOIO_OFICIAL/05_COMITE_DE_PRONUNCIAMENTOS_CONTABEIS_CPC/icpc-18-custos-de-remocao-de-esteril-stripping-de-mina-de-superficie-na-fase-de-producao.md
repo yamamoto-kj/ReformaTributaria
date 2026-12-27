@@ -22,6 +22,8 @@ palavras_chave:
 
 # ICPC 18 - Custos de Remoção de Estéril (Stripping) de Mina de Superfície na Fase de Produção
 
+> **Texto riscado.** O que o PDF original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 27/12/2026 comparando com o PDF.
+
 COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
 
 INTERPRETAÇÃO TÉCNICA ICPC 18
@@ -48,7 +50,7 @@ Correlação às Normas Internacionais de Contabilidade – IFRIC 20 (BV2012)
 | Mensuração subsequente do ativo advindo da atividade de remoção | 14 – 16 |
 | APÊNDICE A – DISPOSIÇÕES TRANSITÓRIAS |  |
 
-Referências: CPC 00 – Estrutura Conceitual para Elaboração e Divulgação de Relatório Contábil- Financeiro CPC 00 – Estrutura Conceitual para Relatório Financeiro (Alterado pela Revisão CPC 14) CPC 04 – Ativo Intangível CPC 16 – Estoques CPC 26 – Apresentação das Demonstrações Contábeis CPC 27 – Ativo Imobilizado Antecedentes
+Referências: ~~CPC 00 – Estrutura Conceitual para Elaboração e Divulgação de Relatório Contábil- Financeiro~~ CPC 00 – Estrutura Conceitual para Relatório Financeiro (Alterado pela Revisão CPC 14) CPC 04 – Ativo Intangível CPC 16 – Estoques CPC 26 – Apresentação das Demonstrações Contábeis CPC 27 – Ativo Imobilizado Antecedentes
 
 1. Nas operações das minas de superfície, as entidades podem julgar necessária a remoção de resíduos minerários (“remoção de estéril”) para obterem acesso às jazidas de minério. Essa atividade de remoção de resíduos minerários é denominada “remoção de estéril” (stripping).
 

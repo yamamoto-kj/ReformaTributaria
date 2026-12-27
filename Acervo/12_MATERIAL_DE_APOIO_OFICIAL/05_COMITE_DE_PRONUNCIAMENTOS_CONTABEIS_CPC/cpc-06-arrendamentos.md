@@ -22,11 +22,13 @@ palavras_chave:
 
 # CPC 06 - Arrendamentos
 
+> **Texto riscado.** O que o PDF original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 27/12/2026 comparando com o PDF.
+
 COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
 
 PRONUNCIAMENTO TÉCNICO CPC 06 (R2)
 
-OPERAÇÕES DE ARRENDAMENTO MERCANTIL
+~~OPERAÇÕES DE ARRENDAMENTO MERCANTIL~~
 
 ARRENDAMENTOS
 
@@ -265,7 +267,7 @@ Para a modificação do arrendamento que não seja contabilizada como arrendamen
 
 46A. Como expediente prático, o arrendatário pode optar por não avaliar se um Benefício Relacionado à Covid-19 Concedido para Arrendatário em Contrato de Arrendamento, que atenda aos requisitos do item 46B, é uma modificação do contrato de arrendamento. O arrendatário que fizer essa opção deve contabilizar qualquer mudança no pagamento do arrendamento resultante do benefício concedido no contrato de arrendamento da mesma forma que contabilizaria a mudança aplicando esta Norma se a mudança não fosse uma modificação do contrato de arrendamento. (Incluído pela Revisão CPC 16) CPC06(R2)_rev 23
 
-46B. O expediente prático do item 46A aplica-se apenas aos Benefícios Concedidos em Contrato de Arrendamento que ocorram como consequência direta da pandemia da Covid-19 e somente se todas as seguintes condições forem satisfeitas: (a) a alteração nos pagamentos do arrendamento resulta em uma contraprestação revista para o arrendamento que é substancialmente igual ou inferior à contraprestação para o arrendamento imediatamente anterior à alteração; (b) qualquer redução nos pagamentos de arrendamento afeta apenas os pagamentos originalmente devidos em ou antes de 30 de junho de 2021 (por exemplo, um benefício concedido em um arrendamento cumpriria esta condição se resultasse em pagamentos de arrendamento reduzidos em ou antes de 30 de junho de 2021 e em pagamentos de arrendamento aumentados que se estendam após 30 de junho de 2021); e (b) qualquer redução nos pagamentos de arrendamento afeta apenas os pagamentos originalmente devidos em ou antes de 30 de junho de 2022 (por exemplo, um benefício concedido em um arrendamento cumpriria esta condição se resultasse em pagamentos de arrendamento reduzidos em ou antes de 30 de junho de 2022 e em pagamentos de arrendamento aumentados que se estendam após 30 de junho de 2022); e (Alterado pela Revisão CPC 18)
+46B. O expediente prático do item 46A aplica-se apenas aos Benefícios Concedidos em Contrato de Arrendamento que ocorram como consequência direta da pandemia da Covid-19 e somente se todas as seguintes condições forem satisfeitas: (a) a alteração nos pagamentos do arrendamento resulta em uma contraprestação revista para o arrendamento que é substancialmente igual ou inferior à contraprestação para o arrendamento imediatamente anterior à alteração; ~~(b) qualquer redução nos pagamentos de arrendamento afeta apenas os pagamentos originalmente devidos em ou antes de 30 de junho de 2021 (por exemplo, um benefício concedido em um arrendamento cumpriria esta condição se resultasse em pagamentos de arrendamento reduzidos em ou antes de 30 de junho de 2021 e em pagamentos de arrendamento aumentados que se estendam após 30 de junho de 2021); e~~ (b) qualquer redução nos pagamentos de arrendamento afeta apenas os pagamentos originalmente devidos em ou antes de 30 de junho de 2022 (por exemplo, um benefício concedido em um arrendamento cumpriria esta condição se resultasse em pagamentos de arrendamento reduzidos em ou antes de 30 de junho de 2022 e em pagamentos de arrendamento aumentados que se estendam após 30 de junho de 2022); e (Alterado pela Revisão CPC 18)
 
 (c) não há alteração substancial de outros termos e condições do contrato de arrendamento. (Incluído pela Revisão CPC 16) Apresentação 47.
 
@@ -644,9 +646,9 @@ C1C. A revisão de Pronunciamentos Técnicos nº 18, aprovada em 11 de junho de 
 
 C1D. A Revisão de Pronunciamentos Técnicos nº 23, aprovada pelo CPC em 04 de agosto de 2023, alterou o item C2 e incluiu os itens 102A e C20E. A vigência desta Revisão será estabelecida pelos órgãos reguladores que a aprovarem, sendo que para o pleno atendimento às normas internacionais de contabilidade, a entidade deve aplicar esta revisão para períodos anuais com início em ou após 1º de janeiro de 2024. (Incluído pela Revisão de Pronunciamentos Técnicos n.º 23)
 
-Transição C2.
+Transição ~~C2.~~
 
-Para as finalidades dos requisitos dos itens C1 a C19, a data da aplicação inicial é o início do período de relatório anual em que a entidade aplicar este pronunciamento pela primeira vez. CPC06(R2)_rev 23
+~~Para as finalidades dos requisitos dos itens C1 a C19, a data da aplicação inicial é o início do período de relatório anual em que a entidade aplicar este pronunciamento pela primeira vez.~~ CPC06(R2)_rev 23
 
 C2.
 

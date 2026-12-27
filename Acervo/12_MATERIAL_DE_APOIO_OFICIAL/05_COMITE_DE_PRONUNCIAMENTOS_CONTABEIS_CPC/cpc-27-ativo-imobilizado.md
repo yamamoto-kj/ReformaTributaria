@@ -22,6 +22,8 @@ palavras_chave:
 
 # CPC 27 - Ativo Imobilizado
 
+> **Texto riscado.** O que o PDF original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 27/12/2026 comparando com o PDF.
+
 COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
 
 PRONUNCIAMENTO TÉCNICO CPC 27
@@ -67,15 +69,15 @@ Este Pronunciamento deve ser aplicado na contabilização de ativos imobilizados
 
 3.
 
-Este Pronunciamento não se aplica a: (a) ativos imobilizados classificados como mantidos para venda de acordo com o Pronunciamento Técnico CPC 31 – Ativo Não Circulante Mantido para Venda e Operação Descontinuada; (b) ativos biológicos relacionados com a atividade agrícola (ver o Pronunciamento Técnico CPC 29 – Ativo Biológico e Produto Agrícola); (b) ativos biológicos relacionados com a atividade agrícola que não sejam plantas portadoras (ver o Pronunciamento Técnico CPC 29 – Ativo Biológico e Produto Agrícola). Este pronunciamento aplica-se às plantas portadoras, mas não se aplica aos produtos dessas plantas portadoras; (Alterada pela Revisão CPC 08) (c) reconhecimento e mensuração de ativos de exploração e avaliação (ver o Pronunciamento Técnico CPC 34 – Exploração e Avaliação de Recursos Minerais); ou (c) reconhecimento e mensuração de ativos de exploração e avaliação (ver o Pronunciamento Técnico CPC 34 – Exploração e Avaliação de Recursos Minerais, quuando emitido); (Alterada pela Revisão CPC 08) (d) direitos sobre jazidas e reservas minerais tais como petróleo, gás natural, carvão mineral, dolomita e recursos não renováveis semelhantes. Contudo, este Pronunciamento aplica-se aos ativos imobilizados usados para desenvolver ou manter os ativos descritos nas alíneas (b) a (d).
+Este Pronunciamento não se aplica a: (a) ativos imobilizados classificados como mantidos para venda de acordo com o Pronunciamento Técnico CPC 31 – Ativo Não Circulante Mantido para Venda e Operação Descontinuada; ~~(b) ativos biológicos relacionados com a atividade agrícola (ver o Pronunciamento Técnico CPC 29 – Ativo Biológico e Produto Agrícola);~~ (b) ativos biológicos relacionados com a atividade agrícola que não sejam plantas portadoras (ver o Pronunciamento Técnico CPC 29 – Ativo Biológico e Produto Agrícola). Este pronunciamento aplica-se às plantas portadoras, mas não se aplica aos produtos dessas plantas portadoras; (Alterada pela Revisão CPC 08) ~~(c) reconhecimento e mensuração de ativos de exploração e avaliação (ver o Pronunciamento Técnico CPC 34 – Exploração e Avaliação de Recursos Minerais); ou~~ (c) reconhecimento e mensuração de ativos de exploração e avaliação (ver o Pronunciamento Técnico CPC 34 – Exploração e Avaliação de Recursos Minerais, quuando emitido); (Alterada pela Revisão CPC 08) (d) direitos sobre jazidas e reservas minerais tais como petróleo, gás natural, carvão mineral, dolomita e recursos não renováveis semelhantes. Contudo, este Pronunciamento aplica-se aos ativos imobilizados usados para desenvolver ou manter os ativos descritos nas alíneas (b) a (d).
 
 4.
 
-Outros Pronunciamentos podem exigir o reconhecimento de item do ativo imobilizado com base em abordagem diferente da usada neste Pronunciamento. Por exemplo, o Pronunciamento Técnico CPC 06 – Operações de Arrendamento Mercantil exige que a entidade avalie o reconhecimento de item do ativo imobilizado arrendado com base na transferência dos riscos e benefícios. Porém, em tais casos, outros aspectos do tratamento contábil para esses ativos, incluindo a depreciação, são prescritos por este Pronunciamento. (Eliminado pela Revisão CPC 13)
+~~Outros Pronunciamentos podem exigir o reconhecimento de item do ativo imobilizado com base em abordagem diferente da usada neste Pronunciamento. Por exemplo, o Pronunciamento Técnico CPC 06 – Operações de Arrendamento Mercantil exige que a entidade avalie o reconhecimento de item do ativo imobilizado arrendado com base na transferência dos riscos e benefícios. Porém, em tais casos, outros aspectos do tratamento contábil para esses ativos, incluindo a depreciação, são prescritos por este Pronunciamento.~~ (Eliminado pela Revisão CPC 13)
 
-5.
+~~5.~~
 
-A entidade que use o modelo de custo para propriedade para investimento em conformidade com o Pronunciamento Técnico CPC 28 – Propriedade para Investimento deve usar o modelo de custo deste Pronunciamento.
+~~A entidade que use o modelo de custo para propriedade para investimento em conformidade com o Pronunciamento Técnico CPC 28 – Propriedade para Investimento deve usar o modelo de custo deste Pronunciamento.~~
 
 5.
 
@@ -87,7 +89,7 @@ Definições 6.
 
 Os seguintes termos são usados neste Pronunciamento, com os significados especificados: Valor contábil é o valor pelo qual um ativo é reconhecido após a dedução da depreciação e da perda por redução ao valor recuperável acumuladas. Planta portadora é uma planta viva que: (a) é utilizada na produção ou no fornecimento de produtos agrícolas; (b) é cultivada para produzir frutos por mais de um período; e (c) tem uma probabilidade remota de ser vendida como produto agrícola, exceto para eventual venda como sucata. (Os itens 5A e 5B do CPC 29 foram elaborados com base na definição de planta portadora.) (Definição incluída pela Revisão CPC 08)
 
-Custo é o montante de caixa ou equivalente de caixa pago ou o valor justo de qualquer outro recurso dado para adquirir um ativo na data da sua aquisição ou construção, ou ainda, se for o caso, o valor atribuído ao ativo quando inicialmente reconhecido de acordo com as disposições específicas de outros Pronunciamentos, como, por exemplo, o Pronunciamento Técnico CPC 10 – Pagamento Baseado em Ações. Valor depreciável é o custo de um ativo ou outro valor que substitua o custo, menos o seu valor residual. Depreciação é a alocação sistemática do valor depreciável de um ativo ao longo da sua vida útil. Valor específico para a entidade (valor em uso) é o valor presente dos fluxos de caixa que a entidade espera (i) obter com o uso contínuo de um ativo e com a alienação ao final da sua vida útil ou (ii) incorrer para a liquidação de um passivo. Valor justo é o valor pelo qual um ativo pode ser negociado entre partes interessadas, conhecedoras do negócio e independentes entre si, com ausência de fatores que pressionem para a liquidação da transação ou que caracterizem uma transação compulsória. Valor justo é o preço que seria recebido pela venda de um ativo ou que seria pago pela transferência de um passivo em uma transação não forçada entre participantes do mercado na data de mensuração. (Alterada pela Revisão CPC 03) Perda por redução ao valor recuperável é o valor pelo qual o valor contábil de um ativo ou de uma unidade geradora de caixa excede seu valor recuperável. Ativo imobilizado é o item tangível que: (a) é mantido para uso na produção ou fornecimento de mercadorias ou serviços, para aluguel a outros, ou para fins administrativos; e (b) se espera utilizar por mais de um período. Correspondem aos direitos que tenham por objeto bens corpóreos destinados à manutenção das atividades da entidade ou exercidos com essa finalidade, inclusive os decorrentes de operações que transfiram a ela os benefícios, os riscos e o controle desses bens. Valor recuperável é o maior valor entre o valor justo menos os custos de venda de um ativo e seu valor em uso. Valor residual de um ativo é o valor estimado que a entidade obteria com a venda do ativo, após deduzir as despesas estimadas de venda, caso o ativo já tivesse a idade e a condição esperadas para o fim de sua vida útil. Vida útil é: (a) o período de tempo durante o qual a entidade espera utilizar o ativo; ou (b) o número de unidades de produção ou de unidades semelhantes que a entidade espera obter pela utilização do ativo. Reconhecimento 7.
+Custo é o montante de caixa ou equivalente de caixa pago ou o valor justo de qualquer outro recurso dado para adquirir um ativo na data da sua aquisição ou construção, ou ainda, se for o caso, o valor atribuído ao ativo quando inicialmente reconhecido de acordo com as disposições específicas de outros Pronunciamentos, como, por exemplo, o Pronunciamento Técnico CPC 10 – Pagamento Baseado em Ações. Valor depreciável é o custo de um ativo ou outro valor que substitua o custo, menos o seu valor residual. Depreciação é a alocação sistemática do valor depreciável de um ativo ao longo da sua vida útil. Valor específico para a entidade (valor em uso) é o valor presente dos fluxos de caixa que a entidade espera (i) obter com o uso contínuo de um ativo e com a alienação ao final da sua vida útil ou (ii) incorrer para a liquidação de um passivo. ~~Valor justo é o valor pelo qual um ativo pode ser negociado entre partes interessadas, conhecedoras do negócio e independentes entre si, com ausência de fatores que pressionem para a liquidação da transação ou que caracterizem uma transação compulsória.~~ Valor justo é o preço que seria recebido pela venda de um ativo ou que seria pago pela transferência de um passivo em uma transação não forçada entre participantes do mercado na data de mensuração. (Alterada pela Revisão CPC 03) Perda por redução ao valor recuperável é o valor pelo qual o valor contábil de um ativo ou de uma unidade geradora de caixa excede seu valor recuperável. Ativo imobilizado é o item tangível que: (a) é mantido para uso na produção ou fornecimento de mercadorias ou serviços, para aluguel a outros, ou para fins administrativos; e (b) se espera utilizar por mais de um período. Correspondem aos direitos que tenham por objeto bens corpóreos destinados à manutenção das atividades da entidade ou exercidos com essa finalidade, inclusive os decorrentes de operações que transfiram a ela os benefícios, os riscos e o controle desses bens. Valor recuperável é o maior valor entre o valor justo menos os custos de venda de um ativo e seu valor em uso. Valor residual de um ativo é o valor estimado que a entidade obteria com a venda do ativo, após deduzir as despesas estimadas de venda, caso o ativo já tivesse a idade e a condição esperadas para o fim de sua vida útil. Vida útil é: (a) o período de tempo durante o qual a entidade espera utilizar o ativo; ou (b) o número de unidades de produção ou de unidades semelhantes que a entidade espera obter pela utilização do ativo. Reconhecimento 7.
 
 O custo de um item de ativo imobilizado deve ser reconhecido como ativo se, e apenas se: 3
 
@@ -101,9 +103,9 @@ Sobressalentes, peças de reposição, ferramentas e equipamentos de uso interno
 
 Este Pronunciamento não prescreve a unidade de medida para o reconhecimento, ou seja, aquilo que constitui um item do ativo imobilizado. Assim, é necessário exercer julgamento ao aplicar os critérios de reconhecimento às circunstâncias específicas da entidade. Pode ser apropriado agregar itens individualmente insignificantes, tais como moldes, ferramentas e bases, e aplicar os critérios ao valor do conjunto.
 
-10.
+~~10.~~
 
-A entidade avalia segundo esse princípio de reconhecimento todos os seus custos de ativos imobilizados no momento em que eles são incorridos. Esses custos incluem custos incorridos inicialmente para adquirir ou construir um item do ativo imobilizado e os custos incorridos posteriormente para renová-lo, substituir suas partes, ou dar manutenção ao mesmo.
+~~A entidade avalia segundo esse princípio de reconhecimento todos os seus custos de ativos imobilizados no momento em que eles são incorridos. Esses custos incluem custos incorridos inicialmente para adquirir ou construir um item do ativo imobilizado e os custos incorridos posteriormente para renová-lo, substituir suas partes, ou dar manutenção ao mesmo.~~
 
 10.
 
@@ -141,7 +143,7 @@ Exemplos de custos diretamente atribuíveis são: (a) custos de benefícios aos 
 
 CPC_27_Rev_22
 
-(e) custos com testes para verificar se o ativo está funcionando corretamente, após dedução das receitas líquidas provenientes da venda de qualquer item produzido enquanto se coloca o ativo nesse local e condição (tais como amostras produzidas quando se testa o equipamento); e (e) custos com testes para verificar se o ativo está funcionando corretamente (ou seja, avaliar se o desempenho técnico e físico do ativo é capaz de ser usado na produção ou fornecimento de bens ou serviços, para aluguel a terceiros ou para fins administrativos); (Alterada pela Revisão CPC 19)
+~~(e) custos com testes para verificar se o ativo está funcionando corretamente, após dedução das receitas líquidas provenientes da venda de qualquer item produzido enquanto se coloca o ativo nesse local e condição (tais como amostras produzidas quando se testa o equipamento); e~~ (e) custos com testes para verificar se o ativo está funcionando corretamente (ou seja, avaliar se o desempenho técnico e físico do ativo é capaz de ser usado na produção ou fornecimento de bens ou serviços, para aluguel a terceiros ou para fins administrativos); (Alterada pela Revisão CPC 19)
 
 (f) honorários profissionais. 18.
 
@@ -169,7 +171,7 @@ O custo de ativo construído pela própria empresa determina-se utilizando os me
 
 Mensuração do custo 23.
 
-O custo de um item de ativo imobilizado é equivalente ao preço à vista na data do reconhecimento. Se o prazo de pagamento excede os prazos normais de crédito, a diferença entre o preço equivalente à vista e o total dos pagamentos deve ser reconhecida como despesa com juros durante o período (ver os Pronunciamentos Técnicos CPC 12 – Ajuste a Valor Presente, principalmente seu item 9, e CPC 08 – Custos de Transação e Prêmios na Emissão de Títulos e Valores Mobiliários), a menos que seja passível de capitalização de acordo com o Pronunciamento Técnico CPC 20 – Custos de Empréstimos.
+~~O custo de um item de ativo imobilizado é equivalente ao preço à vista na data do reconhecimento. Se o prazo de pagamento excede os prazos normais de crédito, a diferença entre o preço equivalente à vista e o total dos pagamentos deve ser reconhecida como despesa com juros durante o período (ver os Pronunciamentos Técnicos CPC 12 – Ajuste a Valor Presente, principalmente seu item 9, e CPC 08 – Custos de Transação e Prêmios na Emissão de Títulos e Valores Mobiliários), a menos que seja passível de capitalização de acordo com o Pronunciamento Técnico CPC 20 – Custos de Empréstimos.~~
 
 23.
 
@@ -187,9 +189,9 @@ CPC_27_Rev_22
 
 recebido for diferente da configuração dos fluxos de caixa do ativo cedido; ou (b) o valor específico para a entidade de parcela das suas atividades for afetado pelas mudanças resultantes da permuta; e (c) a diferença em (a) ou (b) for significativa em relação ao valor justo dos ativos permutados. Para determinar se a operação de permuta tem natureza comercial, o valor específico para a entidade da parcela das suas atividades afetada pela operação deve estar refletido nos fluxos de caixa após os efeitos da sua tributação. O resultado dessas análises pode ficar claro sem que a entidade realize cálculos detalhados.
 
-26.
+~~26.~~
 
-O valor justo de um ativo para o qual não existem transações comparáveis só pode ser mensurado com segurança: (a) se a variabilidade da faixa de estimativas de valor justo razoável não for significativa ou (b) se as probabilidades de várias estimativas, dentro dessa faixa, puderem ser razoavelmente avaliadas e utilizadas na mensuração do valor justo. Caso a entidade seja capaz de mensurar com segurança tanto o valor justo do ativo recebido como do ativo cedido, então o valor justo do segundo é usado para determinar o custo do ativo recebido, a não ser que o valor justo do primeiro seja mais evidente.
+~~O valor justo de um ativo para o qual não existem transações comparáveis só pode ser mensurado com segurança: (a) se a variabilidade da faixa de estimativas de valor justo razoável não for significativa ou (b) se as probabilidades de várias estimativas, dentro dessa faixa, puderem ser razoavelmente avaliadas e utilizadas na mensuração do valor justo. Caso a entidade seja capaz de mensurar com segurança tanto o valor justo do ativo recebido como do ativo cedido, então o valor justo do segundo é usado para determinar o custo do ativo recebido, a não ser que o valor justo do primeiro seja mais evidente.~~
 
 26.
 
@@ -197,7 +199,7 @@ O valor justo de um ativo é mensurável de forma confiável: (a) se a variabili
 
 27.
 
-O custo de um item do ativo imobilizado mantido por arrendatário por operação de arrendamento mercantil financeiro é determinado de acordo com o Pronunciamento Técnico CPC 06 – Operações de Arrendamento Mercantil. (Eliminado pela Revisão CPC 13)
+~~O custo de um item do ativo imobilizado mantido por arrendatário por operação de arrendamento mercantil financeiro é determinado de acordo com o Pronunciamento Técnico CPC 06 – Operações de Arrendamento Mercantil.~~ (Eliminado pela Revisão CPC 13)
 
 28.
 
@@ -229,27 +231,27 @@ Método da reavaliação 31.
 
 Após o reconhecimento como um ativo, o item do ativo imobilizado cujo valor justo possa ser mensurado confiavelmente pode ser apresentado, se permitido por lei, pelo seu valor reavaliado, correspondente ao seu valor justo à data da reavaliação menos qualquer depreciação e perda por redução ao valor recuperável acumuladas subsequentes. A reavaliação deve ser realizada com suficiente regularidade para assegurar que o valor contábil do ativo não apresente divergência relevante em relação ao seu valor justo na data do balanço.
 
-32.
+~~32.~~
 
-O valor justo de terrenos e edifícios é normalmente determinado a partir de evidências baseadas no mercado, por meio de avaliações normalmente feitas por avaliadores profissionalmente qualificados. O valor justo de itens de instalações e equipamentos é geralmente o seu valor de mercado determinado por avaliação. (Eliminado pela Revisão CPC 03)
+~~O valor justo de terrenos e edifícios é normalmente determinado a partir de evidências baseadas no mercado, por meio de avaliações normalmente feitas por avaliadores profissionalmente qualificados. O valor justo de itens de instalações e equipamentos é geralmente o seu valor de mercado determinado por avaliação.~~ (Eliminado pela Revisão CPC 03)
 
-33.
+~~33.~~
 
-Se não houver evidências do valor justo baseadas no mercado devido à natureza especializada do item do ativo imobilizado e se o item for raramente vendido, exceto como parte de um negócio em marcha, a entidade pode precisar estimar o valor justo usando uma abordagem de receitas ou de custo de reposição depreciado. (Eliminado pela Revisão CPC 03)
+~~Se não houver evidências do valor justo baseadas no mercado devido à natureza especializada do item do ativo imobilizado e se o item for raramente vendido, exceto como parte de um negócio em marcha, a entidade pode precisar estimar o valor justo usando uma abordagem de receitas ou de custo de reposição depreciado.~~ (Eliminado pela Revisão CPC 03)
 
 34.
 
 A frequência das reavaliações, se permitidas por lei, depende das mudanças dos valores justos do ativo imobilizado que está sendo reavaliado. Quando o valor justo de um ativo reavaliado difere materialmente do seu valor contábil, exige-se nova reavaliação. Alguns itens do ativo imobilizado sofrem mudanças voláteis e significativas no valor justo, necessitando, portanto, de reavaliação anual. Tais reavaliações frequentes são desnecessárias para itens do ativo imobilizado que não sofrem mudanças significativas no valor justo. Em vez disso, pode ser necessário reavaliar o item apenas a cada três ou cinco anos.
 
-35.
+~~35.~~
 
-Quando um item do ativo imobilizado é reavaliado, a depreciação acumulada na data da reavaliação deve ser: (a) atualizada proporcionalmente à variação no valor contábil bruto do ativo, para que esse valor, após a reavaliação, seja igual ao valor reavaliado do ativo. Esse método é frequentemente usado quando o ativo é reavaliado por meio da aplicação de índice para determinar o seu custo de reposição depreciado; ou (a) atualizada proporcionalmente à variação no valor contábil bruto do ativo, para que esse valor, após a reavaliação, seja igual ao valor reavaliado do ativo. Esse método é frequentemente usado quando o ativo é reavaliado por meio da aplicação de índice para determinar o seu custo de reposição (ver Pronunciamento Técnico CPC 46); ou (Alterada 9
+~~Quando um item do ativo imobilizado é reavaliado, a depreciação acumulada na data da reavaliação deve ser: (a) atualizada proporcionalmente à variação no valor contábil bruto do ativo, para que esse valor, após a reavaliação, seja igual ao valor reavaliado do ativo. Esse método é frequentemente usado quando o ativo é reavaliado por meio da aplicação de índice para determinar o seu custo de reposição depreciado; ou (a) atualizada proporcionalmente à variação no valor contábil bruto do ativo, para que esse valor, após a reavaliação, seja igual ao valor reavaliado do ativo. Esse método é frequentemente usado quando o ativo é reavaliado por meio da aplicação de índice para determinar o seu custo de reposição (ver Pronunciamento Técnico CPC 46); ou (Alterada~~ 9
 
 CPC_27_Rev_22
 
-pela Revisão CPC 03)
+~~pela Revisão CPC 03~~)
 
-(b) eliminada contra o valor contábil bruto do ativo, atualizando-se o valor líquido pelo valor reavaliado do ativo. Esse método é frequentemente usado para edifícios. O valor do ajuste decorrente da atualização ou da eliminação da depreciação acumulada faz parte do aumento ou da diminuição no valor contábil registrado de acordo com os itens 39 e 40. 35.
+~~(b) eliminada contra o valor contábil bruto do ativo, atualizando-se o valor líquido pelo valor reavaliado do ativo. Esse método é frequentemente usado para edifícios. O valor do ajuste decorrente da atualização ou da eliminação da depreciação acumulada faz parte do aumento ou da diminuição no valor contábil registrado de acordo com os itens 39 e 40.~~ 35.
 
 Quando um item do ativo imobilizado é reavaliado, o valor contábil do ativo deve ser ajustado para o valor reavaliado. Na data da reavaliação, o ativo deve ser tratado de uma das seguintes formas: (a) o valor contábil bruto deve ser ajustado de forma que seja consistente com a reavaliação do valor contábil do ativo. Por exemplo, o valor contábil bruto pode ser ajustado em função dos dados de mercado observáveis, ou pode ser ajustado proporcionalmente à variação no valor contábil. A depreciação acumulada à data da reavaliação deve ser ajustada para igualar a diferença entre o valor contábil bruto e o valor contábil do ativo após considerar as perdas por desvalorização acumuladas; ou (b) a depreciação acumulada é eliminada contra o valor contábil bruto do ativo. O valor do ajuste da depreciação acumulada faz parte do aumento ou da diminuição no valor contábil registrado de acordo com os itens 39 e 40. (Alterado pela Revisão CPC 06)
 
@@ -259,7 +261,7 @@ Se o método de reavaliação for permitido por lei e um item do ativo imobiliza
 
 37.
 
-Classe de ativo imobilizado é um agrupamento de ativos de natureza e uso semelhantes nas operações da entidade. São exemplos de classes individuais: (a) terrenos; (b) terrenos e edifícios; (c) máquinas; (d) navios; (e) aviões; (f) veículos a motor; (g) móveis e utensílios; e (g) móveis e utensílios; (Alterada pela Revisão CPC 08) (h) equipamentos de escritório. (h) equipamentos de escritório; e (Alterada pela Revisão CPC 08) (i) plantas portadoras. (Incluída pela Revisão CPC 08)
+Classe de ativo imobilizado é um agrupamento de ativos de natureza e uso semelhantes nas operações da entidade. São exemplos de classes individuais: (a) terrenos; (b) terrenos e edifícios; (c) máquinas; (d) navios; (e) aviões; (f) veículos a motor; ~~(g) móveis e utensílios; e~~ (g) móveis e utensílios; (Alterada pela Revisão CPC 08) ~~(h) equipamentos de escritório.~~ (h) equipamentos de escritório; e (Alterada pela Revisão CPC 08) (i) plantas portadoras. (Incluída pela Revisão CPC 08)
 
 38.
 
@@ -287,9 +289,9 @@ Depreciação 43.
 
 Cada componente de um item do ativo imobilizado com custo significativo em relação ao custo total do item deve ser depreciado separadamente.
 
-44.
+~~44.~~
 
-A entidade aloca o valor inicialmente reconhecido de um item do ativo imobilizado aos componentes significativos desse item e os deprecia separadamente. Por exemplo, pode ser adequado depreciar separadamente a estrutura e os motores de aeronave, seja ela de propriedade da entidade ou obtida por meio de operação de arrendamento mercantil financeiro. De forma similar, se o arrendador adquire um ativo imobilizado que esteja sujeito a arrendamento mercantil operacional, pode ser adequado depreciar separadamente os montantes relativos ao custo daquele item que sejam atribuíveis a condições do contrato de arrendamento mercantil favoráveis ou desfavoráveis em relação a condições de mercado.
+~~A entidade aloca o valor inicialmente reconhecido de um item do ativo imobilizado aos componentes significativos desse item e os deprecia separadamente. Por exemplo, pode ser adequado depreciar separadamente a estrutura e os motores de aeronave, seja ela de propriedade da entidade ou obtida por meio de operação de arrendamento mercantil financeiro. De forma similar, se o arrendador adquire um ativo imobilizado que esteja sujeito a arrendamento mercantil operacional, pode ser adequado depreciar separadamente os montantes relativos ao custo daquele item que sejam atribuíveis a condições do contrato de arrendamento mercantil favoráveis ou desfavoráveis em relação a condições de mercado.~~
 
 44.
 
@@ -349,7 +351,7 @@ Os benefícios econômicos futuros incorporados no ativo são consumidos pela en
 
 CPC_27_Rev_22
 
-(b) desgaste físico normal esperado, que depende de fatores operacionais tais como o número de turnos durante os quais o ativo será usado, o programa de reparos e manutenção e o cuidado e a manutenção do ativo enquanto estiver ocioso; (c) obsolescência técnica ou comercial proveniente de mudanças ou melhorias na produção, ou de mudança na demanda do mercado para o produto ou serviço derivado do ativo; (c) obsolescência técnica ou comercial proveniente de mudanças ou melhorias na produção, ou de mudança na demanda do mercado para o produto ou serviço derivado do ativo. Reduções futuras esperadas no preço de venda de item que foi produzido usando um ativo podem indicar expectativa de obsolescência técnica ou comercial do bem, que, por sua vez, pode refletir uma redução dos benefícios econômicos futuros incorporados no ativo; (Alterada pela Revisão CPC 08) (d) limites legais ou semelhantes no uso do ativo, tais como as datas de término dos contratos de arrendamento relativos ao ativo. 57.
+(b) desgaste físico normal esperado, que depende de fatores operacionais tais como o número de turnos durante os quais o ativo será usado, o programa de reparos e manutenção e o cuidado e a manutenção do ativo enquanto estiver ocioso; ~~(c) obsolescência técnica ou comercial proveniente de mudanças ou melhorias na produção, ou de mudança na demanda do mercado para o produto ou serviço derivado do ativo;~~ (c) obsolescência técnica ou comercial proveniente de mudanças ou melhorias na produção, ou de mudança na demanda do mercado para o produto ou serviço derivado do ativo. Reduções futuras esperadas no preço de venda de item que foi produzido usando um ativo podem indicar expectativa de obsolescência técnica ou comercial do bem, que, por sua vez, pode refletir uma redução dos benefícios econômicos futuros incorporados no ativo; (Alterada pela Revisão CPC 08) (d) limites legais ou semelhantes no uso do ativo, tais como as datas de término dos contratos de arrendamento relativos ao ativo. 57.
 
 A vida útil de um ativo é definida em termos da utilidade esperada do ativo para a entidade. A política de gestão de ativos da entidade pode considerar a alienação de ativos após um período determinado ou após o consumo de uma proporção específica de benefícios econômicos futuros incorporados no ativo. Por isso, a vida útil de um ativo pode ser menor do que a sua vida econômica. A estimativa da vida útil do ativo é uma questão de julgamento baseado na experiência da entidade com ativos semelhantes.
 
@@ -401,9 +403,9 @@ Ganhos ou perdas decorrentes da baixa de um item do ativo imobilizado devem ser 
 
 CPC_27_Rev_22
 
-68A. Entretanto, a entidade que, durante as suas atividades operacionais, normalmente vende itens do ativo imobilizado que eram mantidos para aluguel a terceiros deve transferir tais ativos para o estoque pelo seu valor contábil quando os ativos deixam de ser alugados e passam a ser mantidos para venda. Passam a ser considerados, daí para frente, como estoques e se sujeitam aos requisitos do Pronunciamento Técnico CPC 16 – Estoques. As receitas advindas da venda de tais ativos devem ser reconhecidas como receita de acordo com o Pronunciamento Técnico CPC 30 – Receitas. O Pronunciamento Técnico CPC 31 – Ativo Não Circulante Mantido para Venda e Operação Descontinuada não se aplica quando os ativos que são mantidos para venda durante as atividades operacionais são transferidos para os estoques. 68A. Entretanto, a entidade que, durante as suas atividades operacionais, normalmente vende itens do ativo imobilizado que eram mantidos para aluguel a terceiros deve transferir tais ativos para o estoque pelo seu valor contábil quando os ativos deixam de ser alugados e passam a ser mantidos para venda. As receitas advindas da venda de tais ativos devem ser reconhecidas como receita de acordo com o CPC 47 – Receita de Contrato com Cliente. O CPC 31 – Ativo Não Circulante Mantido para Venda e Operação Descontinuada não se aplica quando os ativos, que são mantidos para venda durante as atividades operacionais, são transferidos para o estoque. (Alterado pela Revisão CPC 12) 69.
+~~68A. Entretanto, a entidade que, durante as suas atividades operacionais, normalmente vende itens do ativo imobilizado que eram mantidos para aluguel a terceiros deve transferir tais ativos para o estoque pelo seu valor contábil quando os ativos deixam de ser alugados e passam a ser mantidos para venda. Passam a ser considerados, daí para frente, como estoques e se sujeitam aos requisitos do Pronunciamento Técnico CPC 16 – Estoques. As receitas advindas da venda de tais ativos devem ser reconhecidas como receita de acordo com o Pronunciamento Técnico CPC 30 – Receitas. O Pronunciamento Técnico CPC 31 – Ativo Não Circulante Mantido para Venda e Operação Descontinuada não se aplica quando os ativos que são mantidos para venda durante as atividades operacionais são transferidos para os estoques.~~ 68A. Entretanto, a entidade que, durante as suas atividades operacionais, normalmente vende itens do ativo imobilizado que eram mantidos para aluguel a terceiros deve transferir tais ativos para o estoque pelo seu valor contábil quando os ativos deixam de ser alugados e passam a ser mantidos para venda. As receitas advindas da venda de tais ativos devem ser reconhecidas como receita de acordo com o CPC 47 – Receita de Contrato com Cliente. O CPC 31 – Ativo Não Circulante Mantido para Venda e Operação Descontinuada não se aplica quando os ativos, que são mantidos para venda durante as atividades operacionais, são transferidos para o estoque. (Alterado pela Revisão CPC 12) ~~69.~~
 
-Existem várias formas de alienação de um item do ativo imobilizado (p. ex., venda, arrendamento mercantil financeiro ou doação). Para determinar a data da alienação do item, a entidade deve aplicar os critérios do Pronunciamento Técnico CPC 30 – Receitas para reconhecer a receita advinda da venda de bens. O Pronunciamento Técnico CPC 06 – Operações de Arrendamento Mercantil aplica-se à alienação em operação de venda e leaseback.
+~~Existem várias formas de alienação de um item do ativo imobilizado (p. ex., venda, arrendamento mercantil financeiro ou doação). Para determinar a data da alienação do item, a entidade deve aplicar os critérios do Pronunciamento Técnico CPC 30 – Receitas para reconhecer a receita advinda da venda de bens. O Pronunciamento Técnico CPC 06 – Operações de Arrendamento Mercantil aplica-se à alienação em operação de venda e leaseback.~~
 
 69.
 
@@ -417,9 +419,9 @@ Se, de acordo com o princípio do reconhecimento previsto no item 7, a entidade 
 
 Os ganhos ou perdas decorrentes da baixa de um item do ativo imobilizado devem ser determinados pela diferença entre o valor líquido da alienação, se houver, e o valor contábil do item.
 
-72.
+~~72.~~
 
-A importância a receber pela alienação de um item do ativo imobilizado deve ser reconhecida inicialmente pelo seu valor justo. Se esse pagamento for a prazo, a consideração recebida deve ser reconhecida inicialmente pelo valor equivalente a vista (ver os Pronunciamentos Técnicos CPC 12 – Ajuste a Valor Presente e CPC 08 – Custos de Transação e Prêmios na Emissão de Títulos e Valores Mobiliários). A diferença entre o valor nominal da remuneração e seu valor presente deve ser reconhecida como receita de juros, de acordo com o Pronunciamento Técnico CPC 30 – Receitas, refletindo o efetivo rendimento do valor a receber. 15
+~~A importância a receber pela alienação de um item do ativo imobilizado deve ser reconhecida inicialmente pelo seu valor justo. Se esse pagamento for a prazo, a consideração recebida deve ser reconhecida inicialmente pelo valor equivalente a vista (ver os Pronunciamentos Técnicos CPC 12 – Ajuste a Valor Presente e CPC 08 – Custos de Transação e Prêmios na Emissão de Títulos e Valores Mobiliários). A diferença entre o valor nominal da remuneração e seu valor presente deve ser reconhecida como receita de juros, de acordo com o Pronunciamento Técnico CPC 30 – Receitas, refletindo o efetivo rendimento do valor a receber.~~ 15
 
 CPC_27_Rev_22
 
@@ -433,9 +435,9 @@ As demonstrações contábeis devem divulgar, para cada classe de ativo imobiliz
 
 74.
 
-As demonstrações contábeis também devem divulgar: (a) a existência e os valores contábeis de ativos cuja titularidade é restrita, como os ativos imobilizados formalmente ou na essência oferecidos como garantia de obrigações e os adquiridos mediante operação de leasing conforme o CPC 06; (b) o valor dos gastos reconhecidos no valor contábil de um item do ativo imobilizado durante a sua construção; (c) o valor dos compromissos contratuais advindos da aquisição de ativos imobilizados; e (c) o valor dos compromissos contratuais advindos da aquisição de ativos imobilizados. (Alterada pela Revisão CPC 19)
+As demonstrações contábeis também devem divulgar: (a) a existência e os valores contábeis de ativos cuja titularidade é restrita, como os ativos imobilizados formalmente ou na essência oferecidos como garantia de obrigações e os adquiridos mediante operação de leasing conforme o CPC 06; (b) o valor dos gastos reconhecidos no valor contábil de um item do ativo imobilizado durante a sua construção; ~~(c) o valor dos compromissos contratuais advindos da aquisição de ativos imobilizados; e~~ (c) o valor dos compromissos contratuais advindos da aquisição de ativos imobilizados. (Alterada pela Revisão CPC 19)
 
-(d) se não for divulgada separadamente no corpo da demonstração do resultado, o valor das indenizações de terceiros por itens do ativo imobilizado que tenham sido desvalorizados, perdidos ou abandonados, incluído no resultado. (Eliminado) (Eliminada pela Revisão CPC 19)
+(d) ~~se não for divulgada separadamente no corpo da demonstração do resultado, o valor das indenizações de terceiros por itens do ativo imobilizado que tenham sido desvalorizados, perdidos ou abandonados, incluído no resultado.~~ (Eliminado) (Eliminada pela Revisão CPC 19)
 
 74A. Se não for apresentado separadamente na demonstração do resultado abrangente, as demonstrações contábeis também devem divulgar: (Incluído pela Revisão CPC 19) 16
 
@@ -453,15 +455,15 @@ A seleção do método de depreciação e a estimativa da vida útil dos ativos 
 
 De acordo com o Pronunciamento Técnico CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro, a entidade deve divulgar a natureza e o efeito de uma mudança de estimativa contábil que tenha impacto no período corrente ou em períodos subsequentes. Relativamente aos ativos imobilizados, tal divulgação pode resultar de mudanças de estimativas relativas a: (a) valores residuais; (b) custos estimados de desmontagem, remoção ou restauração de itens do ativo imobilizado; (c) vidas úteis; e (d) métodos de depreciação.
 
+~~77.~~
+
+~~Caso os itens do ativo imobilizado sejam contabilizados a valores reavaliados, quando isso for permitido legalmente, a entidade deve divulgar o seguinte:~~
+
 77.
 
-Caso os itens do ativo imobilizado sejam contabilizados a valores reavaliados, quando isso for permitido legalmente, a entidade deve divulgar o seguinte:
+Caso os itens do ativo imobilizado sejam contabilizados a valores reavaliados, quando isso for permitido legalmente, a entidade deve divulgar, além das divulgações exigidas pelo Pronunciamento Técnico CPC 46, o seguinte: (Alterado pela Revisão CPC 03) (a) a data efetiva da reavaliação; (b) se foi ou não utilizado avaliador independente; (c) ~~os métodos e premissas significativos aplicados à estimativa do valor justo dos itens;~~ (eliminada pela Revisão CPC 03)
 
-77.
-
-Caso os itens do ativo imobilizado sejam contabilizados a valores reavaliados, quando isso for permitido legalmente, a entidade deve divulgar, além das divulgações exigidas pelo Pronunciamento Técnico CPC 46, o seguinte: (Alterado pela Revisão CPC 03) (a) a data efetiva da reavaliação; (b) se foi ou não utilizado avaliador independente; (c) os métodos e premissas significativos aplicados à estimativa do valor justo dos itens; (eliminada pela Revisão CPC 03)
-
-(d) se o valor justo dos itens foi determinado diretamente a partir de preços observáveis em mercado ativo ou baseado em transações de mercado realizadas sem favorecimento entre as partes ou se foi estimado usando outras técnicas de avaliação; (eliminada pela Revisão CPC 03)
+(d) ~~se o valor justo dos itens foi determinado diretamente a partir de preços observáveis em mercado ativo ou baseado em transações de mercado realizadas sem favorecimento entre as partes ou se foi estimado usando outras técnicas de avaliação;~~ (eliminada pela Revisão CPC 03)
 
 (e) para cada classe de ativo imobilizado reavaliado, o valor contábil que teria sido reconhecido se os ativos tivessem sido contabilizados de acordo com o método de custo; e (f) a reserva de reavaliação, indicando a mudança do período e quaisquer restrições na distribuição do saldo aos acionistas. 78.
 

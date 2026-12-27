@@ -22,6 +22,8 @@ palavras_chave:
 
 # ICPC 07 - Distribuição de Lucros in Natura
 
+> **Texto riscado.** O que o PDF original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 27/12/2026 comparando com o PDF.
+
 COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS INTERPRETAÇÃO TÉCNICA ICPC 07 Distribuição de Lucros In Natura
 
 Correlação às Normas Internacionais de Contabilidade – IFRIC 17 * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
@@ -100,9 +102,9 @@ ICPC_07
 
 De acordo com o item 5, esta Interpretação não é aplicável quando um ativo “não caixa” é atualmente controlado pelas mesmas entidades envolvidas antes e após a distribuição. O item B2 do Pronunciamento Técnico CPC 15 estabelece que “um grupo de indivíduos deve ser considerado como controlador de uma entidade quando, pelo resultado de acordo contratual, coletivamente têm o poder para governar suas políticas financeiras e operacionais de forma a obter os benefícios de suas atividades”. Portanto, para a distribuição ficar fora do alcance desta Interpretação no sentido que ambas as partes controlam o ativo tanto antes quanto depois da distribuição, um grupo de acionistas individuais beneficiados com a distribuição precisa ter, como resultado de acordos contratuais, referido poder coletivo atual sobre a entidade que procede à distribuição.
 
-7.
+~~7.~~
 
-De acordo com o item 5, esta Interpretação não é aplicável quando a entidade distribui parte de sua participação em uma controlada, mas retém o controle sobre a mesma. A entidade que procede à distribuição, que resulta no reconhecimento de participação de não controladores na sua controlada, deve ser contabilizada de acordo com o previsto nos Pronunciamentos Técnicos CPC 35 e 36.
+~~De acordo com o item 5, esta Interpretação não é aplicável quando a entidade distribui parte de sua participação em uma controlada, mas retém o controle sobre a mesma. A entidade que procede à distribuição, que resulta no reconhecimento de participação de não controladores na sua controlada, deve ser contabilizada de acordo com o previsto nos Pronunciamentos Técnicos CPC 35 e 36.~~
 
 7.
 
@@ -154,7 +156,7 @@ Se, após o término do período de elaboração de balanço patrimonial, porém
 
 ICPC_07
 
-(c) o valor justo estimado do ativo a ser distribuído ao término do período de elaboração de balanço patrimonial, se for diferente do seu valor contábil, e a informação acerca do método utilizado para determinar o valor justo requerido pelo Pronunciamento Técnico CPC 40, item 27(a) e (b). (c) o valor justo do ativo a ser distribuído ao término do período de elaboração do balanço patrimonial, se for diferente do seu valor contábil, e a informação acerca do método utilizado para mensurar o valor justo requerido pelo Pronunciamento Técnico CPC 46 – Mensuração do Valor Justo, em seus itens 93(b), (d), (g) e (i) e 99. (Alterada pela Revisão ICPC 01)
+~~(c) o valor justo estimado do ativo a ser distribuído ao término do período de elaboração de balanço patrimonial, se for diferente do seu valor contábil, e a informação acerca do método utilizado para determinar o valor justo requerido pelo Pronunciamento Técnico CPC 40, item 27(a) e (b).~~ (c) o valor justo do ativo a ser distribuído ao término do período de elaboração do balanço patrimonial, se for diferente do seu valor contábil, e a informação acerca do método utilizado para mensurar o valor justo requerido pelo Pronunciamento Técnico CPC 46 – Mensuração do Valor Justo, em seus itens 93(b), (d), (g) e (i) e 99. (Alterada pela Revisão ICPC 01)
 
 Data efetiva 18.
 

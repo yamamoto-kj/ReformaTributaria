@@ -22,6 +22,8 @@ palavras_chave:
 
 # CPC 46 - Mensuração do Valor Justo
 
+> **Texto riscado.** O que o PDF original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 27/12/2026 comparando com o PDF.
+
 COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
 
 PRONUNCIAMENTO TÉCNICO CPC 46
@@ -79,7 +81,7 @@ Este Pronunciamento é aplicável quando outro Pronunciamento requerer ou permit
 
 6.
 
-Os requisitos de mensuração e divulgação deste Pronunciamento não se aplicam a: (a) transações de pagamento baseadas em ações dentro do alcance do CPC 10 – Pagamento Baseado em Ações; (b) transações de arrendamento dentro do alcance do CPC 06 – Operações de Arrendamento Mercantil; e (b) transações de arrendamento dentro do alcance do CPC 06 – Arrendamentos; e (Alterado pela Revisão CPC 14)
+Os requisitos de mensuração e divulgação deste Pronunciamento não se aplicam a: (a) transações de pagamento baseadas em ações dentro do alcance do CPC 10 – Pagamento Baseado em Ações; ~~(b) transações de arrendamento dentro do alcance do CPC 06 – Operações de Arrendamento Mercantil; e~~ (b) transações de arrendamento dentro do alcance do CPC 06 – Arrendamentos; e (Alterado pela Revisão CPC 14)
 
 (c) mensurações que tenham algumas similaridades com o valor justo, mas que não representem o valor justo, como, por exemplo, o valor realizável líquido a que se refere o Pronunciamento CPC 16 – Estoques ou o valor em uso a que se refere o Pronunciamento CPC 01 – Redução ao Valor Recuperável de Ativos. 7.
 
@@ -269,13 +271,13 @@ risco da entidade. A entidade deve realizar essas alocações de forma razoável
 
 Para utilizar a exceção do item 48, a entidade deve tomar uma decisão sobre a política contábil de acordo com o Pronunciamento CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro. A entidade que utilizar a exceção deve aplicar essa política contábil, incluindo sua política para alocação de ajustes para refletir o spread entre os preços de compra e de venda (vide itens 53 a 55) e de ajustes de crédito (vide item 56), se for o caso, de forma consistente de período a período para uma carteira específica.
 
-52.
+~~52.~~
 
-A exceção do item 48 se aplica somente a ativos financeiros e passivos financeiros incluídos no alcance do Pronunciamento CPC 38 – Instrumentos Financeiros: Reconhecimento e Mensuração.
+~~A exceção do item 48 se aplica somente a ativos financeiros e passivos financeiros incluídos no alcance do Pronunciamento CPC 38 – Instrumentos Financeiros: Reconhecimento e Mensuração.~~
 
-52.
+~~52.~~
 
-A exceção do item 48 se aplica somente a ativos financeiros, passivos financeiros e a outros contratos incluídos no alcance do Pronunciamento Técnico CPC 38 – Instrumentos Financeiros: Reconhecimento e Mensuração. As referências a ativos financeiros e passivos financeiros nos itens 48 a 51 e 53 a 56 devem ser entendidas como aplicação a todos os contratos no alcance do, e contabilizados de acordo com, CPC 38, independentemente de onde se encontram as definições de ativos financeiros ou passivos financeiros no Pronunciamento Técnico CPC 39 – Instrumentos Financeiros: Apresentação. (Alterado pela Revisão CPC 06)
+~~A exceção do item 48 se aplica somente a ativos financeiros, passivos financeiros e a outros contratos incluídos no alcance do Pronunciamento Técnico CPC 38 – Instrumentos Financeiros: Reconhecimento e Mensuração. As referências a ativos financeiros e passivos financeiros nos itens 48 a 51 e 53 a 56 devem ser entendidas como aplicação a todos os contratos no alcance do, e contabilizados de acordo com, CPC 38, independentemente de onde se encontram as definições de ativos financeiros ou passivos financeiros no Pronunciamento Técnico CPC 39 – Instrumentos Financeiros: Apresentação. (Alterado pela Revisão CPC 06)~~
 
 52.
 

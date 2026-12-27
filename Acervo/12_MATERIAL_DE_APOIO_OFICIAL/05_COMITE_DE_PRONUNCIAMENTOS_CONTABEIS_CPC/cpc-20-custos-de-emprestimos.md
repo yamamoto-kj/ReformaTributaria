@@ -22,6 +22,8 @@ palavras_chave:
 
 # CPC 20 - Custos de Empréstimos
 
+> **Texto riscado.** O que o PDF original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 27/12/2026 comparando com o PDF.
+
 COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
 
 PRONUNCIAMENTO TÉCNICO CPC 20 (R1)
@@ -44,7 +46,7 @@ Correlação às Normas Internacionais de Contabilidade – IAS 23 (IASB – BV 
 | DIVULGAÇÃO | 26 |
 | DISPOSIÇÕES TRANSITÓRIAS | 27 – 30 |
 
-Objetivo 1. Custos de empréstimos que são diretamente atribuíveis à aquisição, construção ou produção de um ativo qualificável formam parte do custo de tal ativo. Outros custos de empréstimos devem ser reconhecidos como despesa. Alcance 2. A entidade deve aplicar este Pronunciamento na contabilização dos custos de empréstimos. 3. O Pronunciamento não trata do custo real ou imputado a títulos patrimoniais (custo do capital próprio), incluindo ações preferenciais classificadas no patrimônio líquido. 4. A entidade não é requerida a aplicar este Pronunciamento aos custos de empréstimos diretamente atribuíveis à aquisição, construção ou produção de: (a) ativo qualificável mensurado por valor justo, como por exemplo ativos biológicos; ou (a) ativo qualificável mensurado por valor justo, como, por exemplo, ativos biológicos dentro
+Objetivo 1. Custos de empréstimos que são diretamente atribuíveis à aquisição, construção ou produção de um ativo qualificável formam parte do custo de tal ativo. Outros custos de empréstimos devem ser reconhecidos como despesa. Alcance 2. A entidade deve aplicar este Pronunciamento na contabilização dos custos de empréstimos. 3. O Pronunciamento não trata do custo real ou imputado a títulos patrimoniais (custo do capital próprio), incluindo ações preferenciais classificadas no patrimônio líquido. 4. A entidade não é requerida a aplicar este Pronunciamento aos custos de empréstimos diretamente atribuíveis à aquisição, construção ou produção de: ~~(a) ativo qualificável mensurado por valor justo, como por exemplo ativos biológicos; ou~~ (a) ativo qualificável mensurado por valor justo, como, por exemplo, ativos biológicos dentro
 
 do alcance do Pronunciamento Técnico CPC 29; ou (Alterada pela Revisão CPC 08) (b) estoques que são manufaturados ou de outro modo produzidos, em larga escala e em
 
@@ -56,11 +58,11 @@ CPC_20(R1)_Rev_22
 
 Este Pronunciamento utiliza os seguintes termos com os significados especificados: Custos de empréstimos são juros e outros custos que a entidade incorre em conexão com o empréstimo de recursos. Ativo qualificável é um ativo que, necessariamente, demanda um período de tempo substancial para ficar pronto para seu uso ou venda pretendidos.
 
-6. 6.
+6. ~~6.~~
 
-Custos de empréstimos incluem: Custos de empréstimos podem incluir: (Alterado pela Revisão CPC 12) (a) encargos financeiros calculados com base no método da taxa efetiva de juros como descrito nos Pronunciamentos Técnicos CPC 08 - Custos de Transação e Prêmios na Emissão de Títulos e Valores Mobiliários e CPC 38 – Instrumentos Financeiros: Reconhecimento e Mensuração; (a) encargos financeiros calculados com base no método da taxa efetiva de juros, como descrito no CPC 08 – Custos de Transação e Prêmios na Emissão de Títulos e Valores Mobiliários e no CPC 48 – Instrumentos Financeiros; (Alterada pela Revisão CPC 12) (a) encargos financeiros calculados com base no método da taxa efetiva de juros, como descrito no CPC 48 – Instrumentos Financeiros; (Alterado pela Revisão de Pronunciamentos Técnicos n.º 22)
+~~Custos de empréstimos incluem:~~ Custos de empréstimos podem incluir: (Alterado pela Revisão CPC 12) ~~(a) encargos financeiros calculados com base no método da taxa efetiva de juros como descrito nos Pronunciamentos Técnicos CPC 08 - Custos de Transação e Prêmios na Emissão de Títulos e Valores Mobiliários e CPC 38 – Instrumentos Financeiros: Reconhecimento e Mensuração; (a) encargos financeiros calculados com base no método da taxa efetiva de juros, como descrito no CPC 08 – Custos de Transação e Prêmios na Emissão de Títulos e Valores Mobiliários e no CPC 48 – Instrumentos Financeiros; (Alterada pela Revisão CPC 12)~~ (a) encargos financeiros calculados com base no método da taxa efetiva de juros, como descrito no CPC 48 – Instrumentos Financeiros; (Alterado pela Revisão de Pronunciamentos Técnicos n.º 22)
 
-(b) (eliminada); (c) (eliminada); (d) encargos financeiros relativos aos arrendamentos mercantis financeiros reconhecidos de acordo com o CPC 06 – Operações de Arrendamento Mercantil; e (d) juros sobre passivos de arrendamento mercantil reconhecidos de acordo com o CPC 06 – Operações de Arrendamento Mercantil; e (Alterada pela Revisão CPC 13) (d) juros sobre passivos de arrendamento reconhecidos de acordo com o CPC 06 – Arrendamentos; e (Alterada pela Revisão CPC 14) (e) variações cambiais decorrentes de empréstimos em moeda estrangeira, na extensão em que elas sejam consideradas como ajuste, para mais ou para menos, do custo dos juros. 7.
+(b) (eliminada); (c) (eliminada); ~~(d) encargos financeiros relativos aos arrendamentos mercantis financeiros reconhecidos de acordo com o CPC 06 – Operações de Arrendamento Mercantil; e (d) juros sobre passivos de arrendamento mercantil reconhecidos de acordo com o CPC 06 – Operações de Arrendamento Mercantil; e (Alterada pela Revisão CPC 13)~~ (d) juros sobre passivos de arrendamento reconhecidos de acordo com o CPC 06 – Arrendamentos; e (Alterada pela Revisão CPC 14) (e) variações cambiais decorrentes de empréstimos em moeda estrangeira, na extensão em que elas sejam consideradas como ajuste, para mais ou para menos, do custo dos juros. 7.
 
 Dependendo das circunstâncias, um ou mais dos seguintes ativos podem ser considerados ativos qualificáveis: (a) estoques; (b) plantas industriais para manufatura; (c) usinas de geração de energia; (d) ativos intangíveis; (e) propriedades para investimentos; (f) plantas portadoras. (Incluída pela Revisão CPC 08) Ativos financeiros e estoques que são manufaturados, ou de outro modo produzidos, ao longo de um curto período de tempo, não são ativos qualificáveis. Ativos que estão prontos para seu uso ou venda pretendidos quando adquiridos não são ativos qualificáveis.
 
@@ -88,9 +90,9 @@ Na extensão em que a entidade toma recursos emprestados especificamente com o p
 
 Os contratos financeiros para um ativo qualificável podem resultar em a entidade obter recursos de empréstimos e incorrer em custos de empréstimos associados antes que parte ou todos os recursos sejam utilizados para gastos com o ativo qualificável. Nessas circunstâncias, os recursos são frequentemente investidos até que se incorra em gastos com o ativo qualificável. Na determinação do montante de custos de empréstimos elegíveis à capitalização durante o período, quaisquer receitas financeiras ganhas sobre tais recursos devem ser deduzidas dos custos dos empréstimos incorridos.
 
-14.
+~~14.~~
 
-À medida que a entidade toma recursos emprestados sem destinação específica e os utiliza com o propósito de obter um ativo qualificável, a entidade deve determinar o montante dos custos dos empréstimos elegíveis à capitalização aplicando uma taxa de capitalização aos gastos com o ativo. A taxa de capitalização deve ser a média ponderada dos custos dos empréstimos aplicáveis aos empréstimos da entidade que estiveram vigentes durante o período, que não sejam os empréstimos feitos especificamente com o propósito de obter um ativo qualificável. O montante dos custos de empréstimos que a entidade capitaliza durante um período não deve exceder o montante dos custos de empréstimos incorridos durante CPC_20(R1)_Rev_22
+~~À medida que a entidade toma recursos emprestados sem destinação específica e os utiliza com o propósito de obter um ativo qualificável, a entidade deve determinar o montante dos custos dos empréstimos elegíveis à capitalização aplicando uma taxa de capitalização aos gastos com o ativo. A taxa de capitalização deve ser a média ponderada dos custos dos empréstimos aplicáveis aos empréstimos da entidade que estiveram vigentes durante o período, que não sejam os empréstimos feitos especificamente com o propósito de obter um ativo qualificável. O montante dos custos de empréstimos que a entidade capitaliza durante um~~ período não deve exceder o montante dos custos de empréstimos incorridos durante CPC_20(R1)_Rev_22
 
 esse período. 14.
 

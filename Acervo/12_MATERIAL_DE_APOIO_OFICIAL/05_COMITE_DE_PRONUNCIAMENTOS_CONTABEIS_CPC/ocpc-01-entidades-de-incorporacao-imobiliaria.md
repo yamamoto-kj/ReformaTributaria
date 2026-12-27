@@ -22,6 +22,8 @@ palavras_chave:
 
 # OCPC 01 - Entidades de Incorporação Imobiliária
 
+> **Texto riscado.** O que o PDF original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 27/12/2026 comparando com o PDF.
+
 COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS ORIENTAÇÃO OCPC 01 (R1) Entidades de Incorporação Imobiliária
 
 Índice
@@ -78,7 +80,7 @@ OCPC_01(R1)
 
 OCPC_01(R1)
 
-comercializar não devem impactar o cálculo da evolução da obra para fins de reconhecimento da receita de incorporação imobiliária. (g) Os encargos financeiros capitalizados como parte do custo dos estoques de imóveis a comercializar são apropriados ao resultado, observando-se os mesmos critérios de apropriação da receita de incorporação imobiliária. (g) Os encargos financeiros elegíveis para serem capitalizados e mantidos nos estoques de imóveis a comercializar devem ser calculados proporcionalmente às unidades imobiliárias não comercializadas, sendo que os encargos financeiros calculados proporcionalmente às unidades imobiliárias já comercializadas devem ser integralmente apropriados ao resultado, como custo das unidades imobiliárias vendidas. (NR) (Nova Redação dada pela Revisão CPC nº. 1, de 8/01/2010)
+comercializar não devem impactar o cálculo da evolução da obra para fins de reconhecimento da receita de incorporação imobiliária. ~~(g) Os encargos financeiros capitalizados como parte do custo dos estoques de imóveis a comercializar são apropriados ao resultado, observando-se os mesmos critérios de apropriação da receita de incorporação imobiliária.~~ (g) Os encargos financeiros elegíveis para serem capitalizados e mantidos nos estoques de imóveis a comercializar devem ser calculados proporcionalmente às unidades imobiliárias não comercializadas, sendo que os encargos financeiros calculados proporcionalmente às unidades imobiliárias já comercializadas devem ser integralmente apropriados ao resultado, como custo das unidades imobiliárias vendidas. (NR) (Nova Redação dada pela Revisão CPC nº. 1, de 8/01/2010)
 
 9. As demonstrações contábeis devem divulgar a política contábil adotada para encargos financeiros de empréstimos.
 

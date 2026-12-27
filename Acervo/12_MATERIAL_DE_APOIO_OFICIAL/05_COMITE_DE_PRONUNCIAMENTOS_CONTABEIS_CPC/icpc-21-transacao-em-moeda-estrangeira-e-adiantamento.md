@@ -22,6 +22,8 @@ palavras_chave:
 
 # ICPC 21 - Transação em Moeda Estrangeira e Adiantamento
 
+> **Texto riscado.** O que o PDF original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 27/12/2026 comparando com o PDF.
+
 COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
 
 INTERPRETAÇÃO TÉCNICA ICPC 21
@@ -41,7 +43,7 @@ Correlação às Normas Internacionais de Contabilidade – IFRIC 22 * Termos de
 | CONSENSO | 8 – 9 |
 | Apêndice A – Data de vigência e transição |  |
 
-Referências • CPC 00 – Estrutura Conceitual para Elaboração e Divulgação de Relatório Contábil-Financeiro • CPC 00 – Estrutura Conceitual para Relatório Financeiro (Alterado pela Revisão CPC 14) • CPC 02 – Efeitos das Mudanças nas Taxas de Câmbio e Conversão de Demonstrações Contábeis • CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro Contexto 1. O item 21 do CPC 02 – Efeitos das Mudanças nas Taxas de Câmbio e Conversão de Demonstrações Contábeis requer que a entidade registre a transação em moeda estrangeira, no reconhecimento inicial na sua moeda funcional, aplicando ao valor em moeda estrangeira a taxa de câmbio à vista entre a moeda funcional e a moeda estrangeira (taxa de câmbio) na data da transação. O item 22 do CPC 02 estabelece que a data da transação é a data em que ela se qualifica, pela primeira vez, para reconhecimento de acordo com os pronunciamentos, interpretações e orientações. 2. Quando a entidade paga ou recebe, antecipadamente, contraprestação em moeda estrangeira, geralmente reconhece um ativo não monetário ou um passivo não monetário(1) antes do reconhecimento do respectivo ativo, despesa ou receita. O respectivo ativo, despesa ou receita (ou parte dele) é o montante reconhecido, aplicando o pronunciamento específico, o que resulta no desreconhecimento do ativo não monetário ou do passivo não monetário resultante da contraprestação antecipada.
+Referências • ~~CPC 00 – Estrutura Conceitual para Elaboração e Divulgação de Relatório Contábil-Financeiro~~ • CPC 00 – Estrutura Conceitual para Relatório Financeiro (Alterado pela Revisão CPC 14) • CPC 02 – Efeitos das Mudanças nas Taxas de Câmbio e Conversão de Demonstrações Contábeis • CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro Contexto 1. O item 21 do CPC 02 – Efeitos das Mudanças nas Taxas de Câmbio e Conversão de Demonstrações Contábeis requer que a entidade registre a transação em moeda estrangeira, no reconhecimento inicial na sua moeda funcional, aplicando ao valor em moeda estrangeira a taxa de câmbio à vista entre a moeda funcional e a moeda estrangeira (taxa de câmbio) na data da transação. O item 22 do CPC 02 estabelece que a data da transação é a data em que ela se qualifica, pela primeira vez, para reconhecimento de acordo com os pronunciamentos, interpretações e orientações. 2. Quando a entidade paga ou recebe, antecipadamente, contraprestação em moeda estrangeira, geralmente reconhece um ativo não monetário ou um passivo não monetário(1) antes do reconhecimento do respectivo ativo, despesa ou receita. O respectivo ativo, despesa ou receita (ou parte dele) é o montante reconhecido, aplicando o pronunciamento específico, o que resulta no desreconhecimento do ativo não monetário ou do passivo não monetário resultante da contraprestação antecipada.
 
 (1)
 

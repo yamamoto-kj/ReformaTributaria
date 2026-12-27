@@ -22,6 +22,8 @@ palavras_chave:
 
 # ICPC 03 - Aspectos Complementares das Operações de Arrendamento Mercantil (revogada a partir de 1º/01/2019)
 
+> **Texto riscado.** O que o PDF original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 27/12/2026 comparando com o PDF.
+
 COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS INTERPRETAÇÃO TÉCNICA ICPC 03 Aspectos Complementares das Operações de Arrendamento Mercantil
 
 Correlação às Normas Internacionais de Contabilidade – IFRIC 4, SIC 15 e SIC 27 Esta Interpretação integra o Pronunciamento Técnico CPC 06 – Operações de Arrendamento Mercantil PARTE A – Determinação se um Acordo contém Arrendamento Esta Parte A corresponde ao IFRIC 4 do IASB. Índice
@@ -138,7 +140,7 @@ Em alguns casos, separar os pagamentos do arrendamento dos pagamentos dos demais
 
 15.
 
-Se o comprador concluir que é impraticável separar os pagamentos de forma confiável, ele: (a) no caso de arrendamento financeiro, reconhece um ativo e um passivo em valor equivalente ao valor justo do ativo subjacente, que foi identificado nos itens 7 e 8 como o objeto do arrendamento. Subsequentemente, o passivo deve ser reduzido à medida em que os pagamentos forem realizados e uma taxa financeira for imputada sobre o passivo reconhecido, utilizando a taxa de juros incremental de financiamento do arrendatário. (a) no caso de arrendamento financeiro, deve reconhecer um ativo e um passivo em valor equivalente ao valor justo (*) do ativo subjacente, que foi identificado nos itens 7 e 8 como o objeto do arrendamento. Subsequentemente, o passivo deve ser reduzido à medida que os pagamentos forem realizados e uma taxa financeira for imputada sobre o passivo reconhecido, devendo ser utilizada a taxa de juros incremental de financiamento do arrendatário.1 (Alterada pela Revisão ICPC 01) (*) O Pronunciamento Técnico CPC 06 utiliza a expressão “valor justo” de modo que difere, em alguns aspectos, da definição de valor justo do Pronunciamento Técnico CPC 46. Portanto, ao aplicar o Pronunciamento Técnico CPC 06, a entidade deve mensurar o valor justo de acordo com o Pronunciamento Técnico CPC 06 e não com o Pronunciamento Técnico CPC 46. (Alterado pela Revisão ICPC 01)
+Se o comprador concluir que é impraticável separar os pagamentos de forma confiável, ele: ~~(a) no caso de arrendamento financeiro, reconhece um ativo e um passivo em valor equivalente ao valor justo do ativo subjacente, que foi identificado nos itens 7 e 8 como o objeto do arrendamento. Subsequentemente, o passivo deve ser reduzido à medida em que os pagamentos forem realizados e uma taxa financeira for imputada sobre o passivo reconhecido, utilizando a taxa de juros incremental de financiamento do arrendatário.~~ (a) no caso de arrendamento financeiro, deve reconhecer um ativo e um passivo em valor equivalente ao valor justo (*) do ativo subjacente, que foi identificado nos itens 7 e 8 como o objeto do arrendamento. Subsequentemente, o passivo deve ser reduzido à medida que os pagamentos forem realizados e uma taxa financeira for imputada sobre o passivo reconhecido, devendo ser utilizada a taxa de juros incremental de financiamento do arrendatário.1 (Alterada pela Revisão ICPC 01) (*) O Pronunciamento Técnico CPC 06 utiliza a expressão “valor justo” de modo que difere, em alguns aspectos, da definição de valor justo do Pronunciamento Técnico CPC 46. Portanto, ao aplicar o Pronunciamento Técnico CPC 06, a entidade deve mensurar o valor justo de acordo com o Pronunciamento Técnico CPC 06 e não com o Pronunciamento Técnico CPC 46. (Alterado pela Revisão ICPC 01)
 
 ou seja, a taxa de juros incremental de financiamento do arrendatário, conforme definida no item 4 do Pronunciamento Técnico CPC 06 – Operações de Arrendamento Mercantil. 5
 
@@ -202,7 +204,7 @@ ICPC_03_rev 12
 
 ano para os anos 4 a 20. Contabilização O pagamento de $ 85.000 consiste em $ 5.000 para cada um dos 17 anos no prazo do arrendamento. Tanto o arrendador quanto o arrendatário reconhecerão o pagamento líquido de $ 85.000 ao longo do prazo do arrendamento de 20 anos usando um único método de amortização, de acordo com os itens 4 e 5 desta parte B da Interpretação.
 
-PARTE C – Avaliação da essência de transação envolvendo a forma legal de arrendamento Esta Parte C corresponde à SIC 27 do IASB. Referências  CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro  CPC 17 – Contratos de Construção (Eliminado pela Revisão CPC 12)  CPC 06 – Operações de Arrendamento Mercantil  CPC 30 – Receitas (Eliminado pela Revisão CPC 12)  CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes  CPC 38 – Instrumentos Financeiros: Reconhecimento e Mensuração (Eliminado pela Revisão   
+PARTE C – Avaliação da essência de transação envolvendo a forma legal de arrendamento Esta Parte C corresponde à SIC 27 do IASB. Referências  CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro  ~~CPC 17 – Contratos de Construção~~ (Eliminado pela Revisão CPC 12)  CPC 06 – Operações de Arrendamento Mercantil  ~~CPC 30 – Receitas~~ (Eliminado pela Revisão CPC 12)  CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes  ~~CPC 38 – Instrumentos Financeiros: Reconhecimento e Mensuração~~ (Eliminado pela Revisão   
 
 CPC 12)
 
@@ -246,17 +248,17 @@ As definições e orientações nos itens 49 a 64 do Pronunciamento Conceitual B
 
 ICPC_03_rev 12
 
-(b) a entidade tem apenas um risco remoto de reembolsar o valor total de qualquer remuneração recebida do investidor e possivelmente de pagar algum valor adicional ou, quando uma remuneração não tiver sido recebida, somente um risco remoto de pagar o valor previsto em outras obrigações (por exemplo, garantia). Somente existe risco remoto de pagamento quando, por exemplo, os termos do acordo exigem que o valor pago antecipadamente seja investido em ativos livres de risco que se espera que gerem fluxos de caixa suficientes para cumprir as obrigações de pagamento do arrendamento; e (c) exceto os fluxos de caixa iniciais na celebração do acordo, os únicos fluxos de caixa esperados no acordo são as prestações do arrendamento que são pagas exclusivamente a partir dos fundos sacados da conta de investimento separada, estabelecida com os fluxos de caixa iniciais. 7.
+(b) a entidade tem apenas um risco remoto de reembolsar o valor total de qualquer remuneração recebida do investidor e possivelmente de pagar algum valor adicional ou, quando uma remuneração não tiver sido recebida, somente um risco remoto de pagar o valor previsto em outras obrigações (por exemplo, garantia). Somente existe risco remoto de pagamento quando, por exemplo, os termos do acordo exigem que o valor pago antecipadamente seja investido em ativos livres de risco que se espera que gerem fluxos de caixa suficientes para cumprir as obrigações de pagamento do arrendamento; e (c) exceto os fluxos de caixa iniciais na celebração do acordo, os únicos fluxos de caixa esperados no acordo são as prestações do arrendamento que são pagas exclusivamente a partir dos fundos sacados da conta de investimento separada, estabelecida com os fluxos de caixa iniciais. ~~7.~~
 
-Outras obrigações de um acordo, incluindo quaisquer garantias fornecidas e obrigações incorridas na rescisão antecipada, serão contabilizadas de acordo com os Pronunciamentos Técnicos CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes, CPC – 38 Instrumentos Financeiros: Reconhecimento e Mensuração ou CPC 11 – Contratos de Seguro, dependendo de seus termos.
+~~Outras obrigações de um acordo, incluindo quaisquer garantias fornecidas e obrigações incorridas na rescisão antecipada, serão contabilizadas de acordo com os Pronunciamentos Técnicos CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes, CPC – 38 Instrumentos Financeiros: Reconhecimento e Mensuração ou CPC 11 – Contratos de Seguro, dependendo de seus termos.~~
 
 7.
 
 Outras obrigações de um acordo, incluindo quaisquer garantias fornecidas e obrigações incorridas na rescisão antecipada, devem ser contabilizadas de acordo com o CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes, o CPC 48 – Instrumentos Financeiros ou o CPC 11 – Contratos de Seguro, dependendo de seus termos. (Alterado pela Revisão CPC 12)
 
-8.
+~~8.~~
 
-Os critérios no item 20 do Pronunciamento Técnico 30 - Receitas serão aplicados aos fatos e circunstâncias de cada acordo para determinar quando reconhecer a remuneração como receita que a entidade poderia receber. Serão considerados fatores, tais como: se há envolvimento contínuo na forma de obrigações significativas de desempenho futuro necessárias para receber a remuneração, se há riscos retidos, os termos de quaisquer acordos de garantia e o risco de restituição da remuneração. Os indicadores que demonstram individualmente que é inadequado o reconhecimento de toda a remuneração como receita quando recebida, se recebida no início do acordo, incluem:
+~~Os critérios no item 20 do Pronunciamento Técnico 30 - Receitas serão aplicados aos fatos e circunstâncias de cada acordo para determinar quando reconhecer a remuneração como receita que a entidade poderia receber. Serão considerados fatores, tais como: se há envolvimento contínuo na forma de obrigações significativas de desempenho futuro necessárias para receber a remuneração, se há riscos retidos, os termos de quaisquer acordos de garantia e o risco de restituição da remuneração. Os indicadores que demonstram individualmente que é inadequado o reconhecimento de toda a remuneração como receita quando recebida, se recebida no início do acordo, incluem:~~
 
 8.
 

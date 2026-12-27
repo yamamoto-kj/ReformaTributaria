@@ -22,6 +22,8 @@ palavras_chave:
 
 # CPC 49 - Contabilização e Relatório Contábil de Planos de Benefícios de Aposentadoria
 
+> **Texto riscado.** O que o PDF original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 27/12/2026 comparando com o PDF.
+
 COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
 
 PRONUNCIAMENTO TÉCNICO CPC 49
@@ -182,7 +184,7 @@ No caso de valores mobiliários negociáveis, o valor justo é geralmente o valo
 
 planos não tiverem estimativa possível do valor justo, como, por exemplo, a propriedade total da entidade, deve ser feita a divulgação sobre o motivo pelo qual o valor justo não pode ser utilizado. Nos casos em que os investimentos forem lançados por valores diferentes do valor de mercado ou valor justo, o valor justo deve ser também divulgado de modo geral. Os ativos, utilizados nas operações do fundo, devem ser contabilizados de acordo com os pronunciamentos aplicáveis. Divulgação 34.
 
-As demonstrações contábeis do plano de benefícios de aposentadoria, seja de benefício definido ou de contribuição definida, também devem conter como requisito mínimo as seguintes informações: (a) demonstração das mudanças nos ativos líquidos disponíveis para benefícios; (b) resumo das políticas contábeis significativas; e (b) informação de política contábil material; e (Alterada pela Revisão de Pronunciamentos Técnicos n.º 20) (c) descrição do plano e do efeito de quaisquer mudanças no plano durante o período.
+As demonstrações contábeis do plano de benefícios de aposentadoria, seja de benefício definido ou de contribuição definida, também devem conter como requisito mínimo as seguintes informações: (a) demonstração das mudanças nos ativos líquidos disponíveis para benefícios; ~~(b) resumo das políticas contábeis significativas; e~~ (b) informação de política contábil material; e (Alterada pela Revisão de Pronunciamentos Técnicos n.º 20) (c) descrição do plano e do efeito de quaisquer mudanças no plano durante o período.
 
 35.
 

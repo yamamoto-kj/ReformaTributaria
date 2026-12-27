@@ -22,6 +22,8 @@ palavras_chave:
 
 # ICPC 13 - Direitos a Participações Decorrentes de Fundos de Desativação, Restauração e Reabilitação Ambiental
 
+> **Texto riscado.** O que o PDF original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 27/12/2026 comparando com o PDF.
+
 COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS INTERPRETAÇÃO TÉCNICA ICPC 13 Direitos a Participações Decorrentes de Fundos de Desativação, Restauração e Reabilitação Ambiental Correlação às Normas Internacionais de Contabilidade – IFRIC 5 * Termos de uso Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, contém material que está sujeito a direitos autorais da IFRS® Foundation (Fundação IFRS). Todos esses direitos são reservados. Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos de outras partes com relação à utilização deste material estão definidos nos Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá ser previamente autorizada por escrito pela FACPCS e Fundação IFRS. Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade, organismo técnico apoiado pela FACPCS, para sua aplicação na República Federativa do Brasil e não foram preparados ou endossados pelo International Accounting Standards Board (IASB). Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME, não devem ser distribuídos para fora da República Federativa do Brasil.
 
 * Notice CPC/CPC PME contain copyright material of the IFRS® Foundation (Foundation) in respect of which all rights are reserved. Reproduced and distributed by the Accounting and Sustainability Pronouncements Committee Support Foundation with the permission of the Foundation within the Federal Republic of Brazil only. No rights granted to third parties other than as permitted by the Terms of Use [link] without the prior written permission of Accounting and Sustainability Pronouncements Committee Support Foundation and the Foundation. CPC/CPC PME are issued by Accounting and Sustainability Pronouncements Committee Support Foundation in respect of their application in Federal Republic of Brail and have not been prepared or endorsed by the International Accounting Standards Board. CPC/CPC PME are not to be distributed outside of Federal Republic of Brazil.
@@ -60,11 +62,11 @@ VIGÊNCIA
 
 14
 
-Referências • CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro • CPC 36 – Demonstrações Consolidadas • CPC 35 – Demonstrações Separadas (Eliminado pela Revisão ICPC 01) • Interpretação anexa ao CPC 36 – Demonstrações Consolidadas – Entidade de Propósito Específico (Eliminado pela Revisão ICPC 01) • CPC 18 – Investimento em Coligada e em Controlada • CPC 18 – Investimento em Coligada, em Controlada e em Empreendimento Controlado em ICPC_13_rev12
+Referências • CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro • CPC 36 – Demonstrações Consolidadas • ~~CPC 35 – Demonstrações Separadas~~ (Eliminado pela Revisão ICPC 01) • ~~Interpretação anexa ao CPC 36 – Demonstrações Consolidadas – Entidade de Propósito Específico~~ (Eliminado pela Revisão ICPC 01) • ~~CPC 18 – Investimento em Coligada e em Controlada~~ • CPC 18 – Investimento em Coligada, em Controlada e em Empreendimento Controlado em ICPC_13_rev12
 
 • • • •
 
-Conjunto (Alterado pela Revisão ICPC 01) CPC 19 – Investimento em Empreendimento Controlado em Conjunto (Joint Venture) CPC 19 – Negócios em Conjunto (Alterado pela Revisão ICPC 01) CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes CPC 38 – Instrumentos Financeiros: Reconhecimento e Mensuração (Eliminado pela Revisão CPC 12)
+Conjunto (Alterado pela Revisão ICPC 01) ~~CPC 19 – Investimento em Empreendimento Controlado em Conjunto (Joint Venture)~~ CPC 19 – Negócios em Conjunto (Alterado pela Revisão ICPC 01) CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes ~~CPC 38 – Instrumentos Financeiros: Reconhecimento e Mensuração~~ (Eliminado pela Revisão CPC 12)
 
 • CPC 48 – Instrumentos Financeiros (Incluído pela Revisão CPC 12) Contexto 1.
 
@@ -82,9 +84,9 @@ valor que for menor no confronto entre os gastos de desativação incorridos e a
 
 Esta Interpretação deve ser aplicada à contabilização nas demonstrações contábeis de contribuinte por participações decorrentes de fundos de desativação que possuem ambas as características abaixo: (a) os ativos são administrados separadamente (por serem mantidos em entidade legal separada ou como ativos segregados dentro de outra entidade); e (b) o direito do contribuinte de acessar os ativos é restrito.
 
-5.
+~~5.~~
 
-A participação residual no fundo que se estenda além do direito de reembolso, tal como o direito contratual às distribuições quando toda a desativação tiver sido concluída ou na liquidação do fundo, pode ser um instrumento patrimonial dentro do alcance do Pronunciamento Técnico CPC 38 – Instrumentos Financeiros: Reconhecimento e Mensuração e, nesse caso, não está dentro do alcance desta Interpretação.
+~~A participação residual no fundo que se estenda além do direito de reembolso, tal como o direito contratual às distribuições quando toda a desativação tiver sido concluída ou na liquidação do fundo, pode ser um instrumento patrimonial dentro do alcance do Pronunciamento Técnico CPC 38 – Instrumentos Financeiros: Reconhecimento e Mensuração e, nesse caso, não está dentro do alcance desta Interpretação.~~
 
 5.
 
@@ -98,11 +100,11 @@ Consenso Contabilização de participação em fundo 7.
 
 O contribuinte deve reconhecer sua obrigação de pagar gastos de desativação como passivo e deve reconhecer sua participação no fundo separadamente, exceto se o contribuinte não for responsável por pagar os gastos de desativação mesmo se o fundo deixar de pagar.
 
-8.
+~~8.~~
 
-O contribuinte deve determinar se possui controle, controle conjunto ou influência significativa sobre o fundo por referência aos Pronunciamentos Técnicos CPC 18 – Investimento em Coligada e em Controlada, CPC 19 – Investimento em Empreendimento ICPC_13_rev12
+~~O contribuinte deve determinar se possui controle, controle conjunto ou influência significativa sobre o fundo por referência aos Pronunciamentos Técnicos CPC 18 – Investimento em Coligada e em Controlada, CPC 19 – Investimento em Empreendimento~~ ICPC_13_rev12
 
-Controlado em Conjunto (Joint Venture), CPC 36 – Demonstrações Consolidadas, CPC 35 – Demonstrações Separadas e à Interpretação anexa ao Pronunciamento Técnico CPC 36. Em caso positivo, o contribuinte deve contabilizar sua participação no fundo de acordo com esses Pronunciamentos e Interpretação. 8.
+~~Controlado em Conjunto (Joint Venture), CPC 36 – Demonstrações Consolidadas, CPC 35 – Demonstrações Separadas e à Interpretação anexa ao Pronunciamento Técnico CPC 36. Em caso positivo, o contribuinte deve contabilizar sua participação no fundo de acordo com esses Pronunciamentos e Interpretação.~~ 8.
 
 O contribuinte deve determinar se possui controle, controle conjunto ou influência significativa sobre o fundo por referência aos Pronunciamentos Técnicos CPC 18 – Investimento em Coligada, em Controlada e em Empreendimento Controlado em Conjunto, CPC 19 – Negócios em Conjunto e CPC 36 – Demonstrações Consolidadas. Em caso positivo, o contribuinte deve contabilizar sua participação no fundo de acordo com esses Pronunciamentos Técnicos. (Alterado pela Revisão ICPC 01)
 

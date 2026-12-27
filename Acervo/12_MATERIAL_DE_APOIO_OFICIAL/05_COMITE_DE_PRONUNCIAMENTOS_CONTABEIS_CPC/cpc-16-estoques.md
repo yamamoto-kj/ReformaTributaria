@@ -22,6 +22,8 @@ palavras_chave:
 
 # CPC 16 - Estoques
 
+> **Texto riscado.** O que o PDF original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 27/12/2026 comparando com o PDF.
+
 COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
 
 PRONUNCIAMENTO TÉCNICO CPC 16 (R1)
@@ -60,7 +62,7 @@ O objetivo deste Pronunciamento é estabelecer o tratamento contábil para os es
 
 Alcance 2.
 
-Este pronunciamento aplica-se a todos os estoques, com exceção dos seguintes: (a) produção em andamento proveniente de contratos de construção, incluindo contratos de serviços diretamente relacionados (ver o Pronunciamento Técnico CPC 17 – Contratos de Construção); (Eliminada pela Revisão CPC 12) (b) instrumentos financeiros (ver os Pronunciamentos Técnicos CPC 38 e CPC 39 sobre Instrumentos Financeiros); e (b) instrumentos financeiros (ver CPC 48 – Instrumentos Financeiros e CPC 39 – Instrumentos Financeiros: Apresentação); e (Alterada pela Revisão CPC 12) (c) ativos biológicos relacionados com a atividade agrícola e o produto agrícola no ponto da colheita (ver CPC 29 – Ativo Biológico e Produto Agrícola).
+Este pronunciamento aplica-se a todos os estoques, com exceção dos seguintes: ~~(a) produção em andamento proveniente de contratos de construção, incluindo contratos de serviços diretamente relacionados (ver o Pronunciamento Técnico CPC 17 – Contratos de Construção);~~ (Eliminada pela Revisão CPC 12) ~~(b) instrumentos financeiros (ver os Pronunciamentos Técnicos CPC 38 e CPC 39 sobre Instrumentos Financeiros); e~~ (b) instrumentos financeiros (ver CPC 48 – Instrumentos Financeiros e CPC 39 – Instrumentos Financeiros: Apresentação); e (Alterada pela Revisão CPC 12) (c) ativos biológicos relacionados com a atividade agrícola e o produto agrícola no ponto da colheita (ver CPC 29 – Ativo Biológico e Produto Agrícola).
 
 3.
 
@@ -78,19 +80,19 @@ CPC_16(R1)_Rev_13
 
 Definições 6.
 
-Os seguintes termos são usados neste Pronunciamento, com os significados especificados: Estoques são ativos: (a) mantidos para venda no curso normal dos negócios; (b) em processo de produção para venda; ou (c) na forma de materiais ou suprimentos a serem consumidos ou transformados no processo de produção ou na prestação de serviços. Valor realizável líquido é o preço de venda estimado no curso normal dos negócios deduzido dos custos estimados para sua conclusão e dos gastos estimados necessários para se concretizar a venda. Valor justo é aquele pelo qual um ativo pode ser trocado ou um passivo liquidado entre partes interessadas, conhecedoras do negócio e independentes entre si, com ausência de fatores que pressionem para a liquidação da transação ou que caracterizem uma transação compulsória. Valor justo é o preço que seria recebido pela venda de um ativo ou que seria pago pela transferência de um passivo em uma transação não forçada entre participantes do mercado na data de mensuração. (Alterada pela Revisão CPC 03)
+Os seguintes termos são usados neste Pronunciamento, com os significados especificados: Estoques são ativos: (a) mantidos para venda no curso normal dos negócios; (b) em processo de produção para venda; ou (c) na forma de materiais ou suprimentos a serem consumidos ou transformados no processo de produção ou na prestação de serviços. Valor realizável líquido é o preço de venda estimado no curso normal dos negócios deduzido dos custos estimados para sua conclusão e dos gastos estimados necessários para se concretizar a venda. ~~Valor justo é aquele pelo qual um ativo pode ser trocado ou um passivo liquidado entre partes interessadas, conhecedoras do negócio e independentes entre si, com ausência de fatores que pressionem para a liquidação da transação ou que caracterizem uma transação compulsória.~~ Valor justo é o preço que seria recebido pela venda de um ativo ou que seria pago pela transferência de um passivo em uma transação não forçada entre participantes do mercado na data de mensuração. (Alterada pela Revisão CPC 03)
 
-7.
+~~7.~~
 
-O valor realizável líquido refere-se à quantia líquida que a entidade espera realizar com a venda do estoque no curso normal dos negócios. O valor justo reflete a quantia pela qual o mesmo estoque pode ser trocado entre compradores e vendedores conhecedores e dispostos a isso. O primeiro é um valor específico para a entidade, ao passo que o segundo já não é. Por isso, o valor realizável líquido dos estoques pode não ser equivalente ao valor justo deduzido dos gastos necessários para a respectiva venda.
+~~O valor realizável líquido refere-se à quantia líquida que a entidade espera realizar com a venda do estoque no curso normal dos negócios. O valor justo reflete a quantia pela qual o mesmo estoque pode ser trocado entre compradores e vendedores conhecedores e dispostos a isso. O primeiro é um valor específico para a entidade, ao passo que o segundo já não é. Por isso, o valor realizável líquido dos estoques pode não ser equivalente ao valor justo deduzido dos gastos necessários para a respectiva venda.~~
 
 7.
 
 O valor realizável líquido refere-se à quantia líquida que a entidade espera realizar com a venda do estoque no curso normal dos negócios. O valor justo reflete o preço pelo qual uma transação ordenada para a venda do mesmo estoque no mercado principal (ou mais vantajoso) para esse estoque ocorreria entre participantes do mercado na data de mensuração. O primeiro é um valor específico para a entidade, ao passo que o segundo já não é. Por isso, o valor realizável líquido dos estoques pode não ser equivalente ao valor justo deduzido dos gastos necessários para a respectiva venda. (Alterado pela Revisão CPC 03)
 
-8.
+~~8.~~
 
-Os estoques compreendem bens adquiridos e destinados à venda, incluindo, por exemplo, mercadorias compradas por um varejista para revenda ou terrenos e outros imóveis para revenda. Os estoques também compreendem produtos acabados e produtos em processo de produção pela entidade e incluem matérias-primas e materiais aguardando utilização no processo de produção, tais como: componentes, embalagens e material de consumo. No caso de prestador de serviços, os estoques devem incluir os custos do serviço, tal como descrito no item 19, para o qual a entidade ainda não tenha reconhecido a respectiva receita (ver o Pronunciamento Técnico CPC 30 - Receita).
+~~Os estoques compreendem bens adquiridos e destinados à venda, incluindo, por exemplo, mercadorias compradas por um varejista para revenda ou terrenos e outros imóveis para revenda. Os estoques também compreendem produtos acabados e produtos em processo de produção pela entidade e incluem matérias-primas e materiais aguardando utilização no processo de produção, tais como: componentes, embalagens e material de consumo. No caso de prestador de serviços, os estoques devem incluir os custos do serviço, tal como descrito no item 19, para o qual a entidade ainda não tenha reconhecido a respectiva receita (ver o Pronunciamento Técnico CPC 30 - Receita).~~
 
 8.
 
@@ -106,17 +108,17 @@ Custos do estoque 10.
 
 O valor de custo do estoque deve incluir todos os custos de aquisição e de transformação, bem como outros custos incorridos para trazer os estoques à sua condição e localização atuais.
 
-Custos de aquisição 11.
+Custos de aquisição ~~11.~~
 
-O custo de aquisição dos estoques compreende o preço de compra, os impostos de importação e outros tributos, bem como os custos de transporte, seguro, manuseio e outros diretamente atribuíveis à aquisição de produtos acabados, materiais e serviços. Descontos comerciais, abatimentos e outros itens semelhantes devem ser deduzidos na determinação do custo de aquisição.
+~~O custo de aquisição dos estoques compreende o preço de compra, os impostos de importação e outros tributos, bem como os custos de transporte, seguro, manuseio e outros diretamente atribuíveis à aquisição de produtos acabados, materiais e serviços. Descontos comerciais, abatimentos e outros itens semelhantes devem ser deduzidos na determinação do custo de aquisição.~~
 
 11.
 
 O custo de aquisição dos estoques compreende o preço de compra, os impostos de importação e outros tributos (exceto os recuperáveis junto ao fisco), bem como os custos de transporte, seguro, manuseio e outros diretamente atribuíveis à aquisição de produtos acabados, materiais e serviços. Descontos comerciais, abatimentos e outros itens semelhantes devem ser deduzidos na determinação do custo de aquisição. (Alterado pela Revisão CPC 01)
 
-Custos de transformação 12.
+Custos de transformação ~~12.~~
 
-Os custos de transformação de estoques incluem os custos diretamente relacionados com as unidades produzidas ou com as linhas de produção, como pode ser o caso da mão-de-obra direta. Também incluem a alocação sistemática de custos indiretos de produção, fixos e variáveis, que sejam incorridos para transformar os materiais em produtos acabados. Os custos indiretos de produção fixos são aqueles que permanecem relativamente constantes independentemente do volume de produção, tais como a depreciação e a manutenção de edifícios e instalações fabris, máquinas e equipamentos e os custos de administração da fábrica. Os custos indiretos de produção variáveis são aqueles que variam diretamente, ou quase diretamente, com o volume de produção, tais como materiais indiretos e certos tipos de mão-de-obra indireta.
+~~Os custos de transformação de estoques incluem os custos diretamente relacionados com as unidades produzidas ou com as linhas de produção, como pode ser o caso da mão-de-obra direta. Também incluem a alocação sistemática de custos indiretos de produção, fixos e variáveis, que sejam incorridos para transformar os materiais em produtos acabados. Os custos indiretos de produção fixos são aqueles que permanecem relativamente constantes independentemente do volume de produção, tais como a depreciação e a manutenção de edifícios e instalações fabris, máquinas e equipamentos e os custos de administração da fábrica. Os custos indiretos de produção variáveis são aqueles que variam diretamente, ou quase diretamente, com o volume de produção, tais como materiais indiretos e certos tipos de mão-de-obra indireta.~~
 
 12.
 
@@ -126,9 +128,9 @@ CPC_16(R1)_Rev_13
 
 independentemente do volume de produção, tais como a depreciação e a manutenção de edifícios e instalações fabris, máquinas, equipamentos e ativos de direito de uso utilizados no processo de produção e o custo de gestão e de administração da fábrica. Os custos indiretos de produção variáveis são aqueles que variam diretamente, ou quase diretamente, com o volume de produção, tais como materiais indiretos e certos tipos de mão de obra indireta. (Alterado pela Revisão CPC 13)
 
-13.
+~~13.~~
 
-A alocação de custos fixos indiretos de fabricação às unidades produzidas deve ser baseada na capacidade normal de produção. A capacidade normal é a produção média que se espera atingir ao longo de vários períodos em circunstâncias normais; com isso, leva-se em consideração, para a determinação dessa capacidade normal, a parcela da capacidade total não utilizada por causa de manutenção preventiva, de férias coletivas e de outros eventos semelhantes considerados normais para a entidade. O nível real de produção pode ser usado se aproximar-se da capacidade normal. Como consequência, o valor do custo fixo alocado a cada unidade produzida não pode ser aumentado por causa de um baixo volume de produção ou ociosidade. Os custos fixos não alocados aos produtos devem ser reconhecidos diretamente como despesa no período em que são incorridos. Em períodos de anormal alto volume de produção, o montante de custo fixo alocado a cada unidade produzida deve ser diminuído, de maneira que os estoques não sejam mensurados acima do custo. Os custos indiretos de produção variáveis devem ser alocados a cada unidade produzida com base no uso real dos insumos variáveis de produção, ou seja, na capacidade real utilizada.
+~~A alocação de custos fixos indiretos de fabricação às unidades produzidas deve ser baseada na capacidade normal de produção. A capacidade normal é a produção média que se espera atingir ao longo de vários períodos em circunstâncias normais; com isso, leva-se em consideração, para a determinação dessa capacidade normal, a parcela da capacidade total não utilizada por causa de manutenção preventiva, de férias coletivas e de outros eventos semelhantes considerados normais para a entidade. O nível real de produção pode ser usado se aproximar-se da capacidade normal. Como consequência, o valor do custo fixo alocado a cada unidade produzida não pode ser aumentado por causa de um baixo volume de produção ou ociosidade. Os custos fixos não alocados aos produtos devem ser reconhecidos diretamente como despesa no período em que são incorridos. Em períodos de anormal alto volume de produção, o montante de custo fixo alocado a cada unidade produzida deve ser diminuído, de maneira que os estoques não sejam mensurados acima do custo. Os custos indiretos de produção variáveis devem ser alocados a cada unidade produzida com base no uso real dos insumos variáveis de produção, ou seja, na capacidade real utilizada.~~
 
 13.
 
@@ -156,9 +158,9 @@ O Pronunciamento Técnico CPC 20 - Custos de Empréstimos identifica as circunst
 
 A entidade geralmente compra estoques com condição para pagamento a prazo. A negociação pode efetivamente conter um elemento de financiamento, como, por exemplo, uma diferença entre o preço de aquisição em condição normal de pagamento e o valor pago; essa diferença deve ser reconhecida como despesa de juros durante o período do financiamento.
 
-Custos de estoque de prestador de serviços 19.
+Custos de estoque de prestador de serviços ~~19.~~
 
-Na medida em que os prestadores de serviços tenham estoques de serviços em andamento, devem mensurá-los pelos custos da sua produção. Esses custos consistem principalmente em mão-de-obra e outros custos com o pessoal diretamente envolvido na prestação dos serviços, incluindo o pessoal de supervisão, o material utilizado e os custos indiretos atribuíveis. Os salários e os outros gastos relacionados com as vendas e com o pessoal geral administrativo não devem ser incluídos no custo, mas reconhecidos como despesa do período em que são incorridos. O custo dos estoques de prestador de serviços não inclui as margens de lucro nem os gastos gerais não atribuíveis que são frequentemente incluídos nos preços cobrados pelos prestadores de serviços. (Eliminado pela Revisão CPC 12)
+~~Na medida em que os prestadores de serviços tenham estoques de serviços em andamento, devem mensurá-los pelos custos da sua produção. Esses custos consistem principalmente em mão-de-obra e outros custos com o pessoal diretamente envolvido na prestação dos serviços, incluindo o pessoal de supervisão, o material utilizado e os custos indiretos atribuíveis. Os salários e os outros gastos relacionados com as vendas e com o pessoal geral administrativo não devem ser incluídos no custo, mas reconhecidos como despesa do período em que são incorridos. O custo dos estoques de prestador de serviços não inclui as margens de lucro nem os gastos gerais não atribuíveis que são frequentemente incluídos nos preços cobrados pelos prestadores de serviços.~~ (Eliminado pela Revisão CPC 12)
 
 Custo do produto agrícola colhido proveniente de ativo biológico 20.
 
@@ -200,9 +202,9 @@ consequentemente, os itens que permanecerem em estoque no fim do período sejam 
 
 O custo dos estoques pode não ser recuperável se esses estoques estiverem danificados, se se tornarem total ou parcialmente obsoletos ou se os seus preços de venda tiverem diminuído. O custo dos estoques pode também não ser recuperável se os custos estimados de acabamento ou os custos estimados a serem incorridos para realizar a venda tiverem aumentado. A prática de reduzir o valor de custo dos estoques (write down) para o valor realizável líquido é consistente com o ponto de vista de que os ativos não devem ser escriturados por quantias superiores àquelas que se espera que sejam realizadas com a sua venda ou uso.
 
-29.
+~~29.~~
 
-Os estoques devem ser geralmente reduzidos para o seu valor realizável líquido item a item. Em algumas circunstâncias, porém, pode ser apropriado agrupar unidades semelhantes ou relacionadas. Pode ser o caso dos itens de estoque relacionados com a mesma linha de produtos que tenham finalidades ou usos finais semelhantes, que sejam produzidos e comercializados na mesma área geográfica e não possam ser avaliados separadamente de outros itens dessa linha de produtos. Não é apropriado reduzir o valor do estoque com base em uma classificação de estoque, como, por exemplo, bens acabados, ou em todo estoque de determinado setor ou segmento operacional. Os prestadores de serviços normalmente acumulam custos relacionados a cada serviço para o qual será cobrado um preço de venda específico. Portanto, cada um desses serviços deve ser tratado como um item em separado.
+~~Os estoques devem ser geralmente reduzidos para o seu valor realizável líquido item a item. Em algumas circunstâncias, porém, pode ser apropriado agrupar unidades semelhantes ou relacionadas. Pode ser o caso dos itens de estoque relacionados com a mesma linha de produtos que tenham finalidades ou usos finais semelhantes, que sejam produzidos e comercializados na mesma área geográfica e não possam ser avaliados separadamente de outros itens dessa linha de produtos. Não é apropriado reduzir o valor do estoque com base em uma classificação de estoque, como, por exemplo, bens acabados, ou em todo estoque de determinado setor ou segmento operacional. Os prestadores de serviços normalmente acumulam custos relacionados a cada serviço para o qual será cobrado um preço de venda específico. Portanto, cada um desses serviços deve ser tratado como um item em separado.~~
 
 29.
 
@@ -240,17 +242,17 @@ As demonstrações contábeis devem divulgar: (a) as políticas contábeis adota
 
 CPC_16(R1)_Rev_13
 
-(b) o valor total escriturado em estoques e o valor registrado em outras contas apropriadas para a entidade; (c) o valor de estoques escriturados pelo valor justo menos os custos de venda; (d) o valor de estoques reconhecido como despesa durante o período; (e) o valor de qualquer redução de estoques reconhecida no resultado do período de acordo com o item 34; (f) o valor de toda reversão de qualquer redução do valor dos estoques reconhecida no resultado do período de acordo com o item 34; (g) as circunstâncias ou os acontecimentos que conduziram à reversão de redução de estoques de acordo com o item 34; e (h) o montante escriturado de estoques dados como penhor de garantia a passivos. 37.
+(b) o valor total escriturado em estoques e o valor registrado em outras contas apropriadas para a entidade; (c) o valor de estoques escriturados pelo valor justo menos os custos de venda; (d) o valor de estoques reconhecido como despesa durante o período; (e) o valor de qualquer redução de estoques reconhecida no resultado do período de acordo com o item 34; (f) o valor de toda reversão de qualquer redução do valor dos estoques reconhecida no resultado do período de acordo com o item 34; (g) as circunstâncias ou os acontecimentos que conduziram à reversão de redução de estoques de acordo com o item 34; e (h) o montante escriturado de estoques dados como penhor de garantia a passivos. ~~37.~~
 
-A informação relativa a valores contábeis registrados nas diferentes classificações de estoques e a proporção de alterações nesses ativos é útil para os usuários das demonstrações contábeis. As classificações comuns de estoques são: mercadorias, bens de consumo de produção, materiais, produto em elaboração e produtos acabados. O prestador de serviços pode ter trabalhos em andamento classificáveis como estoque em elaboração.
+~~A informação relativa a valores contábeis registrados nas diferentes classificações de estoques e a proporção de alterações nesses ativos é útil para os usuários das demonstrações contábeis. As classificações comuns de estoques são: mercadorias, bens de consumo de produção, materiais, produto em elaboração e produtos acabados. O prestador de serviços pode ter trabalhos em andamento classificáveis como estoque em elaboração.~~
 
 37.
 
 A informação relativa a valores contábeis contabilizados em diferentes classificações de estoques e a proporção de alterações nesses ativos são úteis para os usuários das demonstrações contábeis. As classificações comuns de estoques são: mercadorias, bens de consumo de produção, materiais, produtos em elaboração e produtos acabados. (Alterado pela Revisão CPC 12)
 
-38.
+~~38.~~
 
-O valor do estoque baixado, reconhecido como despesa durante o período, o qual é denominado frequentemente como custo dos produtos, das mercadorias ou dos serviços vendidos, consiste nos custos que estavam incluídos na mensuração do estoque que agora é vendido. Os custos indiretos de produção eventualmente não alocados aos produtos e os valores anormais de custos de produção devem ser reconhecidos como despesa do período em que ocorrem, sem transitar pelos estoques, dentro desse mesmo grupo, mas de forma identificada. As circunstâncias da entidade também podem admitir a inclusão de outros valores, tais como custos de distribuição, se eles adicionarem valor aos produtos; por exemplo, uma mercadoria tem valor de venda maior na prateleira do supermercado do que no depósito de distribuição dessa entidade; assim, o custo do transporte do centro de distribuição à loja de venda deve ser considerado como parte integrante do custo de colocar o estoque em condições de venda; consequentemente, deve afetar o custo da mercadoria.
+~~O valor do estoque baixado, reconhecido como despesa durante o período, o qual é denominado frequentemente como custo dos produtos, das mercadorias ou dos serviços vendidos, consiste nos custos que estavam incluídos na mensuração do estoque que agora é vendido. Os custos indiretos de produção eventualmente não alocados aos produtos e os valores anormais de custos de produção devem ser reconhecidos como despesa do período em que ocorrem, sem transitar pelos estoques, dentro desse mesmo grupo, mas de forma identificada. As circunstâncias da entidade também podem admitir a inclusão de outros valores, tais como custos de distribuição, se eles adicionarem valor aos produtos; por exemplo, uma mercadoria tem valor de venda maior na prateleira do supermercado do que no depósito de distribuição dessa entidade; assim, o custo do transporte do centro de distribuição à loja de venda deve ser considerado como parte integrante do custo de colocar o estoque em condições de venda; consequentemente, deve afetar o custo da mercadoria.~~
 
 38.
 

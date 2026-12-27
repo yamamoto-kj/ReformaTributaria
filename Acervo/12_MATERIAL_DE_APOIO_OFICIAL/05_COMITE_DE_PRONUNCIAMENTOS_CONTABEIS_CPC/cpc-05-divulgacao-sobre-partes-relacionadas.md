@@ -22,6 +22,8 @@ palavras_chave:
 
 # CPC 05 - Divulgação sobre Partes Relacionadas
 
+> **Texto riscado.** O que o PDF original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 27/12/2026 comparando com o PDF.
+
 COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
 
 PRONUNCIAMENTO TÉCNICO CPC 05 (R1)
@@ -56,17 +58,17 @@ CPC_05(R1)
 
 Este Pronunciamento deve ser aplicado: (a) na identificação de relacionamentos e transações com partes relacionadas; (b) na identificação de saldos existentes, incluindo compromissos, entre a entidade que reporta a informação e suas partes relacionadas; (c) na identificação de circunstâncias sob as quais a divulgação dos itens (a) e (b) é exigida; e (d) na determinação das divulgações a serem feitas acerca desses itens.
 
-3.
+~~3.~~
 
-Este Pronunciamento Técnico requer a divulgação de relacionamentos com partes relacionadas, de transações e saldos existentes com partes relacionadas, incluindo compromissos, nas demonstrações contábeis consolidadas e separadas de controladora, seja o controle exercido de modo pleno ou compartilhado (para o caso de joint ventures), ou investidora, de acordo com os Pronunciamentos Técnicos CPC 35 - Demonstrações Separadas e CPC 36 - Demonstrações Consolidadas. Este Pronunciamento Técnico também deve ser aplicado às demonstrações contábeis individuais.
+~~Este Pronunciamento Técnico requer a divulgação de relacionamentos com partes relacionadas, de transações e saldos existentes com partes relacionadas, incluindo compromissos, nas demonstrações contábeis consolidadas e separadas de controladora, seja o controle exercido de modo pleno ou compartilhado (para o caso de joint ventures), ou investidora, de acordo com os Pronunciamentos Técnicos CPC 35 - Demonstrações Separadas e CPC 36 - Demonstrações Consolidadas. Este Pronunciamento Técnico também deve ser aplicado às demonstrações contábeis individuais.~~
 
 3.
 
 Este Pronunciamento Técnico requer a divulgação de relacionamentos com partes relacionadas, de transações e saldos existentes com partes relacionadas, incluindo compromissos, nas demonstrações contábeis consolidadas e separadas de controladora ou investidores com controle conjunto da investida ou com influência significativa sobre ela, apresentadas de acordo com os Pronunciamentos Técnicos CPC 35 – Demonstrações Separadas e CPC 36 – Demonstrações Consolidadas. Este Pronunciamento Técnico também deve ser aplicado às demonstrações contábeis individuais. (Alterado pela Revisão CPC 03)
 
-4.
+~~4.~~
 
-As transações com partes relacionadas e os saldos existentes com outras entidades de grupo econômico devem ser divulgados nas demonstrações contábeis da entidade. As transações e os saldos intercompanhias existentes com partes relacionadas são eliminados na elaboração das demonstrações contábeis consolidadas do grupo econômico.
+~~As transações com partes relacionadas e os saldos existentes com outras entidades de grupo econômico devem ser divulgados nas demonstrações contábeis da entidade. As transações e os saldos intercompanhias existentes com partes relacionadas são eliminados na elaboração das demonstrações contábeis consolidadas do grupo econômico.~~
 
 4.
 
@@ -100,7 +102,7 @@ qual a outra entidade é membro); (iii) ambas as entidades estão sob o controle
 
 CPC_05(R1)
 
-empregados e administradores; (b) benefícios pós-emprego, tais como pensões, outros benefícios de aposentadoria, seguro de vida pós-emprego e assistência médica pós-emprego; (c) outros benefícios de longo prazo, incluindo licença por anos de serviço ou licenças sabáticas, jubileu ou outros benefícios por anos de serviço, benefícios de invalidez de longo prazo e, se não forem pagáveis na totalidade no período de doze meses após o encerramento do exercício social, participação nos lucros, bônus e remunerações diferidas; (d) benefícios de rescisão de contrato de trabalho; e (e) remuneração baseada em ações. Controle é o poder de direcionar as políticas financeiras e operacionais de uma entidade de forma a obter benefícios das suas atividades. (Eliminado pela Revisão CPC 03) Controle conjunto é a partilha do controle sobre uma atividade econômica acordada contratualmente. (Eliminado pela Revisão CPC 03) Pessoal chave da administração são as pessoas que têm autoridade e responsabilidade pelo planejamento, direção e controle das atividades da entidade, direta ou indiretamente, incluindo qualquer administrador (executivo ou outro) dessa entidade. Influência significativa é o poder de participar nas decisões financeiras e operacionais de uma entidade, mas que não caracterize o controle sobre essas políticas. Influência significativa pode ser obtida por meio de participação societária, disposições estatutárias ou acordo de acionistas. (Eliminado pela Revisão CPC 03) Estado refere-se ao governo no seu sentido lato, agências de governo e organizações similares, sejam elas municipais, estaduais, federais, nacionais ou internacionais. Entidade relacionada com o Estado é a entidade que é controlada, de modo pleno ou em conjunto, ou sofre influência significativa do Estado. Os termos “controle”, “controle conjunto” e “influência significativa” são definidos no Pronunciamentos Técnicos CPC 36, CPC 19 e CPC 18 e são utilizados neste Pronunciamento Técnico com os significados especificados naqueles Pronunciamentos Técnicos. (Incluído pela Revisão CPC 03)
+empregados e administradores; (b) benefícios pós-emprego, tais como pensões, outros benefícios de aposentadoria, seguro de vida pós-emprego e assistência médica pós-emprego; (c) outros benefícios de longo prazo, incluindo licença por anos de serviço ou licenças sabáticas, jubileu ou outros benefícios por anos de serviço, benefícios de invalidez de longo prazo e, se não forem pagáveis na totalidade no período de doze meses após o encerramento do exercício social, participação nos lucros, bônus e remunerações diferidas; (d) benefícios de rescisão de contrato de trabalho; e (e) remuneração baseada em ações. ~~Controle é o poder de direcionar as políticas financeiras e operacionais de uma entidade de forma a obter benefícios das suas atividades.~~ (Eliminado pela Revisão CPC 03) ~~Controle conjunto é a partilha do controle sobre uma atividade econômica acordada contratualmente.~~ (Eliminado pela Revisão CPC 03) Pessoal chave da administração são as pessoas que têm autoridade e responsabilidade pelo planejamento, direção e controle das atividades da entidade, direta ou indiretamente, incluindo qualquer administrador (executivo ou outro) dessa entidade. ~~Influência significativa é o poder de participar nas decisões financeiras e operacionais de uma entidade, mas que não caracterize o controle sobre essas políticas. Influência significativa pode ser obtida por meio de participação societária, disposições estatutárias ou acordo de acionistas.~~ (Eliminado pela Revisão CPC 03) Estado refere-se ao governo no seu sentido lato, agências de governo e organizações similares, sejam elas municipais, estaduais, federais, nacionais ou internacionais. Entidade relacionada com o Estado é a entidade que é controlada, de modo pleno ou em conjunto, ou sofre influência significativa do Estado. ~~Os termos “controle”, “controle conjunto” e “influência significativa” são definidos no Pronunciamentos Técnicos CPC 36, CPC 19 e CPC 18 e são utilizados neste Pronunciamento Técnico com os significados especificados naqueles Pronunciamentos Técnicos. (Incluído pela Revisão CPC 03)~~
 
 Os termos “controle”, “entidade de investimento”, “controle conjunto” e “influência significativa” são definidos nos Pronunciamentos Técnicos CPC 36, CPC 19 e CPC 18, respectivamente, e são utilizados neste Pronunciamento Técnico com os significados especificados naqueles Pronunciamentos Técnicos. (Alterado pela Revisão CPC 04) 10.
 
@@ -110,7 +112,7 @@ CPC_05(R1)
 
 11.
 
-No contexto deste Pronunciamento Técnico, não são partes relacionadas: (a) duas entidades simplesmente por terem administrador ou outro membro do pessoal chave da administração em comum, ou porque um membro do pessoal chave da administração da entidade exerce influência significativa sobre a outra entidade; (b) dois investidores simplesmente por compartilharem o controle conjunto sobre um empreendimento controlado em conjunto (joint venture); (b) dois empreendedores em conjunto simplesmente por compartilharem o controle conjunto sobre um empreendimento controlado em conjunto (joint venture); (Alterada pela Revisão CPC 03)
+No contexto deste Pronunciamento Técnico, não são partes relacionadas: (a) duas entidades simplesmente por terem administrador ou outro membro do pessoal chave da administração em comum, ou porque um membro do pessoal chave da administração da entidade exerce influência significativa sobre a outra entidade; ~~(b)~~ dois ~~investidores simplesmente por compartilharem o controle conjunto sobre um empreendimento controlado em conjunto (joint venture);~~ (b) dois empreendedores em conjunto simplesmente por compartilharem o controle conjunto sobre um empreendimento controlado em conjunto (joint venture); (Alterada pela Revisão CPC 03)
 
 (c) (i) entidades que proporcionam financiamentos; (ii) sindicatos; (iii) entidades prestadoras de serviços públicos; e (iv) departamentos e agências de Estado que não controlam, de modo pleno ou em conjunto, ou exercem influência significativa sobre a entidade que reporta a informação, simplesmente em virtude dos seus negócios normais com a entidade (mesmo que possam afetar a liberdade de ação da entidade ou participar no seu processo de tomada de decisões); (d) cliente, fornecedor, franqueador, concessionário, distribuidor ou agente geral com quem a entidade mantém volume significativo de negócios, meramente em razão da resultante dependência econômica. 12.
 
@@ -126,9 +128,9 @@ Para possibilitar que os usuários de demonstrações contábeis formem uma vis�
 
 CPC_05(R1)
 
-transações entre as partes relacionadas. 15.
+transações entre as partes relacionadas. ~~15.~~
 
-A obrigatoriedade de divulgação de relacionamentos de partes relacionadas entre controladoras e suas controladas é uma exigência adicional ao já requerido nos Pronunciamentos Técnicos CPC 18 - Investimento em Coligada e em Controlada, CPC 19 Investimento em Empreendimento Controlado em Conjunto (Joint Venture), CPC 35 Demonstrações Separadas e CPC 36 - Demonstrações Consolidadas.
+~~A obrigatoriedade de divulgação de relacionamentos de partes relacionadas entre controladoras e suas controladas é uma exigência adicional ao já requerido nos Pronunciamentos Técnicos CPC 18 - Investimento em Coligada e em Controlada, CPC 19 Investimento em Empreendimento Controlado em Conjunto (Joint Venture), CPC 35 Demonstrações Separadas e CPC 36 - Demonstrações Consolidadas.~~
 
 15.
 
@@ -150,7 +152,7 @@ CPC_05(R1)
 
 existentes; e (d) despesa reconhecida durante o período relacionada a dívidas incobráveis ou de liquidação duvidosa de partes relacionadas. 18A. Valores incorridos pela entidade para a prestação de serviços de pessoal-chave da administração, que são fornecidos por entidade administradora separada, devem ser divulgados. (Incluído pela Revisão CPC 06) 19.
 
-As divulgações requeridas no item 18 devem ser feitas separadamente para cada uma das seguintes categorias: (a) controladora; (b) entidades com controle conjunto ou influência significativa sobre a entidade que reporta a informação; (b) entidades com controle conjunto da entidade ou influência significativa sobre a entidade que reporta a informação; (Alterada pela Revisão CPC 03) (c) controladas; (d) coligadas; (e) empreendimentos controlados em conjunto (joint ventures) nos quais a entidade invista; (e) empreendimentos controlados em conjunto (joint ventures) em que a entidade seja investidor conjunto; (Alterada pela Revisão CPC 03) (f) pessoal chave da administração da entidade ou de sua controladora; e (g) outras partes relacionadas.
+As divulgações requeridas no item 18 devem ser feitas separadamente para cada uma das seguintes categorias: (a) controladora; ~~(b) entidades com controle conjunto ou influência significativa sobre a entidade que reporta a informação;~~ (b) entidades com controle conjunto da entidade ou influência significativa sobre a entidade que reporta a informação; (Alterada pela Revisão CPC 03) (c) controladas; (d) coligadas; ~~(e) empreendimentos controlados em conjunto (joint ventures) nos quais a entidade invista;~~ (e) empreendimentos controlados em conjunto (joint ventures) em que a entidade seja investidor conjunto; (Alterada pela Revisão CPC 03) (f) pessoal chave da administração da entidade ou de sua controladora; e (g) outras partes relacionadas.
 
 20.
 
@@ -176,7 +178,7 @@ Os itens de natureza similar podem ser divulgados de forma agregada, exceto quan
 
 Entidades relacionadas com o Estado 25.
 
-A entidade que reporta a informação está isenta das exigências de divulgação do item 18 no tocante a transações e saldos mantidos com partes relacionadas, incluindo compromissos, quando a parte for: (a) um ente estatal que exerça o controle, de modo pleno ou compartilhado, ou que exerça influência significativa sobre a entidade que reporta a informação; e (a) um ente estatal que tenha controle, controle conjunto ou que exerça influência significativa sobre a entidade que reporta a informação; e (Alterada pela Revisão CPC 03) (b) outra entidade que seja parte relacionada, pelo fato de o mesmo ente estatal deter o controle, de modo pleno ou em conjunto, ou exercer influência significativa, sobre ambas as partes (a entidade que reporta a informação e a outra entidade). (b) outra entidade que seja parte relacionada, pelo fato de o mesmo ente estatal deter o controle ou o controle conjunto, ou exercer influência significativa, sobre ambas as partes (a entidade que reporta a informação e a outra entidade). (Alterada pela Revisão CPC 03)
+A entidade que reporta a informação está isenta das exigências de divulgação do item 18 no tocante a transações e saldos mantidos com partes relacionadas, incluindo compromissos, quando a parte for: ~~(a) um ente estatal que exerça o controle, de modo pleno ou compartilhado, ou que exerça influência significativa sobre a entidade que reporta a informação; e~~ (a) um ente estatal que tenha controle, controle conjunto ou que exerça influência significativa sobre a entidade que reporta a informação; e (Alterada pela Revisão CPC 03) ~~(b) outra entidade que seja parte relacionada, pelo fato de o mesmo ente estatal deter o controle, de modo pleno ou em conjunto, ou exercer influência significativa, sobre ambas as partes (a entidade que reporta a informação e a outra entidade).~~ (b) outra entidade que seja parte relacionada, pelo fato de o mesmo ente estatal deter o controle ou o controle conjunto, ou exercer influência significativa, sobre ambas as partes (a entidade que reporta a informação e a outra entidade). (Alterada pela Revisão CPC 03)
 
 26.
 

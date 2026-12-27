@@ -22,6 +22,8 @@ palavras_chave:
 
 # ICPC 17 - Contratos de Concessão: Evidenciação
 
+> **Texto riscado.** O que o PDF original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 27/12/2026 comparando com o PDF.
+
 COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
 
 INTERPRETAÇÃO TÉCNICA ICPC 17
@@ -42,7 +44,7 @@ Correlação às Normas Internacionais de Contabilidade – SIC 29 (BV2011 BB)* 
 
 Referências
 
-• CPC 26 - Apresentação das Demonstrações Contábeis • CPC 27 – Ativo Imobilizado • CPC 06 – Operações de Arrendamento Mercantil • CPC 06 – Arrendamentos (Alterado pela Revisão CPC 14) • CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes • CPC 04 – Ativo Intangível • ICPC 01 – Contratos de Concessão Tópico 1. Uma entidade (concessionário) pode ingressar em acordo contratual com outra entidade (concedente) para prestar serviços que permitem ao público acesso a diversas facilidades econômicas e sociais. O concedente pode ser entidade do setor público ou do setor privado ligada a um ente governamental. Exemplos de serviços de concessão pública compreendem redes de tratamento de água e de fornecimento de serviços públicos de caráter essencial, rodovias, estacionamentos de veículos, túneis, pontes, aeroportos e
+• CPC 26 - Apresentação das Demonstrações Contábeis • CPC 27 – Ativo Imobilizado • ~~CPC 06 – Operações de Arrendamento Mercantil~~ • CPC 06 – Arrendamentos (Alterado pela Revisão CPC 14) • CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes • CPC 04 – Ativo Intangível • ICPC 01 – Contratos de Concessão Tópico 1. Uma entidade (concessionário) pode ingressar em acordo contratual com outra entidade (concedente) para prestar serviços que permitem ao público acesso a diversas facilidades econômicas e sociais. O concedente pode ser entidade do setor público ou do setor privado ligada a um ente governamental. Exemplos de serviços de concessão pública compreendem redes de tratamento de água e de fornecimento de serviços públicos de caráter essencial, rodovias, estacionamentos de veículos, túneis, pontes, aeroportos e
 
 ICPC_17
 
@@ -58,9 +60,9 @@ Uma característica comum a todos os acordos contratuais envolvendo concessões 
 
 O tópico desta Interpretação diz respeito a que tipo de informação deve ser prestada nas notas explicativas que acompanham as demonstrações contábeis do concessionário e do concedente.
 
-5.
+~~5.~~
 
-Certos aspectos e divulgações relacionados à concessão de alguns serviços públicos já estão devidamente tratados nos Pronunciamentos Técnicos do CPC (por exemplo, o Pronunciamento Técnico CPC 27 para aquisições de itens do ativo imobilizado, o Pronunciamento Técnico CPC 06 aplicado a ativos objeto de arrendamento mercantil e o Pronunciamento Técnico CPC 04 aplicado a aquisições de ativos intangíveis). Entretanto, um acordo contratual de concessão de serviços públicos pode envolver contratos a executar (executory contracts) que não estão disciplinados pelos Pronunciamentos Técnicos do CPC, a menos que se trate de contratos que sejam onerosos, caso em que deve ser aplicado o Pronunciamento Técnico CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes. Dessa forma, esta Interpretação trata de divulgações adicionais para os acordos contratuais de concessões de serviços públicos.
+~~Certos aspectos e divulgações relacionados à concessão de alguns serviços públicos já estão devidamente tratados nos Pronunciamentos Técnicos do CPC (por exemplo, o Pronunciamento Técnico CPC 27 para aquisições de itens do ativo imobilizado, o Pronunciamento Técnico CPC 06 aplicado a ativos objeto de arrendamento mercantil e o Pronunciamento Técnico CPC 04 aplicado a aquisições de ativos intangíveis). Entretanto, um acordo contratual de concessão de serviços públicos pode envolver contratos a executar (executory contracts) que não estão disciplinados pelos Pronunciamentos Técnicos do CPC, a menos que se trate de contratos que sejam onerosos, caso em que deve ser aplicado o Pronunciamento Técnico CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes. Dessa forma, esta Interpretação trata de divulgações adicionais para os acordos contratuais de concessões de serviços públicos.~~
 
 5.
 

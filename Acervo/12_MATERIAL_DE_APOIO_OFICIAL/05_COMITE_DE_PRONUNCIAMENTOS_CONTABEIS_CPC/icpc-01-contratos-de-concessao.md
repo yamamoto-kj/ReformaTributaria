@@ -22,6 +22,8 @@ palavras_chave:
 
 # ICPC 01 - Contratos de Concessão
 
+> **Texto riscado.** O que o PDF original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 27/12/2026 comparando com o PDF.
+
 COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
 
 INTERPRETAÇÃO TÉCNICA ICPC 01 (R1)
@@ -57,17 +59,17 @@ Correlação às Normas Internacionais de Contabilidade – IFRIC 12 (BV2011 BB)
 
 Referências
 
-• CPC 00 – Estrutura Conceitual para Elaboração e Divulgação de Relatório Contábil-
+• ~~CPC 00 – Estrutura Conceitual para Elaboração e Divulgação de Relatório Contábil~~-
 
-Financeiro
+~~Financeiro~~
 
 ICPC_01_R1_rev 13
 
-CPC 00 – Estrutura Conceitual para Relatório Financeiro (Alterado pela Revisão CPC 14) CPC 37 – Adoção Inicial das Normas Internacionais de Contabilidade CPC 40 – Instrumentos Financeiros: Evidenciação CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro CPC 17 – Contratos de Construção (Eliminado pela Revisão CPC 12) CPC 27 – Ativo Imobilizado CPC 06 – Operações de Arrendamento Mercantil CPC 06 – Arrendamentos (Alterado pela Revisão CPC 14) CPC 30 – Receitas (Eliminado pela Revisão CPC 12) CPC 07 – Subvenção e Assistência Governamentais CPC 20 – Custos de Empréstimos CPC 39 – Instrumentos Financeiros: Apresentação CPC 01 – Redução ao Valor Recuperável de Ativos CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes CPC 04 – Ativo Intangível CPC 38 – Instrumentos Financeiros: Reconhecimento e Mensuração (Eliminado pela Revisão CPC 12)
+CPC 00 – Estrutura Conceitual para Relatório Financeiro (Alterado pela Revisão CPC 14) CPC 37 – Adoção Inicial das Normas Internacionais de Contabilidade CPC 40 – Instrumentos Financeiros: Evidenciação CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro ~~CPC 17 – Contratos de Construção~~ (Eliminado pela Revisão CPC 12) CPC 27 – Ativo Imobilizado ~~CPC 06 – Operações de Arrendamento Mercantil~~ CPC 06 – Arrendamentos (Alterado pela Revisão CPC 14) ~~CPC 30 – Receitas~~ (Eliminado pela Revisão CPC 12) CPC 07 – Subvenção e Assistência Governamentais CPC 20 – Custos de Empréstimos CPC 39 – Instrumentos Financeiros: Apresentação CPC 01 – Redução ao Valor Recuperável de Ativos CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes CPC 04 – Ativo Intangível ~~CPC 38 – Instrumentos Financeiros: Reconhecimento e Mensuração~~ (Eliminado pela Revisão CPC 12)
 
 • • •
 
-CPC 47 – Receita de Contrato com Cliente (Incluído pela Revisão CPC 12) CPC 48 – Instrumentos Financeiros (Incluído pela Revisão CPC 12) ICPC 03 – Aspectos Complementares das Operações de Arrendamento Mercantil, parte A: Determinação se um Contrato contém Arrendamento (Eliminada pela Revisão CPC 13)
+CPC 47 – Receita de Contrato com Cliente (Incluído pela Revisão CPC 12) CPC 48 – Instrumentos Financeiros (Incluído pela Revisão CPC 12) ~~ICPC 03 – Aspectos Complementares das Operações de Arrendamento Mercantil, parte A: Determinação se um Contrato contém Arrendamento~~ (Eliminada pela Revisão CPC 13)
 
 Histórico 1.
 
@@ -121,17 +123,17 @@ Reconhecimento e mensuração do valor do contrato 12.
 
 Nos termos dos contratos de concessão dentro do alcance desta Interpretação, o concessionário atua como prestador de serviço. O concessionário constrói ou melhora a infraestrutura (serviços de construção ou de melhoria) usada para prestar um serviço público e opera e mantém essa infraestrutura (serviços de operação) durante determinado prazo.
 
-13.
+~~13.~~
 
-O concessionário deve reconhecer e mensurar a receita dos serviços que presta de acordo com os Pronunciamentos Técnicos CPC 17 – Contratos de Construção e CPC 30 – Receitas. Caso o concessionário realize mais de um serviço (p.ex., serviços de construção ou de melhoria e serviços de operação) regidos por um único contrato, a remuneração recebida ou a receber deve ser alocada com base nos valores justos relativos dos serviços prestados caso os valores sejam identificáveis separadamente. A natureza da remuneração determina seu subsequente tratamento contábil. Os itens 23 a 26 a seguir detalham o registro subsequente da remuneração recebida como ativo financeiro e como ativo intangível.
+~~O concessionário deve reconhecer e mensurar a receita dos serviços que presta de acordo com os Pronunciamentos Técnicos CPC 17 – Contratos de Construção e CPC 30 – Receitas. Caso o concessionário realize mais de um serviço (p.ex., serviços de construção ou de melhoria e serviços de operação) regidos por um único contrato, a remuneração recebida ou a receber deve ser alocada com base nos valores justos relativos dos serviços prestados caso os valores sejam identificáveis separadamente. A natureza da remuneração determina seu subsequente tratamento contábil. Os itens 23 a 26 a seguir detalham o registro subsequente da remuneração recebida como ativo financeiro e como ativo intangível.~~
 
 13.
 
 O concessionário deve reconhecer e mensurar a receita dos serviços que presta de acordo com o CPC 47 – Receita de Contrato com Cliente. A natureza da remuneração determina seu subsequente tratamento contábil. Os itens 23 a 26 a seguir detalham o registro subsequente da remuneração recebida como ativo financeiro e como ativo intangível. (Alterado pela Revisão CPC 12)
 
-Serviços de construção ou de melhoria 14.
+Serviços de construção ou de melhoria ~~14.~~
 
-O concessionário deve contabilizar receitas e custos relativos a serviços de construção ou de melhoria de acordo com o Pronunciamento Técnico CPC 17 – Contratos de Construção.
+~~O concessionário deve contabilizar receitas e custos relativos a serviços de construção ou de melhoria de acordo com o Pronunciamento Técnico CPC 17 – Contratos de Construção.~~
 
 14.
 
@@ -139,9 +141,9 @@ O concessionário deve contabilizar receitas e custos relativos a serviços de c
 
 Valor pago pelo concedente ao concessionário ICPC_01_R1_rev 13
 
-15.
+~~15.~~
 
-Se o concessionário presta serviços de construção ou de melhoria, a remuneração recebida ou a receber pelo concessionário deve ser registrada pelo seu valor justo. Essa remuneração pode corresponder a direitos sobre:
+~~Se o concessionário presta serviços de construção ou de melhoria, a remuneração recebida ou a receber pelo concessionário deve ser registrada pelo seu valor justo. Essa remuneração pode corresponder a direitos sobre:~~
 
 15.
 
@@ -155,17 +157,17 @@ O concessionário deve reconhecer um ativo financeiro à medida em que tem o dir
 
 O concessionário deve reconhecer um ativo intangível à medida em que recebe o direito (autorização) de cobrar os usuários dos serviços públicos1. Esse direito não constitui direito incondicional de receber caixa porque os valores são condicionados à utilização do serviço pelo público.
 
-18.
+~~18.~~
 
-Se os serviços de construção do concessionário são pagos parte em ativo financeiro e parte em ativo intangível, é necessário contabilizar cada componente da remuneração do concessionário separadamente. A remuneração recebida ou a receber de ambos os componentes deve ser inicialmente registrada pelo seu valor justo recebido ou a receber.
+~~Se os serviços de construção do concessionário são pagos parte em ativo financeiro e parte em ativo intangível, é necessário contabilizar cada componente da remuneração do concessionário separadamente. A remuneração recebida ou a receber de ambos os componentes deve ser inicialmente registrada pelo seu valor justo recebido ou a receber.~~
 
 18.
 
 Se os serviços de construção do concessionário são pagos parte em ativo financeiro e parte em ativo intangível, é necessário contabilizar cada componente da remuneração do concessionário separadamente. A remuneração recebida ou a receber de ambos os componentes deve ser inicialmente registrada de acordo com o CPC 47. (Alterado pela Revisão CPC 12)
 
-19.
+~~19.~~
 
-A natureza da remuneração paga pelo concedente ao concessionário deve ser determinada de acordo com os termos do contrato e, quando houver, legislação aplicável.
+~~A natureza da remuneração paga pelo concedente ao concessionário deve ser determinada de acordo com os termos do contrato e, quando houver, legislação aplicável.~~
 
 19.
 
@@ -173,9 +175,9 @@ A natureza da remuneração paga pelo concedente ao concessionário deve ser det
 
 Restrito aos serviços públicos de construção unicamente, conforme elucidação do Basis for Conclusions da IFRIC 12 (BC32 e BC58). Serviços de operação e melhoria recebem o tratamento conforme Pronunciamentos Técnicos CPC 17 e 30. ICPC_01_R1_rev 13
 
-Serviços de operação 20.
+Serviços de operação ~~20.~~
 
-O concessionário deve contabilizar receitas e custos relativos aos serviços de operação de acordo com o Pronunciamento Técnico CPC 30 – Receitas.
+~~O concessionário deve contabilizar receitas e custos relativos aos serviços de operação de acordo com o Pronunciamento Técnico CPC 30 – Receitas.~~
 
 20.
 
@@ -189,25 +191,25 @@ Custos de empréstimos incorridos pelo concessionário 22.
 
 De acordo com o Pronunciamento Técnico CPC 20 – Custos de Empréstimos, os custos de empréstimos atribuíveis ao contrato de concessão devem ser registrados como despesa no período em que são incorridos, a menos que o concessionário tenha o direito contratual de receber um ativo intangível (direito de cobrar os usuários dos serviços públicos). Nesse caso, custos de empréstimos atribuíveis ao contrato de concessão devem ser capitalizados durante a fase de construção, de acordo com aquele Pronunciamento Técnico.
 
-Ativo financeiro 23.
+Ativo financeiro ~~23.~~
 
-As disposições contábeis aplicáveis a instrumentos financeiros (Pronunciamentos Técnicos CPC 38, CPC 39 e CPC 40) aplicam-se ao ativo financeiro registrado nos termos dos itens 16 e 18.
+~~As disposições contábeis aplicáveis a instrumentos financeiros (Pronunciamentos Técnicos CPC 38, CPC 39 e CPC 40) aplicam-se ao ativo financeiro registrado nos termos dos itens 16 e 18.~~
 
 23.
 
 As disposições contábeis, aplicáveis a instrumentos financeiros (CPC 48, CPC 39 e CPC 40), aplicam-se ao ativo financeiro reconhecido nos termos dos itens 16 e 18. (Alterado pela Revisão CPC 12)
 
-24.
+~~24.~~
 
-O valor devido, direta ou indiretamente, pelo concedente deve ser contabilizado de acordo com o Pronunciamento Técnico CPC 38 – Instrumentos Financeiros: Reconhecimento e Mensuração como: (a) empréstimo ou recebível; (b) ativo financeiro disponível para venda; ou (c) ativo financeiro pelo valor justo por meio do resultado, caso sejam atendidas as condições para tal classificação no reconhecimento inicial.
+~~O valor devido, direta ou indiretamente, pelo concedente deve ser contabilizado de acordo com o Pronunciamento Técnico CPC 38 – Instrumentos Financeiros: Reconhecimento e Mensuração como: (a) empréstimo ou recebível; (b) ativo financeiro disponível para venda; ou (c) ativo financeiro pelo valor justo por meio do resultado, caso sejam atendidas as condições para tal classificação no reconhecimento inicial.~~
 
 24.
 
 O valor devido, direta ou indiretamente, pelo concedente deve ser contabilizado, de acordo ICPC_01_R1_rev 13
 
-com o CPC 48, como mensurado ao: (a) custo amortizado; (b) valor justo por meio de outros resultados abrangentes; ou (c) valor justo por meio do resultado. (Alterado pela Revisão CPC 12) 25.
+com o CPC 48, como mensurado ao: (a) custo amortizado; (b) valor justo por meio de outros resultados abrangentes; ou (c) valor justo por meio do resultado. (Alterado pela Revisão CPC 12) ~~25.~~
 
-Se o valor devido pelo concedente for contabilizado como empréstimo ou recebível ou ativo financeiro disponível para venda, o Pronunciamento Técnico CPC 38 exige que a parcela referente aos juros calculados com base no método de taxa efetiva de juros seja reconhecida no resultado.
+~~Se o valor devido pelo concedente for contabilizado como empréstimo ou recebível ou ativo financeiro disponível para venda, o Pronunciamento Técnico CPC 38 exige que a parcela referente aos juros calculados com base no método de taxa efetiva de juros seja reconhecida no resultado.~~
 
 25.
 
@@ -217,9 +219,9 @@ Ativo intangível 26.
 
 O Pronunciamento Técnico CPC 04 – Ativo Intangível é aplicável ao ativo intangível registrado de acordo com os itens 17 e 18. Os itens 45 a 47 do Pronunciamento Técnico CPC 04 fornecem orientação sobre a mensuração de ativos intangíveis adquiridos em troca de um ativo ou de ativos não monetários ou de uma combinação de ativos monetários e não monetários.
 
-Itens fornecidos ao concessionário pelo concedente 27.
+Itens fornecidos ao concessionário pelo concedente ~~27.~~
 
-De acordo com o item 11, a infraestrutura a que o concedente dá acesso ao concessionário para efeitos do contrato de concessão não pode ser registrada como ativo imobilizado do concessionário. O concedente também pode fornecer outros ativos ao concessionário, que pode retê-los ou negociá-los, se assim o desejar. Se esses outros ativos fizerem parte da remuneração, a ser paga pelo concedente pelos serviços, não constituem subvenções governamentais, tais como são definidas no Pronunciamento Técnico CPC 07 – Subvenção e Assistência Governamentais. Esses outros ativos devem ser registrados como ativos do concessionário, avaliados pelo valor justo no seu reconhecimento inicial. O concessionário deve registrar um passivo relativo a obrigações não cumpridas que ele tenha assumido em troca desses outros ativos.
+~~De acordo com o item 11, a infraestrutura a que o concedente dá acesso ao concessionário para efeitos do contrato de concessão não pode ser registrada como ativo imobilizado do concessionário. O concedente também pode fornecer outros ativos ao concessionário, que pode retê-los ou negociá-los, se assim o desejar. Se esses outros ativos fizerem parte da remuneração, a ser paga pelo concedente pelos serviços, não constituem subvenções governamentais, tais como são definidas no Pronunciamento Técnico CPC 07 – Subvenção e Assistência Governamentais. Esses outros ativos devem ser registrados como ativos do concessionário, avaliados pelo valor justo no seu reconhecimento inicial. O concessionário deve registrar um passivo relativo a obrigações não cumpridas que ele tenha assumido em troca desses outros ativos.~~
 
 27.
 
