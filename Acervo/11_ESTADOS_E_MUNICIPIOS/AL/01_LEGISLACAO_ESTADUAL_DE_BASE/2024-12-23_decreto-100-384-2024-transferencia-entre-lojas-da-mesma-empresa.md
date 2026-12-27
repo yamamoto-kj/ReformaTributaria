@@ -8,7 +8,7 @@ ementa: "Crédito do ICMS na remessa entre estabelecimentos de mesma titularidad
 orgao: "Governo do Estado de Alagoas (Diário Oficial do Estado)"
 ente: "Estado AL"
 fonte: "https://diario.imprensaoficial.al.gov.br/apinova/api/editions/downloadPdf/50430"
-versao_texto: "publicação original: Diário Oficial de 23/12/2024, suplemento, págs. 9 e 10. Não foi conferido se houve alteração posterior"
+versao_texto: "publicação original: Diário Oficial de 23/12/2024, suplemento, págs. 9 e 10. O Decreto nº xx/xx citado quatro vezes saiu assim no Diário Oficial. Não foi conferido se houve alteração posterior"
 situacao: "não conferida"
 data_coleta: "2026-12-27"
 palavras_chave:

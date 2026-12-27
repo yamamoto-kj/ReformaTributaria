@@ -20,6 +20,8 @@ palavras_chave:
 
 # Lei Complementar (Codigo Tributario Municipal) nº 144/2021-PMM, de 2021-12-30 (macapa-ap)
 
+> **Texto riscado.** O que o PDF original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 27/12/2026 comparando com o PDF.
+
 PREFEITURA MUNICIPAL DE MACAPÁ
 
 LEI COMPLEMENTAR Nº 144/2021-PMM
@@ -870,7 +872,7 @@ PREFEITURA MUNICIPAL DE MACAPÁ
 
 Seção IV Da Compensação
 
-**Art. 84.** Nos casos de pagamento indevido ou maior que o devido, o titular do órgão municipal de administração tributária, poderá autorizar, por meio de decisão, devidamente fundamentada em parecer jurídico, a compensação de créditos tributários com créditos líquidos e certos, vencidos ou vincendos, do mesmo sujeito passivo para com a Fazenda Pública Municipal, observado o disposto em regulamento.
+~~**Art. 84.** Nos casos de pagamento indevido ou maior que o devido, o titular do órgão municipal de administração tributária, poderá autorizar, por meio de decisão, devidamente fundamentada em parecer jurídico, a compensação de créditos tributários com créditos líquidos e certos, vencidos ou vincendos, do mesmo sujeito passivo para com a Fazenda Pública Municipal, observado o disposto em regulamento.~~
 
 **Art. 84.** É facultado ao Prefeito permitir a compensação de créditos tributários com créditos líquidos e certos, vencidos ou vincendos, do mesmo sujeito passivo contra a Fazenda Pública Municipal. (Alteração feita pela Lei Complementar nº 159, de 2022)
 
@@ -3781,7 +3783,7 @@ I - localização e funcionamento de estabelecimento de produção, comércio, i
 
 II - publicidades, em qualquer das suas formas;
 
-III - construções de obras particulares, arruamentos, loteamentos e "habite-se";
+~~III - construções de obras particulares, arruamentos, loteamentos e "habite-se";~~
 
 III – aprovação e licenciamento de obras públicas ou particulares, arruamentos, parcelamento do solo urbano, condomínios horizontais e verticais, Habite-se e Termo de Verificação de Obra; (Alteração feita pela Lei Complementar nº 160, de 2022)
 
@@ -4187,11 +4189,11 @@ Subseção I Do Fato Gerador e da Incidência
 
 PREFEITURA MUNICIPAL DE MACAPÁ
 
-**Art. 387.** Fundada no poder de polícia do Município relativo ao cumprimento da legislação disciplinadora das construções, da ocupação e do parcelamento do solo em seu território, a Taxa de Licença para execução de obras particulares, arruamentos, loteamentos e "habite-se", tem como fato gerador, o licenciamento obrigatório e a fiscalização da execução de construções, reconstruções, reformas, acréscimos, reparações, demolição de prédios, muros, calçadas e quaisquer tapumes, instalação de equipamentos, e abertura e ligação de novos logradouros ao sistema viário urbano.
+~~**Art. 387.** Fundada no poder de polícia do Município relativo ao cumprimento da legislação disciplinadora das construções, da ocupação e do parcelamento do solo em seu território, a Taxa de Licença para execução de obras particulares, arruamentos, loteamentos e "habite-se", tem como fato gerador, o licenciamento obrigatório e a fiscalização da execução de construções, reconstruções, reformas, acréscimos, reparações, demolição de prédios, muros, calçadas e quaisquer tapumes, instalação de equipamentos, e abertura e ligação de novos logradouros ao sistema viário urbano.~~
 
 **Art. 387.** Fundada no poder de polícia do Município relativo ao cumprimento da legislação disciplinadora das construções, da ocupação e do parcelamento do solo em seu território, a Taxa de Licença para aprovação, licenciamento e regularização de obras públicas ou particulares, arruamentos, parcelamento do solo urbano, condomínios horizontais e verticais, Habite-se e Termo de Verificação de Obra, tem como Fato Gerador, o licenciamento obrigatório e a fiscalização da execução de construções, reconstruções, reformas, acréscimos, reparações, demolição de prédios, muros, calçadas, quaisquer ligação de novos logradouros ao sistema viário urbano e quaisquer modalidades de parcelamento do solo urbano e condomínios horizontais e verticais. (Alteração feita pela Lei Complementar nº 160, de 2022)
 
-**Art. 388.** O sujeito passivo da taxa é a pessoa física ou jurídica, proprietária, titular do domínio útil ou possuidora, a qualquer título, do imóvel, sujeito à fiscalização municipal em razão da construção e reforma do prédio, acréscimos, reparações, demolição de prédios, e quaisquer tapumes, instalação de equipamentos, e abertura e ligação de novos logradouros ao sistema viário urbano (arruamentos e loteamentos ou, execução de loteamento do terreno).
+~~**Art. 388.** O sujeito passivo da taxa é a pessoa física ou jurídica, proprietária, titular do domínio útil ou possuidora, a qualquer título, do imóvel, sujeito à fiscalização municipal em razão da construção e reforma do prédio, acréscimos, reparações, demolição de prédios, e quaisquer tapumes, instalação de equipamentos, e abertura e ligação de novos logradouros ao sistema viário urbano (arruamentos e loteamentos ou, execução de loteamento do terreno).~~
 
 **Art. 388.** O sujeito passivo da taxa é a pessoa física ou jurídica, proprietária, titular do domínio útil ou possuidora, a qualquer título, do imóvel, sujeito à fiscalização municipal em razão regularização, aprovação e construção e reforma do prédio, acréscimos, reparações, demolição de prédios, e quaisquer tapumes, instalação de equipamentos, e abertura e ligação de novos logradouros ao sistema viário urbano, quaisquer modalidades de parcelamento do solo urbano e condomínios horizontais e 164
 
@@ -4529,29 +4531,29 @@ PREFEITURA MUNICIPAL DE MACAPÁ
 
 DA TAXA DE SERVIÇOS DIVERSOS
 
-**Art. 446.** O fato gerador da Taxa de Serviços Diversos é a prestação de serviços pelo Município referente a:
+~~**Art. 446.** O fato gerador da Taxa de Serviços Diversos é a prestação de serviços pelo Município referente a:~~
 
-I - numeração e renumeração de imóveis;
+~~I - numeração e renumeração de imóveis;~~
 
-II - matrículas de cães;
+~~II - matrículas de cães;~~
 
-III - apreensão e remoção aos depósitos de bens móveis e semoventes e de mercadorias;
+~~III - apreensão e remoção aos depósitos de bens móveis e semoventes e de mercadorias;~~
 
-IV - demarcação, alinhamento e nivelamento de imóveis;
+~~IV - demarcação, alinhamento e nivelamento de imóveis;~~
 
-V - cemitérios;
+~~V - cemitérios;~~
 
-VI - instalação e utilização de máquinas e motores;
+~~VI - instalação e utilização de máquinas e motores;~~
 
-VII - abate de animais sujeitos a inspeção e fiscalização sanitária;
+~~VII - abate de animais sujeitos a inspeção e fiscalização sanitária;~~
 
-VIII - autenticação de projetos;
+~~VIII - autenticação de projetos;~~
 
-IX - desmembramento e/ou remembramento de imóveis;
+~~IX - desmembramento e/ou remembramento de imóveis;~~
 
-X - croquis de locação de imóveis;
+~~X - croquis de locação de imóveis;~~
 
-XI - utilização de estação rodoviária para embarque.
+~~XI - utilização de estação rodoviária para embarque.~~
 
 **Art. 446.** O fato gerador da Taxa de Serviços Diversos é a prestação de serviços pelo Município referente a:
 
@@ -4709,7 +4711,7 @@ Seção I Do Fato Gerador e do Contribuinte
 
 **Art. 457.** Fica instituída para fins do custeio do serviço de iluminação pública a Contribuição para Custeio do Serviço de Iluminação Pública - COSIP, prevista no artigo 149-A da Constituição Federal.
 
-**Parágrafo único.** O serviço previsto no caput deste artigo compreende a iluminação de vias, praças e demais logradouros públicos e a instalação, manutenção, melhoramento e expansão da rede de iluminação pública, além de outras atividades a estas correlatas.
+~~**Parágrafo único.** O serviço previsto no caput deste artigo compreende a iluminação de vias, praças e demais logradouros públicos e a instalação, manutenção, melhoramento e expansão da rede de iluminação pública, além de outras atividades a estas correlatas.~~
 
 184
 
@@ -4759,7 +4761,7 @@ PREFEITURA MUNICIPAL DE MACAPÁ
 
 **Art. 463.** A concessionária deverá manter cadastro atualizado dos contribuintes que deixarem de efetuar o recolhimento da contribuição, fornecendo os dados constantes naquele para a autoridade administrativa competente pela administração da contribuição.
 
-**Art. 464.** O montante transferido ao município será destinado a um Fundo Especial, vinculado exclusivamente ao serviço de iluminação pública, conforme regulamento a ser expedido pelo Poder Executivo.
+~~**Art. 464.** O montante transferido ao município será destinado a um Fundo Especial, vinculado exclusivamente ao serviço de iluminação pública, conforme regulamento a ser expedido pelo Poder Executivo.~~
 
 **Art. 464.** O montante transferido ao município será destinado a um Fundo Especial, o Fundo Especial de Iluminação Pública - FUMDIP vinculado exclusivamente ao serviço de iluminação pública, conforme regulamento a ser expedido pelo Poder Executivo. (Alteração feita pela Lei Complementar nº 159, de 2022)
 
@@ -4773,7 +4775,7 @@ a) de preços ou tarifas pela prestação eventual de serviços especiais relati
 
 b) de penalidades decorrentes de infrações à legislação municipal de iluminação pública.
 
-**Art. 466.** A fiscalização e o acompanhamento da arrecadação da Contribuição de Iluminação Pública competem à Secretaria Municipal de Finanças.
+~~**Art. 466.** A fiscalização e o acompanhamento da arrecadação da Contribuição de Iluminação Pública competem à Secretaria Municipal de Finanças.~~
 
 **Art. 466.** A fiscalização e o acompanhamento da arrecadação da Contribuição de Iluminação Pública competem à Secretaria Municipal de Iluminação Pública e à 187
 
@@ -4781,7 +4783,7 @@ PREFEITURA MUNICIPAL DE MACAPÁ
 
 Secretaria Municipal de Finanças. (Alteração feita pela Lei Complementar nº 159, de 2022)
 
-**Art. 467.** A arrecadação desta receita será efetuada pela concessionária de energia elétrica.
+~~**Art. 467.** A arrecadação desta receita será efetuada pela concessionária de energia elétrica.~~
 
 **Art. 467.** A arrecadação desta receita será efetuada pela concessionária de energia elétrica, através de contrato de prestação de serviço com a Secretaria Municipal de Iluminação Pública. (Alteração feita pela Lei Complementar nº 159, de 2022)
 

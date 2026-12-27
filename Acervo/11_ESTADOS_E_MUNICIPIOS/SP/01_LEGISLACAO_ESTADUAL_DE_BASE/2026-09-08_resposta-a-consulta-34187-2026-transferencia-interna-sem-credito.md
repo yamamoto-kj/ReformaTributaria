@@ -4,7 +4,7 @@ norma: "Resposta à Consulta nº 34187/2026, de 2026-09-08 (SP): transferência 
 area: "ICMS: Estado SP"
 aplicacao_pratica: "Advocacia tributária (contencioso e consultivo), contabilidade e departamento fiscal, planejamento tributário, fisco, procuradoria e julgadores administrativos"
 otimizado_para_ia: true
-ementa: "Na transferência interna a loja pode manter o crédito no remetente: CFOP 5.152, CST 41 e sem vICMS."
+ementa: "Na transferência interna a loja pode manter o crédito no remetente: CFOP 5.152, CST 41 e sem vICMS. Se a mercadoria for depois para loja de outro estado, levar o crédito é obrigatório (item 10.2)."
 orgao: "SEFAZ-SP"
 ente: "Estado SP"
 fonte: "https://legislacao.fazenda.sp.gov.br/Paginas/RC34187_2026.aspx"

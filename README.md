@@ -533,6 +533,8 @@ O texto que o original traz riscado foi retirado e não vale: no `.md` ele apare
 
 As duas verificações cobrem só as pastas 05 e 16, e só enxergam o `.md` com marca de página (`<!-- página N -->`). Na pasta 05 ficaram de fora 24 documentos de `01_NOTAS_TECNICAS_E_INFORMES_TECNICOS`, com o aviso **"Conversão antiga: leia no PDF"**, porque neles o texto riscado, se houver, aparece como se valesse; e 7 atos de `02_RESOLUCOES_PORTARIAS_E_ATOS`, em que o PDF não risca nada. Também ficaram de fora 4 atos da mesma pasta sem PDF no repositório (resoluções 4, 6, 7 e 8 do CGNFS-e) e o Anexo II do MDF-e (DAMDFE v3.00b), que vem de Word.
 
+Em 27/12/2026, a procura de texto riscado chegou às pastas 03, 08 e 11: 229 PDFs lidos (38, 124 e 67). Em 70 documentos o risco foi marcado palavra por palavra a partir do PDF, com o aviso **"Texto riscado"** no alto; quase todos são normas contábeis do CFC (pasta 08) e leis municipais (pasta 11), que mostram a redação antiga riscada ao lado da nova. O que não foi localizado no texto (menos de 1% das palavras riscadas) está numa lista no fim do documento, com a página do PDF. Em 20 desses PDFs há página escaneada, sem camada de texto (13 são assim por inteiro), em que esta procura não enxerga risco. Faltam 289 PDFs: 16 da pasta 03, 143 da 11 (entre eles as normas do Pará, cujo site não abriu nesse dia) e 130 da 12.
+
 ## Pendências conhecidas
 
 - 2350 de 2871 `.md` com URL têm original; faltam 521 (ver `status` no índice).

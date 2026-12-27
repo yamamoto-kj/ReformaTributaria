@@ -20,6 +20,8 @@ palavras_chave:
 
 # Lei (Codigo Tributario Municipal) nº 1.697, de 1983-12-20 (manaus-am)
 
+> **Texto riscado.** O que o PDF original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 27/12/2026 comparando com o PDF.
+
 CÂMARA MUNICIPAL DE MANAUS DIRETORIA LEGISLATIVA
 
 LEI N. 1697 DE 20 DE DEZEMBRO DE 1983 (DOE 28.12.1983 – N. 25.408 – ANO XC) DISPÕE sobre o Código Tributário do Município e dá outras providências. O PREFEITO MUNICIPAL DE MANAUS, usando de atribuições que lhe são conferidas pelo artigo 21, inciso II, da Lei Municipal n. 1073, de 16.11.73 (LEI ORGÂNICA DO MUNICÍPIO DE MANAUS), FAÇO SABER que o Poder Legislativo decretou e eu sanciono a seguinte LEI:
@@ -118,11 +120,11 @@ II – alinhamento e localização.
 
 **Art. 12.** O Poder Executivo poderá atualizar, por Decreto, a base imponível do imposto, mediante a aplicação do índice de variação das Obrigações Reajustáveis do Tesouro Nacional (ORTN), desde que não tenha sido atualizado monetariamente a Planta de Valores Imobiliários. Seção III Alíquotas
 
-**Art. 13.** As alíquotas do imposto são:
+~~**Art. 13.** As alíquotas do imposto são:~~
 
 **Art. 13.** As alíquotas do Imposto são as seguintes: (Redação dada pela Lei n. 1748, de 17.12.1984).
 
-I – para imóvel edificado, por metro quadrado de área construída:
+~~I – para imóvel edificado, por metro quadrado de área construída:~~
 
 I – um por cento (1%) para imóvel edificado; (Redação dada pela Lei n. 1748, de 17.12.1984).
 
@@ -134,7 +136,7 @@ c) de duzentos e um até trezentos e cinquenta metros quadrados: um vírgula vin
 
 d) acima de trezentos e cinquenta metros quadrados: um e meio por cento (1,5%).
 
-II – para imóvel edificado, independentemente da área construída, cujas atividades dêem origem ou concorram:
+~~II – para imóvel edificado, independentemente da área construída, cujas atividades dêem origem ou concorram:~~
 
 CÂMARA MUNICIPAL DE MANAUS DIRETORIA LEGISLATIVA
 
@@ -154,15 +156,15 @@ c) zona intermediária: dois por cento (2%).
 
 IV – para os imóveis não edificados com área superior a 100.000m², onde haja os requisitos mínimos de melhoramentos indicados no § 1.º, art. 32, do Código Tributário Nacional: cinco por cento (5%).
 
-§ 1.º A partir de 1985, as alíquotas aplicáveis nas hipóteses das letras b e c do inciso III, deste artigo, sofrerão aumento de um por cento (1%), anualmente, até atingir o limite de dez por cento (10%);
+~~§ 1.º A partir de 1985, as alíquotas aplicáveis nas hipóteses das letras b e c do inciso III, deste artigo, sofrerão aumento de um por cento (1%), anualmente, até atingir o limite de dez por cento (10%);~~
 
 § 1.º Toda gleba terá seu valor venal reduzido em até cinquenta por cento (50%), de acordo com sua área e conforme regulamento. (Redação dada pela Lei n. 1748, de 17.12.1984).
 
-§ 2.º A definição das zonas que tratam as alíneas a, b e c do inciso III deste artigo, será definida por ato do Poder Executivo.
+~~§ 2.º A definição das zonas que tratam as alíneas a, b e c do inciso III deste artigo, será definida por ato do Poder Executivo.~~
 
 § 2.º Entende-se por gleba, para os efeitos do parágrafo anterior, os imóveis não edificados com área igual ou superior a 10.000m2, situados em zona urbanizável ou de expansão urbana do Município. (Redação dada pela Lei n. 1748, de 17.12.1984).
 
-**Art. 14.** São considerados terrenos vagos, sujeitos à alíquota de cinco por cento (5%):
+~~**Art. 14.** São considerados terrenos vagos, sujeitos à alíquota de cinco por cento (5%):~~
 
 **Art. 14.** Os imóveis não edificados situados em área definida pelo Executivo Municipal, onde haja os requisitos mínimos de melhoramentos indicados no § 1.º, artigo 32, do Código Tributário Nacional serão lançados na alíquota de dois por cento (2%) com acréscimo progressivo de um por cento (1%) ao ano, até o máximo de dez por cento (10%). (Redação dada pela Lei n. 1748, de 17.12.1984).
 
@@ -182,7 +184,7 @@ CÂMARA MUNICIPAL DE MANAUS DIRETORIA LEGISLATIVA
 
 § 3.º O acréscimo progressivo será considerado em relação aos terrenos que, na data de ocorrência do fato imponível, estiverem com a construção paralisada há mais de três (03) meses consecutivos. (Incluído pela Lei n. 1748, de 17.12.1984).
 
-**Art. 15.** O valor mínimo do imposto imobiliário é de setenta por cento de uma Obrigação Reajustável do Tesouro Nacional (ORTN) e em nenhum caso poderá o valor do imposto lançado ser inferior ao do exercício financeiro anterior.
+~~**Art. 15.** O valor mínimo do imposto imobiliário é de setenta por cento de uma Obrigação Reajustável do Tesouro Nacional (ORTN) e em nenhum caso poderá o valor do imposto lançado ser inferior ao do exercício financeiro anterior.~~
 
 **Art. 15.** É considerado imóvel não edificado para efeito de incidência do imposto. (Redação dada pela Lei n. 1748, de 17.12.1984).
 
@@ -194,7 +196,7 @@ II – os imóveis cuja construção seja inferior a nove (09) vezes a área do 
 
 **Art. 17.** O lançamento do tributo e a notificação ao contribuinte serão objeto de matéria regulamentar.
 
-**Art. 18.** Poderá o Chefe do Executivo Municipal conceder reduções do imposto imobiliário, de até dez por cento (10%), se o recolhimento do tributo for efetuado de uma só vez nos prazos fixados no Decreto que conceder a redução.
+~~**Art. 18.** Poderá o Chefe do Executivo Municipal conceder reduções do imposto imobiliário, de até dez por cento (10%), se o recolhimento do tributo for efetuado de uma só vez nos prazos fixados no Decreto que conceder a redução.~~
 
 **Art. 18.** Poderá o Chefe do Executivo Municipal conceder desconto do imposto imobiliário, de até trinta por cento (30%), se o recolhimento for efetuado de uma só vez, nos prazos fixados no Decreto que conceder o desconto. (Redação dada pela Lei n. 1748, de 17.12.1984).
 
@@ -232,33 +234,33 @@ CAPÍTULO III IMPOSTO SOBRE SERVIÇOS Seção I Hipótese de Incidência
 
 **Art. 21.** O Imposto Sobre Serviços tem como hipótese de incidência a prestação, por empresas ou profissional autônomo, com ou sem estabelecimento fixo, de serviços não compreendidos na competência Impositiva da União ou dos Estados.
 
-**Parágrafo único.** O imposto incide sobre os serviços constantes da seguinte lista, ainda que a prestação dos mesmos envolva fornecimento de materiais: 1 – Médicos, dentistas e veterinários; 2 – Enfermeiros, protéticos (prótese dentária), obstetras, ortopédicos, fonoaudiólogos, psicólogos; 3 – Laboratórios de análises clínicas e eletricidades médica; 4 – Hospitais, sanatórios, ambulatórios, pronto-socorros, bancos de sangue, casas de saúde, casas de recuperação ou repouso sob orientação médica; 5 – Advogados ou provisionados; 6 – Agentes da propriedade industrial; 7 – Agentes da propriedade artística ou literária; 8 – Peritos e avaliadores; 9 – Tradutores e intérpretes; 10 – Despachantes; 11 – Economistas;
+~~**Parágrafo único.** O imposto incide sobre os serviços constantes da seguinte lista, ainda que a prestação dos mesmos envolva fornecimento de materiais: 1 – Médicos, dentistas e veterinários; 2 – Enfermeiros, protéticos (prótese dentária), obstetras, ortopédicos, fonoaudiólogos, psicólogos; 3 – Laboratórios de análises clínicas e eletricidades médica; 4 – Hospitais, sanatórios, ambulatórios, pronto-socorros, bancos de sangue, casas de saúde, casas de recuperação ou repouso sob orientação médica; 5 – Advogados ou provisionados; 6 – Agentes da propriedade industrial; 7 – Agentes da propriedade artística ou literária; 8 – Peritos e avaliadores; 9 – Tradutores e intérpretes; 10 – Despachantes; 11 – Economistas;~~
 
 CÂMARA MUNICIPAL DE MANAUS DIRETORIA LEGISLATIVA
 
-12 – Contadores, auditores, guarda-livros, e técnicos de contabilidade; 13 – Organização, programação, planejamento, assessoria, processamento de dados, consultoria técnica, financeira ou administrativa (exceto os serviços de assistência técnica prestados a terceiros e concernentes a ramos de indústria ou comércio explorados pelo prestador de serviços); 14 – Datilografia, estenografia, secretaria e expediente; 15 – Administração de bens ou negócios, inclusive consórcios ou fundos mútuos para aquisição de bens (não abrangidos os serviços executados por instituições financeiras); 16 – Recrutamento, colocação ou fornecimento de mão-de-obra, inclusive por empregados do prestador de serviços ou por trabalhadores avulsos por ele contratados; 17 – Engenheiros, arquitetos, urbanistas; 18 – Projetistas, calculistas, desenhistas técnicos; 19 – Execução, por administração, empreitada ou subempreitada, de construção civil, de obras hidráulicas e ou outras obras semelhantes, inclusive serviços auxiliares ou complementares (exceto o fornecimento de mercadorias produzidas pelo prestador dos serviços, fora do local da prestação dos serviços, que ficam sujeitos ao ICM; 20 – Demolição, conservação e reparação de edficícios (inclusive elevadores nele instalados), estradas, pontes e congêneres (exceto o fornecimento de mercadorias produzidas pelo prestador dos serviços, fora do local da prestação dos serviços, que ficam sujeitas ao ICM); 21 – Limpeza de imóveis; 22 – Respagem e lustração de assoalhos; 23 – Desinfecção e higienização; 24 – Lustração de bens móveis (quando o serviço for prestado a usuário final do projeto lustrado); 25 – Barbeiros, cabelereiros, manicures, pedicures, tratamento de pele e outros serviços de salões de beleza; 26 – Banhos, duchas, massagens, ginástica e congênere; 27 – Transporte e comunicações, de natureza estritamente municipal; 28 – Diversões públicas:
+~~12 – Contadores, auditores, guarda-livros, e técnicos de contabilidade; 13 – Organização, programação, planejamento, assessoria, processamento de dados, consultoria técnica, financeira ou administrativa (exceto os serviços de assistência técnica prestados a terceiros e concernentes a ramos de indústria ou comércio explorados pelo prestador de serviços); 14 – Datilografia, estenografia, secretaria e expediente; 15 – Administração de bens ou negócios, inclusive consórcios ou fundos mútuos para aquisição de bens (não abrangidos os serviços executados por instituições financeiras); 16 – Recrutamento, colocação ou fornecimento de mão-de-obra, inclusive por empregados do prestador de serviços ou por trabalhadores avulsos por ele contratados; 17 – Engenheiros, arquitetos, urbanistas; 18 – Projetistas, calculistas, desenhistas técnicos; 19 – Execução, por administração, empreitada ou subempreitada, de construção civil, de obras hidráulicas e ou outras obras semelhantes, inclusive serviços auxiliares ou complementares (exceto o fornecimento de mercadorias produzidas pelo prestador dos serviços, fora do local da prestação dos serviços, que ficam sujeitos ao ICM; 20 – Demolição, conservação e reparação de edficícios (inclusive elevadores nele instalados), estradas, pontes e congêneres (exceto o fornecimento de mercadorias produzidas pelo prestador dos serviços, fora do local da prestação dos serviços, que ficam sujeitas ao ICM); 21 – Limpeza de imóveis; 22 – Respagem e lustração de assoalhos; 23 – Desinfecção e higienização; 24 – Lustração de bens móveis (quando o serviço for prestado a usuário final do projeto lustrado); 25 – Barbeiros, cabelereiros, manicures, pedicures, tratamento de pele e outros serviços de salões de beleza; 26 – Banhos, duchas, massagens, ginástica e congênere; 27 – Transporte e comunicações, de natureza estritamente municipal; 28 – Diversões públicas:~~
 
-a) teatros, cinemas, circos, auditórios, parque de diversões, taxi-dancings e congêneres;
+~~a) teatros, cinemas, circos, auditórios, parque de diversões, taxi-dancings e congêneres;~~
 
-b) exposições com cobrança de ingresso;
+~~b) exposições com cobrança de ingresso;~~
 
-c) bilhares, boliches e outros jogos permitidos;
+~~c) bilhares, boliches e outros jogos permitidos;~~
 
-d) bailes, shows, festivais, recitais e congêneres;
+~~d) bailes, shows, festivais, recitais e congêneres;~~
 
-e) competições esportivas ou de destreza física ou intelectual, com ou sem participação de espectadores, inclusive as realizadas em auditórios de estações de rádio ou de televisão;
+~~e) competições esportivas ou de destreza física ou intelectual, com ou sem participação de espectadores, inclusive as realizadas em auditórios de estações de rádio ou de televisão;~~
 
-f) execução de música, individualmente ou por conjuntos;
+~~f) execução de música, individualmente ou por conjuntos;~~
 
-g) fornecimento de música mediante transmissão, por qualquer processo. 29 – Organização de festas, buffet, exceto o fornecimento de alimentos e bebidas, que ficam sujeitos ao ICM; 30 – Agências de turismo, passeios e excursões, guias de turismo; 31 – Intermediação, inclusive corretagem, de bens móveis e imóveis, exceto os serviços mencionados nos itens 58 e 59; 32 – Agenciamento e representação de qualquer natureza, não incluídos no item anterior e nos itens 58 e 59;
-
-CÂMARA MUNICIPAL DE MANAUS DIRETORIA LEGISLATIVA
-
-33 – Análises técnicas; 34 – Organização de feiras de amostra, congressos e congêneres; 35 – Propaganda e publicidade, inclusive planejamento de campanhas ou sistemas de publicidade, elaboração de desenhos, textos e demais materiais publicitários, divulgação de textos, desenhos e outros materiais de publicidade por qualquer meio; 36 – Armazéns gerais, armazéns frigoríficos e silos, carga e descarga, arrumação e guarda de bens, inclusive guarda-móveis e serviços correlatos; 37 – Depósitos de qualquer natureza (exceto depósitos feitos em bancos ou outras instituições financeiras); 38 – Guarda e estacionamento de veículos; 39 – Hospedagem em hotéis, pensões e congêneres (o valor da alimentação, quando incluído da diária ou mensalidade, fica sujeito ao Imposto Sobre Serviços); 40 – Lubrificação, limpeza e revisão de máquinas, aparelhos e equipamentos (quando a revisão implicar em conserto ou substituição de peças, aplica-se o disposto no item 41); 41 – Conserto e restauração de quaisquer objetos (exclusive, em qualquer caso, o fornecimento de peça e partes de máquinas e aparelhos, cujo valor fica sujeito ao ICM); 42 – Recondicionamento de motores (o valor das peças fornecidas pelo prestador do serviço fica sujeito ao ICM); 43 – Pintura (exceto os serviços relacionados com imóveis) de objetos não destinados a comercialização ou industrialização; 44 – Ensino de qualquer grau ou natureza; 45 – Alfaiates, modistas, costureiros, prestados ao usuário final, quando o material, salvo o de aviamento, seja fornecido pelo usuário); 46 – Tinturaria e lavanderia; 47 – Beneficiamento, lavagem, secagem, tingimento, galvanoplastia, acondicionamento e operações similares, de objetos não destinados a comercialização ou industrialização; 48 – Instalação e montagem de aparelhos, máquinas e equipamentos, prestados ao usuário final do serviço, exclusivamente com material por ele fornecido (excetua-se a prestação do serviço ao poder público, a autarquia, a empresa concessionária de produção de energia elétrica); 49 – Colocação de tapetes e cortinas com material fornecido pelo usuário final do serviço; 50 – Estúdios fotográficos e cinematográficos, inclusive revelação, ampliação, cópia e reprodução, estúdio de gravação e vídeo tapes para a televisão, estúdios fonográficos e de gravação de sons e ruídos, inclusive dublagem e mixagem sonora; 51 – Cópia de documentos e outros papéis, plantas e desenhos, por qualquer processo não incluído no item anterior; 52 – Locação de bens móveis; 53 – Composição gráfica, clicheria, zincografia, litografia e fotolitografia; 54 – Guarda, tratamento e amestramento de animais; 55 – Florestamento e reflorestamento; 56 – Paisagismo e decoração (exceto o material fornecido para execução, que fica sujeito ao ICM); 57 – Recauchutagem ou regeneração de pneumática;
+~~g) fornecimento de música mediante transmissão, por qualquer processo. 29 – Organização de festas, buffet, exceto o fornecimento de alimentos e bebidas, que ficam sujeitos ao ICM; 30 – Agências de turismo, passeios e excursões, guias de turismo; 31 – Intermediação, inclusive corretagem, de bens móveis e imóveis, exceto os serviços mencionados nos itens 58 e 59; 32 – Agenciamento e representação de qualquer natureza, não incluídos no item anterior e nos itens 58 e 59;~~
 
 CÂMARA MUNICIPAL DE MANAUS DIRETORIA LEGISLATIVA
 
-58 – Agenciamento, corretagem ou intermediação de câmbio e de seguros; 59 – Agenciamento, corretagem ou intermediação de títulos quaisquer (exceto os serviços executados por instituições financeiras, sociedades distribuidoras de títulos e valores e sociedades de corretores, regularmente autorizados a funcionar); 60 – Encadernação de livros e revistas; 61 – Aerofotogrametria; 62 – Cobranças, inclusive de direitos autorais; 63 – Distribuição de filmes cinematográficos e de vídeo-tapes; 64 – Distribuição de venda de bilhetes de loteria; 65 – Empresas funerárias; 66 – Taxidermista.
+~~33 – Análises técnicas; 34 – Organização de feiras de amostra, congressos e congêneres; 35 – Propaganda e publicidade, inclusive planejamento de campanhas ou sistemas de publicidade, elaboração de desenhos, textos e demais materiais publicitários, divulgação de textos, desenhos e outros materiais de publicidade por qualquer meio; 36 – Armazéns gerais, armazéns frigoríficos e silos, carga e descarga, arrumação e guarda de bens, inclusive guarda-móveis e serviços correlatos; 37 – Depósitos de qualquer natureza (exceto depósitos feitos em bancos ou outras instituições financeiras); 38 – Guarda e estacionamento de veículos; 39 – Hospedagem em hotéis, pensões e congêneres (o valor da alimentação, quando incluído da diária ou mensalidade, fica sujeito ao Imposto Sobre Serviços); 40 – Lubrificação, limpeza e revisão de máquinas, aparelhos e equipamentos (quando a revisão implicar em conserto ou substituição de peças, aplica-se o disposto no item 41); 41 – Conserto e restauração de quaisquer objetos (exclusive, em qualquer caso, o fornecimento de peça e partes de máquinas e aparelhos, cujo valor fica sujeito ao ICM); 42 – Recondicionamento de motores (o valor das peças fornecidas pelo prestador do serviço fica sujeito ao ICM); 43 – Pintura (exceto os serviços relacionados com imóveis) de objetos não destinados a comercialização ou industrialização; 44 – Ensino de qualquer grau ou natureza; 45 – Alfaiates, modistas, costureiros, prestados ao usuário final, quando o material, salvo o de aviamento, seja fornecido pelo usuário); 46 – Tinturaria e lavanderia; 47 – Beneficiamento, lavagem, secagem, tingimento, galvanoplastia, acondicionamento e operações similares, de objetos não destinados a comercialização ou industrialização; 48 – Instalação e montagem de aparelhos, máquinas e equipamentos, prestados ao usuário final do serviço, exclusivamente com material por ele fornecido (excetua-se a prestação do serviço ao poder público, a autarquia, a empresa concessionária de produção de energia elétrica); 49 – Colocação de tapetes e cortinas com material fornecido pelo usuário final do serviço; 50 – Estúdios fotográficos e cinematográficos, inclusive revelação, ampliação, cópia e reprodução, estúdio de gravação e vídeo tapes para a televisão, estúdios fonográficos e de gravação de sons e ruídos, inclusive dublagem e mixagem sonora; 51 – Cópia de documentos e outros papéis, plantas e desenhos, por qualquer processo não incluído no item anterior; 52 – Locação de bens móveis; 53 – Composição gráfica, clicheria, zincografia, litografia e fotolitografia; 54 – Guarda, tratamento e amestramento de animais; 55 – Florestamento e reflorestamento; 56 – Paisagismo e decoração (exceto o material fornecido para execução, que fica sujeito ao ICM); 57 – Recauchutagem ou regeneração de pneumática;~~
+
+CÂMARA MUNICIPAL DE MANAUS DIRETORIA LEGISLATIVA
+
+~~58 – Agenciamento, corretagem ou intermediação de câmbio e de seguros; 59 – Agenciamento, corretagem ou intermediação de títulos quaisquer (exceto os serviços executados por instituições financeiras, sociedades distribuidoras de títulos e valores e sociedades de corretores, regularmente autorizados a funcionar); 60 – Encadernação de livros e revistas; 61 – Aerofotogrametria; 62 – Cobranças, inclusive de direitos autorais; 63 – Distribuição de filmes cinematográficos e de vídeo-tapes; 64 – Distribuição de venda de bilhetes de loteria; 65 – Empresas funerárias; 66 – Taxidermista.~~
 
 **Parágrafo único.** O imposto incide sobre os serviços constantes da lista anexa, que faz parte integrante desta Lei. (Redação dada pela Lei n. 1947, de 18.12.1987). LISTA DE SERVIÇOS: (Redação dada pela Lei n. 1947, de 18.12.1987).
 
@@ -292,19 +294,19 @@ CÂMARA MUNICIPAL DE MANAUS DIRETORIA LEGISLATIVA
 
 95. Cobranças e recebimentos por conta de terceiros, inclusive direitos autorais, protestos de títulos, sustação de protestos, devolução de títulos não pagos, manutenção de títulos vencidos, fornecimentos de posição de cobrança ou recebimento e outros serviços correlatos da cobrança ou recebimento (este item abrange também os serviços prestados por instituições autorizadas a funcionar pelo Banco central). 96. Instituições financeiras autorizadas a funcionar pelo Banco central: fornecimento de talão de cheques; emissão de cheques administrativos; transferência de fundos; devolução de cheques; sustação de pagamento de cheques; ordens de pagamento e de créditos, por qualquer meio; emissão e renovação de cartões magnéticos; consultas em terminais eletrônicos; pagamentos por conta de terceiros, inclusive os feitos fora do estabelecimento; elaboração de ficha cadastral; aluguel de cofres, fornecimento de segunda via de avisos de lançamento de Extrato de Contas; emissão de carnês (neste item não esta abrangido o ressarcimento, a instituições financeiras, de gastos com portes do Correio, telegramas, telex e teleprocessamento, necessários à prestação dos serviços). 97. Transporte de natureza estritamente municipal. 98. Comunicações telefônicas de uma para outro aparelho dentro do mesmo Município. 99. Hospedagem em hotéis, motéis, pensões e congêneres (o valor da alimentação, quando incluído no preço da diária, fica sujeito ao imposto sobre serviço). 100. Distribuição de bens de terceiros em representação de qualquer natureza.
 
-**Art. 22.** Ficam também sujeitos ao imposto os serviços não enumerados na lista mas que, por sua natureza e características, assemelham-se a qualquer natureza e características a qualquer um dos que compõem cada item, desde que não constituam hipótese de incidência de tributo estadual ou federal.
+~~**Art. 22.** Ficam também sujeitos ao imposto os serviços não enumerados na lista mas que, por sua natureza e características, assemelham-se a qualquer natureza e características a qualquer um dos que compõem cada item, desde que não constituam hipótese de incidência de tributo estadual ou federal.~~
 
 **Art. 22.** Ficam também sujeitos ao imposto os serviços não enumerados na lista mas que, por sua natureza e características, são congêneres a qualquer um dos que compõem cada item, desde que não constituam hipóteses de incidência de tributo estadual ou federal. (Redação dada pela Lei n. 1947, de 18.12.1987).
 
-**Art. 23.** Para fins de ocorrência da hipótese de incidência do imposto, considera-se local de prestação de serviço:
+~~**Art. 23.** Para fins de ocorrência da hipótese de incidência do imposto, considera-se local de prestação de serviço:~~
 
 **Art. 23.** Para fins de ocorrência da hipótese de incidência do imposto, considera-se local de prestação de serviço: (Redação dada pela Lei n. 254, de 11.07.1994).
 
-I – o do estabelecimento prestador ou, na falta de estabelecimento, o do domicílio do prestador;
+~~I – o do estabelecimento prestador ou, na falta de estabelecimento, o do domicílio do prestador;~~
 
 I – o do estabelecimento prestador ou, na falta de estabelecimento, o do domicílio do prestador; (Redação dada pela Lei n. 254, de 11.07.1994).
 
-II – no caso de construção civil, o local onde se efetuar a prestação.
+~~II – no caso de construção civil, o local onde se efetuar a prestação.~~
 
 II – no caso de construção civil, o local onde se efetuar a prestação. (Redação dada pela Lei n. 254, de 11.07.1994).
 
@@ -360,45 +362,45 @@ Contribuintes Responsáveis
 
 **Art. 28** – As alíquotas do imposto são:
 
-I – construção civil e obras hidráulicas, propaganda e publicidade, serviços de leasing (itens 19, 10, 35, 52): dois por cento;
+~~I – construção civil e obras hidráulicas, propaganda e publicidade, serviços de leasing (itens 19, 10, 35, 52): dois por cento;~~
 
 I - ítens 32, 33, 34, 37, 85 e 86: dois por cento; (Redação dada pela Lei n. 1947, de 18.12.1987)
 
-II – hospitais e casas de saúde, representações comerciais e imobiliárias (item 4, 32): (três por cento)
+~~II – hospitais e casas de saúde, representações comerciais e imobiliárias (item 4, 32): (três por cento)~~
 
 II - ítens 2, 3, 5, 6, 9, 50 e 100: três por cento; (Redação dada pela Lei n. 1947, de 18.12.1987)
 
-III – diversões públicas (item 28): dez por cento;
+~~III – diversões públicas (item 28): dez por cento;~~
 
 III - ítem 60: dez por cento (Redação dada pela Lei n. 1947, de 18.12.1987)
 
-IV – demais atividades: cinco por cento.
+~~IV – demais atividades: cinco por cento.~~
 
 IV - demais ítens: cinco por cento. (Redação dada pela Lei n. 1947, de 18.12.1987)
 
-§ 1.º As prestações de serviços consistentes no trabalho pessoal do próprio contribuinte serão gravadas por tributo fixo anual, nos seguintes valores:
+~~§ 1.º As prestações de serviços consistentes no trabalho pessoal do próprio contribuinte serão gravadas por tributo fixo anual, nos seguintes valores:~~
 
 § 1.º As prestações de serviços consistentes no trabalho pessoal do próprio contribuinte serão gravadas por alíquota fixa anual nos seguintes valores: (Redação dada pela Lei n. 1947, de 18.12.1987)
 
-I – profissionais autônomos cuja atividade exija curso superior: dez Obrigações Reajustáveis do Tesouro Nacional;
+~~I – profissionais autônomos cuja atividade exija curso superior: dez Obrigações Reajustáveis do Tesouro Nacional;~~
 
 I - profissionais autônomos cuja atividade exija curso superior: quatro (4) Unidades Fiscais do Município; (Redação dada pela Lei n. 1947, de 18.12.1987)
 
-II – profissionais autônomos cuja atividade não exija curso superior: cinco ORTNs;
+~~II – profissionais autônomos cuja atividade não exija curso superior: cinco ORTNs;~~
 
 II - profissionais autônomos cuja atividade não exija curso superior: duas (2) Unidades Fiscais do Município. (Redação dada pela Lei n. 1947, de 18.12.1987)
 
-§ 2.º As sociedades profissionais, conforme a norma do § 30 do art. 9.º, do Decreto-Lei n. 406, de 31 de dezembro de 1968, pagarão o imposto na forma do parágrafo anterior, multiplicado pelo número de profissionais habilitados, sócios,
+~~§ 2.º As sociedades profissionais, conforme a norma do § 30 do art. 9.º, do Decreto-Lei n. 406, de 31 de dezembro de 1968, pagarão o imposto na forma do parágrafo anterior, multiplicado pelo número de profissionais habilitados, sócios,~~
 
 CÂMARA MUNICIPAL DE MANAUS DIRETORIA LEGISLATIVA
 
-empregados ou não que prestem serviços em nome da sociedade, desde que limitarem-se, na atividade, ao setor específico dos profissionais que a compõem, que devam ter habilitação profissional.
+~~empregados ou não que prestem serviços em nome da sociedade, desde que limitarem-se, na atividade, ao setor específico dos profissionais que a compõem, que devam ter habilitação profissional.~~
 
-§ 2.º Os serviços a que se referem os itens 01, 04, 08, 25, 52, 88, 89, 90, 91 e 92 na lista anexa quando prestados por sociedades, pagarão o imposto na forma do parágrafo anterior, calculado em relação a cada profissional habilitado, sócio, empregado ou não, e que em nome da sociedade preste serviços, embora assumindo responsabilidade pessoal, nos termos da lei aplicável. (Redação dada pela Lei n. 1947, de 18.12.1987). (Revogado pela Lei n. 323, de 27.01.1995).
+~~§ 2.º Os serviços a que se referem os itens 01, 04, 08, 25, 52, 88, 89, 90, 91 e 92 na lista anexa quando prestados por sociedades, pagarão o imposto na forma do parágrafo anterior, calculado em relação a cada profissional habilitado, sócio, empregado ou não, e que em nome da sociedade preste serviços, embora assumindo responsabilidade pessoal, nos termos da lei aplicável. (Redação dada pela Lei n. 1947, de 18.12.1987).~~ (Revogado pela Lei n. 323, de 27.01.1995).
 
-§ 3.º As sociedades profissionais em que exista sócio não habilitado à prestação de serviço terão seu imposto calculado no regime do art. 28 desta lei.
+~~§ 3.º As sociedades profissionais em que exista sócio não habilitado à prestação de serviço terão seu imposto calculado no regime do art. 28 desta lei.~~
 
-§ 3.º As sociedades profissionais em que exista sócio não habilitado à prestação de serviço terão seu imposto calculado pelo movimento econômico relativo a prestação de serviço. (Redação dada pela Lei n. 1947, de 18.12.1987). (Revogado pela Lei n. 323, de 27.01.1995).
+~~§ 3.º As sociedades profissionais em que exista sócio não habilitado à prestação de serviço terão seu imposto calculado pelo movimento econômico relativo a prestação de serviço. (Redação dada pela Lei n. 1947, de 18.12.1987).~~ (Revogado pela Lei n. 323, de 27.01.1995).
 
 § 4.º Os serviços prestados a terceiros, para efeito de comprovação dos fatos imponíveis citados nos itens 95 e 96, deverão considerar-se ocorridos com as informações prestadas pelas instituições financeiras na forma do inciso II do art. 197 da Lei n. 5.172 de 25.10.1966 (Código Tributário Nacional). (Incluído pela Lei n. 1947, de 18.12.1987).
 
@@ -410,7 +412,7 @@ empregados ou não que prestem serviços em nome da sociedade, desde que limitar
 
 **Art. 31.** Considera-se ocorrido o fato imponível quando consumada a atividade em que consiste a prestação do serviço.
 
-**Parágrafo único.** Nos casos dos §§ 1.º e 2.º do artigo 28, o fato imponível ocorre no dia primeiro de janeiro de cada exercício, ou, em se tratando de início de atividade, na data do pedido de inscrição no Cadastro.
+~~**Parágrafo único.** Nos casos dos §§ 1.º e 2.º do artigo 28, o fato imponível ocorre no dia primeiro de janeiro de cada exercício, ou, em se tratando de início de atividade, na data do pedido de inscrição no Cadastro.~~
 
 § 1.º Nos casos dos §§ 1.º e 2.º do artigo 28, o fato imponível ocorre no dia primeiro de janeiro de cada exercício, ou, em se tratando de início de atividade, na data do pedido de inscrição no Cadastro. (Parágrafo único transformado em § 1.º pela Lei n. 422, de 08.01.1998).
 
@@ -426,11 +428,11 @@ pelo Fisco Municipal, na forma estabelecida em regulamento. (Incluído pela Lei 
 
 **Art. 33.** Observadas as normas de lei complementar à Constituição, todos os serviços cuja prestação envolva fornecimento ou aplicação de materiais, bem ou coisas substanciais ou insumo, ficam também sujeitos ao Imposto Sobre Serviços.
 
-**Art. 34.** As sociedades ou firmas de engenharia ao prestarem serviços incluídos nos item 19 e 20 da lista de serviços deverão declarar e pagar mensalmente o imposto de modo separado, para cada obra.
+~~**Art. 34.** As sociedades ou firmas de engenharia ao prestarem serviços incluídos nos item 19 e 20 da lista de serviços deverão declarar e pagar mensalmente o imposto de modo separado, para cada obra.~~
 
 **Art. 34.** As empresas de obras de construção civil, hidráulica e assemelhada, ao prestarem serviços, deverão recolher mensalmente o imposto de modo separado para cada etapa da obra executada. (Redação dada pela Lei n. 254, de 11.07.1994).
 
-**Art. 35.** Os responsáveis pelos valores retidos deverão recolher o imposto até o dia 20 (vinte) do mês seguinte a que se referir a retenção, com menção do nome e endereço do respectivo contribuinte.
+~~**Art. 35.** Os responsáveis pelos valores retidos deverão recolher o imposto até o dia 20 (vinte) do mês seguinte a que se referir a retenção, com menção do nome e endereço do respectivo contribuinte.~~
 
 **Art. 35.** Os responsáveis pela retenção do Imposto Sobre Serviços previstos no artigo 27, deverão recolher o tributo retido aos cofres municipais, no prazo de até (05) cinco dias após o encerramento da quinzena em que se efetuou a retenção. (Redação dada pela Lei n. 254, de 11.07.1994).
 
@@ -438,7 +440,7 @@ pelo Fisco Municipal, na forma estabelecida em regulamento. (Incluído pela Lei 
 
 **Art. 37.** Ficam isentos do Imposto Sobre Serviços de Qualquer Natureza:
 
-I – os serviços relacionados diretamente com a Zona Franca de Manaus, desde que estejam dentro do conceito desta, estabelecidos pelos artigos 1.º e 3.º do Decreto-Lei n. 288, de 28 de fevereiro de 1967, devidamente comprovado pelo contribuinte mediante requerimento; (Revogado pela Lei n. 2054, de 28.12.1989).
+~~I – os serviços relacionados diretamente com a Zona Franca de Manaus, desde que estejam dentro do conceito desta, estabelecidos pelos artigos 1.º e 3.º do Decreto-Lei n. 288, de 28 de fevereiro de 1967, devidamente comprovado pelo contribuinte mediante requerimento;~~ (Revogado pela Lei n. 2054, de 28.12.1989).
 
 II – os serviços ligados às atividades culturais relacionados ao ensino e à promoção das artes em geral, inclusive artesanato e outras modalidades de arte popular regional;
 
@@ -454,7 +456,7 @@ CÂMARA MUNICIPAL DE MANAUS DIRETORIA LEGISLATIVA
 
 I – para os serviços de qualquer grau ou natureza de ensino prestados por estabelecimentos particulares, que venham celebrar convênio com o Município para franquia de, no mínimo, 20% (vinte por cento) de bolsas de estudos em relação à disponibilidade de vagas;
 
-II – para serviços de hospitais, clínicas e pronto-socorros que venham celebrar convênio com o Município para franquia de leitos e assistência Médica a pessoa carentes de recursos, com absorção de, no mínimo, 20% (vinte por cento) do limite e disponibilidade de internação;
+~~II – para serviços de hospitais, clínicas e pronto-socorros que venham celebrar convênio com o Município para franquia de leitos e assistência Médica a pessoa carentes de recursos, com absorção de, no mínimo, 20% (vinte por cento) do limite e disponibilidade de internação;~~
 
 II – para serviços de hospitais, clínicas, sanatórios, laboratórios de análise, ambulatórios, prontos-socorros, manicômios, casas de saúde, de repouso e de recuperação e congêneres, que venham celebrar convênio com o Município para franquia de leitos e assistência médica a pessoas carentes de recursos com absorção de, no mínimo, 20% (vinte por cento) do limite e disponibilidade de internação. (Redação dada pela Lei n. 1947, de 18.12.1987).
 
@@ -464,39 +466,39 @@ II – para serviços de hospitais, clínicas, sanatórios, laboratórios de an�
 
 **Art. 40.** As isenções serão concedidas mediante requerimento do interessado, que deverá atender às exigências regulamentares.
 
-CAPÍTULO IV TAXAS DE SERVIÇOS PÚBLICOS Seção I Hipótese de Incidência
+CAPÍTULO IV TAXAS DE SERVIÇOS PÚBLICOS ~~Seção I Hipótese de Incidência~~
 
-**Art. 41.** A hipótese de incidência das Taxas de Serviços Públicos é a utilização, efetiva ou potencial, dos serviços de coleta de lixo, iluminação pública, conservação de vias e logradouros públicos e limpeza pública prestados pelo Município ao contribuinte ou colocados a sua disposição, com regularidade necessária.
+~~**Art. 41.** A hipótese de incidência das Taxas de Serviços Públicos é a utilização, efetiva ou potencial, dos serviços de coleta de lixo, iluminação pública, conservação de vias e logradouros públicos e limpeza pública prestados pelo Município ao contribuinte ou colocados a sua disposição, com regularidade necessária.~~
 
-**Art. 41.** A hipótese de incidência das Taxas de Serviços Públicos é a utilização, efetiva ou potencial, dos serviços de coleta de lixo, iluminação pública, conservação de vias e logradouros públicos, limpeza pública e segurança contra incêndio prestados pelo Município ao contribuinte ou colocados à disposição, com regularidade necessária. (Redação dada pela Lei n. 1788, de 10.12.1985).
+~~**Art. 41.** A hipótese de incidência das Taxas de Serviços Públicos é a utilização, efetiva ou potencial, dos serviços de coleta de lixo, iluminação pública, conservação de vias e logradouros públicos, limpeza pública e segurança contra incêndio prestados pelo Município ao contribuinte ou colocados à disposição, com regularidade necessária. (Redação dada pela Lei n. 1788, de 10.12.1985).~~
 
 CÂMARA MUNICIPAL DE MANAUS DIRETORIA LEGISLATIVA
 
-§ 1.º Entende-se por serviços de coleta de lixo a remoção periódica de lixo gerado em imóvel edificado.
+~~§ 1.º Entende-se por serviços de coleta de lixo a remoção periódica de lixo gerado em imóvel edificado.~~
 
-§ 2.º Entende-se por serviço de iluminação pública o fornecimento de energia nas vias e logradouros públicos;
+~~§ 2.º Entende-se por serviço de iluminação pública o fornecimento de energia nas vias e logradouros públicos;~~
 
-§ 3.º Entende-se por serviço de conservação de vias e logradouros públicos a reparação e manutenção de ruas, estradas municipais, praças, jardins e similares, que visam a manter ou melhorar as condições de utilização desses locais, como sejam:
+~~§ 3.º Entende-se por serviço de conservação de vias e logradouros públicos a reparação e manutenção de ruas, estradas municipais, praças, jardins e similares, que visam a manter ou melhorar as condições de utilização desses locais, como sejam:~~
 
-a) raspagem do leito carroçável, com uso de ferramentas ou máquinas;
+~~a) raspagem do leito carroçável, com uso de ferramentas ou máquinas;~~
 
-b) conservação e reparação do calçamento;
+~~b) conservação e reparação do calçamento;~~
 
-c) recondicionamento do meio-fio;
+~~c) recondicionamento do meio-fio;~~
 
-d) melhoramento ou manutenção de “mata-burros”, acostamentos, sinalização e similares;
+~~d) melhoramento ou manutenção de “mata-burros”, acostamentos, sinalização e similares;~~
 
-e) desobstrução, aterros de reparação e serviços correlatos;
+~~e) desobstrução, aterros de reparação e serviços correlatos;~~
 
-f) sustentação e fixação de encostos laterais, remoção de barreiras;
+~~f) sustentação e fixação de encostos laterais, remoção de barreiras;~~
 
-g) fixação, poda e tratamento de árvores e plantas ornamentais e serviços correlatos;
+~~g) fixação, poda e tratamento de árvores e plantas ornamentais e serviços correlatos;~~
 
-h) manutenção de lagos e fontes.
+~~h) manutenção de lagos e fontes.~~
 
-§ 4.º Entende-se por serviços de limpeza pública os realizados em vias e logradouros públicos, que consistem em varrição, lavagem e desobstrução de bueiros, bocas de lobo, galerias de água pluviais e córregos, capinação, desinfecção de locais insalubres.
+~~§ 4.º Entende-se por serviços de limpeza pública os realizados em vias e logradouros públicos, que consistem em varrição, lavagem e desobstrução de bueiros, bocas de lobo, galerias de água pluviais e córregos, capinação, desinfecção de locais insalubres.~~
 
-§ 5.º Entende-se por serviços de segurança contra incêndio o prestado pelo Corpo de Bombeiros. (Incluído pela Lei n. 1788, de 10.12.1985). Seção I Hipótese de Incidência (Redação dada pela Lei Complementar n. 011, de 27.12.2018).
+~~§ 5.º Entende-se por serviços de segurança contra incêndio o prestado pelo Corpo de Bombeiros. (Incluído pela Lei n. 1788, de 10.12.1985).~~ Seção I Hipótese de Incidência (Redação dada pela Lei Complementar n. 011, de 27.12.2018).
 
 **Art. 41.** As taxas decorrentes da utilização efetiva ou potencial de serviços públicos específicos e divisíveis, prestados ao contribuinte ou postos a sua disposição, de que trata o art. 2.º, inciso II, alínea “a”, e as respectivas hipóteses de incidência, serão cobradas dos seguintes serviços:
 
@@ -522,47 +524,47 @@ c) prestação de serviços específicos de cópias físicas ou digitais, segund
 
 § 1.º A taxa prevista no inciso I poderá ser cobrada pela utilização efetiva ou potencial, com a disponibilização efetiva dos serviços nele indicados, e as taxas listadas nos incisos de II a V, somente quando da prestação efetiva dos serviços neles descritos aos contribuintes solicitantes.
 
-§ 2.º A taxa prevista no inciso IV não incide sobre formalização remota, não presencial, de processo administrativo eletrônico. Seção II Contribuinte
+§ 2.º A taxa prevista no inciso IV não incide sobre formalização remota, não presencial, de processo administrativo eletrônico. ~~Seção II Contribuinte~~
 
-**Art. 42.** Contribuinte das Taxas de Serviços públicos é o proprietário, o titular do domínio útil ou o possuidor a qualquer título de bem imóvel, situado em local onde o Município mantenha um dos serviços referidos no artigo anterior. Seção II Contribuinte (Redação dada pela Lei Complementar n. 011, de 27.12.2018).
+~~**Art. 42.** Contribuinte das Taxas de Serviços públicos é o proprietário, o titular do domínio útil ou o possuidor a qualquer título de bem imóvel, situado em local onde o Município mantenha um dos serviços referidos no artigo anterior.~~ Seção II Contribuinte (Redação dada pela Lei Complementar n. 011, de 27.12.2018).
 
 **Art. 42.** O contribuinte da Taxa de Serviços Públicos é:
 
 I – o proprietário, o titular do domínio útil ou possuidor a qualquer título de bem imóvel situado em local onde o Município disponibilize a coleta dos resíduos sólidos domiciliares, para o caso da taxa indicada no inciso I do art. 41;
 
-II – o requerente dos serviços no caso das taxas listadas nos incisos II a V. Seção III Base Imponível
+II – o requerente dos serviços no caso das taxas listadas nos incisos II a V. ~~Seção III Base Imponível~~
 
-**Art. 43.** A base imponível das Taxas de Serviços é o valor estimado de cada serviço.
+~~**Art. 43.** A base imponível das Taxas de Serviços é o valor estimado de cada serviço.~~
 
-**Art. 43.** A base imponível das Taxas de Serviços é o valor estimado dos serviços utilizados pelo contribuinte ou colocados a sua disposição. (Redação dada pela Lei n. 1748, de 17.12.1984).
+~~**Art. 43.** A base imponível das Taxas de Serviços é o valor estimado dos serviços utilizados pelo contribuinte ou colocados a sua disposição. (Redação dada pela Lei n. 1748, de 17.12.1984).~~
 
-**Art. 44.** Na taxa de coleta de lixo, a unidade de valor estimado poderá variar em função da coleta ser relativa a imóvel residencial, ou não.
+~~**Art. 44.** Na taxa de coleta de lixo, a unidade de valor estimado poderá variar em função da coleta ser relativa a imóvel residencial, ou não.~~
 
-**Art. 45.** As taxas serão lançadas anualmente, em nome do contribuinte e serão pagas de uma vez ou parceladamente, na forma e prazos regulamentares.
+~~**Art. 45.** As taxas serão lançadas anualmente, em nome do contribuinte e serão pagas de uma vez ou parceladamente, na forma e prazos regulamentares.~~
 
 CÂMARA MUNICIPAL DE MANAUS DIRETORIA LEGISLATIVA
 
-**Art. 46.** A fixação da unidade de valor estimado levará em conta, para taxa, os preços correntes de mercado, as despesas realizadas no exercício anterior para prestação de cada serviço e outros dados pertinentes para avaliar a atuação do Poder Público.
+~~**Art. 46.** A fixação da unidade de valor estimado levará em conta, para taxa, os preços correntes de mercado, as despesas realizadas no exercício anterior para prestação de cada serviço e outros dados pertinentes para avaliar a atuação do Poder Público.~~
 
-§ 1.º Na fixação da unidade de valor, o Poder Executivo não poderá ultrapassar, em cada exercício, os seguintes valores: (Revogado pela Lei n. 2058, de 28.12.1989).
+~~§ 1.º Na fixação da unidade de valor, o Poder Executivo não poderá ultrapassar, em cada exercício, os seguintes valores: (Revogado pela Lei n. 2058, de 28.12.1989).~~
 
-I – limpeza pública: 03 ORTNs; (Revogado pela Lei n. 2058, de 28.12.1989).
+~~I – limpeza pública: 03 ORTNs; (Revogado pela Lei n. 2058, de 28.12.1989).~~
 
-II – coleta de lixo: (Revogado pela Lei n. 2058, de 28.12.1989).
+~~II – coleta de lixo: (Revogado pela Lei n. 2058, de 28.12.1989).~~
 
-a) imóvel de uso residencial e de uso misto: 03 ORTNs; (Revogado pela Lei n. 2058, de 28.12.1989).
+~~a) imóvel de uso residencial e de uso misto: 03 ORTNs; (Revogado pela Lei n. 2058, de 28.12.1989~~).
 
-b) imóvel de uso não residencial: 06 ORTNs. (Revogado pela Lei n. 2058, de 28.12.1989).
+~~b) imóvel de uso não residencial: 06 ORTNs. (Revogado pela Lei n. 2058, de 28.12.1989~~).
 
-III - segurança contra incêndio: 03 ORTN´s. (Incluído pela Lei n. 1788, de 10.12.1985) (Revogado pela Lei n. 2058, de 28.12.1989).
+~~III - segurança contra incêndio: 03 ORTN´s. (Incluído pela Lei n. 1788, de 10.12.1985) (Revogado pela Lei n. 2058, de 28.12.1989).~~
 
-§ 2.º A taxa de iluminação pública continuará a ser cobrada na forma da Lei n. 1185, de 02 de dezembro de 1974, com a respectiva “Tabela”, que define as Faixas de Consumo (Kwh) para consumidor residencial e não residencial e aplicação da base imponível observado o disposto no art. 100 do presente Código Tributário.
+~~§ 2.º A taxa de iluminação pública continuará a ser cobrada na forma da Lei n. 1185, de 02 de dezembro de 1974, com a respectiva “Tabela”, que define as Faixas de Consumo (Kwh) para consumidor residencial e não residencial e aplicação da base imponível observado o disposto no art. 100 do presente Código Tributário.~~
 
-§ 2.º A taxa de iluminação pública continuará, a ser cobrada na forma das Leis n. 1.185, de 02 de dezembro de 1974, e 1.250, de 29 de dezembro de 1975, com a respectiva “Tabela que define as Faixas de Consumo para consumidor residencial e não residencial e aplicação da base imponível observado o disposto no art. 100 do presente Código Tributário. (Redação dada pela Lei n. 1748, de 17.12.1984).
+~~§ 2.º A taxa de iluminação pública continuará, a ser cobrada na forma das Leis n. 1.185, de 02 de dezembro de 1974, e 1.250, de 29 de dezembro de 1975, com a respectiva “Tabela que define as Faixas de Consumo para consumidor residencial e não residencial e aplicação da base imponível observado o disposto no art. 100 do presente Código Tributário. (Redação dada pela Lei n. 1748, de 17.12.1984).~~
 
-**Art. 47.** Os valores dos serviços e limpeza e conservação pública e coleta de lixo consignados nas notificações de lançamento da Prefeitura, não poderão ultrapassar, em seu total, ao valor do imposto imobiliário. (Revogada pela Lei n. 1748, de 17.12.1984).
+~~**Art. 47.** Os valores dos serviços e limpeza e conservação pública e coleta de lixo consignados nas notificações de lançamento da Prefeitura, não poderão ultrapassar, em seu total, ao valor do imposto imobiliário. (Revogada pela Lei n. 1748, de 17.12.1984).~~
 
-**Art. 48.** As taxas de serviços públicos poderão ser lançadas juntamente com o imposto imobiliário. Seção III Base Imponível e Lançamento (Redação dada pela Lei Complementar n. 011, de 27.12.2018).
+~~**Art. 48.** As taxas de serviços públicos poderão ser lançadas juntamente com o imposto imobiliário.~~ Seção III Base Imponível e Lançamento (Redação dada pela Lei Complementar n. 011, de 27.12.2018).
 
 **Art. 43.** A base imponível das Taxas de Serviços é o valor estimado dos serviços utilizados pelo contribuinte ou colocados à sua disposição.
 
@@ -578,27 +580,27 @@ CÂMARA MUNICIPAL DE MANAUS DIRETORIA LEGISLATIVA
 
 **Art. 48.** As taxas de serviços públicos deverão ser lançadas pela autoridade fiscal competente, admitindo-se a gestão compartilhada entre órgãos da Administração Direta e Indireta quanto às atividades de arrecadação e de cobrança.
 
-CAPÍTULO V DAS TAXAS DE LICENÇA Seção I Hipótese de Incidência
+CAPÍTULO V DAS TAXAS DE LICENÇA ~~Seção I Hipótese de Incidência~~
 
-**Art. 49.** São taxas de licença as de:
+~~**Art. 49.** São taxas de licença as de:~~
 
-I – localização;
+~~I – localização;~~
 
-II – verificação de funcionamento regular;
+~~II – verificação de funcionamento regular;~~
 
-III – publicidade;
+~~III – publicidade;~~
 
-IV – execução de obras;
+~~IV – execução de obras;~~
 
-V – comércio em via pública;
+~~V – comércio em via pública;~~
 
-VI – vistoria de edificações.
+~~VI – vistoria de edificações.~~
 
-**Art. 50.** São hipóteses de incidência:
+~~**Art. 50.** São hipóteses de incidência:~~
 
-I – das taxas de localização, de publicidade, de licença para execução de obras, de comércio em via pública e de vistoria de edificações, o fato do contribuinte sujeitar-se à respectiva licença;
+~~I – das taxas de localização, de publicidade, de licença para execução de obras, de comércio em via pública e de vistoria de edificações, o fato do contribuinte sujeitar-se à respectiva licença;~~
 
-II – da taxa de verificação de funcionamento regular, o fato do contribuinte sujeitar-se a diligência efetuada em estabelecimento de qualquer natureza, visando a fiscalizar as atividades autorizadas. Seção I Hipótese de Incidência (Redação dada pela Lei Complementar n. 011, de 27.12.2018).
+~~II – da taxa de verificação de funcionamento regular, o fato do contribuinte sujeitar-se a diligência efetuada em estabelecimento de qualquer natureza, visando a fiscalizar as atividades autorizadas.~~ Seção I Hipótese de Incidência (Redação dada pela Lei Complementar n. 011, de 27.12.2018).
 
 **Art. 49.** O exercício do poder de polícia do Município relativos à segurança, higiene, saúde, ordem e tranquilidade públicas, propriedade, localização e ao funcionamento de estabelecimentos e atividades serão custeados em função da cobrança das seguintes taxas:
 
@@ -642,15 +644,15 @@ c) Licença Municipal de Operação;
 
 VII – TVS, o fato de o contribuinte sujeitar-se às atividades de controle e fiscalização dos estabelecimentos e das atividades sujeitas ao controle de higiene e segurança sanitária, em consonância com as regras estabelecidas na legislação sanitária pertinente;
 
-VIII – TLAC, o fato de o contribuinte sujeitar-se ao controle do cumprimento das diretrizes estabelecidas para a realização de obras e serviços em sepulturas nos cemitérios públicos. Seção II Sujeito Passivo
+VIII – TLAC, o fato de o contribuinte sujeitar-se ao controle do cumprimento das diretrizes estabelecidas para a realização de obras e serviços em sepulturas nos cemitérios públicos. ~~Seção II Sujeito Passivo~~
 
-**Art. 51.** É contribuinte:
+~~**Art. 51.** É contribuinte:~~
 
-I – das taxas de localização, de publicidade, de licença para execução de obras, de comércio em via pública e de vistoria de edificações, o beneficiário do ato concessivo.
+~~I – das taxas de localização, de publicidade, de licença para execução de obras, de comércio em via pública e de vistoria de edificações, o beneficiário do ato concessivo.~~
 
-II – da taxa de verificação de funcionamento regular, o titular do estabelecimento ou local a que se referir a diligência.
+~~II – da taxa de verificação de funcionamento regular, o titular do estabelecimento ou local a que se referir a diligência.~~
 
-**Parágrafo único.** Ficam sujeitos ao pagamento em dobro da taxa os anúncios referentes a bebidas alcoólicas e cigarros, bem como os redigidos em língua estrangeira. Seção II Sujeito Passivo (Redação dada pela Lei Complementar n. 011, de 27.12.2018).
+~~**Parágrafo único.** Ficam sujeitos ao pagamento em dobro da taxa os anúncios referentes a bebidas alcoólicas e cigarros, bem como os redigidos em língua estrangeira.~~ Seção II Sujeito Passivo (Redação dada pela Lei Complementar n. 011, de 27.12.2018).
 
 **Art. 51.** É contribuinte:
 
@@ -660,59 +662,59 @@ CÂMARA MUNICIPAL DE MANAUS DIRETORIA LEGISLATIVA
 
 II – da TVF e da TVS a pessoa titular do estabelecimento ou unidades de produção e auxiliares sujeitos à atividade de controle e fiscalização de funcionamento;
 
-III – da TLA o requerente, o beneficiário ou qualquer pessoa que exerça as atividades listadas na legislação sujeitas ao licenciamento ambiental. Seção III Base Imponível
+III – da TLA o requerente, o beneficiário ou qualquer pessoa que exerça as atividades listadas na legislação sujeitas ao licenciamento ambiental. ~~Seção III Base Imponível~~
 
-**Art. 52.** Base imponível das taxas de licença é o valor estimado das atividades de fiscalização realizadas pelo Município, no exercício regular do seu poder de polícia.
+~~**Art. 52.** Base imponível das taxas de licença é o valor estimado das atividades de fiscalização realizadas pelo Município, no exercício regular do seu poder de polícia.~~
 
-**Art. 53.** O Poder Executivo fixará em ato administrativo, a unidade de valor estimado para as atividades tendentes à realização do fato imponível de cada taxa, de tal modo que possa atender uma injustiça comutativa tributária.
+~~**Art. 53.** O Poder Executivo fixará em ato administrativo, a unidade de valor estimado para as atividades tendentes à realização do fato imponível de cada taxa, de tal modo que possa atender uma injustiça comutativa tributária.~~
 
-**Parágrafo único.** A unidade de valor será multiplicada:
+~~**Parágrafo único.** A unidade de valor será multiplicada:~~
 
-**Parágrafo único.** A unidade de valor terá como fatores multiplicativos, de acordo com o que dispuser o regulamento; (Redação dada pela Lei n. 1748, de 17.12.1984).
+~~**Parágrafo único.** A unidade de valor terá como fatores multiplicativos, de acordo com o que dispuser o regulamento; (Redação dada pela Lei n. 1748, de 17.12.1984).~~
 
-I – na taxa de localização, por local, postulado, de acordo com as características do setor urbano, zonas fiscais e categoria da edificação;
+~~I – na taxa de localização, por local, postulado, de acordo com as características do setor urbano, zonas fiscais e categoria da edificação;~~
 
-II – na taxa de verificação de funcionamento regular, pelo local fiscalizado e pelo número de atividades autorizadas no Alvará.
+~~II – na taxa de verificação de funcionamento regular, pelo local fiscalizado e pelo número de atividades autorizadas no Alvará.~~
 
-II – na taxa de verificação de funcionamento regular, pelo setor onde o estabelecimento estiver localizado e pela atividade autorizada no Alvará. (Redação dada pela Lei n. 1748, de 17.12.1984).
+~~II – na taxa de verificação de funcionamento regular, pelo setor onde o estabelecimento estiver localizado e pela atividade autorizada no Alvará. (Redação dada pela Lei n. 1748, de 17.12.1984).~~
 
-III – na taxa de publicidade pelo número, tamanho e local de apresentação dos anúncios;
+~~III – na taxa de publicidade pelo número, tamanho e local de apresentação dos anúncios;~~
 
-IV – na taxa de licença para execução de obras, pela área em metros quadrados das construções ou serviços projetados;
+~~IV – na taxa de licença para execução de obras, pela área em metros quadrados das construções ou serviços projetados;~~
 
-V – na taxa de comércio em via pública, por ato concessivo;
+~~V – na taxa de comércio em via pública, por ato concessivo;~~
 
-VI – na taxa de vistoria, pela área em metros quadrados da Edificação para a qual esse ato tenha sido requerido.
+~~VI – na taxa de vistoria, pela área em metros quadrados da Edificação para a qual esse ato tenha sido requerido.~~
 
-**Art. 54.** Em relação à execução de obras, arruamentos e loteamentos, não havendo disposição em contrário em legislação específica, a licença será cancelada se a sua execução não for iniciada dentro do prazo concedido no Alvará.
+~~**Art. 54.** Em relação à execução de obras, arruamentos e loteamentos, não havendo disposição em contrário em legislação específica, a licença será cancelada se a sua execução não for iniciada dentro do prazo concedido no Alvará.~~
 
-**Parágrafo único.** A licença poderá ser prorrogada, a requerimento do contribuinte, se o prazo concedido for insuficiente para a execução do projeto.
+~~**Parágrafo único.** A licença poderá ser prorrogada, a requerimento do contribuinte, se o prazo concedido for insuficiente para a execução do projeto.~~
 
-**Art. 55.** Haver à incidência de nova Taxa no mesmo exercício e será concedida, se for o caso, a respectiva licença, sempre que ocorrer mudança do ramo de atividade, modificação nas características do estabelecimento ou transferência local.
+~~**Art. 55.** Haver à incidência de nova Taxa no mesmo exercício e será concedida, se for o caso, a respectiva licença, sempre que ocorrer mudança do ramo de atividade, modificação nas características do estabelecimento ou transferência local.~~
 
-**Parágrafo único.** Quando forem constatadas quaisquer das irregularidades previstas neste artigo, o alvará respectivo será cancelado e o estabelecimento interditado, após (2) duas notificações sucessivas para regularização.
+~~**Parágrafo único.** Quando forem constatadas quaisquer das irregularidades previstas neste artigo, o alvará respectivo será cancelado e o estabelecimento interditado, após (2) duas notificações sucessivas para regularização.~~
 
 CÂMARA MUNICIPAL DE MANAUS DIRETORIA LEGISLATIVA
 
-**Art. 56.** A fixação da unidade de valor a que se refere o art. 53, levará em conta, para cada taxa, a complexidade dos trabalhos especializados e outros relevantes à realização dos fatos imponíveis.
+~~**Art. 56.** A fixação da unidade de valor a que se refere o art. 53, levará em conta, para cada taxa, a complexidade dos trabalhos especializados e outros relevantes à realização dos fatos imponíveis.~~
 
-**Parágrafo único.** Na fixação da unidade, o Poder Executivo não poderá ultrapassar dos seguintes valores:
+~~**Parágrafo único.** Na fixação da unidade, o Poder Executivo não poderá ultrapassar dos seguintes valores:~~
 
-I – localização e verificação de funcionamento: 1) pequenas atividades (até dez empregados) 04 ORTNs; 2) atividades médias (de onze a quarenta empregados): 08 ORTNs; 3) grandes atividades:
+~~I – localização e verificação de funcionamento: 1) pequenas atividades (até dez empregados) 04 ORTNs; 2) atividades médias (de onze a quarenta empregados): 08 ORTNs; 3) grandes atividades:~~
 
-a) de quarenta e um a cem empregados: 25 ORTNs;
+~~a) de quarenta e um a cem empregados: 25 ORTNs;~~
 
-b) de cento e um a quinhentos empregados: 50 ORTNs;
+~~b) de cento e um a quinhentos empregados: 50 ORTNs;~~
 
-c) de quinhentos e um a mil empregados: 75 ORTNs;
+~~c) de quinhentos e um a mil empregados: 75 ORTNs;~~
 
-d) de mil e um a dois mil empregados: 100 ORTNs;
+~~d) de mil e um a dois mil empregados: 100 ORTNs;~~
 
-e) acima de dois mil empregados: 150 ORTNs.
+~~e) acima de dois mil empregados: 150 ORTNs.~~
 
-**Art. 57.** As taxas de localização, de publicidade, de licença para execução de obras, de comércio em via pública e vistoria de edificações, serão lançadas logo após a expedição dos atos que constituem seus fatos imponíveis.
+~~**Art. 57.** As taxas de localização, de publicidade, de licença para execução de obras, de comércio em via pública e vistoria de edificações, serão lançadas logo após a expedição dos atos que constituem seus fatos imponíveis.~~
 
-**Art. 58.** As taxas de licença serão lançadas de ofício. Seção III Base Imponível e Lançamento (Redação dada pela Lei Complementar n. 011, de 27.12.2018)
+~~**Art. 58.** As taxas de licença serão lançadas de ofício.~~ Seção III Base Imponível e Lançamento (Redação dada pela Lei Complementar n. 011, de 27.12.2018)
 
 **Art. 52.** Base imponível das taxas de licença é o valor estimado das atividades de controle e fiscalização realizadas pelo Município no exercício regular de seu poder de polícia.
 
@@ -732,31 +734,31 @@ CÂMARA MUNICIPAL DE MANAUS DIRETORIA LEGISLATIVA
 
 CAPÍTULO VI CONTRIBUIÇÃO DE MELHORIA
 
-**Art. 59.** Hipótese de incidência da contribuição de melhoria é a valorização imobiliária causada por obra pública municipal.
+~~**Art. 59.** Hipótese de incidência da contribuição de melhoria é a valorização imobiliária causada por obra pública municipal.~~
 
-**Art. 59.** A Contribuição de Melhoria tem como hipótese de incidência a execução de Obras Públicas, das quais decorram benefícios a imóveis. (Redação dada pela Lei n. 1714, de 16.07.1984).
+~~**Art. 59.** A Contribuição de Melhoria tem como hipótese de incidência a execução de Obras Públicas, das quais decorram benefícios a imóveis.~~ (Redação dada pela Lei n. 1714, de 16.07.1984).
 
 **Art. 59.** A contribuição de melhoria tem como hipótese de incidência, o benefício recebido por imóvel em razão de obras públicas. (Redação dada pela Lei n. 1748, de 17.12.1984).
 
-**Art. 60.** Contribuinte é o proprietário, titular do domínio útil ou o possuidor a qualquer título do imóvel valorizado.
+~~**Art. 60.** Contribuinte é o proprietário, titular do domínio útil ou o possuidor a qualquer título do imóvel valorizado.~~
 
 **Art. 60.** Contribuinte é o proprietário, o titular do domínio útil ou o possuidor a qualquer título, do imóvel beneficiado. (Redação dada pela Lei n. 1748, de 17.12.1984).
 
-**Art. 61.** A contribuição de melhoria será calculada levando-se em conta o custo da obra pública, rateado entre os imóveis valorizados, proporcionalmente à testada ou área dos mesmos ou aos valores venais.
+~~**Art. 61.** A contribuição de melhoria será calculada levando-se em conta o custo da obra pública, rateado entre os imóveis valorizados, proporcionalmente à testada ou área dos mesmos ou aos valores venais.~~
 
-**Art. 61.** A Contribuição de Melhoria será calculada levando-se em conta o custo da obra pública, rateado entre imóveis beneficiados, proporcionalmente à testada ou área dos mesmos ou aos valores venais. (Redação dada pela Lei n. 1714, de 16.07.1984).
+~~**Art. 61.** A Contribuição de Melhoria será calculada levando-se em conta o custo da obra pública, rateado entre imóveis beneficiados, proporcionalmente à testada ou área dos mesmos ou aos valores venais.~~ (Redação dada pela Lei n. 1714, de 16.07.1984).
 
 **Art. 61.** A contribuição de melhoria terá como limite total a despesa realizada. (Redação dada pela Lei n. 1748, de 17.12.1984).
 
-**Parágrafo único.** O Poder Executivo, em regulamento, definirá os vários tipos de obras públicas sobre que incide a contribuição de melhoria.
+~~**Parágrafo único.** O Poder Executivo, em regulamento, definirá os vários tipos de obras públicas sobre que incide a contribuição de melhoria.~~
 
 **Parágrafo único.** Para efeito de determinação do limite total serão computadas as despesas de estudo, projeto, fiscalização, desapropriação, administração, execução e financiamento, inclusive prêmios de reembolso e outros de praxe em financiamento ou empréstimos, cujo valor será atualizado a época do lançamento. (Redação dada pela Lei n. 1748, de 17.12.1984).
 
-**Art. 62.** A contribuição não pode ser exigida de cada contribuinte em quantia superior ao acréscimo de valor que da obra resultar para o imóvel beneficiado.
+~~**Art. 62.** A contribuição não pode ser exigida de cada contribuinte em quantia superior ao acréscimo de valor que da obra resultar para o imóvel beneficiado.~~
 
 **Art. 62.** O Poder Executivo, em regulamento, definirá os vários tipos de obras públicas sobre as quais incide a contribuição de melhoria. (Redação dada pela Lei n. 1748, de 17.12.1984).
 
-**Art. 63.** Para cobrança da contribuição a autoridade administrativa deverá publicar edital, contendo os elementos mínimos previstos em lei complementar à Constituição.
+~~**Art. 63.** Para cobrança da contribuição a autoridade administrativa deverá publicar edital, contendo os elementos mínimos previstos em lei complementar à Constituição.~~
 
 **Art. 63.** Concluída a obra ou etapa, o Executivo publicará edital contendo: (Redação dada pela Lei n. 1748, de 17.12.1984).
 
@@ -776,7 +778,7 @@ CAPÍTULO VII DISPOSIÇÕES ESPECIAIS Seção I Isenções
 
 **Art. 65.** Ficam isentos:
 
-I – das taxas e da contribuição de melhoria, as pessoas jurídicas de direitos público, os templos de qualquer culto, as fundações e associações de natureza civil, sem fins lucrativos, quanto aos imóveis de seu domínio destinados ao uso ou prática de suas finalidades sociais;
+~~I – das taxas e da contribuição de melhoria, as pessoas jurídicas de direitos público, os templos de qualquer culto, as fundações e associações de natureza civil, sem fins lucrativos, quanto aos imóveis de seu domínio destinados ao uso ou prática de suas finalidades sociais;~~
 
 I – das taxas de serviços públicos e da contribuição da melhoria, as pessoas jurídicas de direito público, os templos de qualquer culto, as fundações e associações de natureza civil, sem fins lucrativos, quanto aos imóveis de seu domínio destinados ao uso e prática de suas finalidades sociais. (Redação dada pela Lei n. 1748, de 17.12.1984).
 
@@ -792,19 +794,19 @@ b) o servidor municipal, atendidas as condições do parágrafo único do art. 1
 
 **Art. 68.** Expirando o prazo de pagamento o crédito tributário será onerado de: (Vide Art. 3.º da Lei 422, de 08.01.1998).
 
-**Art. 68.** Expirado o prazo de pagamento, o crédito tributário será onerado de: (Redação dada pela Lei n. 1351, de 07.07.2009).
+~~**Art. 68.** Expirado o prazo de pagamento, o crédito tributário será onerado de:~~ (Redação dada pela Lei n. 1351, de 07.07.2009).
 
 **Art. 68.** Expirado o prazo de pagamento, o crédito tributário será onerado de: (Redação dada pela Lei n. 2198, de 29.12.2016). (Vide Art. 10 do Decreto 5014, de 19.01.2021).
 
 CÂMARA MUNICIPAL DE MANAUS DIRETORIA LEGISLATIVA
 
-I – multa moratória de quarenta por cento;
+~~I – multa moratória de quarenta por cento;~~
 
-I – multa de mora na seguinte forma: (Redação dada pela Lei n. 1748, de 17.12.1984).
+~~I – multa de mora na seguinte forma:~~ (Redação dada pela Lei n. 1748, de 17.12.1984).
 
-I – multa de mora, fracionada e adicionada diariamente até 120 dias, obedecido ao limite de 20% (vinte por cento). (Redação dada pela lei n. 1089, de 29.12.2006).
+~~I – multa de mora, fracionada e adicionada diariamente até 120 dias, obedecido ao limite de 20% (vinte por cento).~~ (Redação dada pela lei n. 1089, de 29.12.2006).
 
-I – multa de mora de 0,16% (zero vírgula dezesseis por cento) ao dia, até o limite de 20% (vinte por cento); (Redação dada pela lei n. 1351, de 07.07.2009). (Regulamentado pelos Decretos n. 2707, de 13.01.2014 e n. 3001, de 12.01.2015)
+~~I – multa de mora de 0,16% (zero vírgula dezesseis por cento) ao dia, até o limite de 20% (vinte por cento);~~ (Redação dada pela lei n. 1351, de 07.07.2009). (Regulamentado pelos Decretos n. 2707, de 13.01.2014 e n. 3001, de 12.01.2015)
 
 I – multa de mora de 0,33% (zero vírgula trinta e três por cento) por dia de atraso, até o limite de 20% (vinte por cento); (Redação dada pela Lei n. 2198, de 29.12.2016). (Regulamentado pelo Decreto n. 5014, de 19.01.2021)
 
@@ -816,9 +818,9 @@ c) de 61 a 90 dias de atraso – trinta por cento (30%); (Incluído pela Lei n. 
 
 d) acima de 90 dias de atraso – quarenta por cento (40%). (Incluído pela Lei n. 1748, de 17.12.1984).
 
-II – juros de mora à razão de um por cento ao mês calendário ou fração.
+~~II – juros de mora à razão de um por cento ao mês calendário ou fração.~~
 
-II – juros de mora de 0,67% (zero vírgula sessenta e sete por cento) ao mês calendário ou fração. (Redação dada pela lei n. 1351, de 07.07.2009). (Regulamentado pelos Decretos n. 2707, de 13.01.2014 e n. 3001, de 12.01.2015)
+~~II – juros de mora de 0,67% (zero vírgula sessenta e sete por cento) ao mês calendário ou fração.~~ (Redação dada pela lei n. 1351, de 07.07.2009). (Regulamentado pelos Decretos n. 2707, de 13.01.2014 e n. 3001, de 12.01.2015)
 
 II – juros de mora, à razão de 1,00% (um por cento) ao mês-calendário ou fração. (Redação dada pela Lei n. 2198, de 29.12.2016). (Regulamentado pelo Decreto n. 5014, de 19.01.2021)
 
@@ -830,7 +832,7 @@ I – por compensação, com créditos líquidos, certos e vencidos, do contribu
 
 II – por outras formas jurídicas de liquidação.
 
-§ 3.º A exemplo da faculdade prevista no art. 18 desta lei, em relação ao Imposto Imobiliário, o Chefe do Executivo Municipal poderá conceder redução de até 10% (dez por cento) do Imposto Sobre Serviços, Contribuição de Melhoria e Taxas, se o recolhimento for efetuado de uma só vez nos prazos fixados no Decreto que conceder o benefício.
+~~§ 3.º A exemplo da faculdade prevista no art. 18 desta lei, em relação ao Imposto Imobiliário, o Chefe do Executivo Municipal poderá conceder redução de até 10% (dez por cento) do Imposto Sobre Serviços, Contribuição de Melhoria e Taxas, se o recolhimento for efetuado de uma só vez nos prazos fixados no Decreto que conceder o benefício.~~
 
 § 3.º A exemplo da faculdade prevista no artigo 18 desta Lei, em relação ao Imposto Imobiliário, poderá o Chefe do Executivo Municipal conceder desconte de até trinta por cento (30%) do Imposto sobre Serviços, Contribuição de Melhoria e Taxas, se o recolhimento for efetuado de uma só vez, nos prazos fixados no Decreto que conceder o benefício. (Redação dada pela Lei n. 1748, de 17.12.1984). Seção III Correção Monetária
 
@@ -844,11 +846,11 @@ CÂMARA MUNICIPAL DE MANAUS DIRETORIA LEGISLATIVA
 
 **Art. 72.** Os infratores à lei tributária serão punidos com as seguintes penalidades:
 
-I – multa equivalente a cinco ORTN:
+~~I – multa equivalente a cinco ORTN:~~
 
 I – De 2 (duas) vezes o valor da UFM: (Redação dada pela Lei n. 1714, de 16.07.1984).
 
-a) deixar de inscrever-se no Cadastro Fiscal ou atualizá-lo, na forma e prazos fixados em regulamento;
+~~a) deixar de inscrever-se no Cadastro Fiscal ou atualizá-lo, na forma e prazos fixados em regulamento;~~
 
 a) A falta de inscrição ou comunicação de ocorrência de qualquer ato ou fato que venha modificar os dados da inscrição. (Redação dada pela Lei n. 1714, de 16.07.1984).
 
@@ -912,13 +914,13 @@ CÂMARA MUNICIPAL DE MANAUS DIRETORIA LEGISLATIVA
 
 **Parágrafo único.** Não se considera espontânea a denúncia apresentada após o início de procedimento administrativo ou medida de fiscalização, relacionados com a infração. Seção VI Procedimento Administrativo Fiscal
 
-**Art. 76.** A exigência do crédito tributário será formalizada em auto de infração ou notificação de lançamento.
+~~**Art. 76.** A exigência do crédito tributário será formalizada em auto de infração ou notificação de lançamento.~~
 
 **Art. 76.** O lançamento de crédito tributário ou de multa por infração por descumprimento de obrigação tributária principal ou acessória será formalizado em auto de infração ou notificação de lançamento. (Redação dada pela Lei n. 1186, de 31.12.2007).
 
 **Parágrafo único.** O lançamento referido neste artigo poderá ser efetuado de forma isolada, por verificação de infração específica à legislação tributária municipal, ou por período de fiscalização destacado em documento de Intimação ou Termo de Início de Ação Fiscal ou documento equivalente. (Incluído pela Lei n. 1186, de 31.12.2007).
 
-**Art. 77.** O auto de infração será lavrado no local da verificação e conterá:
+~~**Art. 77.** O auto de infração será lavrado no local da verificação e conterá:~~
 
 **Art. 77.** O Auto de Infração ou Notificação de Lançamento de Crédito Tributário e/ou Multa Fiscal será lavrado na Repartição Fiscal ou no Local de Verificação e conterá, dentre outros requisitos definidos em Regulamento: (Redação dada pela Lei n. 1186, de 31.12.2007).
 
@@ -966,19 +968,19 @@ Art. 79–A. O disposto no artigo 78 aplica-se somente às notificações de lan
 
 **Art. 84.** Da decisão caberá recursos voluntário, com efeito suspensivo, dentro dos trinta dias seguintes à ciência da decisão.
 
-**Art. 85.** A autoridade de primeira instância recorrerá de ofício sempre que exonerar o sujeito passivo do pagamento de tributo ou multas de valor originário superior a cem ORTN.
+~~**Art. 85.** A autoridade de primeira instância recorrerá de ofício sempre que exonerar o sujeito passivo do pagamento de tributo ou multas de valor originário superior a cem ORTN.~~
 
 **Art. 85.** A autoridade de primeira instância recorrerá de ofício sempre que exonerar o sujeito passivo do pagamento de tributo ou multas de valor originário superior a 100 Unidades Fiscais do Município – UFM. (Redação dada pela Lei n. 1186, de 31.12.2007).
 
 **Art. 86.** O julgamento do processo compete:
 
-I – em primeira instância: aos auditores fiscais;
+~~I – em primeira instância: aos auditores fiscais;~~
 
 I – em primeira instância – a Coordenadoria de Tributação. (Redação dada pela Lei n. 051, de 11.01.1991)
 
 II – em segunda instância: ao Conselho Municipal de Contribuintes.
 
-§ 1.º A Auditoria Fiscal e o Conselho Municipal de Contribuintes serão organizados por decreto.
+~~§ 1.º A Auditoria Fiscal e o Conselho Municipal de Contribuintes serão organizados por decreto.~~
 
 § 1.º A Coordenadoria de Tributação e o Conselho Municipal de Contribuintes serão organizados por Decreto. (Redação dada pela Lei n. 051, de 11.01.1991)
 
@@ -1038,7 +1040,7 @@ II – transacionar, na forma da lei civil, no sentido de pôr termo a litígio 
 
 III – conceder, por despacho fundamentado, remissão total ou parcial do crédito tributário, atendidas as condições estipuladas no artigo 172 da Lei n. 5.172, de 25 de outubro de 1966 (Código Tributário Nacional);
 
-IV – parcelar o recolhimento de crédito tributário nas condições que estabelecer;
+~~IV – parcelar o recolhimento de crédito tributário nas condições que estabelecer;~~
 
 IV – facultar, mediante regulamentação própria, o recolhimento de tributos através da rede bancária e mediante contrato, convênio ou credenciamento, em que estabeleça as respectivas condições. (Redação dada pela Lei n. 1748, de 17.12.1984).
 
@@ -1060,11 +1062,11 @@ II – nos preços de mercado, para os demais serviços.
 
 **Art. 100.** A Unidade Fiscal do Município de Manaus, é fixada em três (3) Obrigações Reajustáveis do Tesouro Nacional (ORTN) e servirá de cálculo para pagamento de tributos e penalidade nos casos de sua aplicação específica.
 
-**Parágrafo único.** A UFM será adotada em substituição aos índices oficiais e valores com base no salário-mínimo, que não ajustem a este Código, ficando revogadas tais procedimentos da legislação municipal, inclusive os que serviam para cálculo de pagamento em outras leis.
+~~**Parágrafo único.** A UFM será adotada em substituição aos índices oficiais e valores com base no salário-mínimo, que não ajustem a este Código, ficando revogadas tais procedimentos da legislação municipal, inclusive os que serviam para cálculo de pagamento em outras leis.~~
 
 **Parágrafo único.** A UFM será adotada em substituição aos valores estimados com base no salário mínimo. (Redação dada pela Lei n. 1748, de 17.12.1984).
 
-**Art. 101.** Ficam revogadas as isenções de tributos que, embora por prazo certo, tiveram o caráter de gratuidade, excluídas as que foram concedidas em leis especiais a pessoas sem fins lucrativos e aos contribuintes do Imposto Sobre Serviços, cuja isenção é mantida na forma prevista nos artigos 46 a 51 da Lei n. 1167, de 30 de novembro de 1973.
+~~**Art. 101.** Ficam revogadas as isenções de tributos que, embora por prazo certo, tiveram o caráter de gratuidade, excluídas as que foram concedidas em leis especiais a pessoas sem fins lucrativos e aos contribuintes do Imposto Sobre Serviços, cuja isenção é mantida na forma prevista nos artigos 46 a 51 da Lei n. 1167, de 30 de novembro de 1973.~~
 
 **Art. 101.** Ficam revogadas as isenções de tributos que, embora por prazo certo, se revistam de caráter de gratuidade, com exceção da do Imposto Sobre Serviços que continua a ser mantida na forma prevista nos artigos 46 a 51, da Lei n. 1.167, de 30 de novembro de 1973, bem assim revogadas as que se destinaram às pessoas sem capacidade contributiva, cujos bens imóveis estão alcançados pelos favores do Art. 20 do Código Tributário do Município. (Redação dada pela Lei n. 1748, de 17.12.1984).
 
