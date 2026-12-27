@@ -280,19 +280,19 @@ Em 01_LEIS_COMPLEMENTARES, a LC 123/2006 compilada e a LC 238/2026; em 02_RESOLU
 | normas.leg.br | 2 | [link](https://normas.leg.br/?urn=urn:lex:br:federal:lei.complementar:2026-10-21;238) |
 | pesquisa.in.gov.br | 1 | [link](https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=21&data=14/06/2019&captchafield=firstAccess) |
 
-### 08_TRIBUTOS_FEDERAIS (353 arquivos)
+### 08_TRIBUTOS_FEDERAIS (362 arquivos)
 
 IR e CSLL, PIS/Cofins, IPI, IOF, contribuições previdenciárias e a terceiros, ITR, CIDEs e taxas, aduaneiro (com atos da Receita, da Secex e da Gecex), contabilidade e obrigações acessórias (Normas Brasileiras de Contabilidade do CFC, atos do SPED e manuais e leiautes da ECD, ECF, EFD, EFD-Reinf e DCTFWeb; os do eSocial estão na pasta 16), regimes especiais
 
 | Origem | Arquivos | Exemplo |
 |---|---:|---|
 | www1.cfc.org.br | 115 | [link](https://www1.cfc.org.br/sisweb/SRE/docs/CTG2002.pdf) |
-| normasinternet2.receita.fazenda.gov.br | 110 | [link](https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/133782/visao/original) |
+| normasinternet2.receita.fazenda.gov.br | 111 | [link](https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/133782/visao/original) |
 | normas.leg.br | 77 | [link](https://normas.leg.br/?urn=urn:lex:br:federal:lei:1995-06-20;9065) |
-| www.in.gov.br | 26 | [link](https://www.in.gov.br/web/dou/-/instrucao-normativa-rfb-n-2.350-de-16-de-novembro-de-2026-744958349) |
-| sped.rfb.gov.br | 9 | [link](http://sped.rfb.gov.br/estatico/28/40FAAC1C636CC110D4C12D2790B43C641C6BCA/Manual%20da%20EFD-Reinf%20vers%c3%a3o%202.1.2.1.pdf) |
-| www.planalto.gov.br | 10 | [link](https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/decreto/d6306.htm) |
-| www.gov.br | 1 | [link](https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/manuais/manual-dctfweb/manual-dctfweb-atualizacao-janeiro2025_versao_final.pdf) |
+| www.in.gov.br | 29 | [link](https://www.in.gov.br/web/dou/-/instrucao-normativa-rfb-n-2.350-de-16-de-novembro-de-2026-744958349) |
+| sped.rfb.gov.br | 11 | [link](http://sped.rfb.gov.br/estatico/28/40FAAC1C636CC110D4C12D2790B43C641C6BCA/Manual%20da%20EFD-Reinf%20vers%c3%a3o%202.1.2.1.pdf) |
+| www.planalto.gov.br | 12 | [link](https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/decreto/d6306.htm) |
+| www.gov.br | 2 | [link](https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/manuais/manual-dctfweb/manual-dctfweb-atualizacao-janeiro2025_versao_final.pdf) |
 | www.confaz.fazenda.gov.br | 2 | [link](https://www.confaz.fazenda.gov.br/legislacao/ajustes/2009/AJ_002_09) |
 | pesquisa.in.gov.br | 2 | [link](https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=600&pagina=15&data=07/12/2026&totalArquivos=47) |
 | www2.camara.leg.br | 1 | [link](https://www2.camara.leg.br/legin/fed/medpro/2001/medidaprovisoria-2228-1-6-setembro-2001-404188-normaatualizada-pe.html) |
@@ -535,11 +535,11 @@ As duas verificações cobrem só as pastas 05 e 16, e só enxergam o `.md` com 
 
 Em 27/12/2026, a procura de texto riscado chegou às pastas 03, 08 e 11: 229 PDFs lidos (38, 124 e 67). Em 70 documentos o risco foi marcado palavra por palavra a partir do PDF, com o aviso **"Texto riscado"** no alto; quase todos são normas contábeis do CFC (pasta 08) e leis municipais (pasta 11), que mostram a redação antiga riscada ao lado da nova. O que não foi localizado no texto (menos de 1% das palavras riscadas) está numa lista no fim do documento, com a página do PDF. Em 20 desses PDFs há página escaneada, sem camada de texto (13 são assim por inteiro), em que esta procura não enxerga risco. Faltam 289 PDFs: 16 da pasta 03, 143 da 11 (entre eles as normas do Pará, cujo site não abriu nesse dia) e 130 da 12.
 
-Em 27/12/2026 as 194 leis e decretos do acervo que têm página no Planalto foram comparados com ela, à procura de redação dada em 2025 e 2026. Dez estavam atrasados e foram atualizados: Constituição (EC 143/2026), Leis Complementares 101, 224 e 235, Leis 9.393, 9.998, 11.941, 13.097 e 15.164 e Decreto 12.955 (com a retificação do DOU de 02/12/2026). Isso não quer dizer que as demais estejam em dia: o Planalto demora a incorporar o ato novo. Por isso os atos de 2025 e 2026 que estão no acervo também foram cruzados com as leis que eles alteram. Sete leis ainda não trazem uma mudança já publicada e dizem isso no campo `aviso`, com o ato, o artigo e a data: Leis Complementares 123 e 214 e Leis 7.689, 8.212, 11.033, 11.371 e 11.457. Ficou de fora do cruzamento o ato que não está no acervo. A comparação não cobriu mudanças de anos anteriores. Na Lei Complementar 224, a nota antes do art. 4º diz desde quando vale o corte de 20% e guarda a redação anterior.
+Em 27/12/2026 as 194 leis e decretos do acervo que têm página no Planalto foram comparados com ela, à procura de redação dada em 2025 e 2026. Dez estavam atrasados e foram atualizados: Constituição (EC 143/2026), Leis Complementares 101, 224 e 235, Leis 9.393, 9.998, 11.941, 13.097 e 15.164 e Decreto 12.955 (com a retificação do DOU de 02/12/2026). Isso não quer dizer que as demais estejam em dia: o Planalto demora a incorporar o ato novo. Por isso os atos de 2025 e 2026 que estão no acervo também foram cruzados com as leis que eles alteram. Nove leis ainda não trazem uma mudança já publicada, ou são afetadas por outra lei que não as altera de forma expressa, e dizem isso no campo `aviso`, com o ato, o artigo e a data: Leis Complementares 123 e 214 e Leis 7.689, 8.212, 8.213, 11.033, 11.371, 11.457 e 13.097. Ficou de fora do cruzamento o ato que não está no acervo. A comparação não cobriu mudanças de anos anteriores; dois erros antigos achados no caminho foram corrigidos (CPC, art. 1.041, § 2º, e Lei 12.546, art. 7º, § 10). Na Lei Complementar 224, a nota antes do art. 4º diz desde quando vale o corte de 20% e guarda a redação anterior.
 
 ## Pendências conhecidas
 
-- 2350 de 2871 `.md` com URL têm original; faltam 521 (ver `status` no índice).
+- 2359 de 2880 `.md` com URL têm original; faltam 521 (ver `status` no índice).
 - Os `.md` ainda não foram comparados com o texto dos originais, e nem todas as páginas HTML baixadas foram conferidas.
 - Fora do acervo: anexos em PDF das INs RFB 1.234, 1.500, 1.585, 1.700, 2.161 e 2.345 e da Portaria MF 3.709; as regras do Ceará (Decreto 36.368/2024) e do Maranhão (RICMS, Anexo 50) sobre transferência entre lojas da mesma empresa, porque em 27/12/2026 o Diário Oficial do Ceará recusou o acesso e o portal da SEFAZ-MA não mostrou o texto; Portaria CGIBS 15/2026, que só nomeia a Comissão de Ética; LC 240/2026; Portarias RFB 555/2025 e 715/2026; Portaria CGSN 59/2026; Lei 5.900/1996 e RICMS de Alagoas (o site da SEFAZ-AL recusou a conexão em 26/12/2026); Resolução GSEFAZ 9/2025 do Amazonas (o site não respondeu em 26/12/2026); os 141 anexos do RICMS do Maranhão; o texto do RICMS da Bahia até 31/12/2020, com as notas das alterações mais antigas ([PDF oficial](http://mbusca.sefaz.ba.gov.br/DITRI/normas_complementares/decretos/decreto_2012_13780_ricms_texto.pdf)); a Resolução SEFAZ-RJ 720/2014 consolidada, em página com captcha; Guia Prático da EFD 3.2.5.
 - O site de normas da Receita abre por programa em `https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/<número interno>/visao/original` (ou `/vigente`), e os anexos em `.../ato/<número interno>/anexo/<idArquivoBinario>`, número que vem na resposta da visão. O número interno não é o do ato. O DOU (in.gov.br) redireciona o acesso automático.
