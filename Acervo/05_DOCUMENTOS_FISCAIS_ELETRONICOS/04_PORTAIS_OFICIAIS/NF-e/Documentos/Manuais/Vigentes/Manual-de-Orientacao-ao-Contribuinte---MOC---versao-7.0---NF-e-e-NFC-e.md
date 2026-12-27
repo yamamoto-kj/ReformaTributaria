@@ -2,6 +2,7 @@
 
 > Conversão automática do PDF original `Manual-de-Orientacao-ao-Contribuinte---MOC---versao-7.0---NF-e-e-NFC-e.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
+> **Tabelas: leia no PDF.** Na conversão, linhas de tabela se partiram ou células se juntaram (páginas 19, 20, 72 a 77, 79, 80, 82, 88, 92, 97, 100 a 102, 118, 124, 135 e 136): a linha com o código pode trazer só o começo da regra, e a exceção, a condição ou o valor fica nas linhas de baixo, sem o código. Regra que começa numa página e continua no topo da seguinte, sem o código: página 76. Célula mesclada, com o código ou a UF só na primeira linha: páginas 60, 67, 68, 129, 136 e 148 a 150. Tabela sem linhas desenhadas, que a verificação não enxerga por inteiro: páginas 50, 52, 58, 59, 65 e 66. Páginas contadas pelo arquivo PDF; verificado em 26/12/2026.
 
 <!-- página 1 -->
 

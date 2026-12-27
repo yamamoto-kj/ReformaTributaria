@@ -2,6 +2,7 @@
 
 > Conversão automática do PDF original `Manual_DANFE_NFCe_Proposta_IBS_CBS_IS_v6.1.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
+> **Tabelas: leia no PDF.** Na conversão, linhas de tabela se partiram ou células se juntaram (páginas 2 e 33): a linha com o código pode trazer só o começo da regra, e a exceção, a condição ou o valor fica nas linhas de baixo, sem o código. Tabela sem linhas desenhadas, que a verificação não enxerga por inteiro: páginas 9, 27, 28, 36 e 37. Páginas contadas pelo arquivo PDF; verificado em 26/12/2026.
 
 <!-- página 1 -->
 

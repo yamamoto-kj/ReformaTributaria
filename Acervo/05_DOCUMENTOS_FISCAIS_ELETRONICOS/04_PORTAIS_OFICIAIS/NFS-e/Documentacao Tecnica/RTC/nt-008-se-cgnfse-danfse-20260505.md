@@ -2,6 +2,7 @@
 
 > Conversão automática do PDF original `nt-008-se-cgnfse-danfse-20260505.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
+> **Tabelas: leia no PDF.** Na conversão, linhas de tabela se partiram ou células se juntaram (páginas 16 e 18 a 20): a linha com o código pode trazer só o começo da regra, e a exceção, a condição ou o valor fica nas linhas de baixo, sem o código. Páginas contadas pelo arquivo PDF; verificado em 26/12/2026.
 
 <!-- página 1 -->
 

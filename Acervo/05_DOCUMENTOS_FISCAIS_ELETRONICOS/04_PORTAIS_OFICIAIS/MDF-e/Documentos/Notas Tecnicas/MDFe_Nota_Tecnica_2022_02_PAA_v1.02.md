@@ -2,6 +2,7 @@
 
 > Conversão automática do PDF original `MDFe_Nota_Tecnica_2022_02_PAA_v1.02.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
+> **Tabelas: leia no PDF.** Este documento tem tabelas sem linhas desenhadas, e a verificação não enxerga todas: pode haver linha partida sem aviso. Leia todas as tabelas no PDF. Páginas contadas pelo arquivo PDF; verificado em 26/12/2026.
 
 <!-- página 1 -->
 

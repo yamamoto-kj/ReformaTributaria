@@ -2,6 +2,7 @@
 
 > Conversão automática do PDF original `NFe_NT2023.002_v1.02.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
+> **Tabelas: leia no PDF.** Na conversão, linhas de tabela se partiram ou células se juntaram (páginas 4, 7, 8 e 11): a linha com o código pode trazer só o começo da regra, e a exceção, a condição ou o valor fica nas linhas de baixo, sem o código. Regra que começa numa página e continua no topo da seguinte, sem o código: página 8. Célula mesclada, com o código ou a UF só na primeira linha: página 11. Tabela sem linhas desenhadas, que a verificação não enxerga por inteiro: páginas 6 e 12. Páginas contadas pelo arquivo PDF; verificado em 26/12/2026.
 
 <!-- página 1 -->
 

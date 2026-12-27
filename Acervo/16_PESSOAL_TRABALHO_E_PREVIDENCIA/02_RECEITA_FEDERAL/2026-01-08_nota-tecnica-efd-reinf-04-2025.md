@@ -16,6 +16,8 @@ palavras_chave:
 
 # Nota Técnica EFD-Reinf nº 04/2025
 
+> **Tabelas: leia no PDF.** Na conversão, linhas de tabela se partiram ou células se juntaram (páginas 1 e 2): a linha com o código pode trazer só o começo da regra, e a exceção, a condição ou o valor fica nas linhas de baixo, sem o código. Páginas contadas pelo arquivo PDF; verificado em 26/12/2026.
+
 <!-- página 1 -->
 
 NOTA TÉCNICA EFD-REINF 04/2025

@@ -2,6 +2,7 @@
 
 > Conversão automática do PDF original `Guia-Emissor-Publico-Nacional-WEB_SNNFSe-ERN---Versao-1.5-20261209.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
+> **Tabelas: leia no PDF.** Na conversão, linhas de tabela se partiram ou células se juntaram (páginas 90 e 127): a linha com o código pode trazer só o começo da regra, e a exceção, a condição ou o valor fica nas linhas de baixo, sem o código. Célula mesclada, com o código ou a UF só na primeira linha: páginas 8 e 11. Páginas contadas pelo arquivo PDF; verificado em 26/12/2026.
 
 <!-- página 1 -->
 

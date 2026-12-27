@@ -20,6 +20,8 @@ palavras_chave:
 
 # Leiautes da EFD-Reinf v. 2.1.2b
 
+> **Tabelas: leia no PDF.** Na conversão, linhas de tabela se partiram ou células se juntaram (páginas 3 a 6, 8, 9, 11 a 16, 18, 20 a 28, 30, 31, 33, 34, 36, 37, 39, 40, 43 a 48, 50, 51, 53 a 57, 59, 61, 62, 65 a 67, 69, 70 e 72 a 75): a linha com o código pode trazer só o começo da regra, e a exceção, a condição ou o valor fica nas linhas de baixo, sem o código. Páginas contadas pelo arquivo PDF; verificado em 26/12/2026.
+
 <!-- página 1 -->
 
 Sped Sistema Público de Escrituração Digital

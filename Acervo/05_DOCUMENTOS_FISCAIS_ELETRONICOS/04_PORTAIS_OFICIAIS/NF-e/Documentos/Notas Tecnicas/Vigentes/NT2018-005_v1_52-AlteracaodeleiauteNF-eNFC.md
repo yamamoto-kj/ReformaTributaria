@@ -2,6 +2,7 @@
 
 > Conversão automática do PDF original `NT2018-005_v1_52-AlteracaodeleiauteNF-eNFC.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
+> **Tabelas: leia no PDF.** Na conversão, linhas de tabela se partiram ou células se juntaram (páginas 4 e 11 a 25): a linha com o código pode trazer só o começo da regra, e a exceção, a condição ou o valor fica nas linhas de baixo, sem o código. Regra que começa numa página e continua no topo da seguinte, sem o código: páginas 15, 18 e 23. Célula mesclada, com o código ou a UF só na primeira linha: páginas 23 e 24. Tabela sem linhas desenhadas, que a verificação não enxerga por inteiro: páginas 6 e 8. Páginas contadas pelo arquivo PDF; verificado em 26/12/2026.
 
 <!-- página 1 -->
 

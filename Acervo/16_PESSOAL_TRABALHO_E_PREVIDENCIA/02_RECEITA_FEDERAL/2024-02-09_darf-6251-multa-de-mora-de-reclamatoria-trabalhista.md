@@ -19,6 +19,8 @@ palavras_chave:
 
 # DARF 6251: multa de mora de reclamatória trabalhista
 
+> **Tabelas: leia no PDF.** Na conversão, linhas de tabela se partiram ou células se juntaram (páginas 1 e 2): a linha com o código pode trazer só o começo da regra, e a exceção, a condição ou o valor fica nas linhas de baixo, sem o código. Páginas contadas pelo arquivo PDF; verificado em 26/12/2026.
+
 <!-- página 1 -->
 
 NOTA ORIENTATIVA DCTFWEB Instruções para preenchimento do DARF 6251 - Reclamatória Trabalhista - Multa de Mora (Súmula 368 do TST) Este código de receita deve ser utilizado, EXCLUSIVAMENTE, por aqueles contribuintes que tenham transmitido DCTFWeb – Reclamatória Trabalhista (DCTFWeb – RT) e o prazo para recolhimento dos tributos declarados tenha ultrapassado o da citação para pagamento determinado pela Justiça do Trabalho, considerando que, no momento, os sistemas da RFB não estão habilitados a efetuar o cálculo de multa de mora para débitos de DCTFWeb – RT. O valor da multa de mora corresponde a 0,33% (trinta e três centésimos por cento) por dia de atraso, limitado a 20% (vinte por cento). O cálculo do valor da multa de mora deve ser realizado pelo próprio contribuinte. MODELO DE DARF

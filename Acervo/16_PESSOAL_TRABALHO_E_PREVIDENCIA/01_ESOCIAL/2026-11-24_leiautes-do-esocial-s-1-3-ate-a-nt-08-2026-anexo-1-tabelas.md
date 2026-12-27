@@ -19,6 +19,8 @@ palavras_chave:
 
 # Leiautes do eSocial v. S-1.3, Anexo I: Tabelas, até a NT 08/2026
 
+> **Tabelas: leia no PDF.** Na conversão, linhas de tabela se partiram ou células se juntaram (páginas 30 e 100): a linha com o código pode trazer só o começo da regra, e a exceção, a condição ou o valor fica nas linhas de baixo, sem o código. Páginas contadas pelo arquivo PDF; verificado em 26/12/2026.
+
 <!-- página 1 -->
 
 

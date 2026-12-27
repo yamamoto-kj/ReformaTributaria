@@ -21,6 +21,8 @@ palavras_chave:
 
 # Manual de Orientação do eSocial (MOS) v. S-1.3, consolidado até a NO 13/2026
 
+> **Tabelas: leia no PDF.** Na conversão, linhas de tabela se partiram ou células se juntaram (páginas 23, 24, 40, 152, 153, 186, 197, 198, 345, 371 a 376, 403 a 405 e 416): a linha com o código pode trazer só o começo da regra, e a exceção, a condição ou o valor fica nas linhas de baixo, sem o código. Páginas contadas pelo arquivo PDF; verificado em 26/12/2026.
+
 <!-- página 1 -->
 
 MANUAL DE ORIENTAÇÃO DO eSOCIAL

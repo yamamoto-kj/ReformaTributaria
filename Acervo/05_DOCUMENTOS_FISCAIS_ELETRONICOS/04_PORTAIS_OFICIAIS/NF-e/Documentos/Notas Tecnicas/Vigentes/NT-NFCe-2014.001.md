@@ -2,6 +2,7 @@
 
 > Conversão automática do PDF original `NT-NFCe-2014.001.pdf` para facilitar a busca. Tabelas e quebras de linha podem ter erros: em caso de dúvida, vale o original.
 
+> **Tabelas: leia no PDF.** Célula mesclada, com o código ou a UF só na primeira linha: página 9. Páginas contadas pelo arquivo PDF; verificado em 26/12/2026.
 
 <!-- página 1 -->
 

@@ -18,6 +18,8 @@ palavras_chave:
 
 # NR-16: atividades e operações perigosas, com os anexos
 
+> **Tabelas: leia no PDF.** Na conversão, linhas de tabela se partiram ou células se juntaram (página 15): a linha com o código pode trazer só o começo da regra, e a exceção, a condição ou o valor fica nas linhas de baixo, sem o código. Páginas contadas pelo arquivo PDF; verificado em 26/12/2026.
+
 <!-- página 1 -->
 
 NR 16 - ATIVIDADES E OPERAÇÕES PERIGOSAS
