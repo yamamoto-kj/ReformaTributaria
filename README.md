@@ -267,13 +267,13 @@ Notas técnicas, informes técnicos, tabelas (cClassTrib, alíquotas, crédito p
 | normasinternet2.receita.fazenda.gov.br | 1 | [link](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/145343/visao/original) |
 | compilação própria | 3 | [calendário de prazos até 31/12/2027](Acervo/05_DOCUMENTOS_FISCAIS_ELETRONICOS/03_TABELAS_E_ANEXOS_TECNICOS/2026-12-26_calendario-de-prazos-dos-documentos-fiscais-ate-2027-12.md); [prazo de cancelamento da NFC-e por UF](Acervo/05_DOCUMENTOS_FISCAIS_ELETRONICOS/03_TABELAS_E_ANEXOS_TECNICOS/2026-12-26_tabela-prazo-de-cancelamento-da-nfc-e-por-uf.md); [regras de validação facultativas por UF](Acervo/05_DOCUMENTOS_FISCAIS_ELETRONICOS/03_TABELAS_E_ANEXOS_TECNICOS/2026-12-26_tabela-regras-de-validacao-facultativas-por-uf.md), com as listas de cada estado em [regras-facultativas-por-uf](Acervo/05_DOCUMENTOS_FISCAIS_ELETRONICOS/03_TABELAS_E_ANEXOS_TECNICOS/regras-facultativas-por-uf/) |
 
-### 06_CONFAZ (95 arquivos)
+### 06_CONFAZ (98 arquivos)
 
 Ajustes Sinief, atos Cotepe, atos normativos e convênios do CONFAZ ligados à reforma. Os protocolos de substituição tributária não estão no acervo, salvo os publicados pelos Despachos 57 e 60/2026
 
 | Origem | Arquivos | Exemplo |
 |---|---:|---|
-| www.confaz.fazenda.gov.br | 89 | [link](https://www.confaz.fazenda.gov.br/legislacao/atos/2023-1/ato-cotepe-icms-184-23) |
+| www.confaz.fazenda.gov.br | 92 | [link](https://www.confaz.fazenda.gov.br/legislacao/atos/2023-1/ato-cotepe-icms-184-23) |
 | www.in.gov.br | 6 | [link](https://www.in.gov.br/web/dou/-/ato-cotepe/icms-n-9-de-24-de-janeiro-de-2024-539623927) |
 
 ### 07_SIMPLES_NACIONAL (64 arquivos)
@@ -323,7 +323,7 @@ Leis complementares do ICMS e do ISS, Decreto-Lei 406/1968 e resoluções do Sen
 | normas.leg.br | 12 | [link](https://normas.leg.br/?urn=urn:lex:br:federal:lei.complementar:1990-01-11;63) |
 | www2.camara.leg.br | 5 | [link](https://www2.camara.leg.br/legin/fed/ressen/1996/resolucao-95-13-dezembro-1996-394989-publicacaooriginal-1-pl.html) |
 
-### 11_ESTADOS_E_MUNICIPIOS (1515 arquivos)
+### 11_ESTADOS_E_MUNICIPIOS (1524 arquivos)
 
 Por UF: em 01_LEGISLACAO_ESTADUAL_DE_BASE, a legislação tributária estadual de base (lei do ICMS, RICMS e anexos, ITCMD, IPVA, processo administrativo); em 02_NORMAS_ESTADUAIS_DA_REFORMA, as normas estaduais da reforma; em 03_CAPITAL_<NOME>, a legislação municipal de base (código tributário, ISS, IPTU, ITBI) e as normas da reforma da capital. Regulamento em muitos arquivos fica em subpasta própria, na ordem do regulamento, com 00_INDICE.md
 
@@ -350,7 +350,7 @@ Por UF: em 01_LEGISLACAO_ESTADUAL_DE_BASE, a legislação tributária estadual d
 | legislacaoonline.sefaz.se.gov.br | 20 | [link](https://legislacaoonline.sefaz.se.gov.br/ICMS/Leis/1996/lei3796-96.pdf) |
 | legislacao.prefeitura.sp.gov.br | 7 | [link](https://legislacao.prefeitura.sp.gov.br/instrucao-normativa-secretaria-municipal-da-fazenda-sf-surem-7-de-30-de-julho-de-2026) |
 | fazenda.pbh.gov.br | 7 | [link](https://fazenda.pbh.gov.br/legislacao/formkey.asp?key=542) |
-| sistemas.sefaz.am.gov.br | 13 | [link](https://sistemas.sefaz.am.gov.br/get/Normas.do?metodo=viewDoc&uuidDoc=ac5497ab-4fbd-4bc8-a51b-32405f61dc30) |
+| sistemas.sefaz.am.gov.br | 14 | [link](https://sistemas.sefaz.am.gov.br/get/Normas.do?metodo=viewDoc&uuidDoc=ac5497ab-4fbd-4bc8-a51b-32405f61dc30) |
 | sapl.cmm.am.gov.br | 6 | [link](https://sapl.cmm.am.gov.br/media/sapl/public/normajuridica/2021/3137/lei_n_2833_de_20_dez_2021.pdf) |
 | sapl.boavista.rr.leg.br | 6 | [link](https://sapl.boavista.rr.leg.br/media/sapl/public/normajuridica/2021/3571/lei_complementar_no019-2021-exe-_dom_5539.pdf) |
 | antigo.sefa.pa.gov.br | 6 | [link](https://antigo.sefa.pa.gov.br/legislacao/interna/lei/lp1996_06017.pdf) |
@@ -390,7 +390,7 @@ Por UF: em 01_LEGISLACAO_ESTADUAL_DE_BASE, a legislação tributária estadual d
 | diariooficial.saoluis.ma.gov.br | 1 | [link](https://diariooficial.saoluis.ma.gov.br/uploads/Digitalizados/diario_oficial/13448/-Fbmxs-bX-PrYK3A5hLOEPbA8ftkvW6Z.pdf) |
 | dflegis.df.gov.br | 6 | [link](https://dflegis.df.gov.br/ato.php?p=decreto-18955-de-22-de-dezembro-de-1997) |
 | www.sinj.df.gov.br | 7 | [link](https://www.sinj.df.gov.br/sinj/Diario/f9e8f12c-41e2-3963-943a-1618b28b8d80/DODF%20221%2024-11-2025%20INTEGRA.pdf) |
-| diario.imprensaoficial.al.gov.br | 27 | [link](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/52030) |
+| diario.imprensaoficial.al.gov.br | 28 | [link](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/52030) |
 | dool.egba.ba.gov.br | 1 | [link](https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/1376178) |
 | doe.sp.gov.br | 1 | [link](https://doe.sp.gov.br/executivo/decretos/decreto-n-71117-de-18-de-dezembro-de-2026-202612181182022373412) |
 | diof.ro.gov.br | 2 | [link](https://diof.ro.gov.br/data/uploads/2026/11/DOE-25-11-2026.pdf) |
@@ -423,9 +423,11 @@ Por UF: em 01_LEGISLACAO_ESTADUAL_DE_BASE, a legislação tributária estadual d
 | (sem URL) | 1 |  |
 | legis.alepe.pe.gov.br | 1 | [link](https://legis.alepe.pe.gov.br/texto.aspx?tiponorma=1&numero=19362&complemento=0&ano=2026&tipo=) |
 | portaldalegislacao.sefaz.pi.gov.br | 12 | [link](https://portaldalegislacao.sefaz.pi.gov.br/Arquivos/ARQUIVOS_CHRONUS/ARQUIVO_PRINCIPAL_LEGISLACAO/2081/Lei_n_4.257_1989.pdf) |
+| www.diariooficial.ma.gov.br | 5 | [link](https://www.diariooficial.ma.gov.br/download.php?arq=EX20250313) |
 | portal-sgc.sefaz.ma.gov.br | 2 | [link](https://portal-sgc.sefaz.ma.gov.br/portal/legislacao) |
 | portal.fazenda.rj.gov.br | 1 | [link](https://portal.fazenda.rj.gov.br/dfe/wp-content/uploads/sites/17/2023/01/DF-e_NF-e.pdf) |
 | www.ioerj.com.br | 1 | [link](https://www.ioerj.com.br/portal/modules/conteudoonline/do_seleciona_edicao.php?data=MjAxNDAyMDc=) |
+| www.sefin.ro.gov.br | 2 | [link](https://www.sefin.ro.gov.br/portalsefin/anexos/IN25-9---Estabelece-prazos-para-opcao-de-adesao-ou-renuncia-ao-ROT-ST.pdf) |
 
 ### 12_MATERIAL_DE_APOIO_OFICIAL (218 arquivos)
 
@@ -554,13 +556,13 @@ O texto que o original traz riscado foi retirado e não vale: no `.md` ele apare
 
 As duas verificações cobrem só as pastas 05 e 16, e só enxergam o `.md` com marca de página (`<!-- página N -->`). Na pasta 05 ficaram de fora 24 documentos de `01_NOTAS_TECNICAS_E_INFORMES_TECNICOS`, com o aviso **"Conversão antiga: leia no PDF"**, porque neles o texto riscado, se houver, aparece como se valesse; e 7 atos de `02_RESOLUCOES_PORTARIAS_E_ATOS`, em que o PDF não risca nada. Também ficaram de fora 4 atos da mesma pasta sem PDF no repositório (resoluções 4, 6, 7 e 8 do CGNFS-e) e o Anexo II do MDF-e (DAMDFE v3.00b), que vem de Word.
 
-Em 27/12/2026, a procura de texto riscado chegou às pastas 03, 08, 11 e 12: 474 PDFs lidos (54, 124, 167 e 129). Essa procura só leu endereço que termina em `.pdf`: página da internet e arquivo sem extensão ficaram de fora e ainda não foram verificados, salvo os três citados abaixo. Em 139 documentos o risco foi marcado palavra por palavra a partir do PDF, com o aviso **"Texto riscado"** no alto: 62 da pasta 08, quase todos normas contábeis do CFC; 27 da 11, quase todos leis e regulamentos de estados e capitais; e 50 da 12, dos quais 48 são pronunciamentos do CPC. Esses textos mostram a redação antiga riscada ao lado da nova. O que não foi localizado no texto (menos de 1% das palavras riscadas) está numa lista no fim do documento, com a página do PDF. **Falta marcar pelo menos 4 documentos, em que o texto riscado ainda parece vigente; leia no original:** o Decreto 44.650/2017 de Pernambuco, o Decreto 4.335-E/2001 (RICMS) de Roraima, o Decreto 2.269/1998 (RICMS) do Amapá e a Lei 14.237/2008 do Ceará. A Lei 400/1997 do Amapá, também de endereço sem `.pdf`, já foi marcada. Em 29 dos PDFs lidos há página escaneada, sem camada de texto (14 são assim por inteiro), em que esta procura não enxerga risco. Em 48 documentos o site não entregou o PDF nesse dia, e a procura não foi feita: 47 da pasta 11 (25 da Paraíba, 6 do Pará, 6 de Roraima e 10 de outros sete estados) e 1 da 12.
+Em 27/12/2026, a procura de texto riscado chegou às pastas 03, 08, 11 e 12: 474 PDFs lidos (54, 124, 167 e 129). Essa procura só leu endereço que termina em `.pdf`. Em 139 documentos o risco foi marcado palavra por palavra a partir do PDF, com o aviso **"Texto riscado"** no alto: 62 da pasta 08, quase todos normas contábeis do CFC; 27 da 11, quase todos leis e regulamentos de estados e capitais; e 50 da 12, dos quais 48 são pronunciamentos do CPC. Esses textos mostram a redação antiga riscada ao lado da nova. O que não foi localizado no texto (menos de 1% das palavras riscadas) está numa lista no fim do documento, com a página do PDF. A procura seguinte leu também página da internet e arquivo sem extensão. Dela saíram marcados mais 21 documentos dos estados do Amapá, Ceará, Maranhão, Rio Grande do Norte e São Paulo e das capitais Fortaleza e São Paulo. **Falta marcar 45 documentos, em que o texto riscado ainda parece vigente; leia no original:** entre eles o Decreto 44.650/2017 de Pernambuco, o Decreto 4.335-E/2001 (RICMS) de Roraima, o Decreto 2.269/1998 (RICMS) do Amapá, leis de MS, RJ, PR, SC, MG, MT, RS, TO e AC e os Decretos federais 3.048, 6.306, 6.759, 7.212, 70.235 e 99.684. Continuam sem verificação 321 documentos de Mato Grosso, o corpo do RICMS de Rondônia, 97 do Siscomex e alguns outros cujo site não entregou a página. Em 29 dos PDFs lidos há página escaneada, sem camada de texto (14 são assim por inteiro), em que esta procura não enxerga risco. Em 48 documentos o site não entregou o PDF nesse dia, e a procura não foi feita: 47 da pasta 11 (25 da Paraíba, 6 do Pará, 6 de Roraima e 10 de outros sete estados) e 1 da 12.
 
 Em 27/12/2026 as 194 leis e decretos do acervo que têm página no Planalto foram comparados com ela, à procura de redação dada em 2025 e 2026. Dez estavam atrasados e foram atualizados: Constituição (EC 143/2026), Leis Complementares 101, 224 e 235, Leis 9.393, 9.998, 11.941, 13.097 e 15.164 e Decreto 12.955 (com a retificação do DOU de 02/12/2026). Isso não quer dizer que as demais estejam em dia: o Planalto demora a incorporar o ato novo. Por isso os atos de 2025 e 2026 que estão no acervo também foram cruzados com as leis que eles alteram. Nove leis e dois decretos ainda não trazem uma mudança já publicada, ou são afetados por outra lei que não as altera de forma expressa, e dizem isso no campo `aviso`, com o ato, o artigo e a data: Leis Complementares 123 e 214 e Leis 7.689, 8.212, 8.213, 11.033, 11.371, 11.457 e 13.097 e Decretos 3.048 e 10.854. Ficou de fora do cruzamento o ato que não está no acervo. A comparação não cobriu mudanças de anos anteriores; dois erros antigos achados no caminho foram corrigidos (CPC, art. 1.041, § 2º, e Lei 12.546, art. 7º, § 10). Na Lei Complementar 224, a nota antes do art. 4º diz desde quando vale o corte de 20% e guarda a redação anterior.
 
 ## Pendências conhecidas
 
-- 2428 de 2949 `.md` com URL têm original; faltam 521 (ver `status` no índice).
+- 2444 de 2961 `.md` com URL têm original; faltam 517 (ver `status` no índice).
 - Os `.md` ainda não foram comparados com o texto dos originais, e nem todas as páginas HTML baixadas foram conferidas.
 - Fora do acervo: anexos em PDF das INs RFB 1.234, 1.500, 1.585, 1.700, 2.161 e 2.345 e da Portaria MF 3.709; as regras do Ceará (Decreto 36.368/2024) e do Maranhão (RICMS, Anexo 50) sobre transferência entre lojas da mesma empresa, porque em 27/12/2026 o Diário Oficial do Ceará recusou o acesso e o portal da SEFAZ-MA não mostrou o texto; Portaria CGIBS 15/2026, que só nomeia a Comissão de Ética; LC 240/2026; Portarias RFB 555/2025 e 715/2026; Portaria CGSN 59/2026; Lei 5.900/1996 e RICMS de Alagoas (o site da SEFAZ-AL recusou a conexão em 26/12/2026); Resolução GSEFAZ 9/2025 do Amazonas (o site não respondeu em 26/12/2026); os 141 anexos do RICMS do Maranhão; o texto do RICMS da Bahia até 31/12/2020, com as notas das alterações mais antigas ([PDF oficial](http://mbusca.sefaz.ba.gov.br/DITRI/normas_complementares/decretos/decreto_2012_13780_ricms_texto.pdf)); a Resolução SEFAZ-RJ 720/2014 consolidada, em página com captcha; Guia Prático da EFD 3.2.5.
 - O site de normas da Receita abre por programa em `https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/<número interno>/visao/original` (ou `/vigente`), e os anexos em `.../ato/<número interno>/anexo/<idArquivoBinario>`, número que vem na resposta da visão. O número interno não é o do ato. O DOU (in.gov.br) redireciona o acesso automático.

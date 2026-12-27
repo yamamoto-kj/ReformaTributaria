@@ -24,6 +24,8 @@ palavras_chave:
 
 # Anexo do Regulamento do ICMS (Decreto 31.825/2022) nº 31.825 / Anexo 09, de 2022-08-18 (RN)
 
+> **Texto riscado.** O que o arquivo original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 27/12/2026 comparando com o arquivo original.
+
 ANEXO 009 DO DECRETO Nº 31.825, DE 18 DE AGOSTO DE 2022
 
 SUBSTITUIÇÃO TRIBUTÁRIA – Trigo em Grão, Farinha e Seus Derivados
@@ -102,9 +104,9 @@ II - trigo em grão, adquirido diretamente de produtor localizado em estado si
 
 § 4º  Não se aplica às mercadorias de que trata esta Seção o disposto no  HYPERLINK "http://200.217.213.202/dei/dorn/documentos/00000001/20100617/305725.htm" \l "a861iIII%23a861iIII" inciso III do art. 651 deste Decreto.
 
-§ 5º  O disposto nesta Seção não se aplica às aquisições de farinha de trigo a ser utilizada no processo produtivo de estabelecimentos industriais beneficiários do PROEDI, desde que oriunda de Estados não signatários do Prot. ICMS 46/00 ou do exterior.  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 32.903, de 2023)
+~~§ 5º  O disposto nesta Seção não se aplica às aquisições de farinha de trigo a ser utilizada no processo produtivo de estabelecimentos industriais beneficiários do PROEDI, desde que oriunda de Estados não signatários do Prot. ICMS 46/00 ou do exterior.~~  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 32.903, de 2023)
 
-§ 6º  Os estabelecimentos referidos no § 5º deste artigo, além de se debitar do ICMS normal relativo às suas próprias saídas, deverão reter 1,00 % (um por cento) sobre o valor das saídas internas de mercadorias sujeitas à substituição tributária, a ser recolhido sob o código 1225.  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 32.903, de 2023)
+~~§ 6º  Os estabelecimentos referidos no § 5º deste artigo, além de se debitar do ICMS normal relativo às suas próprias saídas, deverão reter 1,00 % (um por cento) sobre o valor das saídas internas de mercadorias sujeitas à substituição tributária, a ser recolhido sob o código 1225.~~  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 32.903, de 2023)
 
 § 7º  Nas operações internas, com massas alimentícias cozidas ou não, recheadas ou não, biscoitos, bolachas, bolos, wafers, pães, panetones, misturas prontas para bolos, pizzas, lasanhas, pastéis, coxinhas, croissant, folhados e similares derivados da farinha de trigo, tributadas na forma desta Seção, não será exigido o pagamento do imposto, vedado o destaque do ICMS no documento fiscal, salvo disposição em contrário.
 
@@ -168,17 +170,17 @@ d) 93,92% (noventa e três inteiros e noventa e dois centésimos por cento), qu
 
 § 10.  Nas operações de importação de trigo em grão destinadas a estabelecimento moageiro estabelecido neste Estado, não integram a base de cálculo prevista no caput deste artigo, os valores das contribuições para o PIS/PASEP e a COFINS importação. (Prot. ICMS 46/00 e 184/09)
 
-§ 11.  Para fins do disposto no § 1º deste artigo, nas aquisições de farinha de trigo ou mistura de farinha de trigo a ser utilizada no processo produtivo de estabelecimentos industriais beneficiários do PROEDI, quando oriunda do exterior e de estados não signatários do Protocolo ICMS 46/00, serão aplicados os seguintes percentuais, para fins de cobrança do imposto, calculados sobre o montante resultante da aplicação dos percentuais previstos no inciso II do § 1º deste artigo, sem prejuízo do disposto no § 8º do art. 1º deste Anexo:  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Incluído pelo Decreto nº 32.903, de 2023)
+~~§ 11.  Para fins do disposto no § 1º deste artigo, nas aquisições de farinha de trigo ou mistura de farinha de trigo a ser utilizada no processo produtivo de estabelecimentos industriais beneficiários do PROEDI, quando oriunda do exterior e de estados não signatários do Protocolo ICMS 46/00, serão aplicados os seguintes percentuais, para fins de cobrança do imposto, calculados sobre o montante resultante da aplicação dos percentuais previstos no inciso II do § 1º deste artigo, sem prejuízo do disposto no § 8º do art. 1º deste Anexo:  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Incluído pelo Decreto nº 32.903, de 2023)~~
 
 § 11.  Para fins do disposto no § 1º deste artigo, nas aquisições de farinha de trigo ou mistura de farinha de trigo a ser utilizada no processo produtivo de estabelecimentos industriais beneficiários do PROEDI, quando oriunda do exterior e de estados não signatários do Protocolo ICMS 46/00, serão aplicados os seguintes percentuais, para fins de cobrança do imposto, calculados sobre o montante resultante da aplicação dos percentuais previstos no inciso II do § 1º deste artigo, sem prejuízo do disposto no § 8º do art. 1º deste Anexo:  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada pelo Decreto nº 33.301, de 2023)
 
-I - 15% (quinze por cento) a partir de 1º de setembro de 2023;
+~~I - 15% (quinze por cento) a partir de 1º de setembro de 2023;~~
 
 I - 15% (quinze por cento) para estabelecimentos que mantenham no mínimo 30 (trinta) empregos diretos;  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada pelo Decreto nº 33.535, de 2024, com produção de efeitos a partir de 1º/05/2024)
 
-II - 30% (trinta por cento) a partir de 1º de janeiro de 2024;
+~~II - 30% (trinta por cento) a partir de 1º de janeiro de 2024;~~
 
-II - 30% (trinta por cento) a partir de 1º de julho de 2024;  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada pelo Decreto nº 33.301, de 2023)
+~~II - 30% (trinta por cento) a partir de 1º de julho de 2024;  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada pelo Decreto nº 33.301, de 2023)~~
 
 II - para estabelecimentos que mantenham número inferior a 30 (trinta) empregos diretos:  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada pelo Decreto nº 33.535, de 2024,  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" com produção de efeitos a partir de 1º/05/2024)
 
@@ -188,17 +190,17 @@ b) 45% (quarenta e cinco por cento) a partir de 1º de julho de 2025;  HYPERLIN
 
 c) 55% (cinquenta e cinco por cento) a partir de 1º de julho de 2026.  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Incluída pelo Decreto nº 33.535, de 2024,  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" com produção de efeitos a partir de 1º/05/2024)
 
-III - 45% (quarenta e cinco por cento) a partir de 1º de janeiro de 2025;
+~~III - 45% (quarenta e cinco por cento) a partir de 1º de janeiro de 2025;~~
 
-III - 45% (quarenta e cinco por cento) a partir de 1º de julho de 2025;  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada pelo Decreto nº 33.301, de 2023)   HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 33.535, de 2024, a partir de 1º/05/2024)
+~~III - 45% (quarenta e cinco por cento) a partir de 1º de julho de 2025;  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada pelo Decreto nº 33.301, de 2023)~~   HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 33.535, de 2024, a partir de 1º/05/2024)
 
-IV- 55% (cinquenta e cinco por cento) a partir de 1º de janeiro de 2026.
+~~IV- 55% (cinquenta e cinco por cento) a partir de 1º de janeiro de 2026.~~
 
-IV- 55% (cinquenta e cinco por cento) a partir de 1º de julho de 2026.  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada pelo Decreto nº 33.301, de 2023)  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 33.535, de 2024, a partir de 1º/05/2024)
+~~IV- 55% (cinquenta e cinco por cento) a partir de 1º de julho de 2026.  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada pelo Decreto nº 33.301, de 2023)~~  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 33.535, de 2024, a partir de 1º/05/2024)
 
 § 12.  A cobrança na forma prevista no § 11 refere-se ao ICMS correspondente às operações subsequentes de que trata o art. 7º, § 2º, II, deste Anexo.  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Incluído pelo Decreto nº 32.903, de 2023)
 
-**§ 13.**  Os estabelecimentos beneficiários do Programa Estadual de Estímulo ao Desenvolvimento Industrial (PROEDI) deverão se debitar do imposto relativo às suas saídas, para fins de apuração do ICMS normal, ficando assegurada a utilização dos créditos decorrentes das respectivas entradas, inclusive do imposto cobrado na forma prevista no § 11 deste artigo.  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Incluído pelo Decreto nº 33.028, de 2023, com efeitos desde 18 de agosto de 2023)
+~~**§ 13.**  Os estabelecimentos beneficiários do Programa Estadual de Estímulo ao Desenvolvimento Industrial (PROEDI) deverão se debitar do imposto relativo às suas saídas, para fins de apuração do ICMS normal, ficando assegurada a utilização dos créditos decorrentes das respectivas entradas, inclusive do imposto cobrado na forma prevista no § 11 deste artigo.  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Incluído pelo Decreto nº 33.028, de 2023, com efeitos desde 18 de agosto de 2023)~~
 
 § 13.  Os estabelecimentos beneficiários do Programa Estadual de Estímulo ao Desenvolvimento Industrial (PROEDI) deverão se debitar do imposto relativo às suas saídas, para fins de apuração do ICMS normal, ficando assegurada a utilização dos créditos decorrentes das respectivas entradas, bem como a apropriação do imposto cobrado na forma prevista no § 11 deste artigo como dedução do ICMS de obrigação própria, apurado após a utilização do crédito presumido de que trata o Decreto Estadual nº 29.420, de 27 de dezembro de 2019, e alterações posteriores.  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada pelo Decreto nº 33.535, de 2024)
 
@@ -206,7 +208,7 @@ IV- 55% (cinquenta e cinco por cento) a partir de 1º de julho de 2026.  HYPERLI
 
 **§ 15.** Os estabelecimentos que mantenham no mínimo trinta empregos diretos, na forma prevista no inciso I do § 11, ficam dispensadas da autorização prevista no § 14, podendo utilizar o crédito referente às entradas de farinha de trigo oriundas de estados signatários do Protocolo ICMS nº 46/00, limitado ao valor informado pelo remetente, na forma prevista no § 6º do art. 7º deste Anexo.  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Incluído pelo Decreto nº 33.745, de 2024)
 
-**§ 16.** Para fins de aferição do número de empregos nas hipóteses previstas nesta Seção, deverá ser enviado, semestralmente, documento comprobatório à SUSCOMEX, que procederá sua homologação.  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Incluído pelo Decreto nº 34.264, de 2024)
+~~**§ 16.** Para fins de aferição do número de empregos nas hipóteses previstas nesta Seção, deverá ser enviado, semestralmente, documento comprobatório à SUSCOMEX, que procederá sua homologação.  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Incluído pelo Decreto nº 34.264, de 2024)~~
 
 § 16.  Para fins de enquadramento no inciso I do § 11, o estabelecimento beneficiário do PROEDI deverá comprovar, semestralmente, o número de empregos diretos, por meio de documento comprobatório enviado à Subcoordenadoria de Fiscalizações Estratégicas, Substituição Tributária e Comércio Exterior – SUSCOMEX.  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada pelo Decreto nº 34.402, de 2025)
 

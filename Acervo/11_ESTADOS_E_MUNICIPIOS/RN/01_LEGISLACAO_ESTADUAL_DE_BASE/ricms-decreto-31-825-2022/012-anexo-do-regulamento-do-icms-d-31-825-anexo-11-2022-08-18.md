@@ -10,9 +10,10 @@ ente: "Estado RN"
 regulamento: "Decreto (Regulamento do ICMS) nº 31.825, de 2022-08-18"
 ordem_no_regulamento: "12"
 indice_do_regulamento: "11_ESTADOS_E_MUNICIPIOS/RN/01_LEGISLACAO_ESTADUAL_DE_BASE/ricms-decreto-31-825-2022/00_INDICE.md"
-fonte: "https://www.sefaz.rn.gov.br/wp-json/nextcloud/v1/download?filePath=SEFAZ-GOVRN%2FImpostos%2FLegisla%C3%A7%C3%A3o%2FICMS%2FRegulamentos%2FAnexos%20do%20RICMS%2FAnexos%20do%20RICMS%20-%20Decreto%2031.825%202022%20%28Vigente%29%2FAnexo%2011%20do%20Regulamento%20ICMS%20RN.pdf"
-versao_texto: "texto consolidado da fonte oficial até fonte nao informa (data do arquivo na pasta: 15/09/2026 14h43)"
+fonte: "https://www.sefaz.rn.gov.br/wp-json/nextcloud/v1/download?filePath=SEFAZ-GOVRN%2FImpostos%2FLegisla%C3%A7%C3%A3o%2FICMS%2FRegulamentos%2FAnexos%20do%20RICMS%2FAnexos%20do%20RICMS%20-%20Decreto%2031.825%202022%20%28Vigente%29%2FAnexo%2011%20do%20Regulamento%20ICMS%20RN.doc"
+versao_texto: "texto consolidado da SEFAZ-RN, atualizado até o Decreto nº 36.041, de 18/11/2026 (baixado em 27/12/2026)"
 situacao: "vigente"
+data_coleta: "2026-12-27"
 palavras_chave:
   - legislacao tributaria estadual
   - estado rn
@@ -24,79 +25,554 @@ palavras_chave:
 
 # Anexo do Regulamento do ICMS (Decreto 31.825/2022) nº 31.825 / Anexo 11, de 2022-08-18 (RN)
 
-ANEXO 011 DO DECRETO Nº 31.825, DE 18 DE AGOSTO DE 2022 DOS DOCUMENTOS FISCAIS Atualizado até o Decreto nº 35.876, de 04/09/2026
+> **Texto riscado.** O que o arquivo original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 27/12/2026 comparando com o arquivo original.
 
-ÍNDICE Artigo
+ANEXO 011 DO DECRETO Nº 31.825, DE 18 DE AGOSTO DE 2022
 
-Assunto
+DOS DOCUMENTOS FISCAIS
 
-CAPÍTULO I 1º 12 25 26
+Atualizado até o Decreto nº 36.041, de 18/11/2026
 
-CAPÍTULO II 28 31
+Í N D I C E
 
-CAPÍTULO III
+| Artigo | Assunto |
+| --- | --- |
+| CAPÍTULO I | DOS DOCUMENTOS EM GERAL |
+| 1º | Dos Documentos em Geral |
+| 12 | Da Autorização para Impressão de Documentos Fiscais |
+| 25 | Da Inidoneidade do Documento Fiscal |
+| 26 | Do Cancelamento do Documento Fiscal |
+| CAPÍTULO II | DA EMISSÃO DOS DOCUMENTOS FISCAIS |
+| 28 | Das Operações de Saídas |
+| 31 | Das Operações de Entradas |
+| CAPÍTULO III | DA NOTA FISCAL ELETRÔNICA |
+|  | Da Nota Fiscal Eletrônica – NF-e |
+| 33 | Das Disposições Gerais |
+| 34 | Do Credenciamento |
+| 35 | Da Emissão |
+| 37 | Da Autorização |
+| 39 | Da Consulta |
+| 40 | Da Manutenção do Arquivo |
+| 41 | Da Contingência |
+| 44 | Da Inutilização de Número |
+| 45 | Dos Eventos |
+| 46 | Do Cancelamento |
+| 47 | Da Carta de Correção |
 
-DOS DOCUMENTOS EM GERAL Dos Documentos em Geral Da Autorização para Impressão de Documentos Fiscais Da Inidoneidade do Documento Fiscal Do Cancelamento do Documento Fiscal DA EMISSÃO DOS DOCUMENTOS FISCAIS Das Operações de Saídas Das Operações de Entradas DA NOTA FISCAL ELETRÔNICA Da Nota Fiscal Eletrônica – NF-e Das Disposições Gerais Do Credenciamento Da Emissão Da Autorização Da Consulta Da Manutenção do Arquivo Da Contingência Da Inutilização de Número Dos Eventos Do Cancelamento Da Carta de Correção Do Procedimento de Correção de Erro Identificado na Nota Fiscal Eletrônica, no Ato da Entrega, Quando não Permitida a Emissão de Nota Fiscal Complementar ou Carta de Correção Eletrônica. (Ajuste SINIEF 13/24) (Incluída pelo Decreto nº
+| 47-ADo Procedimento de Correção de Erro Identificado na Nota Fiscal Eletrônica, no Ato da Entrega, Quando não Permitida a Emissão de Nota Fiscal Complementar ou Carta de Correção Eletrônica. (Ajuste SINIEF 13/24) (Incluída pelo Decreto nº 33.923, de 2024) |  |
+| --- | --- |
+| 48 | Do Registro de Saída |
+| 49 | Do Documento Auxiliar da NF-e (DANFE) |
+| 50 | Das Disposições Finais |
+|  | Da Nota Fiscal Modelo 1 e 1-A |
 
-33 34 35 37 39 40 41 44 45 46 47 47-A
-
-33.923, de 2024)
-
-48 49 50
-
-51-A
+51-ADa Emissão da Nota Fiscal Eletrônica – NF-e, Modelo 55, em Substituição à Nota Fiscal de Consumidor Eletrônica – NFC-e, Modelo 65, nas Operações a Consumidor Final, Pessoa Física ou Jurídica, que Permitam Aproveitamento de Crédito do ICMS (Ajuste SINIEF 23/26) (Incluída pelo Decreto nº 35.865, de 2026)
 
 52
 
-Do Registro de Saída Do Documento Auxiliar da NF-e (DANFE) Das Disposições Finais Da Nota Fiscal Modelo 1 e 1-A Da Emissão da Nota Fiscal Eletrônica – NF-e, Modelo 55, em Substituição à Nota Fiscal de Consumidor Eletrônica – NFC-e, Modelo 65, nas Operações a Consumidor Final, Pessoa Física ou Jurídica, que Permitam Aproveitamento de Crédito do ICMS (Ajuste SINIEF 23/26) (Incluída pelo Decreto nº 35.865, de 2026) Das Disposições Gerais
+Das Disposições Gerais
 
-55 56
+55
 
-CAPÍTULO IV 57 59 61 63 65 66 67 69 70 71 72 73 74 76
+Da Validade das Notas Fiscais
 
-77 78 83
+56
 
-CAPÍTULO V 84 87
+Da Carta de Correção
 
-CAPÍTULO VI 92 94 95 96 99 100 101 102 105 106 107 108
+CAPÍTULO IV
 
-Da Validade das Notas Fiscais Da Carta de Correção DA NOTA FISCAL DE CONSUMIDOR FINAL Da Nota Fiscal de Consumidor Eletrônica - NFC-e Das Disposições Gerais Da Habilitação Da Emissão Da Autorização Da Consulta Da Manutenção do Arquivo Da Contingência Dos Eventos Do Cancelamento Da Inutilização de Número Do Documento Auxiliar da NFC-e (DANFE-NFC-e) Das Disposições Finais Da Nota Fiscal de Venda a Consumidor – Modelo 2 Procedimentos a Serem Adotados na Emissão de Documentos Fiscais para Esclarecimentos ao Consumidor Das Informações Relativas às Transações com Cartões de Débito, Crédito, de Loja (private label) e Demais Instrumentos de Pagamento Eletrônicos Da Informação em Documento Fiscal Das Informações Fornecidas pelas Instituições Financeiras Do Cupom Fiscal DAS OPERAÇÕES REALIZADAS POR PRODUTOR RURAL Da Nota Fiscal do Produtor Da Nota Fiscal Avulsa (NFA-e) DAS OPERAÇÕES REALIZADAS POR DISTRIBUIDORA DE ENERGIA ELÉTRICA Da Nota Fiscal Conta de Energia Elétrica Da Nota Fiscal de Energia Elétrica Eletrônica (NF3e) Das Disposições Gerais Do Credenciamento Da Emissão Da Autorização Da Manutenção do Arquivo Do Documento Auxiliar da NF3e (DANF3E) Da Contingência Dos Eventos Do Cancelamento Do Ajuste de Itens de NF3e Anteriores Da Consulta
+DA NOTA FISCAL DE CONSUMIDOR FINAL
+
+Da Nota Fiscal de Consumidor Eletrônica - NFC-e
+
+57
+
+Das Disposições Gerais
+
+59
+
+Da Habilitação
+
+61
+
+Da Emissão
+
+63
+
+Da Autorização
+
+65
+
+Da Consulta
+
+66
+
+Da Manutenção do Arquivo
+
+67
+
+Da Contingência
+
+69
+
+Dos Eventos
+
+70
+
+Do Cancelamento
+
+71
+
+Da Inutilização de Número
+
+72
+
+Do Documento Auxiliar da NFC-e (DANFE-NFC-e)
+
+73
+
+Das Disposições Finais
+
+74
+
+Da Nota Fiscal de Venda a Consumidor – Modelo 2
+
+76
+
+Procedimentos a Serem Adotados na Emissão de Documentos Fiscais para Esclarecimentos ao Consumidor
+
+Das Informações Relativas às Transações com Cartões de Débito, Crédito, de Loja (private label) e Demais Instrumentos de Pagamento Eletrônicos
+
+77
+
+Da Informação em Documento Fiscal
+
+78
+
+Das Informações Fornecidas pelas Instituições Financeiras
+
+83
+
+Do Cupom Fiscal
+
+CAPÍTULO V
+
+DAS OPERAÇÕES REALIZADAS POR PRODUTOR RURAL
+
+84
+
+Da Nota Fiscal do Produtor
+
+87
+
+Da Nota Fiscal Avulsa (NFA-e)
+
+CAPÍTULO VI
+
+DAS OPERAÇÕES REALIZADAS POR DISTRIBUIDORA DE ENERGIA ELÉTRICA
+
+92
+
+Da Nota Fiscal Conta de Energia Elétrica
+
+Da Nota Fiscal de Energia Elétrica Eletrônica (NF3e)
+
+94
+
+Das Disposições Gerais
+
+95
+
+Do Credenciamento
+
+96
+
+Da Emissão
+
+99
+
+Da Autorização
+
+100
+
+Da Manutenção do Arquivo
+
+101
+
+Do Documento Auxiliar da NF3e (DANF3E)
+
+102
+
+Da Contingência
+
+105
+
+Dos Eventos
+
+106
+
+Do Cancelamento
+
+107
+
+Do Ajuste de Itens de NF3e Anteriores
+
+108
+
+Da Consulta
 
 109
 
-CAPÍTULO VII 111 112 113 115 116 119 121 122 124 126 127 128 129 130
+Das Disposições Finais
 
-136 137 138 139 142 143 144 145 147 148 149 150 152 156 157 161 165 166 164 168 169
+CAPÍTULO VII
 
-Das Disposições Finais DOS DOCUMENTOS FISCAIS EMITIDOS NA PRESTAÇÃO DE SERVIÇOS DE TRANSPORTES Do Conhecimento de Transporte Eletrônico (CT-e) Das Disposições Gerais Do Credenciamento Da Emissão Da Emissão do CT-e na Subcontratação Da Autorização Da Consulta Da Manutenção do Arquivo Da Contingência Do Cancelamento Da Carta de Correção Eletrônica (CC-e) Da Substituição de Valores Dos Eventos Do Documento Auxiliar do CT-e (DACTE) Das Disposições Finais Do Conhecimento de Transporte Eletrônico para Outros Serviços (CT-e OS) e o Documento Auxiliar do CT-e Outros Serviços (Ajuste SINIEF 36/19) Das Disposições Gerais Do Credenciamento Da Emissão Da Autorização Do Documento Auxiliar do CT-e Outros Serviços (DACTE OS) Da Manutenção do Arquivo Da Contingência Do Cancelamento Da Carta de Correção Eletrônica (CC-e) Da Anulação de Valores Da Consulta Dos Eventos Das Disposições Finais Do Manifesto Eletrônico de Documentos Fiscais (MDF-e) Das Disposições Gerais Da Emissão Da Autorização Da Contingência Do Cancelamento Da Inutilização de Número Dos Eventos Do Encerramento
+DOS DOCUMENTOS FISCAIS EMITIDOS NA PRESTAÇÃO DE SERVIÇOS DE TRANSPORTES
 
-170 171
+Do Conhecimento de Transporte Eletrônico (CT-e)
 
-172 175 177 179 180 181
+111
 
-CAPÍTULO VIII 184 185 188 192 193 194 196 197 198 199 200 201 202 204 207 212 213
+Das Disposições Gerais
 
-CAPÍTULO IX 214 220
+112
 
-224 225 226 228 232 233 234
+Do Credenciamento
 
-Do Documento Auxiliar do MDF-e (DAMDFE) Das Disposições Finais Da Declaração de Conteúdo Eletrônica (DC-e) e a Declaração Auxiliar de Conteúdo Eletrônica (DACE) (Ajuste SINIEF 05/21) Das Disposições Gerais Da Emissão Da Declaração Auxiliar de Conteúdo Eletrônica (DACE) Da Consulta Do Cancelamento Das Disposições Finais DO BILHETE DE PASSAGEM E NOTA DE BAGAGEM Das Disposições Gerais Da Emissão Da Autorização Da Manutenção do Arquivo Do Documento Auxiliar do BP-e (DABPE) Da Contingência Dos Eventos Do Cancelamento Do Não Embarque Da Remarcação Da Gratuidade do Bilhete de Passagem Da Consulta Das Disposições Finais Do Bilhete de Passagem e Nota de Bagagem Do Resumo de Movimento Diário Do Transbordo de Cargas, Turistas, Pessoas e Passageiros Da Ordem de Coleta de Carga DOS DOCUMENTOS FISCAIS RELATIVOS À PRESTAÇÃO DE SERVIÇOS DE COMUNICAÇÃO E TELECOMUNICAÇÃO Da Nota Fiscal de Serviço de Comunicação Da Nota Fiscal de Serviço de Telecomunicação Da Nota Fiscal Fatura Eletrônica de Serviços de Comunicação (NFCom), modelo 62, e o Documento Auxiliar da Nota Fiscal Fatura Eletrônica de Serviços de Comunicação (DANFE-COM) (Ajuste SINIEF nº 7/22) Das Disposições Gerais Do Credenciamento Da Emissão Da Autorização Da Consulta Da Manutenção do Arquivo Da Contingência
+113
 
-236 237 238 239
+Da Emissão
 
-CAPÍTULO X 244
+115
+
+Da Emissão do CT-e na Subcontratação
+
+116
+
+Da Autorização
+
+119
+
+Da Consulta
+
+121
+
+Da Manutenção do Arquivo
+
+122
+
+Da Contingência
+
+124
+
+Do Cancelamento
+
+126
+
+Da Carta de Correção Eletrônica (CC-e)
+
+127
+
+Da Substituição de Valores
+
+128
+
+Dos Eventos
+
+129
+
+Do Documento Auxiliar do CT-e (DACTE)
+
+130
+
+Das Disposições Finais
+
+Do Conhecimento de Transporte Eletrônico para Outros Serviços (CT-e OS) e o Documento Auxiliar do CT-e Outros Serviços (Ajuste SINIEF 36/19)
+
+136
+
+Das Disposições Gerais
+
+137
+
+Do Credenciamento
+
+138
+
+Da Emissão
+
+139
+
+Da Autorização
+
+142
+
+Do Documento Auxiliar do CT-e Outros Serviços (DACTE OS)
+
+143
+
+Da Manutenção do Arquivo
+
+144
+
+Da Contingência
+
+145
+
+Do Cancelamento
+
+147
+
+Da Carta de Correção Eletrônica (CC-e)
+
+148
+
+Da Anulação de Valores
+
+149
+
+Da Consulta
+
+150
+
+Dos Eventos
+
+152
+
+Das Disposições Finais
+
+Do Manifesto Eletrônico de Documentos Fiscais (MDF-e)
+
+156
+
+Das Disposições Gerais
+
+157
+
+Da Emissão
+
+161
+
+Da Autorização
+
+165
+
+Da Contingência
+
+166
+
+Do Cancelamento
+
+164
+
+Da Inutilização de Número
+
+168
+
+Dos Eventos
+
+169
+
+Do Encerramento
+
+170
+
+Do Documento Auxiliar do MDF-e (DAMDFE)
+
+171
+
+Das Disposições Finais
+
+Da Declaração de Conteúdo Eletrônica (DC-e) e a Declaração Auxiliar de Conteúdo Eletrônica (DACE) (Ajuste SINIEF 05/21)
+
+172
+
+Das Disposições Gerais
+
+175
+
+Da Emissão
+
+177
+
+Da Declaração Auxiliar de Conteúdo Eletrônica (DACE)
+
+179
+
+Da Consulta
+
+180
+
+Do Cancelamento
+
+181
+
+Das Disposições Finais
+
+CAPÍTULO VIII
+
+DO BILHETE DE PASSAGEM E NOTA DE BAGAGEM
+
+184
+
+Das Disposições Gerais
+
+185
+
+Da Emissão
+
+188
+
+Da Autorização
+
+192
+
+Da Manutenção do Arquivo
+
+193
+
+Do Documento Auxiliar do BP-e (DABPE)
+
+194
+
+Da Contingência
+
+196
+
+Dos Eventos
+
+197
+
+Do Cancelamento
+
+198
+
+Do Não Embarque
+
+199
+
+Da Remarcação
+
+200
+
+Da Gratuidade do Bilhete de Passagem
+
+201
+
+Da Consulta
+
+202
+
+Das Disposições Finais
+
+204
+
+Do Bilhete de Passagem e Nota de Bagagem
+
+207
+
+Do Resumo de Movimento Diário
+
+212
+
+Do Transbordo de Cargas, Turistas, Pessoas e Passageiros
+
+213
+
+Da Ordem de Coleta de Carga
+
+CAPÍTULO IX
+
+DOS DOCUMENTOS FISCAIS RELATIVOS À PRESTAÇÃO DE SERVIÇOS DE COMUNICAÇÃO E TELECOMUNICAÇÃO
+
+214
+
+Da Nota Fiscal de Serviço de Comunicação
+
+220
+
+Da Nota Fiscal de Serviço de Telecomunicação
+
+Da Nota Fiscal Fatura Eletrônica de Serviços de Comunicação (NFCom), modelo 62, e o Documento Auxiliar da Nota Fiscal Fatura Eletrônica de Serviços de Comunicação (DANFE-COM) (Ajuste SINIEF nº 7/22)
+
+224
+
+Das Disposições Gerais
+
+225
+
+Do Credenciamento
+
+226
+
+Da Emissão
+
+228
+
+Da Autorização
+
+232
+
+Da Consulta
+
+233
+
+Da Manutenção do Arquivo
+
+234
+
+Da Contingência
+
+236
+
+Dos Eventos
+
+237
+
+Do Cancelamento
+
+238
+
+Do Documento Auxiliar da NFCom – (DANFE-COM)
+
+239
+
+Das Demais Disposições
+
+CAPÍTULO X
+
+DA GUIA NACIONAL DE RECOLHIMENTO DE TRIBUTOS ESTADUAIS
+
+244
+
+Da Guia Nacional de Recolhimento de Tributos Estaduais (GNRE ) On-Line
 
 CAPÍTULO XI
 
+DO SISTEMA ESPECIAL DE SIMPLIFICAÇÃO DO PROCESSO DE EMISSÃO DE DOCUMENTOS FISCAIS ELETRÔNICOS (NFF) (AJUSTE SINIEF 37/19)
+
 245
 
-Dos Eventos Do Cancelamento Do Documento Auxiliar da NFCom – (DANFE-COM) Das Demais Disposições DA GUIA NACIONAL DE RECOLHIMENTO DE TRIBUTOS ESTADUAIS Da Guia Nacional de Recolhimento de Tributos Estaduais (GNRE ) On-Line DO SISTEMA ESPECIAL DE SIMPLIFICAÇÃO DO PROCESSO DE EMISSÃO DE DOCUMENTOS FISCAIS ELETRÔNICOS (NFF) (AJUSTE SINIEF 37/19) DO SISTEMA ESPECIAL DE SIMPLIFICAÇÃO DO PROCESSO DE EMISSÃO DE DOCUMENTOS FISCAIS ELETRÔNICOS (NFF) (AJUSTE SINIEF 37/19)
+DO SISTEMA ESPECIAL DE SIMPLIFICAÇÃO DO PROCESSO DE EMISSÃO DE DOCUMENTOS FISCAIS ELETRÔNICOS (NFF) (AJUSTE SINIEF 37/19)
+
+INCLUDEPICTURE "http://diariooficial.rn.gov.br/dei/dorn3/documentos/00000001/20220730/780445_arquivos/image001.jpg" \\* MERGEFORMATINET
 
 RIO GRANDE DO NORTE
 
-ANEXO 011 DO DECRETO Nº 31.825, DE 18 DE AGOSTO DE 2022. DOS DOCUMENTOS FISCAIS (Art. 119 do Decreto que disciplina o ICMS)
+ANEXO 011 DO DECRETO Nº 31.825, DE 18 DE AGOSTO DE 2022.
 
-CAPÍTULO I DOS DOCUMENTOS EM GERAL Seção I Dos Documentos em Geral
+DOS DOCUMENTOS FISCAIS
+
+(Art. 119 do Decreto que disciplina o ICMS)
+
+CAPÍTULO I
+
+DOS DOCUMENTOS EM GERAL
+
+Seção I
+
+Dos Documentos em Geral
 
 **Art. 1º** Os contribuintes do imposto devem emitir, conforme as operações que realizarem, os seguintes documentos fiscais:
 
@@ -108,7 +584,7 @@ III - Cupom Fiscal ECF; (Conv. SINIEF s/nº/70 e Ajuste SINIEF 5/94)
 
 IV - Nota Fiscal de Produtor, modelo 4; (Conv. SINIEF s/nº/70 e Ajuste SINIEF 5/94)
 
-V - Nota Fiscal Avulsa;
+~~V - Nota Fiscal Avulsa;~~
 
 V - Nota Fiscal Avulsa Eletrônica – NFA-e; (Redação dada pelo Decreto nº 35.258, de 2026)
 
@@ -178,13 +654,13 @@ XXXVII - Bilhete de Passagem Eletrônico (BP-e), modelo 63; (Ajuste SINIEF 01/17
 
 XXXVIII - Documento Auxiliar do BP-e (DABPE ); (Ajuste SINIEF 01/17)
 
-XXXIX - Nota Fiscal Fatura Eletrônica de Serviços de Comunicação (NFCom), modelo 62; (Ajuste SINIEF 7/22)
+~~XXXIX - Nota Fiscal Fatura Eletrônica de Serviços de Comunicação (NFCom), modelo 62; (Ajuste SINIEF 7/22)~~
 
 XXXIX - Nota Fiscal Fatura de Serviços de Comunicação Eletrônica - NFCom, modelo 62; (Ajustes SINIEF 7/22 e 28/22) (Redação dada pelo Decreto nº 35.632, de 2026)
 
-XL - Documento Auxiliar da Nota Fiscal Fatura Eletrônica de Serviços de Comunicação (DANFE-COM); (Ajuste SINIEF 7/22)
+~~XL - Documento Auxiliar da Nota Fiscal Fatura Eletrônica de Serviços de Comunicação (DANFE-COM); (Ajuste SINIEF 7/22~~)
 
-XL - Documento Auxiliar da Nota Fiscal Fatura de Serviços de Comunicação Eletrônica DANFECOM; (Ajustes SINIEF 7/22 e 28/22) (Redação dada pelo Decreto nº 35.632, de 2026)
+XL - Documento Auxiliar da Nota Fiscal Fatura de Serviços de Comunicação Eletrônica - DANFE- COM; (Ajustes SINIEF 7/22 e 28/22) (Redação dada pelo Decreto nº 35.632, de 2026)
 
 XLI - Atestado de intervenção em Equipamento de Controle Fiscal;
 
@@ -216,9 +692,7 @@ L - Documento Auxiliar da NFGas – DANFGas. (Ajuste SINIEF 38/25) (Incluído pe
 
 **§ 5º** Para fins de emissão dos documentos fiscais, serão utilizados os seguintes códigos: (Incluído pelo Decreto nº 33.151, de 2023)
 
-I - Código de Situação Tributária (CST), Anexo I do Convênio s/nº, de 15 de dezembro de 1970, destinado a aglutinar em grupos homogêneos, nos documentos fiscais, nos livros fiscais, nas guias
-
-de informação e em todas as análises de dados, as operações e prestações realizadas pelos contribuintes do ICMS, devendo ser interpretado de acordo com as normas explicativas que o integram; (Ajuste SINIEF 06/00)
+I - Código de Situação Tributária (CST), Anexo I do Convênio s/nº, de 15 de dezembro de 1970, destinado a aglutinar em grupos homogêneos, nos documentos fiscais, nos livros fiscais, nas guias de informação e em todas as análises de dados, as operações e prestações realizadas pelos contribuintes do ICMS, devendo ser interpretado de acordo com as normas explicativas que o integram; (Ajuste SINIEF 06/00)
 
 II - até 31 de março de 2024, Código Fiscal de Operações e Prestações (CFOP), Anexo II do Convênio s/nº, de 15 de dezembro de 1970, destinado a aglutinar em grupos homogêneos, nos documentos fiscais, nos livros fiscais, nas guias de informação e em todas as análises de dados, as operações mercantis efetuadas e os serviços sujeitos ao imposto prestados ou utilizados pelos contribuintes do ICMS, devendo ser interpretado de acordo com as normas explicativas que o integram; (Conv. SINIEF s/nº e Ajustes SINIEF 07/01, 20/19 e 41/22)
 
@@ -254,7 +728,7 @@ III - por transportador de passageiro para englobar, no final do período de apu
 
 **Art. 8º** A Nota Fiscal de Energia Elétrica Eletrônica (NF3e), modelo 66, deverá ser emitido pelos contribuintes do ICMS, em substituição à Nota Fiscal/Conta de Energia Elétrica, modelo 6. (Ajuste SINIEF 01/19)
 
-**Art. 9º** A Nota Fiscal Fatura Eletrônica de Serviços de Comunicação (NFCom), modelo 62, que deverá ser utilizada pelos contribuintes do ICMS, em substituição aos seguintes documentos: (Ajuste SINIEF 7/22)
+~~**Art. 9º** A Nota Fiscal Fatura Eletrônica de Serviços de Comunicação (NFCom), modelo 62, que deverá ser utilizada pelos contribuintes do ICMS, em substituição aos seguintes documentos: (Ajuste SINIEF 7/22)~~
 
 **Art. 9º** A Nota Fiscal Fatura de Serviços de Comunicação Eletrônica - NFCom, modelo 62, que deverá ser utilizada pelos contribuintes do ICMS, em substituição aos seguintes documentos: (Ajustes SINIEF 7/22 e 28/22) (Redação dada ao caput pelo Decreto nº 35.632, de 2026)
 
@@ -270,7 +744,11 @@ I - operação ou prestação beneficiada por isenção, redução da base de c�
 
 II - recolhimento do imposto por antecipação ou retenção por substituição tributária.
 
-**Parágrafo único.** Salvo disposição expressa em contrário da legislação, é vedado o destaque do imposto no documento fiscal, quando a operação ou prestação for beneficiada por isenção, redução total da base de cálculo ou quando estiver amparada por imunidade, não incidência ou suspensão da incidência do ICMS, ou, ainda, quando o imposto já houver sido retido por substituição tributária. Seção II Da Autorização para Impressão de Documentos Fiscais
+**Parágrafo único.** Salvo disposição expressa em contrário da legislação, é vedado o destaque do imposto no documento fiscal, quando a operação ou prestação for beneficiada por isenção, redução total da base de cálculo ou quando estiver amparada por imunidade, não incidência ou suspensão da incidência do ICMS, ou, ainda, quando o imposto já houver sido retido por substituição tributária.
+
+Seção II
+
+Da Autorização para Impressão de Documentos Fiscais
 
 **Art. 12.** Salvo determinação expressa em contrário, os documentos fiscais referidos no art. 1º deste Anexo, só poderão ser impressos mediante prévia autorização da Secretaria de Estado da Tributação, através de Autorização de Impressão de Documentos Fiscais por meio eletrônico - AIDF eletrônica.
 
@@ -382,7 +860,11 @@ III - não tenha praticado atos lesivos aos interesses do Fisco;
 
 IV - esteja em situação regular perante o SINGRAF/RN.
 
-**Art. 24.** A SET poderá realizar periodicamente fiscalização no SINGRAF/RN ou diretamente nos estabelecimentos gráficos credenciados, com vistas a verificar a autenticidade das informações prestadas, bem como a regularidade dos serviços de impressão de documentos fiscais. Seção III Da Inidoneidade do Documento Fiscal
+**Art. 24.** A SET poderá realizar periodicamente fiscalização no SINGRAF/RN ou diretamente nos estabelecimentos gráficos credenciados, com vistas a verificar a autenticidade das informações prestadas, bem como a regularidade dos serviços de impressão de documentos fiscais.
+
+Seção III
+
+Da Inidoneidade do Documento Fiscal
 
 **Art. 25.** Será considerado inidôneo, fazendo prova apenas a favor do fisco, o documento fiscal que:
 
@@ -412,9 +894,13 @@ c) por equipamento emissor de cupom fiscal não autorizado pela repartição fis
 
 d) por equipamento emissor de cupom fiscal após a data prevista para a cessação de seu uso.
 
-**§ 1o** Nos casos dos incisos I, III e IV deste artigo, somente se considerará inidôneo o documento fiscal cujas irregularidades forem de tal ordem que o tornem imprestável para os fins a que se destine.
+§ 1o Nos casos dos incisos I, III e IV deste artigo, somente se considerará inidôneo o documento fiscal cujas irregularidades forem de tal ordem que o tornem imprestável para os fins a que se destine.
 
-**§ 2o** Ocorre a inidoneidade do documento fiscal a partir da prática do ato ou da emissão que tenha dado origem à inidoneidade. Seção IV Do Cancelamento do Documento Fiscal
+§ 2o Ocorre a inidoneidade do documento fiscal a partir da prática do ato ou da emissão que tenha dado origem à inidoneidade.
+
+Seção IV
+
+Do Cancelamento do Documento Fiscal
 
 **Art. 26.** Não poderá ser cancelado o documento fiscal que:
 
@@ -428,7 +914,17 @@ II - tiver acobertado a circulação da mercadoria ou a prestação de serviço.
 
 **Parágrafo único.** O motivo do cancelamento do documento fiscal será anotado, também, no livro fiscal próprio, na coluna "Observações".
 
-CAPÍTULO II DA EMISSÃO DOS DOCUMENTOS FISCAIS Seção I Das Hipóteses de Emissão de Nota Fiscal Subseção I Das Operações de Saídas
+CAPÍTULO II
+
+DA EMISSÃO DOS DOCUMENTOS FISCAIS
+
+Seção I
+
+Das Hipóteses de Emissão de Nota Fiscal
+
+Subseção I
+
+Das Operações de Saídas
 
 **Art. 28.** Nas operações de saídas, o contribuinte emitirá Nota Fiscal:
 
@@ -450,7 +946,7 @@ b) nos casos de ulterior transmissão de propriedade de mercadorias que, tendo t
 
 V - para efetivação de transferência de crédito, observada a legislação pertinente.
 
-VI - em outras hipóteses previstas na legislação tributária.
+VI ‑ em outras hipóteses previstas na legislação tributária.
 
 **§ 1º** A obrigatoriedade prevista no caput deste artigo aplica-se ao contribuinte optante pelo Simples Nacional, classificado como MEI, nas seguintes operações:
 
@@ -468,9 +964,7 @@ II - operações com mercadorias para destinatário inscrito no CNPJ, quando o d
 
 **§ 6º** A emissão da nota fiscal de venda a consumidor final pelo revendedor varejista de GNV ocorrerá por ocasião do efetivo fornecimento, inclusive no caso deste se realizar em momento anterior à emissão da nota fiscal de que trata o §5º deste artigo.
 
-**§ 7º** Na hipótese prevista no inciso III, “a” do caput deste artigo, bem como no caso de oficinas de manutenção com fornecimento de peças, poderá ser usado um aplicativo para Emissão da Nota fiscal com funcionalidade de controle do fornecimento de cada produto, considerando a quantidade, o preço unitário e a “conta cliente” ao qual está sendo destinado os produtos, mantendo no banco de
-
-dados os respectivos arquivos até a emissão da Nota Fiscal correspondente, com o encerramento do fornecimento ou do serviço. (Incluído pelo Decreto nº 33.129, de 2023)
+**§ 7º** Na hipótese prevista no inciso III, “a” do caput deste artigo, bem como no caso de oficinas de manutenção com fornecimento de peças, poderá ser usado um aplicativo para Emissão da Nota fiscal com funcionalidade de controle do fornecimento de cada produto, considerando a quantidade, o preço unitário e a “conta cliente” ao qual está sendo destinado os produtos, mantendo no banco de dados os respectivos arquivos até a emissão da Nota Fiscal correspondente, com o encerramento do fornecimento ou do serviço. (Incluído pelo Decreto nº 33.129, de 2023)
 
 **Art. 29.** A nota fiscal, além das hipóteses previstas no art. 28 deste Anexo, será também emitida:
 
@@ -484,19 +978,41 @@ IV - para correção do valor do imposto, se este tiver sido destacado a menor, 
 
 V - por ocasião da destinação diversa da qual foi adquirida as mercadoria ou bens, observados os procedimentos a seguir:
 
-a) quando da aquisição para revenda, após os devidos registros, as mercadorias forem destinadas a industrialização: 1. emissão de nota fiscal tendo como destinatário o próprio emitente com uso do CFOP 5.949 - Outra saída de mercadoria ou prestação de serviço não especificado; 2. registro da nota fiscal prevista no item 1 desta alínea no livro de entradas com o CFOP 1.101 - Compra para industrialização ou produção rural;
+a) quando da aquisição para revenda, após os devidos registros, as mercadorias forem destinadas a industrialização:
 
-b) quando da aquisição para industrialização, após os devidos registros, as mercadorias forem destinadas à revenda: 1. emissão de nota fiscal tendo como destinatário o próprio emitente com uso do CFOP 5.949 - Outra saída de mercadoria ou prestação de serviço não especificado; 2. registro da nota fiscal prevista no item 1 desta alínea no livro de entradas com o CFOP 1.102 - Compra para comercialização;
+1. emissão de nota fiscal tendo como destinatário o próprio emitente com uso do CFOP 5.949 - Outra saída de mercadoria ou prestação de serviço não especificado;
 
-c) quando da aquisição para revenda, após os devidos registros, as mercadorias forem destinadas a uso ou consumo: 1. emissão da nota fiscal tendo como destinatário o próprio emitente com uso do CFOP 5.949 - Outra saída de mercadoria ou prestação de serviço não especificado; 2. registro da nota fiscal prevista no item 1 desta alínea no livro de entradas com o CFOP 1.556 – Compra de material para uso ou consumo;
+2. registro da nota fiscal prevista no item 1 desta alínea no livro de entradas com o CFOP 1.101 - Compra para industrialização ou produção rural;
 
-d) quando da aquisição para revenda, após os devidos registros, as mercadorias forem destinadas ao ativo imobilizado: 1. emissão da nota fiscal tendo como destinatário o próprio emitente com uso do CFOP 5.949 - Outra saída de mercadoria ou prestação de serviço não especificado; 2. registro da nota fiscal prevista no item 1 desta alínea no livro de entradas com o CFOP 1.551 – Compra de bem para o ativo imobilizado;
+b) quando da aquisição para industrialização, após os devidos registros, as mercadorias forem destinadas à revenda:
 
-e) quando da aquisição para industrialização, após os devidos registros, as mercadorias forem destinadas a uso ou consumo: 1. emissão da nota fiscal tendo como destinatário o próprio emitente com uso do CFOP 5.949 - Outra saída de mercadoria ou prestação de serviço não especificado;
+1. emissão de nota fiscal tendo como destinatário o próprio emitente com uso do CFOP 5.949 - Outra saída de mercadoria ou prestação de serviço não especificado;
+
+2. registro da nota fiscal prevista no item 1 desta alínea no livro de entradas com o CFOP 1.102 - Compra para comercialização;
+
+c) quando da aquisição para revenda, após os devidos registros, as mercadorias forem destinadas a uso ou consumo:
+
+1. emissão da nota fiscal tendo como destinatário o próprio emitente com uso do CFOP 5.949 - Outra saída de mercadoria ou prestação de serviço não especificado;
 
 2. registro da nota fiscal prevista no item 1 desta alínea no livro de entradas com o CFOP 1.556 – Compra de material para uso ou consumo;
 
-f) quando da aquisição para industrialização, após os devidos registros, as mercadorias forem destinadas ao ativo imobilizado: 1. emissão da nota fiscal tendo como destinatário o próprio emitente com uso do CFOP 5.949 - Outra saída de mercadoria ou prestação de serviço não especificado; 2. registro da nota fiscal prevista no item 1 desta alínea no livro de entradas com o CFOP 1.551 – Compra de bem para o ativo imobilizado;
+d) quando da aquisição para revenda, após os devidos registros, as mercadorias forem destinadas ao ativo imobilizado:
+
+1. emissão da nota fiscal tendo como destinatário o próprio emitente com uso do CFOP 5.949 - Outra saída de mercadoria ou prestação de serviço não especificado;
+
+2. registro da nota fiscal prevista no item 1 desta alínea no livro de entradas com o CFOP 1.551 – Compra de bem para o ativo imobilizado;
+
+e) quando da aquisição para industrialização, após os devidos registros, as mercadorias forem destinadas a uso ou consumo:
+
+1. emissão da nota fiscal tendo como destinatário o próprio emitente com uso do CFOP 5.949 - Outra saída de mercadoria ou prestação de serviço não especificado;
+
+2. registro da nota fiscal prevista no item 1 desta alínea no livro de entradas com o CFOP 1.556 – Compra de material para uso ou consumo;
+
+f) quando da aquisição para industrialização, após os devidos registros, as mercadorias forem destinadas ao ativo imobilizado:
+
+1. emissão da nota fiscal tendo como destinatário o próprio emitente com uso do CFOP 5.949 - Outra saída de mercadoria ou prestação de serviço não especificado;
+
+2. registro da nota fiscal prevista no item 1 desta alínea no livro de entradas com o CFOP 1.551 – Compra de bem para o ativo imobilizado;
 
 VI - no caso de diferenças apuradas no estoque de selos especiais de controle fornecidos ao usuário, pelas repartições do fisco federal, para aplicação em seus produtos, desde que a emissão do documento fiscal seja efetuada antes de qualquer procedimento do fisco;
 
@@ -532,33 +1048,33 @@ II - o excesso de selos caracteriza saída de produtos sem aplicação de selo e
 
 **§ 4º** No documento fiscal complementar deverá constar o motivo determinante da emissão, referenciando o documento fiscal originário, bem como o destaque da diferença do imposto, se devido.
 
-**§ 5º** Fica dispensada a emissão de nota fiscal para documentar a coleta, a remessa para armazenagem e a remessa dos lojistas até os destinatários finais, fabricantes ou importadores, dos seguintes produtos usados de telefonia celular móvel: aparelhos, baterias, carregadores, cabos USB, fones de ouvido e cartões SIM (chip) e de pilhas comuns e alcalinas usadas, todos considerados como lixo tóxico e sem valor comercial, quando promovidas por intermédio da Sociedade de Pesquisa de Vida Selvagem e Educação Ambiental (SPVS), com base em seu “Programa de Recolhimento de Produtos de Telefonia Móvel, mediante a utilização de envelope encomenda-resposta com porte pago e em conformidade com os padrões da Empresa Brasileira de Correios e Telégrafos (EBCT), e da Norma NBR 7504 da Associação Brasileira de Normas Técnicas (ABNT), observando-se o seguinte:
+~~**§ 5º** Fica dispensada a emissão de nota fiscal para documentar a coleta, a remessa para armazenagem e a remessa dos lojistas até os destinatários finais, fabricantes ou importadores, dos seguintes produtos usados de telefonia celular móvel: aparelhos, baterias, carregadores, cabos USB, fones de ouvido e cartões SIM (chip) e de pilhas comuns e alcalinas usadas, todos considerados como lixo tóxico e sem valor comercial, quando promovidas por intermédio da Sociedade de Pesquisa de Vida Selvagem e Educação Ambiental (SPVS), com base em seu “Programa de Recolhimento de Produtos de Telefonia Móvel, mediante a utilização de envelope encomenda-resposta com porte pago e em conformidade com os padrões da Empresa Brasileira de Correios e Telégrafos (EBCT), e da Norma NBR 7504 da Associação Brasileira de Normas Técnicas (ABNT), observando-se o seguinte:~~
 
-**§ 5º** Fica dispensada a emissão de nota fiscal para documentar a coleta, a remessa para armazenagem e a remessa dos lojistas até os destinatários finais, fabricantes ou importadores, dos seguintes produtos usados de telefonia celular móvel: aparelhos, baterias, carregadores, cabos USB, fones de ouvido e cartões SIM (chip) e de pilhas comuns e alcalinas usadas, todos considerados como lixo tóxico e sem valor comercial, quando promovidas por intermédio da Sociedade de Pesquisa de Vida Selvagem e Educação Ambiental (SPVS), com base em seu “Programa de Recolhimento de Produtos de Telefonia Móvel”, sediada no município de Curitiba, na Rua Victório Viezzer, nº 651, Bairro Vista Alegre, inscrita no CNPJ sob o nº 78.696.242/0001-59, mediante a utilização de envelope encomendaresposta, que atenda aos padrões da Empresa Brasileira de Correios e Telégrafos (EBCT) e da ABNT NBR 7504, fornecido pela SPVS, com porte pago, observando-se o seguinte: (Ajustes SINIEF 12/04 e 16/13) (Redação dada pelo Decreto nº 33.349, de 2024)
+**§ 5º** Fica dispensada a emissão de nota fiscal para documentar a coleta, a remessa para armazenagem e a remessa dos lojistas até os destinatários finais, fabricantes ou importadores, dos seguintes produtos usados de telefonia celular móvel: aparelhos, baterias, carregadores, cabos USB, fones de ouvido e cartões SIM (chip) e de pilhas comuns e alcalinas usadas, todos considerados como lixo tóxico e sem valor comercial, quando promovidas por intermédio da Sociedade de Pesquisa de Vida Selvagem e Educação Ambiental (SPVS), com base em seu “Programa de Recolhimento de Produtos de Telefonia Móvel”, sediada no município de Curitiba, na Rua Victório Viezzer, nº 651, Bairro Vista Alegre, inscrita no CNPJ sob o nº 78.696.242/0001-59, mediante a utilização de envelope encomenda-resposta, que atenda aos padrões da Empresa Brasileira de Correios e Telégrafos (EBCT) e da ABNT NBR 7504, fornecido pela SPVS, com porte pago, observando-se o seguinte: (Ajustes SINIEF 12/04 e 16/13) (Redação dada pelo Decreto nº 33.349, de 2024)
 
-I - o envelope referido no caput deste parágrafo conterá a seguinte expressão: “Procedimento Autorizado – Ajuste SINIEF 12/04”;
+I - o envelope referido no caput deste parágrafo conterá a seguinte expressão: “Procedimento Autorizado – Ajuste SINIEF 12/04”;
 
-II - a SPVS – Sociedade de Pesquisa de Vida Selvagem e Educação Ambiental - remeterá à Secretaria de Estado da Tributação, até o dia quinze de cada mês, relação de controle e movimentação de materiais coletados em conformidade com este parágrafo, de forma que fique demonstrada a quantidade coletada e encaminhada aos destinatários;
+~~II - a SPVS – Sociedade de Pesquisa de Vida Selvagem e Educação Ambiental - remeterá à Secretaria de Estado da Tributação, até o dia quinze de cada mês, relação de controle e movimentação de materiais coletados em conformidade com este parágrafo, de forma que fique demonstrada a quantidade coletada e encaminhada aos destinatários;~~
 
 II - a SPVS remeterá à Secretaria de Estado da Fazenda, até o dia quinze de cada mês, relação de controle e movimentação de materiais coletados em conformidade com este parágrafo, de forma que fique demonstrada a quantidade coletada e encaminhada aos destinatários; (Redação dada pelo Decreto nº 33.349, de 2024)
 
-III - na relação de que trata o inciso II deste parágrafo, a beneficiária informará também os contribuintes participantes do referido programa, atuantes na condição de coletores dos produtos.
+~~III - na relação de que trata o inciso II deste parágrafo, a beneficiária informará também os contribuintes participantes do referido programa, atuantes na condição de coletores dos produtos.~~
 
 III - na relação de que trata o inciso II deste parágrafo, a beneficiária informará também os contribuintes participantes do referido programa, atuantes na condição de coletores dos produtos de que trata este parágrafo. (Ajustes SINIEF 12/04 e 16/13) (Redação dada pelo Decreto nº 33.349, de 2024)
 
-**Art. 29-A.** A partir de 4 de maio de 2026, na hipótese de redução de valores ou quantidades previsto no art. 29, inciso III, quando não for possível realizar o cancelamento da Nota Fiscal eletrônica – NF-e de saída, o remetente da NF-e de saída original deve emitir NF-e de entrada, contendo, além dos demais requisitos exigidos: (Ajuste SINIEF 49/25) (Incluído pelo Decreto nº 35.256, de 2026)
+~~**Art. 29-A.** A partir de 4 de maio de 2026, na hipótese de redução de valores ou quantidades previsto no art. 29, inciso III, quando não for possível realizar o cancelamento da Nota Fiscal eletrônica – NF-e de saída, o remetente da NF-e de saída original deve emitir NF-e de entrada, contendo, além dos demais requisitos exigidos: (Ajuste SINIEF 49/25)~~ (Incluído pelo Decreto nº 35.256, de 2026)
 
-**Art. 29-A.** A partir de 3 de agosto de 2026, na hipótese de redução de valores ou quantidades previsto no art. 29, inciso III, quando não for possível realizar o cancelamento da Nota Fiscal eletrônica – NF-e de saída, o remetente da NF-e de saída original deve emitir NF-e de entrada, contendo, além dos demais requisitos exigidos: (Ajustes SINIEF 49/25 e 15/26) (Redação dada pelo Decreto nº 35.661, de 2026)
+~~**Art. 29-A.** A partir de 3 de agosto de 2026, na hipótese de redução de valores ou quantidades previsto no art. 29, inciso III, quando não for possível realizar o cancelamento da Nota Fiscal eletrônica – NF-e de saída, o remetente da NF-e de saída original deve emitir NF-e de entrada, contendo, além dos demais requisitos exigidos: (Ajustes SINIEF 49/25 e 15/26)~~ (Redação dada pelo Decreto nº 35.661, de 2026)
 
 **Art. 29-A.** A partir de 1º de janeiro de 2027, na hipótese de redução de valores ou quantidades previsto no art. 29, inciso III, quando não for possível realizar o cancelamento da Nota Fiscal eletrônica – NF-e de saída, o remetente da NF-e de saída original deve emitir NF-e de entrada, contendo, além dos demais requisitos exigidos: (Ajustes SINIEF 49/25 e 27/26) (Redação dada ao caput pelo Decreto nº 35.876, de 2026)
 
-I - no campo “finNFe – Finalidade de emissão da NF-e”, o código “5=Nota de crédito”;
+I - no campo “finNFe – Finalidade de emissão da NF-e”, o código “5=Nota de crédito”;
 
-II - no campo “tpNFCredito – Tipo de Nota de Crédito”, o código “04=Redução de valores ou quantidades”;
+II - no campo “tpNFCredito – Tipo de Nota de Crédito”, o código “04=Redução de valores ou quantidades”;
 
 III - no campo “Código Fiscal de Operações e Prestações” – “CFOP”, o código inverso do documento fiscal objeto da redução de valores, e na ausência deste, o CFOP de outras entradas de mercadoria ou prestação de serviço não especificada;
 
-IV - no campo “natOp – Descrição da Natureza da Operação”, o texto “Redução de valores ou quantidades”;
+IV - no campo “natOp – Descrição da Natureza da Operação”, o texto “Redução de valores ou quantidades”;
 
 V - no campo “infAdFisco – Informações Adicionais de Interesse do Fisco”, a explicação com a motivação de emissão da NF-e, contendo a justificativa da redução de valor; e
 
@@ -574,7 +1090,11 @@ I - esteja acompanhada da declaração de conteúdo conforme anexo I do Ajuste S
 
 II - seja destinada ao Governo do Estado do Rio Grande do Sul, Defesa Civil do Estado do Rio Grande do Sul, Prefeituras Municipais do Estado do Rio Grande do Sul e a entidades beneficentes sem fins lucrativos domiciliadas no Estado do Rio Grande do Sul. (Ajuste SINIEF 9/24). (Incluída pelo Decreto 33.966, de 2024)
 
-**Art. 30-B.** O contribuinte que remeter mercadorias próprias emitirá Nota Fiscal Eletrônica – NF-e com Código Fiscal de Operações e de Prestações – CFOP – 5.910 ou 6.910 (Remessa em bonificação, doação ou brinde), conforme o caso. (Ajuste SINIEF 9/24) (Incluída pelo Decreto 33.966, de 2024) Subseção II Das Operações de Entradas
+**Art. 30-B.** O contribuinte que remeter mercadorias próprias emitirá Nota Fiscal Eletrônica – NF-e com Código Fiscal de Operações e de Prestações – CFOP – 5.910 ou 6.910 (Remessa em bonificação, doação ou brinde), conforme o caso. (Ajuste SINIEF 9/24) (Incluída pelo Decreto 33.966, de 2024)
+
+Subseção II
+
+Das Operações de Entradas
 
 **Art. 31.** Nas operações de entradas, o contribuinte emitirá Nota Fiscal, sempre que no estabelecimento, entrarem bens ou mercadorias, real ou simbolicamente:
 
@@ -640,73 +1160,117 @@ III - a nota fiscal conterá, ainda, a identificação da repartição onde se p
 
 IV - a repartição competente do fisco federal em que se processar o desembaraço destinará uma via do correspondente documento ao Fisco da Unidade Federada em que se localizar o estabelecimento importador ou arrematante, salvo se dispensada pelo ente tributante.
 
-**Art. 32-A.** A partir de 4 de maio de 2026, na hipótese de retorno por recusa, total ou parcial, na entrega ou por não localização do destinatário prevista no art. 31, inciso VI, e § 3º, para o caso de recusa total ou não localização, o remetente da NF-e de saída original deve emitir NF-e de entrada para anulação total da operação de saída original, contendo, além dos demais requisitos exigidos: (Ajuste SINIEF 49/25) (Incluído pelo Decreto nº 35.256, de 2026)
+~~**Art. 32-A.** A partir de 4 de maio de 2026, na hipótese de retorno por recusa, total ou parcial, na entrega ou por não localização do destinatário prevista no art. 31, inciso VI, e § 3º, para o caso de recusa total ou não localização, o remetente da NF-e de saída original deve emitir NF-e de entrada para anulação total da operação de saída original, contendo, além dos demais requisitos exigidos: (Ajuste SINIEF 49/25)~~ (Incluído pelo Decreto nº 35.256, de 2026)
 
-**Art. 32-A.** A partir de 3 de agosto de 2026, na hipótese de retorno por recusa, total ou parcial, na entrega ou por não localização do destinatário prevista no art. 31, caput, inciso VI, e § 3º, o remetente da NF-e de saída original deve emitir NF-e de entrada, contendo, além dos demais requisitos exigidos: (Ajustes SINIEF 49/25, 8/26 e 15/26) (Redação dada pelo Decreto nº 35.661, de 2026)
+~~**Art. 32-A.** A partir de 3 de agosto de 2026, na hipótese de retorno por recusa, total ou parcial, na entrega ou por não localização do destinatário prevista no art. 31, caput, inciso VI, e § 3º, o remetente da NF-e de saída original deve emitir NF-e de entrada, contendo, além dos demais requisitos exigidos: (Ajustes SINIEF 49/25, 8/26 e 15/26)~~ (Redação dada pelo Decreto nº 35.661, de 2026)
 
-**Art. 32-A.** A partir de 1º de janeiro de 2027, na hipótese de retorno por recusa, total ou parcial, na entrega ou por não localização do destinatário prevista no art. 31, inciso VI e § 3º, o remetente da NF-e de saída original deve emitir NF-e de entrada, contendo, além dos demais requisitos exigidos: (Ajustes SINIEF 49/25, 8/26 e 27/26) (Redação dada ao caput pelo Decreto nº 35.876, de 2026)
+~~**Art. 32-A.** A partir de 1º de janeiro de 2027, na hipótese de retorno por recusa, total ou parcial, na entrega ou por não localização do destinatário prevista no art. 31, inciso VI e § 3º, o remetente da NF-e de saída original deve emitir NF-e de entrada, contendo, além dos demais requisitos exigidos: (Ajustes SINIEF 49/25, 8/26 e 27/26)~~ (Redação dada ao caput pelo Decreto nº 35.876, de 2026)
 
-I - no campo “finNFe – Finalidade de emissão da NF-e”, o código “5=Nota de crédito”;
+~~I - no campo “finNFe – Finalidade de emissão da NF-e”, o código “5=Nota de crédito~~”;
 
-II - no campo “tpNFCredito – Tipo de Nota de Crédito”, o código “03=Retorno por Recusa na Entrega ou Por Não Localização do Destinatário na Tentativa de Entrega”;
+~~II - no campo “tpNFCredito – Tipo de Nota de Crédito”, o código “03=Retorno por Recusa na Entrega ou Por Não Localização do Destinatário na Tentativa de Entrega”;~~
 
-II - no campo “tpNFCredito – Tipo de Nota de Crédito”, os códigos “03=Retorno por Recusa Total na Entrega ou Por Não Localização do Destinatário na Tentativa de Entrega” ou “06=Retorno por Recusa Parcial na Entrega”, conforme o caso; (Ajustes SINIEF 49/25 e 8/26) (Redação dada pelo Decreto nº 35.661, de 2026)
+~~II - no campo “tpNFCredito – Tipo de Nota de Crédito”, os códigos “03=Retorno por Recusa Total na Entrega ou Por Não Localização do Destinatário na Tentativa de Entrega” ou “06=Retorno por Recusa Parcial na Entrega”, conforme o caso; (Ajustes SINIEF 49/25 e 8/26)~~ (Redação dada pelo Decreto nº 35.661, de 2026)
 
-III - no campo “natOp – Descrição da Natureza da Operação”, o texto “Retorno por Recusa ou não localização”;
+~~III - no campo “natOp – Descrição da Natureza da Operação”, o texto “Retorno por Recusa ou não localização”;~~
 
-IV - no grupo “prod – Detalhamento de Produtos e Serviços”, as informações dos itens não entregues da NF-e de saída original;
+~~IV - no grupo “prod – Detalhamento de Produtos e Serviços”, as informações dos itens não entregues da NF-e de saída original;~~
 
-IV - no grupo “prod – Detalhamento de Produtos e Serviços”, as informações dos itens recusados ou não entregues da NF-e de saída original; (Ajustes SINIEF 49/25 e 8/26) (Redação dada pelo Decreto nº 35.661, de 2026)
+~~IV - no grupo “prod – Detalhamento de Produtos e Serviços”, as informações dos itens recusados ou não entregues da NF-e de saída original; (Ajustes SINIEF 49/25 e 8/26~~) (Redação dada pelo Decreto nº 35.661, de 2026)
 
-V - no campo “refNFe – Chave de acesso da NF-e referenciada”, a chave de acesso da NFe de saída original; e
+~~V - no campo “refNFe – Chave de acesso da NF-e referenciada”, a chave de acesso da NF-e de saída original; e~~
 
-V - no caso: (Redação dada pelo Decreto nº 35.661, de 2026)
+~~V - no caso~~: (Redação dada pelo Decreto nº 35.661, de 2026)
 
-a) de recusa total ou de não localização do destinatário, no campo “refNFe - Chave de acesso da NF-e referenciada”, a chave de acesso da NF-e de saída original; (Redação dada pelo Decreto nº 35.661, de 2026)
+~~a) de recusa total ou de não localização do destinatário, no campo “refNFe - Chave de acesso da NF-e referenciada”, a chave de acesso da NF-e de saída original~~; (Redação dada pelo Decreto nº 35.661, de 2026)
 
-b) de recusa parcial, no grupo “DFeReferenciado – Referenciamento de item de outro Documento Fiscal Eletrônico – DF-e”, as informações dos itens recusados parcialmente da NF-e de saída original; (Ajustes SINIEF 49/25 e 8/26) (Redação dada pelo Decreto nº 35.661, de 2026)
+~~b) de recusa parcial, no grupo “DFeReferenciado – Referenciamento de item de outro Documento Fiscal Eletrônico – DF-e”, as informações dos itens recusados parcialmente da NF-e de saída original; (Ajustes SINIEF 49/25 e 8/26)~~ (Redação dada pelo Decreto nº 35.661, de 2026)
 
-VI - o destaque do ICMS, quando houver;
+~~VI - o destaque do ICMS, quando houver;~~
 
-VII - no grupo “dest – Identificação do Destinatário da Nota Fiscal eletrônica”, as informações do destinatário da respectiva NF-e de saída original. (Ajustes SINIEF 49/25 e 8/26) (Incluído pelo Decreto nº 35.661, de 2026)
+~~VII - no grupo “dest – Identificação do Destinatário da Nota Fiscal eletrônica”, as informações do destinatário da respectiva NF-e de saída original. (Ajustes SINIEF 49/25 e 8/26)~~ (Incluído pelo Decreto nº 35.661, de 2026)
 
-VII - no grupo “Identificação do Destinatário da Nota Fiscal eletrônica”, as informações do destinatário da NF-e de saída original que teve seus valores ou quantidades reduzidas. (Ajustes SINIEF 49/25 e 20/26) (Redação dada pelo Decreto nº 35.865, de 2026)
+~~VII - no grupo “Identificação do Destinatário da Nota Fiscal eletrônica”, as informações do destinatário da NF-e de saída original que teve seus valores ou quantidades reduzidas. (Ajustes SINIEF 49/25 e 20/26)~~ (Redação dada pelo Decreto nº 35.865, de 2026)
 
-**§ 1º** A anulação pode ser parcial, hipótese em que, nas operações destinadas a: (Revogado pelo Decreto nº 35.661, de 2026, efeitos a partir de 4 de maio de 2026)
+**Art. 32-A.** A partir de 14 de setembro de 2026, em se tratando de recusa total ou não localização do destinatário na tentativa de entrega, o remetente da NF-e de saída original deve emitir NF-e de entrada para anulação total da operação de saída original, contendo, além dos demais requisitos exigidos: (Ajustes SINIEF 49/25 e 34/26) (Redação dada pelo Decreto nº 36.041, de 2026)
 
-I - não contribuinte, o remetente da NF-e de saída original deve emitir NF-e de entrada, conforme os incisos do caput; e
+I - no campo “finNFe - Finalidade de emissão da NF-e”, o código “5=Nota de crédito”;
 
-II - contribuinte, o destinatário da NF-e de saída original deve emitir NF-e de saída, contendo, além dos demais requisitos exigidos:
+II - no campo “tpNFCredito - Tipo de Nota de Crédito”, o código “03=Retorno por Recusa na Entrega ou Por Não Localização do Destinatário na Tentativa de Entrega”;
 
-a) no campo “finNFe – Finalidade de emissão da NF-e”, o código “6=Nota de débito”;
+III - no campo “natOp - Descrição da Natureza da Operação”, o texto “Retorno por Recusa ou não localização”;
 
-b) no campo “tpNFDebito – Tipo de Nota de Débito”, o código “09=Retorno por Recusa Parcial na Entrega”;
+IV - no grupo “prod - Detalhamento de Produtos e Serviços”, as informações dos itens não entregues da NF-e de saída original;
 
-c) no campo “natOp – Descrição da Natureza da Operação”, o texto “Retorno por Recusa Parcial”;
+V - no campo “refNFe - Chave de acesso da NF-e referenciada”, a chave de acesso da NF-e de saída original;
 
-d) no grupo “prod – Detalhamento de Produtos e Serviços”, as informações dos itens não entregues da NF-e de saída original;
+VI - o destaque do ICMS, quando houver; e
 
-e) no campo “refNFe – Chave de acesso da NF-e referenciada”, a chave de acesso da NF-e de saída original; e
+VII - no grupo “dest - Identificação do Destinatário da Nota Fiscal eletrônica”, as informações do destinatário da respectiva NF-e de saída original. (Ajustes SINIEF 49/25 e 34/26) (Redação dada pelo Decreto nº 36.041, de 2026)
 
-f) o destaque do ICMS, quando houver. (Revogado pelo Decreto nº 35.661, de 2026, efeitos a partir de 4 de maio de 2026)
+~~**§ 1º** A anulação pode ser parcial, hipótese em que, nas operações destinadas a:~~ (Revogado pelo Decreto nº 35.661, de 2026, efeitos a partir de 4 de maio de 2026)
 
-**§ 2º** Na hipótese prevista no caput:
+~~I - não contribuinte, o remetente da NF-e de saída original deve emitir NF-e de entrada, conforme os incisos do caput; e~~
+
+~~II - contribuinte, o destinatário da NF-e de saída original deve emitir NF-e de saída, contendo, além dos demais requisitos exigidos:~~
+
+~~a) no campo “finNFe – Finalidade de emissão da NF-e”, o código “6=Nota de débito”;~~
+
+~~b) no campo “tpNFDebito – Tipo de Nota de Débito”, o código “09=Retorno por Recusa Parcial na Entrega”;~~
+
+~~c) no campo “natOp – Descrição da Natureza da Operação”, o texto “Retorno por Recusa Parcial”;~~
+
+~~d) no grupo “prod – Detalhamento de Produtos e Serviços”, as informações dos itens não entregues da NF-e de saída original;~~
+
+~~e) no campo “refNFe – Chave de acesso da NF-e referenciada”, a chave de acesso da NF-e de saída original; e~~
+
+~~f) o destaque do ICMS, quando houver.~~ (Revogado pelo Decreto nº 35.661, de 2026, efeitos a partir de 4 de maio de 2026)
+
+~~**§ 2º** Na hipótese prevista no caput~~:
+
+**§ 2º** Na hipótese prevista no caput, quando se tratar de retorno por recusa total na entrega ou por não localização do destinatário: (Ajustes SINIEF 49/25 e 34/26) (Redação dada pelo Decreto nº 36.041, de 2026)
 
 I - o destinatário da NF-e de saída original deverá realizar o registro de evento “Operação não Realizada” ou “Desconhecimento da Operação”, do art. 45, § 1º, incisos VI e VII, conforme o caso;
 
 II - o responsável pelo transporte deverá realizar o registo de evento “Insucesso na Entrega da NF-e” do art. 45, § 1º, inciso XXIV, ou “Insucesso na Entrega do CT-e” do art. 128, § 1º, inciso XXII, conforme o caso. (Ajuste SINIEF 49/25) (Incluído pelo Decreto nº 35.256, de 2026)
 
-CAPÍTULO III DA NOTA FISCAL ELETRÔNICA Seção I
+**Art. 32-B.** A partir de 14 de setembro de 2026, em se tratando de recusa parcial, nas operações destinadas a: (Ajustes SINIEF 49/25 e 34/26) (Incluído pelo Decreto nº 36.041, de 2026)
 
-Da Nota Fiscal Eletrônica – NF-e Subseção I Das Disposições Gerais
+I - não contribuinte, o remetente da NF-e de saída original deve emitir NF-e de entrada, conforme o disposto nos incisos do caput do art. 32-A, utilizando no campo “tpNFCredito - Tipo de Nota de Crédito”, o código “06=Retorno por recusa parcial na entrega”;
 
-**Art. 33.** A Nota Fiscal Eletrônica (NF-e), modelo 55, é o documento emitido antes da ocorrência do fato gerador e armazenado eletronicamente, de existência apenas digital, com o intuito de documentar operações e prestações, cuja validade jurídica é garantida pela assinatura digital do emitente e autorização de uso pela administração tributária. (Ajuste SINIEF 7/05)
+II - contribuinte, o destinatário da NF-e de saída original deve emitir NF-e de saída, contendo, além dos demais requisitos exigidos:
 
-**Art. 33.** Considera-se Nota Fiscal Eletrônica (NF-e) o documento emitido e armazenado eletronicamente, de existência apenas digital, com o intuito de documentar operações e prestações, cuja validade jurídica é garantida por uma assinatura eletrônica qualificada e pela autorização de uso por parte da administração tributária, antes da ocorrência do fato gerador. (Ajustes SINIEF 07/05 e 17/22) ) (Redação dada pelo Decreto nº 32.137, de 2022, com vigência a partir de 07/11/2022)
+a) no campo “finNFe - Finalidade de emissão da NF-e”, o código “6=Nota de débito”;
+
+b) no campo “tpNFDebito - Tipo de Nota de Débito”, o código “09=Retorno por Recusa Parcial na Entrega”;
+
+c) no campo “natOp - Descrição da Natureza da Operação”, o texto “Retorno por Recusa Parcial”;
+
+d) no grupo “prod - Detalhamento de Produtos e Serviços”, as informações dos itens não entregues da NF-e de saída original;
+
+e) no campo “refNFe - Chave de acesso da NF-e referenciada”, a chave de acesso da NF-e de saída original; e
+
+f) o destaque do ICMS, quando houver. (Ajustes SINIEF 49/25 e 34/26) (Incluído pelo Decreto nº 36.041, de 2026)
+
+CAPÍTULO III
+
+DA NOTA FISCAL ELETRÔNICA
+
+Seção I
+
+Da Nota Fiscal Eletrônica – NF-e
+
+Subseção I
+
+Das Disposições Gerais
+
+~~**Art. 33.** A Nota Fiscal Eletrônica (NF-e), modelo 55, é o documento emitido antes da ocorrência do fato gerador e armazenado eletronicamente, de existência apenas digital, com o intuito de documentar operações e prestações, cuja validade jurídica é garantida pela assinatura digital do emitente e autorização de uso pela administração tributária. (Ajuste SINIEF 7/05)~~
+
+**Art. 33.** Considera-se Nota Fiscal Eletrônica - NF-e o documento emitido e armazenado eletronicamente, de existência apenas digital, com o intuito de documentar operações e prestações, cuja validade jurídica é garantida por uma assinatura eletrônica qualificada e pela autorização de uso por parte da administração tributária, antes da ocorrência do fato gerador. (Ajustes SINIEF 07/05 e 17/22) ) (Redação dada pelo Decreto nº 32.137, de 2022, com vigência a partir de 07/11/2022)
 
 **§ 1º** Ficam obrigados à emissão de NF-e todos os contribuintes do ICMS nas operações realizadas, sendo vedada a emissão de Nota Fiscal, modelo 1 ou 1-A, salvo nas hipóteses previstas no § 5º deste artigo.
 
-§ 1º-A A assinatura eletrônica qualificada, referida no caput deste artigo, deve pertencer: (Incluído pelo Decreto nº 32.137, de 2022, com vigência a partir de 07/11/2022)
+**§ 1º-A** A assinatura eletrônica qualificada, referida no caput deste artigo, deve pertencer: (Incluído pelo Decreto nº 32.137, de 2022, com vigência a partir de 07/11/2022)
 
 I - ao CPF do contribuinte ou CNPJ de qualquer um dos estabelecimentos do contribuinte;
 
@@ -716,7 +1280,7 @@ II - a Provedor de Serviços de Pedido de Autorização de Uso contratado pelo c
 
 **§ 3º** A NF-e pode ser utilizada em substituição à Nota Fiscal de Produtor, modelo 4, somente pelos contribuintes inscritos no CNPJ e no CCE-RN.
 
-**§ 4º** A NF-e, referida no caput deste artigo, deve acobertar as operações e prestações que destinem bens e serviços a consumidor final não contribuinte do ICMS, localizado em outra unidade federada. (Convs. ICMS 93/15 e 152/15)
+~~**§ 4º** A NF-e, referida no caput deste artigo, deve acobertar as operações e prestações que destinem bens e serviços a consumidor final não contribuinte do ICMS, localizado em outra unidade federada. (Convs. ICMS 93/15 e 152/15)~~
 
 **§ 4º** A NF-e, referida no caput deste artigo, deve acobertar as operações e prestações que destinem bens e serviços a consumidor final não contribuinte do ICMS, localizado em outra unidade federada. (Conv. ICMS 236/21) (Redação dada pelo Decreto nº 32.137, de 2022, com vigência a partir de 07/11/2022)
 
@@ -730,17 +1294,15 @@ III - as operações realizadas fora do estabelecimento, relativas às saídas d
 
 IV - as operações de entrada de sucata de metal, com peso inferior a 200 Kg (duzentos quilogramas), adquirida de particulares, inclusive catadores, desde que, ao fim do dia, seja emitida NF-e englobando o total das entradas ocorridas; (Prots. ICMS 10/07 e 68/08)
 
-V - as operações internas, para acobertar o trânsito de mercadoria, em caso de operação de coleta em que o remetente esteja dispensado da emissão de documento fiscal, desde que o documento
+V - as operações internas, para acobertar o trânsito de mercadoria, em caso de operação de coleta em que o remetente esteja dispensado da emissão de documento fiscal, desde que o documento fiscal relativo à efetiva entrada seja NF-e e referencie as respectivas notas fiscais modelo 1 ou 1-A. (Prot. ICMS 10/07 e 166/10)
 
-fiscal relativo à efetiva entrada seja NF-e e referencie as respectivas notas fiscais modelo 1 ou 1-A. (Prot. ICMS 10/07 e 166/10)
+~~**§ 6º** A partir de 1º de julho de 2023, será obrigatório a utilização da Nota Fiscal Eletrônica (NF-e) pelo produtor rural em substituição à Nota Fiscal, modelo 4.~~
 
-**§ 6º** A partir de 1º de julho de 2023, será obrigatório a utilização da Nota Fiscal Eletrônica (NF-e) pelo produtor rural em substituição à Nota Fiscal, modelo 4.
+~~**§ 6º** A partir de 1º de julho de 2023, será obrigatório a utilização da Nota Fiscal Eletrônica (NF-e) ou a Nota Fiscal de Consumidor Eletrônica (NFC-e) pelo produtor rural em substituição à Nota Fiscal, modelo 4. (Ajustes SINIEF 07/05 e 53/22) (Redação dada pelo Decreto nº 32.394, de 2023)~~
 
-**§ 6º** A partir de 1º de julho de 2023, será obrigatório a utilização da Nota Fiscal Eletrônica (NF-e) ou a Nota Fiscal de Consumidor Eletrônica (NFC-e) pelo produtor rural em substituição à Nota Fiscal, modelo 4. (Ajustes SINIEF 07/05 e 53/22) (Redação dada pelo Decreto nº 32.394, de 2023)
+~~**§ 6º** A partir de 1º de maio de 2024, será obrigatória a utilização da Nota Fiscal Eletrônica (NF-e) ou a Nota Fiscal de Consumidor Eletrônica (NFC-e) pelo produtor rural em substituição à Nota Fiscal, modelo 4. (Ajustes SINIEF 07/05 e 13/23) (Redação dada pelo Decreto nº 32.691, de 2023)~~
 
-**§ 6º** A partir de 1º de maio de 2024, será obrigatória a utilização da Nota Fiscal Eletrônica (NF-e) ou a Nota Fiscal de Consumidor Eletrônica (NFC-e) pelo produtor rural em substituição à Nota Fiscal, modelo 4. (Ajustes SINIEF 07/05 e 13/23) (Redação dada pelo Decreto nº 32.691, de 2023)
-
-**§ 6º** A partir de 2 de janeiro de 2025, será obrigatória a utilização da Nota Fiscal Eletrônica – NF-e ou a Nota Fiscal de Consumidor Eletrônica – NFC-e pelo produtor rural em substituição à Nota Fiscal, modelo 4. (Ajustes SINIEF 10/22 e 10/24) (Redação dada pelo Decreto nº 33.966, de 2024)
+~~**§ 6º** A partir de 2 de janeiro de 2025, será obrigatória a utilização da Nota Fiscal Eletrônica – NF-e ou a Nota Fiscal de Consumidor Eletrônica – NFC-e pelo produtor rural em substituição à Nota Fiscal, modelo 4. (Ajustes SINIEF 10/22 e 10/24) (Redação dada pelo Decreto nº 33.966, de 2024)~~
 
 **§ 6º** Será obrigatória a utilização da Nota Fiscal Eletrônica – NF-e ou a Nota Fiscal de Consumidor Eletrônica – NFC-e pelo produtor rural em substituição à Nota Fiscal, modelo 4, a partir de: (Ajustes SINIEF 10/22 e 27/24) (Redação dada pelo Decreto nº 34.283, de 2024)
 
@@ -756,7 +1318,9 @@ II – 5 de janeiro de 2026, nas operações praticadas pelos demais produtores 
 
 **§ 8º** Na hipótese de o contribuinte utilizar NF-e em substituição a NFC-e, o aplicativo utilizado para Emissão da NF-e dos contribuintes com atividades de restaurantes e similares, bares, cafés, hotéis, motéis, oficinas de manutenção com fornecimento de peças, deve controlar o fornecimento de cada produto, considerando a quantidade, o preço unitário e a “conta cliente” ao qual está sendo destinado os produtos, mantendo no banco de dados os respectivos arquivos até a emissão da NF-e respectiva, não podendo, até a emissão deste documento, realizar controle contábil ou financeiro referente aos produtos fornecidos, podendo, no entanto, efetuar reserva de mercadoria no controle de estoque. (Incluído pelo Decreto nº 33.129, de 2023)
 
-Subseção II Do Credenciamento
+Subseção II
+
+Do Credenciamento
 
 **Art. 34.** O credenciamento para emissão da NF-e previsto no § 2º do art. 33 deste Anexo poderá ser:
 
@@ -772,27 +1336,15 @@ II - de ofício, quando efetuado pela Administração Tributária (Ajustes SINIE
 
 **§ 4º** O credenciamento para emissão de Nota Fiscal Eletrônica (NF-e) a que se refere o caput deste artigo poderá ser suspenso na hipótese de identificação de operações ou prestações realizadas com indícios de fraude, simulação ou irregularidades fiscais, ou como medida acauteladora em defesa do interesse da Administração Tributária do Estado e do Erário público, desde que devidamente justificada.
 
-**§ 5º** A suspensão de que trata o § 4º deste artigo aplicar-se-á, inclusive, para fins de emissão de NF-e destinada a contribuinte deste Estado. Subseção III Da Emissão
+**§ 5º** A suspensão de que trata o § 4º deste artigo aplicar-se-á, inclusive, para fins de emissão de NF-e destinada a contribuinte deste Estado.
+
+Subseção III
+
+Da Emissão
 
 **Art. 35.** A NF-e deverá ser emitida com base em leiaute estabelecido no “Manual de Orientação do Contribuinte (MOC)”, por meio de software desenvolvido ou adquirido pelo contribuinte, observadas as seguintes formalidades: (Ajustes SINIEF 07/05 e 01/18)
 
-I - o arquivo digital (Extended Markup Language);
-
-da
-
-NF-e
-
-deverá
-
-ser
-
-elaborado
-
-no
-
-padrão
-
-XML
+I - o arquivo digital da NF-e deverá ser elaborado no padrão XML (Extended Markup Language);
 
 II - a numeração da NF-e será sequencial de 1 a 999.999.999, por estabelecimento e por série, devendo ser reiniciada quando atingido esse limite;
 
@@ -836,7 +1388,7 @@ IX - para o cumprimento do disposto no inciso VIII do caput deste artigo, os pro
 
 X - nos casos em que o local de entrega ou retirada seja diverso do endereço do destinatário, devem ser preenchidas as informações no respectivo grupo específico na NF-e, devendo também constar no DANFE; (Ajuste SINIEF 04/19)
 
-XI - a partir de 4 de abril de 2022, a NF-e, modelo 55, deverá conter a identificação do número do CPF ou CNPJ do intermediador ou agenciador da transação comercial realizada em ambiente virtual ou presencial, observado o § 9º deste artigo. (Ajustes SINIEF 07/05 e 19/21)
+~~XI - a partir de 4 de abril de 2022, a NF-e, modelo 55, deverá conter a identificação do número do CPF ou CNPJ do intermediador ou agenciador da transação comercial realizada em ambiente virtual ou presencial, observado o § 9º deste artigo. (Ajustes SINIEF 07/05 e 19/21)~~
 
 XI - a partir de 4 de abril de 2022, a NF-e, modelo 55, deverá conter a identificação do número do CNPJ do intermediador ou agenciador da transação comercial realizada em ambiente virtual ou presencial, observado o § 9º deste artigo; (Ajustes SINIEF 07/05 e 19/21) (Redação dada pelo Decreto nº 32.352, de 2022)
 
@@ -850,13 +1402,13 @@ II - é vedada a utilização de subséries. (Ajustes SINIEF 07/05 e 17/16)
 
 **§ 2º** Para efeitos da geração do código numérico a que se refere o inciso III do caput deste artigo, na hipótese de a NF-e não possuir série, o campo correspondente deverá ser preenchido com zeros. (Ajustes SINIEF 07/05 e 08/09)
 
-**§ 3º** Até 2 de abril de 2023 a NF-e deverá conter o Código de Regime Tributário (CRT) e, quando for o caso, o Código de Situação da Operação no Simples Nacional (CSOSN), conforme definidos no Anexo I do Ajuste SINIEF 07/05 de 30 de setembro de 2005, observado o § 4º deste artigo. (Ajustes SINIEF 07/05, 14/19 e 21/21)
+~~**§ 3º** Até 2 de abril de 2023 a NF-e deverá conter o Código de Regime Tributário (CRT) e, quando for o caso, o Código de Situação da Operação no Simples Nacional (CSOSN), conforme definidos no Anexo I do Ajuste SINIEF 07/05 de 30 de setembro de 2005, observado o § 4º deste artigo. (Ajustes SINIEF 07/05, 14/19 e 21/21)~~
 
-**§ 3º** Até 31 de março de 2024 a NF-e deverá conter o Código de Regime Tributário (CRT) e, quando for o caso, o Código de Situação da Operação no Simples Nacional (CSOSN), conforme definidos no Anexo I do Ajuste SINIEF 07/05, de 30 de setembro de 2005, observado o § 4º deste artigo. (Ajustes SINIEF 07/05, 14/19 e 43/22) (Redação dada pelo Decreto nº 32.352, de 2022) (Revogado pelo Decreto nº 33.151, de 2023, efeitos a partir de 1º/12/2023)
+~~**§ 3º** Até 31 de março de 2024 a NF-e deverá conter o Código de Regime Tributário (CRT) e, quando for o caso, o Código de Situação da Operação no Simples Nacional (CSOSN), conforme definidos no Anexo I do Ajuste SINIEF 07/05, de 30 de setembro de 2005, observado o § 4º deste artigo. (Ajustes SINIEF 07/05, 14/19 e 43/22) (Redação dada pelo Decreto nº 32.352, de 2022)~~ (Revogado pelo Decreto nº 33.151, de 2023, efeitos a partir de 1º/12/2023)
 
-**§ 4º** A partir de 3 de abril de 2023, a NF-e deverá conter o Código de Regime Tributário (CRT) previsto no Anexo III do Convênio s/nº, de 15 de dezembro de 1970. (Ajustes SINIEF 07/05 e 21/21)
+~~**§ 4º** A partir de 3 de abril de 2023, a NF-e deverá conter o Código de Regime Tributário (CRT) previsto no Anexo III do Convênio s/nº, de 15 de dezembro de 1970. (Ajustes SINIEF 07/05 e 21/21)~~
 
-**§ 4º** A partir de 1º de abril de 2024, a NF-e deverá conter o Código de Regime Tributário (CRT) previsto no Anexo III do Convênio s/n, de 15 de dezembro de 1970. (Ajustes SINIEF 07/05 e 43/22) (Redação dada pelo Decreto nº 32.352, de 2022) (Vigente até 30/11/2023 em virtude da nova redação dada pelo Decreto nº 33.151, de 2023)
+~~**§ 4º** A partir de 1º de abril de 2024, a NF-e deverá conter o Código de Regime Tributário (CRT) previsto no Anexo III do Convênio s/n, de 15 de dezembro de 1970. (Ajustes SINIEF 07/05 e 43/22) (Redação dada pelo Decreto nº 32.352, de 2022~~) (Vigente até 30/11/2023 em virtude da nova redação dada pelo Decreto nº 33.151, de 2023)
 
 **§ 4º** A partir de 1º de dezembro de 2023, a NF-e deverá conter o Código de Regime Tributário (CRT) e, quando for o caso, o Código de Situação da Operação no Simples Nacional (CSOSN), de que tratam, respectivamente, os Anexos III e III-A, do Convênio s/nº, de 15 de dezembro de 1970. (Ajustes SINIEF 7/05 e 37/23) (Redação dada pelo Decreto nº 33.151, de 2023, efeitos a partir de 1º/12/2023)
 
@@ -878,31 +1430,35 @@ VII - uTrib: Unidade de medida da apresentação do item para comercialização 
 
 VIII - vUnTrib: Conversão do valor unitário comercial à unidade de medida da apresentação do item para comercialização no varejo, devendo, quando aplicável, referenciar a menor unidade identificável por código GTIN;
 
-I - Os valores obtidos pela multiplicação entre os campos dos incisos III e V e dos incisos VI e VIII, todos deste parágrafo, devem produzir o mesmo resultado. (Ajustes SINIEF 07/05 e 15/17)
+XI - Os valores obtidos pela multiplicação entre os campos dos incisos III e V e dos incisos VI e VIII, todos deste parágrafo, devem produzir o mesmo resultado. (Ajustes SINIEF 07/05 e 15/17)
 
-**§ 6º** O estabelecimento que promover operação com benefício fiscal, que condicione a fruição ao abatimento do valor do ICMS dispensado, deverá preencher em campo próprio da NF-e o “Valor do ICMS desonerado” de cada item e o “Motivo da Desoneração do ICMS” do item com os
+**§ 6º** O estabelecimento que promover operação com benefício fiscal, que condicione a fruição ao abatimento do valor do ICMS dispensado, deverá preencher em campo próprio da NF-e o “Valor do ICMS desonerado” de cada item e o “Motivo da Desoneração do ICMS” do item com os códigos próprios especificados no MOC ou em Nota Técnica da Nota Fiscal Eletrônica - NF-e. (Ajustes SINIEF 10/12 e 01/15)
 
-códigos próprios especificados no MOC ou em Nota Técnica da Nota Fiscal Eletrônica - NF-e. (Ajustes SINIEF 10/12 e 01/15)
+~~**§ 7º** O MOC disciplinando a definição das especificações e critérios técnicos necessários para a integração entre o Portal da SET e os sistemas de informações das empresas emissoras de NF-e, será publicado através Ato COTEPE específico. (Ajustes SINIEF 07/05 e 17/16)~~
 
-**§ 7º** O MOC disciplinando a definição das especificações e critérios técnicos necessários para a integração entre o Portal da SET e os sistemas de informações das empresas emissoras de NF-e, será publicado através Ato COTEPE específico. (Ajustes SINIEF 07/05 e 17/16)
+**§ 7º** A partir de 1º de novembro de 2026, as especificações e os critérios técnicos necessários para a integração entre o Portal da Secretaria de Estado da Fazenda – SEFAZ e os sistemas de informações das empresas emissoras de NF-e são definidos no Manual de Orientação do Contribuinte – MOC da NF-e. (Ajustes SINIEF 7/05 e 40/26) (Redação dada pelo Decreto nº 36.041, de 2026)
 
 **§ 8º** Nota técnica publicada no Portal Nacional da NF-e poderá esclarecer questões referentes ao MOC. (Ajustes SINIEF 07/05 e 17/16)
+
+**§ 8º-A** A versão online do MOC da NF-e é disponibilizada, em meio eletrônico, pelo Estado do Paraná. (Ajustes SINIEF 7/05 e 40/26) (Incluído pelo Decreto nº 36.041, de 2026)
 
 **§ 9º** Não será exigida a informação prevista no inciso XI do caput deste artigo, no período de 05 de abril de 2021 até o dia 1º de agosto de 2021. (Ajustes SINIEF 19/16 e 19/21)
 
 **§ 10.** Nas operações e prestações interestaduais destinadas a consumidor final não contribuinte, para fins do disposto nesta Seção, quando o destino final da mercadoria, bem ou serviço ocorrer em unidade federada diferente daquela em que estiver domiciliado ou estabelecido o adquirente ou o tomador, considerar-se-á unidade federada de destino aquela onde ocorrer efetivamente a entrada física da mercadoria ou bem ou o fim da prestação do serviço. (Ajustes SINIEF 07/05 e 17/22). (Incluído pelo Decreto nº 32.137, de 2022, com vigência a partir de 07/11/2022)
 
-**§ 11.** A partir de 3 de novembro de 2025, na hipótese de operação presencial prevista no § 20 do art. 49, a informação do endereço do destinatário será facultativa, devendo seguir as especificações constantes no MOC. (Ajustes SINIEF 7/05 e 12/25) (Incluído pelo Decreto nº 34.868, de 2025)
+~~**§ 11.** A partir de 3 de novembro de 2025, na hipótese de operação presencial prevista no § 20 do art. 49, a informação do endereço do destinatário será facultativa, devendo seguir as especificações constantes no MOC. (Ajustes SINIEF 7/05 e 12/25)~~ (Incluído pelo Decreto nº 34.868, de 2025)
 
-**§ 11.** A partir de 5 de janeiro de 2026, na hipótese de operação presencial prevista no art. 49, § 20, a informação do endereço do destinatário será facultativa, devendo seguir as especificações constantes no MOC. (Ajustes SINIEF 7/05 e 28/25) (Redação dada pelo Decreto nº 35.160, de 2025)
+~~**§ 11.** A partir de 5 de janeiro de 2026, na hipótese de operação presencial prevista no art. 49, § 20, a informação do endereço do destinatário será facultativa, devendo seguir as especificações constantes no MOC. (Ajustes SINIEF 7/05 e 28/25)~~ (Redação dada pelo Decreto nº 35.160, de 2025)
 
-**§ 11.** A partir de 4 de maio de 2026, na hipótese de operação presencial prevista no § 20 do art. 49, a informação do endereço do destinatário será facultativa, devendo seguir as especificações constantes no MOC. (Ajustes SINIEF 7/05 e 44/25) (Redação dada pelo Decreto nº 35.256, de 2026) (Revogado pelo Decreto nº 35.661, de 2026, efeitos a partir de 3 de agosto de 2026)
+~~**§ 11.** A partir de 4 de maio de 2026, na hipótese de operação presencial prevista no § 20 do art. 49, a informação do endereço do destinatário será facultativa, devendo seguir as especificações constantes no MOC. (Ajustes SINIEF 7/05 e 44/25)~~ (Redação dada pelo Decreto nº 35.256, de 2026) (Revogado pelo Decreto nº 35.661, de 2026, efeitos a partir de 3 de agosto de 2026)
 
-**§ 12.** A partir de 5 de janeiro de 2026, fica vedada a emissão de NF-e de saída que faça referência a uma Nota Fiscal de Consumidor Eletrônica – NFC-e, excetuando-se a emissão de NF-e complementar. (Ajustes SINIEF 7/05 e 32/25) (Incluído pelo Decreto nº 35.160, de 2025)
+~~**§ 12.** A partir de 5 de janeiro de 2026, fica vedada a emissão de NF-e de saída que faça referência a uma Nota Fiscal de Consumidor Eletrônica – NFC-e, excetuando-se a emissão de NF-e complementar. (Ajustes SINIEF 7/05 e 32/25)~~ (Incluído pelo Decreto nº 35.160, de 2025)
 
-**§ 12.** A partir de 4 de maio de 2026, fica vedada a emissão de NF-e de saída que faça referência a uma Nota Fiscal de Consumidor Eletrônica – NFC-e, excetuando-se a emissão de NF-e complementar. (Ajustes SINIEF 7/05 e 41/25) (Redação dada pelo Decreto nº 35.256, de 2026)
+~~**§ 12.** A partir de 4 de maio de 2026, fica vedada a emissão de NF-e de saída que faça referência a uma Nota Fiscal de Consumidor Eletrônica – NFC-e, excetuando-se a emissão de NF-e complementar. (Ajustes SINIEF 7/05 e 41/25)~~ (Redação dada pelo Decreto nº 35.256, de 2026)
 
-**§ 12.** A partir de 5 de outubro de 2026, fica vedada a emissão de NF-e de saída que faça referência a uma Nota Fiscal de Consumidor Eletrônica – NFC-e, excetuando-se a emissão de NF-e complementar. (Ajustes SINIEF 7/05 e 11/26) (Redação dada pelo Decreto nº 35.661, de 2026)
+~~**§ 12.** A partir de 5 de outubro de 2026, fica vedada a emissão de NF-e de saída que faça referência a uma Nota Fiscal de Consumidor Eletrônica – NFC-e, excetuando-se a emissão de NF-e complementar. (Ajustes SINIEF 7/05 e 11/26)~~ (Redação dada pelo Decreto nº 35.661, de 2026)
+
+**§ 12.** A partir de 14 de dezembro de 2026, fica vedada a emissão de NF-e de saída que faça referência a uma Nota Fiscal de Consumidor Eletrônica – NFC-e, excetuando-se a emissão de NF-e complementar. (Ajustes SINIEF 7/05, 32/25 e 29/26) (Redação dada pelo Decreto nº 36.041, de 2026)
 
 **Art. 36.** O arquivo digital da NF-e só poderá ser utilizado como documento fiscal após: (Ajuste SINIEF 7/05)
 
@@ -924,7 +1480,11 @@ II - identifica de forma única, pelo prazo decadencial estabelecido pela legisl
 
 **§ 5º** Se após decorrido o prazo de 30 dias do recebimento de mercadoria acompanhada de DANFE impresso, o destinatário não puder confirmar a existência da Autorização de Uso da NF-e, deverá comunicar o fato à unidade regional de tributação do seu domicílio. (Ajuste SINIEF 7/06)
 
-**§ 6º** Para os efeitos fiscais, os vícios de que trata o § 3º deste artigo, atingem também o respectivo DANFE impresso, que também não será considerado documento fiscal idôneo. (Ajustes SINIEF 07/05 e 17/16) Subseção IV Da Autorização
+**§ 6º** Para os efeitos fiscais, os vícios de que trata o § 3º deste artigo, atingem também o respectivo DANFE impresso, que também não será considerado documento fiscal idôneo. (Ajustes SINIEF 07/05 e 17/16)
+
+Subseção IV
+
+Da Autorização
 
 **Art. 37.** Para fins de concessão da Autorização de Uso da NF-e, deve ser analisado, dentre outros, os seguintes elementos: (Ajuste SINIEF 7/05)
 
@@ -944,13 +1504,13 @@ VI - a numeração do documento.
 
 **§ 2º** Os Sistemas de Autorização da NF-e deverão validar as informações descritas nos campos cEAN e cEANTrib, junto ao Cadastro Centralizado de GTIN da organização legalmente responsável pelo licenciamento do respectivo código de barras, devendo ser rejeitadas as NF-e em casos de não conformidades das informações contidas no Cadastro Centralizado de GTIN. (Ajustes SINIEF 07/05 e 07/17)
 
-**§ 3º** As validações de que trata o § 2º deste artigo terão início nos prazos previstos no Ajuste SINIEF 07/05 e suas alterações.
+~~**§ 3º** As validações de que trata o § 2º deste artigo terão início nos prazos previstos no Ajuste SINIEF 07/05 e suas alterações.~~
 
 **§ 3º** As validações de que trata o § 2º devem observar as definições constantes no MOC. (Ajustes SINIEF 07/05 e 5/24) (Redação dada pelo Decreto nº 33.966, de 2024)
 
 **§ 4º** Os detentores de códigos de barras deverão manter atualizados os dados cadastrais de seus produtos junto à organização legalmente responsável pelo licenciamento do respectivo código de barras, de forma a manter atualizado o Cadastro Centralizado de GTIN. (Ajustes SINIEF 07/05 e 15/17)
 
-**§ 5º** A partir de 1º de setembro de 2021, a regularidade fiscal de que trata o inciso I do caput deste artigo poderá alcançar também a inexistência de irregularidades identificadas pela Administração Tributária da unidade federada do destinatário ou tomador, por meio de cruzamento de informações do seu banco de dados fiscais, relativa às operações e prestações interestaduais que destinem bens e serviços a consumidor final não contribuinte, correspondentes à diferença entre a alíquota interna da unidade federada destinatária e a alíquota interestadual. (Ajustes SINIEF 07/05, 33/19 e 20/20)
+~~**§ 5º** A partir de 1º de setembro de 2021, a regularidade fiscal de que trata o inciso I do caput deste artigo poderá alcançar também a inexistência de irregularidades identificadas pela Administração Tributária da unidade federada do destinatário ou tomador, por meio de cruzamento de informações do seu banco de dados fiscais, relativa às operações e prestações interestaduais que destinem bens e serviços a consumidor final não contribuinte, correspondentes à diferença entre a alíquota interna da unidade federada destinatária e a alíquota interestadual. (Ajustes SINIEF 07/05, 33/19 e 20/20)~~
 
 **§ 5º** A regularidade fiscal de que trata o inciso I do poderá alcançar também a inexistência de irregularidades identificadas pela Administração Tributária da unidade federada do destinatário ou tomador, por meio de cruzamento de informações do seu banco de dados fiscais, relativa às operações e prestações: (Redação dada pelo Decreto nº 34.834, de 2025)
 
@@ -978,13 +1538,13 @@ g) irregularidade fiscal do emitente; (Ajustes SINIEF 7/05 e 43/23) (Incluída p
 
 h) irregularidade fiscal do destinatário; (Ajustes SINIEF 7/05 e 43/23) (Incluída pelo Decreto nº 33.327, de 2024)
 
-II - da denegação da Autorização de Uso da NF-e, em virtude de irregularidade fiscal do emitente ou do destinatário; (Revogado pelo Decreto nº 33.327, de 2024, a partir de 1º de agosto de 2024)
+~~II - da denegação da Autorização de Uso da NF-e, em virtude de irregularidade fiscal do emitente ou do destinatário;~~ (Revogado pelo Decreto nº 33.327, de 2024, a partir de 1º de agosto de 2024)
 
 III - concessão da Autorização de Uso da NF-e.
 
 **§ 1º** A cientificação deve ser efetuada mediante protocolo disponibilizado ao emitente ou a terceiro autorizado pelo emitente, via Internet, contendo, conforme o caso, a “chave de acesso”, o número da NF-e, a data e a hora do recebimento da solicitação e o número do protocolo, podendo ser autenticado mediante assinatura digital gerada com certificação digital da administração tributária ou outro mecanismo de confirmação de recebimento.
 
-**§ 2º** Nas situações previstas nos incisos I e II do caput deste artigo, o protocolo de cientificação deve conter de forma clara e precisa o motivo da não concessão da Autorização de Uso.
+~~**§ 2º** Nas situações previstas nos incisos I e II do caput deste artigo, o protocolo de cientificação deve conter de forma clara e precisa o motivo da não concessão da Autorização de Uso.~~
 
 **§ 2º** Nas situações previstas no inciso I do caput deste artigo, o protocolo de cientificação deve conter de forma clara e precisa o motivo da não concessão da Autorização de Uso. (Ajustes SINIEF 7/05 e 43/23) (Redação dada pelo Decreto nº 33.327, de 2024)
 
@@ -996,17 +1556,17 @@ I - não será arquivado pela administração tributária;
 
 II - em função das situações previstas nas alíneas “a”, “b”, e “e” do inciso I do caput, pode o emitente efetuar nova transmissão do arquivo da NF-e.
 
-**§ 5º** Em caso de denegação da Autorização de Uso da NF-e:
+~~**§ 5º** Em caso de denegação da Autorização de Uso da NF-e:~~
 
-I - o arquivo digital transmitido ficará arquivado na administração tributária para consulta, identificado como “Denegada a Autorização de Uso”;
+~~I - o arquivo digital transmitido ficará arquivado na administração tributária para consulta, identificado como “Denegada a Autorização de Uso”;~~
 
-II - não será possível sanar a irregularidade e solicitar nova Autorização de Uso do NF-e que contenha a mesma numeração. (Revogado pelo Decreto nº 33.327, de 2024, a partir de 1º de agosto de 2024)
+~~II - não será possível sanar a irregularidade e solicitar nova Autorização de Uso do NF-e que contenha a mesma numeração.~~ (Revogado pelo Decreto nº 33.327, de 2024, a partir de 1º de agosto de 2024)
 
-**§ 6º** Para os efeitos do inciso II do caput deste artigo, considera-se irregular a situação do contribuinte, emitente do documento fiscal ou destinatário das mercadorias, que, nos termos deste Decreto, estiver impedido de praticar operações na condição de contribuinte do ICMS. (Ajustes SINIEF 07/05 e 16/12)
+~~**§ 6º** Para os efeitos do inciso II do caput deste artigo, considera-se irregular a situação do contribuinte, emitente do documento fiscal ou destinatário das mercadorias, que, nos termos deste Decreto, estiver impedido de praticar operações na condição de contribuinte do ICMS. (Ajustes SINIEF 07/05 e 16/12)~~
 
-**§ 6º** Até 31 de julho de 2024, para os efeitos do inciso II do caput deste artigo, considerase irregular a situação do contribuinte, emitente do documento fiscal ou destinatário das mercadorias, que, nos termos deste Decreto, estiver impedido de praticar operações na condição de contribuinte do ICMS. (Ajustes SINIEF 7/05 e 43/23) (Redação dada pelo Decreto nº 33.327, de 2024)
+**§ 6º** Até 31 de julho de 2024, para os efeitos do inciso II do caput deste artigo, considera-se irregular a situação do contribuinte, emitente do documento fiscal ou destinatário das mercadorias, que, nos termos deste Decreto, estiver impedido de praticar operações na condição de contribuinte do ICMS. (Ajustes SINIEF 7/05 e 43/23) (Redação dada pelo Decreto nº 33.327, de 2024)
 
-§ 6º-A A partir de 1º de agosto de 2024, para os efeitos das alíneas “g” e “h” do inciso I do caput deste artigo, considera-se irregular a situação do contribuinte, emitente do documento fiscal ou destinatário das mercadorias, que, nos termos deste Decreto, estiver impedido de praticar operações na condição de contribuinte do ICMS. (Ajustes SINIEF 7/05 e 43/23) (Incluído pelo Decreto nº 33.327, de 2024)
+**§ 6º-A** A partir de 1º de agosto de 2024, para os efeitos das alíneas “g” e “h” do inciso I do caput deste artigo, considera-se irregular a situação do contribuinte, emitente do documento fiscal ou destinatário das mercadorias, que, nos termos deste Decreto, estiver impedido de praticar operações na condição de contribuinte do ICMS. (Ajustes SINIEF 7/05 e 43/23) (Incluído pelo Decreto nº 33.327, de 2024)
 
 **§ 7º** Deverá, obrigatoriamente, ser encaminhado ou disponibilizado download do arquivo da NF-e e seu respectivo Protocolo de Autorização de Uso: (Ajustes SINIEF 07/05 e 17/16)
 
@@ -1014,7 +1574,11 @@ I - ao destinatário da mercadoria, pelo emitente da NF-e, imediatamente após o
 
 II - ao transportador contratado, pelo tomador do serviço antes do início da prestação correspondente. (Ajustes SINIEF 07/05 e 17/16)
 
-**§ 8º** As empresas destinatárias podem informar o seu endereço de correio eletrônico no Portal Nacional da NF-e, conforme padrões técnicos a serem estabelecidos no MOC. (Ajustes SINIEF 07/05 e 17/16) Subseção V Da Consulta
+**§ 8º** As empresas destinatárias podem informar o seu endereço de correio eletrônico no Portal Nacional da NF-e, conforme padrões técnicos a serem estabelecidos no MOC. (Ajustes SINIEF 07/05 e 17/16)
+
+Subseção V
+
+Da Consulta
 
 **Art. 39.** Após a concessão de Autorização de Uso da NF-e, a administração tributária deverá disponibilizar consulta pública relativa à NF-e, no endereço eletrônico www.set.rn.gov.br, pelo prazo mínimo de 180 (cento e oitenta) dias. (Ajuste SINIEF 07/05)
 
@@ -1026,15 +1590,17 @@ II - ao transportador contratado, pelo tomador do serviço antes do início da p
 
 **§ 4º** A disponibilização completa dos campos exibidos na consulta de que trata o caput deste artigo será por meio de acesso restrito e vinculada à relação do consulente com a operação descrita na NF-e consultada, nos termos do MOC. (Ajuste SINIEF 07/05 e 16/18)
 
-**§ 5º** A relação do consulente com a operação descrita na NF-e consultada a que se refere o
-
-**§ 4º** deste artigo deve ser identificada por meio de certificado digital ou de acesso identificado do consulente ao portal da SET ou ao ambiente nacional disponibilizado pela RFB. (Ajuste SINIEF 07/05 e 16/18)
+**§ 5º** A relação do consulente com a operação descrita na NF-e consultada a que se refere o § 4º deste artigo deve ser identificada por meio de certificado digital ou de acesso identificado do consulente ao portal da SET ou ao ambiente nacional disponibilizado pela RFB. (Ajuste SINIEF 07/05 e 16/18)
 
 **§ 6º** As restrições previstas nos §§ 4º e 5º deste artigo não se aplicam nas operações:
 
 I - que tenham como emitente ou destinatário a União, Estados, Distrito Federal e Municípios, bem como suas fundações e autarquias, quando as consultas forem realizadas no Portal Nacional da NF-e;
 
-II - em que o destinatário das mercadorias for pessoa física ou pessoa jurídica não contribuinte do ICMS. (Ajustes SINIEF 07/05 e 02/21) Subseção VI Da Manutenção do Arquivo
+II - em que o destinatário das mercadorias for pessoa física ou pessoa jurídica não contribuinte do ICMS. (Ajustes SINIEF 07/05 e 02/21)
+
+Subseção VI
+
+Da Manutenção do Arquivo
 
 **Art. 40.** O emitente deverá manter a NF-e em arquivo digital, sob sua guarda e responsabilidade, pelo prazo decadencial, mesmo que fora da empresa, devendo ser disponibilizado para o fisco quando solicitado.
 
@@ -1042,7 +1608,11 @@ II - em que o destinatário das mercadorias for pessoa física ou pessoa jurídi
 
 **§ 2º** O destinatário da NF-e também deverá cumprir o disposto no caput deste artigo e, caso não seja contribuinte credenciado para a emissão de NF-e, poderá, alternativamente, manter em arquivo o DANFE relativo à NF-e da operação, o qual deverá ser apresentado ao fisco, quando solicitado. (Ajustes SINIEF 07/05 e 17/16)
 
-**§ 3º** O emitente de NF-e deverá guardar pelo prazo decadencial o DANFE que acompanhou o retorno de mercadoria não entregue ao destinatário e que contenha o motivo do fato em seu verso. (Ajustes SINIEF 07/05 e 17/16) Subseção VII Da Contingência
+**§ 3º** O emitente de NF-e deverá guardar pelo prazo decadencial o DANFE que acompanhou o retorno de mercadoria não entregue ao destinatário e que contenha o motivo do fato em seu verso. (Ajustes SINIEF 07/05 e 17/16)
+
+Subseção VII
+
+Da Contingência
 
 **Art. 41.** Quando em decorrência de problemas técnicos não for possível transmitir a NF-e para a unidade federada do emitente, ou obter resposta à solicitação de Autorização de Uso da NF-e, o contribuinte poderá operar em contingência, gerando arquivos indicando este tipo de emissão, conforme definições constantes no MOC, mediante a adoção de uma das seguintes alternativas: (Ajustes SINIEF 07/05 e 17/16)
 
@@ -1052,11 +1622,11 @@ II - transmitir Evento Prévio de Emissão em Contingência - EPEC;
 
 III - imprimir o DANFE em formulário de segurança – Formulário de Segurança para Impressão de Documento Auxiliar de Documento Fiscal Eletrônico-FS-DA, observado o disposto no Convênio ICMS 96/09, de 11 de dezembro de 2009.
 
-IV - a partir de 3 de novembro de 2025, efetuar geração prévia do documento fiscal eletrônico em contingência e autorização posterior, na hipótese de operações de varejo presenciais e entrega em domicílio, na quais o destinatário precise ser identificado pelo Cadastro Nacional da Pessoa Jurídica – CNPJ. (Ajustes SINIEF 7/05 e 12/25) (Incluído pelo Decreto nº 34.868, de 2025)
+~~IV - a partir de 3 de novembro de 2025, efetuar geração prévia do documento fiscal eletrônico em contingência e autorização posterior, na hipótese de operações de varejo presenciais e entrega em domicílio, na quais o destinatário precise ser identificado pelo Cadastro Nacional da Pessoa Jurídica – CNPJ. (Ajustes SINIEF 7/05 e 12/25)~~ (Incluído pelo Decreto nº 34.868, de 2025)
 
-IV - a partir de 5 de janeiro de 2026, efetuar geração prévia do documento fiscal eletrônico em contingência e autorização posterior, na hipótese de operações de varejo presenciais e entrega em domicílio, nos quais o destinatário precise ser identificado pelo Cadastro Nacional da Pessoa Jurídica – CNPJ. (Ajustes SINIEF 7/05 e 28/25) (Redação dada pelo Decreto nº 35.160, de 2025)
+~~IV - a partir de 5 de janeiro de 2026, efetuar geração prévia do documento fiscal eletrônico em contingência e autorização posterior, na hipótese de operações de varejo presenciais e entrega em domicílio, nos quais o destinatário precise ser identificado pelo Cadastro Nacional da Pessoa Jurídica – CNPJ. (Ajustes SINIEF 7/05 e 28/25)~~ (Redação dada pelo Decreto nº 35.160, de 2025)
 
-IV - a partir de 4 de maio de 2026, efetuar geração prévia do documento fiscal eletrônico em contingência e autorização posterior, na hipótese de operações de varejo presenciais e entrega em domicílio, na quais o destinatário precise ser identificado pelo Cadastro Nacional da Pessoa Jurídica – CNPJ. (Ajustes SINIEF 7/05 e 44/25) (Redação dada pelo Decreto nº 35.256, de 2026)
+~~IV - a partir de 4 de maio de 2026, efetuar geração prévia do documento fiscal eletrônico em contingência e autorização posterior, na hipótese de operações de varejo presenciais e entrega em domicílio, na quais o destinatário precise ser identificado pelo Cadastro Nacional da Pessoa Jurídica – CNPJ. (Ajustes SINIEF 7/05 e 44/25)~~ (Redação dada pelo Decreto nº 35.256, de 2026)
 
 IV - a partir de 3 de agosto de 2026, efetuar geração prévia do documento fiscal eletrônico em contingência e autorização posterior, na hipótese de operações referidas no art. 49, § 20. (Ajustes SINIEF 7/05, 12/25 e 13/26) (Redação dada pelo Decreto nº 35.661, de 2026)
 
@@ -1080,7 +1650,7 @@ II - outra via deverá ser mantida em arquivo pelo emitente pelo prazo decadenci
 
 **§ 6º** Na hipótese do inciso III do caput deste artigo, existindo a necessidade de impressão de vias adicionais do DANFE, dispensa-se a exigência do uso do FS-DA para as vias adicionais.
 
-**§ 7º** Na hipótese dos incisos II e III do caput deste artigo, imediatamente após a cessação dos problemas técnicos que impediram a transmissão ou recepção do retorno da autorização da NF-e, e até o prazo limite de cento e sessenta e oito horas da emissão da NF-e, contado a partir da emissão da NFe de que trata o § 12 deste artigo, o emitente deverá transmitir à administração tributária de sua jurisdição as NF-e geradas em contingência.
+~~**§ 7º** Na hipótese dos incisos II e III do caput deste artigo, imediatamente após a cessação dos problemas técnicos que impediram a transmissão ou recepção do retorno da autorização da NF-e, e até o prazo limite de cento e sessenta e oito horas da emissão da NF-e, contado a partir da emissão da NF-e de que trata o § 12 deste artigo, o emitente deverá transmitir à administração tributária de sua jurisdição as NF-e geradas em contingência.~~
 
 **§ 7º** O emitente deverá transmitir à administração tributária de sua jurisdição as NF-e geradas em contingência, imediatamente após a cessação dos problemas técnicos que impediram a transmissão ou recepção do retorno da autorização da NF-e, nos seguintes prazos: (Redação dada pelo Decreto nº 34.868, de 2025, produzindo efeitos a partir de 3 de novembro de 2025)
 
@@ -1122,9 +1692,7 @@ II - na hipótese do inciso III do caput deste artigo, no momento da impressão 
 
 **§ 13.** É vedada a reutilização, em contingência, de número de NF-e transmitida com tipo de emissão “Normal”. (Ajustes SINIEF 07/05 e 17/16)
 
-**§ 14.** Nas operações internas realizadas por produtores rurais destinadas à cooperativa de produção rural, havendo problemas técnicos de que trata o caput, o produtor rural poderá emitir o
-
-DANFE em contingência, conforme o disposto no inciso III do caput, cuja apresentação deverá ser em papel ou meio eletrônico, dispensada a utilização de formulário de segurança - Documento Auxiliar - FSDA, devendo ser observadas as seguintes condições: (Ajustes SINIEF nºs 7/05 e 13/25) (Incluído pelo Decreto nº 34.834, de 2025)
+~~**§ 14.** Nas operações internas realizadas por produtores rurais destinadas à cooperativa de produção rural, havendo problemas técnicos de que trata o caput, o produtor rural poderá emitir o DANFE em contingência, conforme o disposto no inciso III do caput, cuja apresentação deverá ser em papel ou meio eletrônico, dispensada a utilização de formulário de segurança - Documento Auxiliar - FS-DA, devendo ser observadas as seguintes condições: (Ajustes SINIEF nºs 7/05 e 13/25)~~ (Incluído pelo Decreto nº 34.834, de 2025)
 
 **§ 14.** A partir de 1º de fevereiro de 2026, nas operações internas realizadas por produtores rurais destinadas à cooperativa de produção rural, havendo problemas técnicos, o produtor rural poderá emitir a NF-e, devendo o DANFE ser apresentado em papel ou meio eletrônico, dispensada a utilização de formulário de segurança – Documento Auxiliar – FS-DA, observadas as seguintes condições: (Ajustes SINIEF 7/05 e 33/25) (Redação dada ao caput pelo Decreto nº 35.256, de 2026)
 
@@ -1132,9 +1700,7 @@ I - a cooperativa de que trata o caput deverá emitir NF-e de entrada contendo, 
 
 a) no grupo E "Identificação do Destinatário da Nota Fiscal Eletrônica", o CNPJ/CPF, o endereço e a inscrição estadual do produtor rural; e
 
-b) no grupo BA "Documento Fiscal Referenciado", a chave de acesso da NF-e prevista no
-
-§ 14.
+b) no grupo BA "Documento Fiscal Referenciado", a chave de acesso da NF-e prevista no § 14.
 
 II - o produtor rural deverá enviar para autorização a NF-e emitida nos termos do § 14 em até cento e sessenta e oito horas. (Ajustes SINIEF nºs 7/05 e 13/25) (Incluído pelo Decreto nº 34.834, de 2025)
 
@@ -1142,23 +1708,7 @@ II - o produtor rural deverá enviar para autorização a NF-e emitida nos termo
 
 **Art. 42.** O Evento Prévio de Emissão em Contingência (EPEC), transmitido pelo emitente da NF-e, deverá ser gerado com base em leiaute estabelecido no MOC, observadas as seguintes formalidades:
 
-I - o arquivo digital (Extended Markup Language);
-
-do
-
-EPEC
-
-deverá
-
-ser
-
-elaborado
-
-no
-
-padrão
-
-XML
+I - o arquivo digital do EPEC deverá ser elaborado no padrão XML (Extended Markup Language);
 
 II - a transmissão do arquivo digital do EPEC deverá ser efetuada via Internet;
 
@@ -1222,31 +1772,33 @@ II - o arquivo do EPEC, número do recibo, data, hora e minuto da recepção, be
 
 **Art. 43.** Em relação às NF-e que foram transmitidas antes da contingência e ficaram pendentes de retorno, o emitente deverá, após a cessação das falhas: (Ajuste SINIEF 7/05)
 
-I - solicitar o cancelamento, nos termos do art. 46 deste Anexo, das NF-e que retornaram com Autorização de Uso e cujas operações não se efetivaram ou foram acobertadas por NF-e emitidas em contingência;
+~~I - solicitar o cancelamento, nos termos do art. 46 deste Anexo, das NF-e que retornaram com Autorização de Uso e cujas operações não se efetivaram ou foram acobertadas por NF-e emitidas em contingência;~~
 
-I - a partir de 3 de novembro de 2025, solicitar o cancelamento, nos termos do art. 46 deste Anexo, das NF-e que retornaram com Autorização de Uso e não se efetivaram, cujas operações foram acobertadas por NF-e emitidas em contingência, observado o inciso III; (Ajustes SINIEF nºs 7/05 e 13/25) (Redação dada pelo Decreto nº 34.834, de 2025)
+~~I - a partir de 3 de novembro de 2025, solicitar o cancelamento, nos termos do art. 46 deste Anexo, das NF-e que retornaram com Autorização de Uso e não se efetivaram, cujas operações foram acobertadas por NF-e emitidas em contingência, observado o inciso III; (Ajustes SINIEF nºs 7/05 e 13/25)~~ (Redação dada pelo Decreto nº 34.834, de 2025)
 
-I - a partir de 5 de janeiro de 2026, solicitar o cancelamento, nos termos do art. 46 deste Anexo, das NF-e que retornaram com Autorização de Uso e não se efetivaram, cujas operações foram acobertadas por NF-e emitidas em contingência, observado o inciso III; (Ajustes SINIEF 7/05 e 29/25) (Redação dada pelo Decreto nº 35.160, de 2025)
+~~I - a partir de 5 de janeiro de 2026, solicitar o cancelamento, nos termos do art. 46 deste Anexo, das NF-e que retornaram com Autorização de Uso e não se efetivaram, cujas operações foram acobertadas por NF-e emitidas em contingência, observado o inciso III; (Ajustes SINIEF 7/05 e 29/25)~~ (Redação dada pelo Decreto nº 35.160, de 2025)
 
-I - a partir de 4 de maio de 2026, solicitar o cancelamento, nos termos do art. 46 deste Anexo, das NF-e que retornaram com Autorização de Uso e não se efetivaram, cujas operações foram acobertadas por NF-e emitidas em contingência, observado o inciso III; (Ajustes SINIEF 7/05 e 45/25) (Redação dada pelo Decreto nº 35.256, de 2026)
+~~I - a partir de 4 de maio de 2026, solicitar o cancelamento, nos termos do art. 46 deste Anexo, das NF-e que retornaram com Autorização de Uso e não se efetivaram, cujas operações foram acobertadas por NF-e emitidas em contingência, observado o inciso III; (Ajustes SINIEF 7/05 e 45/25)~~ (Redação dada pelo Decreto nº 35.256, de 2026)
 
 I - a partir de 3 de agosto de 2026, solicitar o cancelamento, nos termos do art. 46 deste Anexo, das NF-e que retornaram com Autorização de Uso e não se efetivaram, cujas operações foram acobertadas por NF-e emitidas em contingência, observado o inciso III; (Ajustes SINIEF 7/05, 13/25 e 10/26) (Redação dada pelo Decreto nº 35.661, de 2026)
 
-II - solicitar a inutilização, nos termos do art. 44 deste Anexo, da numeração das NF-e que não foram autorizadas nem denegadas.
+~~II - solicitar a inutilização, nos termos do art. 44 deste Anexo, da numeração das NF-e que não foram autorizadas nem denegadas.~~
 
 II - até 31 de julho de 2024, solicitar a inutilização, nos termos do art. 44 deste Anexo, da numeração das NF-e que não foram autorizadas nem denegadas; (Ajustes SINIEF 7/05 e 43/23) (Redação dada pelo Decreto nº 33.327, de 2024)
 
 II - A a partir de 1º de agosto de 2024, solicitar a inutilização, nos termos do art. 44 deste Anexo, da numeração das NF-e que não foram autorizadas. (Ajustes SINIEF 7/05 e 43/23) (Incluído pelo Decreto nº 33.327, de 2024)
 
-III - a partir de 3 de novembro de 2025, solicitar o cancelamento, nos termos do art. 46-A deste Anexo, das NF-e que retornaram com Autorização de Uso e não se efetivaram, cujas operações foram acobertadas por NF-e emitidas em contingência, quando utilizada a contingência prevista no inciso IV do art. 41 deste Anexo. (Ajustes SINIEF nºs 7/05 e 13/25) (Incluído pelo Decreto nº 34.834, de 2025)
+~~III - a partir de 3 de novembro de 2025, solicitar o cancelamento, nos termos do art. 46-A deste Anexo, das NF-e que retornaram com Autorização de Uso e não se efetivaram, cujas operações foram acobertadas por NF-e emitidas em contingência, quando utilizada a contingência prevista no inciso IV do art. 41 deste Anexo. (Ajustes SINIEF nºs 7/05 e 13/25)~~ (Incluído pelo Decreto nº 34.834, de 2025)
 
-III - a partir de 5 de janeiro de 2026, solicitar o cancelamento, nos termos do art. 46, § 6º, deste Anexo, das NF-e que retornaram com Autorização de Uso e não se efetivaram, cujas operações foram acobertadas por NF-e emitidas em contingência, quando utilizada a contingência prevista no art. 41, inciso IV, deste Anexo. (Ajustes SINIEF 7/05 e 29/25) (Redação dada pelo Decreto nº 35.160, de 2025)
+~~III - a partir de 5 de janeiro de 2026, solicitar o cancelamento, nos termos do art. 46, § 6º, deste Anexo, das NF-e que retornaram com Autorização de Uso e não se efetivaram, cujas operações foram acobertadas por NF-e emitidas em contingência, quando utilizada a contingência prevista no art. 41, inciso IV, deste Anexo. (Ajustes SINIEF 7/05 e 29/25)~~ (Redação dada pelo Decreto nº 35.160, de 2025)
 
-III - a partir de 4 de maio de 2026, solicitar o cancelamento, nos termos do art. 46, § 6º, deste Anexo, das NF-e que retornaram com Autorização de Uso e não se efetivaram, cujas operações foram acobertadas por NF-e emitidas em contingência, quando utilizada a contingência prevista no art. 41, inciso IV, deste Anexo. (Ajustes SINIEF 7/05 e 45/25) (Redação dada pelo Decreto nº 35.256, de 2026)
+~~III - a partir de 4 de maio de 2026, solicitar o cancelamento, nos termos do art. 46, § 6º, deste Anexo, das NF-e que retornaram com Autorização de Uso e não se efetivaram, cujas operações foram acobertadas por NF-e emitidas em contingência, quando utilizada a contingência prevista no art. 41, inciso IV, deste Anexo. (Ajustes SINIEF 7/05 e 45/25)~~ (Redação dada pelo Decreto nº 35.256, de 2026)
 
 III - a partir de 3 de agosto de 2026, solicitar o cancelamento, nos termos do art. 46, § 6º, das NF-e que retornaram com Autorização de Uso e não se efetivaram, cujas operações foram acobertadas por NF-e emitidas em contingência, quando utilizada a contingência prevista no art. 41, inciso IV. (Ajustes SINIEF 7/05, 13/25 e 10/26) (Redação dada pelo Decreto nº 35.661, de 2026)
 
-Subseção VIII Da Inutilização de Número
+Subseção VIII
+
+Da Inutilização de Número
 
 **Art. 44.** O contribuinte deverá solicitar, mediante Pedido de Inutilização de Número da NF-e, até o 10 (décimo) dia do mês subsequente, a inutilização de números de NF-e não utilizados, na eventualidade de quebra de sequência da numeração da NF-e. (Ajuste SINIEF 7/05)
 
@@ -1256,7 +1808,11 @@ Subseção VIII Da Inutilização de Número
 
 **§ 3º** A cientificação do resultado do Pedido de Inutilização de Número da NF-e será feita mediante protocolo de que trata o § 2º deste artigo, disponibilizado ao emitente, via Internet, contendo, conforme o caso, os números das NF-e, a data e a hora do recebimento da solicitação pela administração tributária e o número do protocolo, podendo ser autenticado mediante assinatura digital gerada com certificação digital da administração tributária ou outro mecanismo de confirmação de recebimento.
 
-**§ 4º** A partir de 1º de setembro de 2021, a transmissão do arquivo digital da NF-e, nos termos do art. 41 deste Anexo, implica cancelamento de Pedido de Inutilização de Número da NF-e já cientificado do resultado que trata o § 3º deste artigo. (Ajustes SINIEF 07/05 e 02/21) Subseção IX Dos Eventos
+**§ 4º** A partir de 1º de setembro de 2021, a transmissão do arquivo digital da NF-e, nos termos do art. 41 deste Anexo, implica cancelamento de Pedido de Inutilização de Número da NF-e já cientificado do resultado que trata o § 3º deste artigo. (Ajustes SINIEF 07/05 e 02/21)
+
+Subseção IX
+
+Dos Eventos
 
 **Art. 45.** A ocorrência relacionada com uma NF-e denomina-se “Evento da NF-e”. (Ajustes SINIEF 07/05 e 16/12)
 
@@ -1280,7 +1836,7 @@ VIII - Registro de Saída;
 
 IX - Vistoria Suframa: homologação do ingresso da mercadoria na área incentivada mediante a autenticação do Protocolo de Internamento de Mercadoria Nacional (PIN-e); e
 
-X - Internalização Suframa: confirmação do recebimento da mercadoria pelo destinatário por meio da Declaração de Ingresso (DI); (Vigente até 31/03/2024 em virtude da nova redação dada pelo Decreto nº 33.151, de 2023)
+~~X - Internalização Suframa: confirmação do recebimento da mercadoria pelo destinatário por meio da Declaração de Ingresso (DI)~~; (Vigente até 31/03/2024 em virtude da nova redação dada pelo Decreto nº 33.151, de 2023)
 
 X - a partir de 1º de abril de 2024, internamento Suframa, confirmação cruzamento de dados do desembaraço da Nota Fiscal na Secretaria de Fazenda de destino, após a autenticação do protocolo de ingresso de mercadorias nacionais (PIN-e); (Ajustes SINIEF 7/05 e 37/23) ) (Redação dada pelo Decreto nº 33.151, de 2023, efeitos a partir de 1º/04/2024)
 
@@ -1340,11 +1896,9 @@ XXXV - Objeto Destruído – ECT; (Incluído pelo Decreto nº 35.160, de 2025)
 
 XXXVI - Objeto apreendido – ECT. (Ajustes SINIEF 7/05 e 32/25) (Incluído pelo Decreto nº 35.160, de 2025)
 
-§ 1º-A O evento Insucesso na Entrega da NF-e, nos termos do inciso XXIV, ou o evento Insucesso na Entrega do CT-e, nos termos do inciso XXVI, substitui a indicação do motivo do retorno da mercadoria não entregue ao destinatário no verso do DANFE de que trata o § 3º do art. 40 deste Anexo.(Ajustes SINIEF 07/05 e 58/22) (Incluído pelo Decreto nº 32.394, de 2023, efeitos a partir de 1º/02/2023)
+**§ 1º-A** O evento Insucesso na Entrega da NF-e, nos termos do inciso XXIV, ou o evento Insucesso na Entrega do CT-e, nos termos do inciso XXVI, substitui a indicação do motivo do retorno da mercadoria não entregue ao destinatário no verso do DANFE de que trata o § 3º do art. 40 deste Anexo.(Ajustes SINIEF 07/05 e 58/22) (Incluído pelo Decreto nº 32.394, de 2023, efeitos a partir de 1º/02/2023)
 
-**§ 2º** Os eventos I, II, IV, V, VI, VII, VIII, IX, X, XI, XV, XVI, XVII, XX, XXI e XXII do
-
-**§ 1º** deste artigo serão registrados por: (Ajustes SINIEF 07/05 e 38/21)
+**§ 2º** Os eventos I, II, IV, V, VI, VII, VIII, IX, X, XI, XV, XVI, XVII, XX, XXI e XXII do § 1º deste artigo serão registrados por: (Ajustes SINIEF 07/05 e 38/21)
 
 I - pessoa física ou jurídica, envolvida ou relacionada com a operação descrita na NF-e, conforme leiaute, prazos e procedimentos estabelecidos no MOC (Ajustes SINIEF 07/05 e 17/16); ou
 
@@ -1352,7 +1906,7 @@ II - órgãos da Administração Pública direta ou indireta, conforme leiaute, 
 
 **§ 3º** Os eventos III, XII, XIII, XIV, XVIII, XIX e XXIII do § 1º deste artigo, serão registrados de forma automática por propagação por meio de sistemas da administração tributária. (Ajustes SINIEF 07/05 e 38/21)
 
-§ 3º-A Os eventos XXX, XXXI, XXXII, XXXIII, XXXIV, XXXV e XXXVI do § 1º serão registrados pela Empresa Brasileira de Correios e Telégrafos – ECT, na forma prevista no art. 422A deste Decreto. (Ajustes SINIEF 7/05 e 32/25) (Incluído pelo Decreto nº 35.160, de 2025)
+**§ 3º-A** Os eventos XXX, XXXI, XXXII, XXXIII, XXXIV, XXXV e XXXVI do § 1º serão registrados pela Empresa Brasileira de Correios e Telégrafos – ECT, na forma prevista no art. 422-A deste Decreto. (Ajustes SINIEF 7/05 e 32/25) (Incluído pelo Decreto nº 35.160, de 2025)
 
 **§ 4º** A administração tributária responsável pelo recebimento do registro do evento deverá transmiti-lo para o Ambiente Nacional da NF-e, a partir do qual será distribuído para os destinatários especificados no art. 48 deste Anexo.
 
@@ -1436,13 +1990,13 @@ c) Desconhecimento da Operação, nos termos do inciso VII, do § 1º, deste art
 
 **§ 10.** Os contribuintes não relacionados no § 7º deste artigo deverá registrar o evento “Desconhecimento da Operação”, previsto na alínea “c” do inciso III do § 8º deste artigo, até o dia 25 (vinte e cinco) do mês subsequente à autorização de uso da NF-e, sempre que a operação nela descrita não tenha sido por ele solicitada. (Ajuste SINIEF 07/05)
 
-**§ 11.** Os eventos Confirmação da Operação, Desconhecimento da Operação ou Operação não Realizada poderão ser registrados em até 180 (cento e oitenta) dias, contados a partir da data de autorização da NF-e, observado o seguinte: (Ajustes SINIEF 07/05 e 44/20)
+~~**§ 11.** Os eventos Confirmação da Operação, Desconhecimento da Operação ou Operação não Realizada poderão ser registrados em até 180 (cento e oitenta) dias, contados a partir da data de autorização da NF-e, observado o seguinte: (Ajustes SINIEF 07/05 e 44/20)~~
 
 **§ 11.** A partir de 1º de junho de 2026, os eventos Confirmação da Operação, Desconhecimento da Operação ou Operação não Realizada poderão ser registrados em até noventa dias, contados a partir da data de autorização da NF-e, observado o seguinte: (Ajustes SINIEF 7/05 e 14/26) (Redação dada pelo Decreto nº 35.661, de 2026)
 
 I - o prazo previsto neste parágrafo não se aplica às situações previstas no § 6º deste artigo;
 
-II - os eventos relacionados neste parágrafo poderão ser registrados uma única vez cada, tendo validade somente o evento com registro mais recente. (Ajustes SINIEF 07/05 e 17/16).
+~~II - os eventos relacionados neste parágrafo poderão ser registrados uma única vez cada, tendo validade somente o evento com registro mais recente. (Ajustes SINIEF 07/05 e 17/16).~~
 
 II - até 31 de julho de 2024, os eventos relacionados neste parágrafo poderão ser registrados uma única vez cada, tendo validade somente o evento com registro mais recente; (Ajustes SINIEF 7/05 e 43/23) (Redação dada pelo Decreto nº 33.327, de 2024)
 
@@ -1460,9 +2014,13 @@ II - A a partir de 1º de agosto de 2024, os eventos relacionados neste parágra
 
 **§ 17.** A comprovação da entrega da mercadoria realizada pelo transportador, nos termos do inciso XVIII, ou pelo remetente, nos termos do inciso XX, ambos do § 1º deste artigo, substitui o canhoto em papel dos respectivos documentos auxiliares. (Ajustes SINIEF 07/05 e 38/21)
 
-**§ 18.** Após 180 (cento e oitenta) dias contados a partir da data de autorização da NF-e, caso não seja informado nenhum registro dos eventos mencionados no § 11 deste artigo, considerar-se-á ocorrida a operação descrita na NF-e, tendo os mesmos efeitos que o registro “Confirmação da Operação”. (Ajustes SINIEF 7/05 e 11/22)
+~~**§ 18.** Após 180 (cento e oitenta) dias contados a partir da data de autorização da NF-e, caso não seja informado nenhum registro dos eventos mencionados no § 11 deste artigo, considerar-se-á ocorrida a operação descrita na NF-e, tendo os mesmos efeitos que o registro “Confirmação da Operação”. (Ajustes SINIEF 7/05 e 11/22)~~
 
-**§ 18.** A partir de 1º de junho de 2026, após noventa dias contados a partir da data de autorização da NF-e, caso não seja informado nenhum registro dos eventos mencionados no § 11, considerar-se-á ocorrida a operação descrita na NF-e, tendo os mesmos efeitos que o registro “Confirmação da Operação”. (Ajustes SINIEF 7/05 e 14/26) (Redação dada pelo Decreto nº 35.661, de 2026) Subseção X Do Cancelamento
+**§ 18.** A partir de 1º de junho de 2026, após noventa dias contados a partir da data de autorização da NF-e, caso não seja informado nenhum registro dos eventos mencionados no § 11, considerar-se-á ocorrida a operação descrita na NF-e, tendo os mesmos efeitos que o registro “Confirmação da Operação”. (Ajustes SINIEF 7/05 e 14/26) (Redação dada pelo Decreto nº 35.661, de 2026)
+
+Subseção X
+
+Do Cancelamento
 
 **Art. 46.** Em prazo não superior a vinte e quatro horas, contado do momento em que foi concedida a Autorização de Uso da NF-e, o emitente poderá solicitar o cancelamento da respectiva NF-e, desde que não tenha havido a circulação da mercadoria, prestação de serviço ou vinculação à Duplicata Escritural, observadas as normas constantes no art. 41 deste Anexo. (Ajustes SINIEF 07/05 e 44/20)
 
@@ -1476,15 +2034,17 @@ II - A a partir de 1º de agosto de 2024, os eventos relacionados neste parágra
 
 **§ 5º** Caso a NF-e objeto de cancelamento já tenha sido transmitida à qualquer entidade, a administração tributária deverá transmitir-lhe o respectivo documento de Cancelamento de NF-e.
 
-**§ 6º** A partir de 3 de novembro de 2025, na hipótese do § 16-B do art. 49 deste Anexo, o emitente poderá solicitar o cancelamento da NF-e, desde que tenha sido emitida uma outra NF-e em contingência para acobertar a mesma operação, em prazo não superior a 168 (cento e sessenta e oito) horas, contado do momento em que foi concedida a Autorização de Uso da NF-e. (Ajustes SINIEF nºs 7/05 e 13/25) (Incluído pelo Decreto nº 34.834, de 2025)
+~~**§ 6º** A partir de 3 de novembro de 2025, na hipótese do § 16-B do art. 49 deste Anexo, o emitente poderá solicitar o cancelamento da NF-e, desde que tenha sido emitida uma outra NF-e em contingência para acobertar a mesma operação, em prazo não superior a 168 (cento e sessenta e oito) horas, contado do momento em que foi concedida a Autorização de Uso da NF-e. (Ajustes SINIEF nºs 7/05 e 13/25)~~ (Incluído pelo Decreto nº 34.834, de 2025)
 
-**§ 6º** A partir de 5 de janeiro de 2026, na hipótese do art. 49, § 16-B, deste Anexo, o emitente poderá solicitar o cancelamento da NF-e, desde que tenha sido emitida uma outra NF-e em contingência para acobertar a mesma operação, em prazo não superior a 168 (cento e sessenta e oito) horas, contado do momento em que foi concedida a Autorização de Uso da NF-e. (Ajustes SINIEF 7/05 e 13/25) (Redação dada pelo Decreto nº 35.160, de 2025)
+~~**§ 6º** A partir de 5 de janeiro de 2026, na hipótese do art. 49, § 16-B, deste Anexo, o emitente poderá solicitar o cancelamento da NF-e, desde que tenha sido emitida uma outra NF-e em contingência para acobertar a mesma operação, em prazo não superior a 168 (cento e sessenta e oito) horas, contado do momento em que foi concedida a Autorização de Uso da NF-e. (Ajustes SINIEF 7/05 e 13/25)~~ (Redação dada pelo Decreto nº 35.160, de 2025)
 
-**§ 6º** A partir de 4 de maio de 2026, na hipótese do art. 49, § 16-B, deste Anexo, o emitente poderá solicitar o cancelamento da NF-e, desde que tenha sido emitida uma outra NF-e em contingência para acobertar a mesma operação, em prazo não superior a cento e sessenta e oito horas, contado do momento em que foi concedida a Autorização de Uso da NF-e. (Ajustes SINIEF 7/05 e 45/25) (Redação dada pelo Decreto nº 35.256, de 2026)
+~~**§ 6º** A partir de 4 de maio de 2026, na hipótese do art. 49, § 16-B, deste Anexo, o emitente poderá solicitar o cancelamento da NF-e, desde que tenha sido emitida uma outra NF-e em contingência para acobertar a mesma operação, em prazo não superior a cento e sessenta e oito horas, contado do momento em que foi concedida a Autorização de Uso da NF-e. (Ajustes SINIEF 7/05 e 45/25)~~ (Redação dada pelo Decreto nº 35.256, de 2026)
 
 **§ 6º** A partir de 3 de agosto de 2026, na hipótese do art. 49, § 16-B, o emitente poderá solicitar o cancelamento da NF-e, desde que tenha sido emitida uma outra NF-e em contingência para acobertar a mesma operação, em prazo não superior a cento e sessenta e oito horas, contado do momento em que foi concedida a Autorização de Uso da NF-e. (Ajustes SINIEF 7/05, 13/25 e 10/26) (Redação dada pelo Decreto nº 35.661, de 2026)
 
-Subseção XI Da Carta de Correção
+Subseção XI
+
+Da Carta de Correção
 
 **Art. 47.** Após a concessão da Autorização de Uso da NF-e, o emitente poderá sanar erros em campos específicos da NF-e, por meio de Carta de Correção Eletrônica (CC-e), transmitida à SET, desde que o erro não esteja relacionado com: (Ajustes SINIEF 07/05 e 17/16)
 
@@ -1494,7 +2054,7 @@ II - a correção de dados cadastrais que implique mudança do remetente ou do d
 
 III - a data de emissão ou de saída;
 
-IV - campos da NF-e de exportação informados na Declaração Única de Exportação – DUE;
+IV - campos da NF-e de exportação informados na Declaração Única de Exportação – DU-E;
 
 V - a inclusão ou alteração de parcelas de vendas a prazo. (Ajustes SINIEF 07/05 e 44/20)
 
@@ -1506,23 +2066,27 @@ V - a inclusão ou alteração de parcelas de vendas a prazo. (Ajustes SINIEF 07
 
 **§ 4º** Havendo mais de uma CC-e para a mesma NF-e, o emitente deverá consolidar na última todas as informações anteriormente retificadas.
 
-**§ 5º** O protocolo de que trata o § 3º não implica validação das informações contidas na
+**§ 5º** O protocolo de que trata o § 3º não implica validação das informações contidas na CC-e. (Ajustes SINIEF 7/05, 4/06, 8/07 e 11/08)
 
-CC-e. (Ajustes SINIEF 7/05, 4/06, 8/07 e 11/08)
+**§ 6º** É vedada a utilização de carta de correção em papel para sanar erros em campos específicos de NF-e. (Ajustes SINIEF 07/05 e 17/16)
 
-**§ 6º** É vedada a utilização de carta de correção em papel para sanar erros em campos específicos de NF-e. (Ajustes SINIEF 07/05 e 17/16) Subseção XI-A Do Procedimento de Correção de Erro Identificado na Nota Fiscal Eletrônica, no Ato da Entrega, Quando não Permitida a Emissão de Nota Fiscal Complementar ou Carta de Correção Eletrônica. (Ajuste SINIEF 13/24) (Incluída pelo Decreto nº 33.923, de 2024) Do Procedimento de Correção de Erro Identificado na Nota Fiscal Eletrônica, no Ato da Entrega, Quando não Permitida a Emissão de Nota Fiscal Complementar de Nota de Crédito do Tipo "Redução de valores" ou de Carta de Correção Eletrônica. (Ajuste SINIEF 13/24 e 6/26) (Redação dada pelo Decreto nº 35.661, de 2026)
+Subseção XI-A
 
-**Art. 47-A.** A partir de 1º de setembro de 2024, na hipótese de erro identificado na Nota Fiscal eletrônica - NF-e, quando não permitida a emissão de nota fiscal complementar ou de Carta de Correção eletrônica, em operação interna ou interestadual, o remetente poderá efetuar os procedimentos previstos nesta Subseção em até cento e sessenta e oito horas do ato da entrega. (Ajuste SINIEF 13/24) (Incluído pelo Decreto nº 33.923, de 2024)
+~~Do Procedimento de Correção de Erro Identificado na Nota Fiscal Eletrônica, no Ato da Entrega, Quando não Permitida a Emissão de Nota Fiscal Complementar ou Carta de Correção Eletrônica. (Ajuste SINIEF 13/24)~~ (Incluída pelo Decreto nº 33.923, de 2024)
 
-**Parágrafo único.** Este procedimento não se aplica às devoluções simbólicas parciais. (Ajuste SINIEF 13/24) (Incluído pelo Decreto nº 33.923, de 2024)
+Do Procedimento de Correção de Erro Identificado na Nota Fiscal Eletrônica, no Ato da Entrega, Quando não Permitida a Emissão de Nota Fiscal Complementar de Nota de Crédito do Tipo "Redução de valores" ou de Carta de Correção Eletrônica. (Ajuste SINIEF 13/24 e 6/26) (Redação dada pelo Decreto nº 35.661, de 2026)
 
-**Art. 47-A.** A partir de 1º de setembro de 2024, na hipótese de erro identificado na Nota Fiscal eletrônica - NF-e, no ato da entrega, quando não permitida a emissão de nota fiscal complementar ou de Carta de Correção eletrônica, em operação interna ou interestadual, o remetente poderá efetuar os procedimentos de correção previstos nesta Subseção em até cento e sessenta e oito horas do ato da entrega, desde que não ocorra circulação de mercadoria decorrente desta correção. (Ajustes SINIEF nºs 13/24 e 15/25) (Redação dada pelo Decreto nº 34.834, de 2025)
+~~**Art. 47-A.** A partir de 1º de setembro de 2024, na hipótese de erro identificado na Nota Fiscal eletrônica - NF-e, quando não permitida a emissão de nota fiscal complementar ou de Carta de Correção eletrônica, em operação interna ou interestadual, o remetente poderá efetuar os procedimentos previstos nesta Subseção em até cento e sessenta e oito horas do ato da entrega. (Ajuste SINIEF 13/24) (Incluído pelo Decreto nº 33.923, de 2024)~~
 
-**Parágrafo único.** Este artigo não se aplica às:
+~~**Parágrafo único.** Este procedimento não se aplica às devoluções simbólicas parciais. (Ajuste SINIEF 13/24) (Incluído pelo Decreto nº 33.923, de 2024)~~
 
-I - devoluções simbólicas parciais;
+~~**Art. 47-A.** A partir de 1º de setembro de 2024, na hipótese de erro identificado na Nota Fiscal eletrônica - NF-e, no ato da entrega, quando não permitida a emissão de nota fiscal complementar ou de Carta de Correção eletrônica, em operação interna ou interestadual, o remetente poderá efetuar os procedimentos de correção previstos nesta Subseção em até cento e sessenta e oito horas do ato da entrega, desde que não ocorra circulação de mercadoria decorrente desta correção. (Ajustes SINIEF nºs 13/24 e 15/25)~~ (Redação dada pelo Decreto nº 34.834, de 2025)
 
-II - correções que alterem o CNPJ base do destinatário. (Ajustes SINIEF nºs 13/24 e 15/25) (Redação dada pelo Decreto nº 34.834, de 2025)
+~~**Parágrafo único.** Este artigo não se aplica às:~~
+
+~~I - devoluções simbólicas parciais;~~
+
+~~II - correções que alterem o CNPJ base do destinatário. (Ajustes SINIEF nºs 13/24 e 15/25)~~ (Redação dada pelo Decreto nº 34.834, de 2025)
 
 **Art. 47-A.** A partir de 1º de junho de 2026, na hipótese de erro identificado na Nota Fiscal eletrônica – NF-e, no ato da entrega, quando não permitida a emissão de nota fiscal complementar, de nota de crédito do tipo “Redução de valores” ou de Carta de Correção eletrônica, em operação interna ou interestadual, o remetente poderá efetuar os procedimentos de correção previstos nesta Subseção em até cento e sessenta e oito horas do ato da entrega, desde que não ocorra circulação de mercadoria decorrente desta correção. (Ajustes SINIEF 13/24 e 6/26) (Redação dada pelo Decreto nº 35.661, de 2026)
 
@@ -1544,27 +2108,31 @@ II - contribuinte, o destinatário deverá emitir NF-e de saída.
 
 **§ 2º** Além dos demais requisitos exigidos, a NF-e prevista no caput deverá conter:
 
-I - no grupo “prod - Detalhamento de Produtos e Serviços”, as mesmas informações da NFe original de saída;
+I - no grupo “prod - Detalhamento de Produtos e Serviços”, as mesmas informações da NF-e original de saída;
 
-II - no campo “natOp - Natureza da Operação”, o texto “Anulação de operação - Ajuste SINIEF 13/24”;
+II - no campo “natOp - Natureza da Operação”, o texto “Anulação de operação - Ajuste SINIEF 13/24”;
 
-III - no campo “infAdFisco - Informações Adicionais de Interesse do Fisco”, o texto “Procedimento autorizado pelo Ajuste SINIEF 13/24”;
+III - no campo “infAdFisco - Informações Adicionais de Interesse do Fisco”, o texto “Procedimento autorizado pelo Ajuste SINIEF 13/24”;
 
-IV - no campo “refNFe - Chave de acesso da NF-e referenciada”, a chave de acesso da NFe de saída original.
+IV - no campo “refNFe - Chave de acesso da NF-e referenciada”, a chave de acesso da NF-e de saída original.
 
 **§ 3º** Na hipótese do inciso II do § 1º, na NF-e original de saída, o destinatário contribuinte deverá realizar o registro do evento “Operação não Realizada”, conforme o disposto no inciso VI do § 1º do art. 45 deste Anexo. (Ajuste SINIEF 13/24) (Incluído pelo Decreto nº 33.923, de 2024)
 
-**Art. 47-C.** Para correção da operação de saída original, o remetente deverá emitir NF-e de saída, com as informações corrigidas, contendo, além dos demais requisitos exigidos: (Ajuste SINIEF 13/24) (Incluído pelo Decreto nº 33.923, de 2024)
+~~**Art. 47-C.** Para correção da operação de saída original, o remetente deverá emitir NF-e de saída, com as informações corrigidas, contendo, além dos demais requisitos exigidos: (Ajuste SINIEF 13/24)~~ (Incluído pelo Decreto nº 33.923, de 2024)
 
 **Art. 47-C.** Para correção da NF-e de saída original, o remetente deverá emitir NF-e de saída, com as informações corrigidas, contendo, além dos demais requisitos exigidos: (Ajustes SINIEF 13/24 e 6/26) (Redação dada pelo Decreto nº 35.661, de 2026)
 
-I - no campo “infAdFisco - Informações Adicionais de Interesse do Fisco”, o texto “Procedimento autorizado pelo Ajuste SINIEF 13/24”;
+I - no campo “infAdFisco - Informações Adicionais de Interesse do Fisco”, o texto “Procedimento autorizado pelo Ajuste SINIEF 13/24”;
 
-II - no campo “finNFe - Finalidade de emissão da NF-e”, o código “1=NF-e normal”;
+II - no campo “finNFe - Finalidade de emissão da NF-e”, o código “1=NF-e normal”;
 
 III - no campo “refNFe - Chave de acesso da NF-e referenciada”, as chaves de acesso da NF-e de saída original e da NF-e prevista no art. 47-B deste Anexo.
 
-**Parágrafo único.** Na NF-e prevista neste artigo, o destinatário contribuinte deverá realizar o registro do evento “Confirmação da Operação”, conforme disposto no inciso V do § 1º do art. 45 deste Anexo. (Ajuste SINIEF 13/24) (Incluído pelo Decreto nº 33.923, de 2024) Subseção XII Do Registro de Saída
+**Parágrafo único.** Na NF-e prevista neste artigo, o destinatário contribuinte deverá realizar o registro do evento “Confirmação da Operação”, conforme disposto no inciso V do § 1º do art. 45 deste Anexo. (Ajuste SINIEF 13/24) (Incluído pelo Decreto nº 33.923, de 2024)
+
+Subseção XII
+
+Do Registro de Saída
 
 **Art. 48.** As informações relativas à data, à hora de saída e ao transporte, caso não constem do arquivo XML da NF-e, transmitido nos termos do art. 36 deste Anexo e seu respectivo DANFE, deverão ser comunicadas através de Registro de Saída.
 
@@ -1596,7 +2164,9 @@ IV - administração tributária municipal, no caso em que a NF-e envolva servi�
 
 V - outros órgãos da Administração Direta e Indireta que necessitem de informações da NF-e para desempenho de suas atividades, mediante prévio convênio ou protocolo de cooperação.
 
-**§ 7º** Caso as informações relativas à data e à hora de saída não constem do arquivo XML da NF-e nem seja transmitido o Registro de Saída no prazo estabelecido no MOC, será considerada a data de emissão da NF-e como data de saída. (Ajustes SINIEF 07/05 e 17/16). Seção II
+**§ 7º** Caso as informações relativas à data e à hora de saída não constem do arquivo XML da NF-e nem seja transmitido o Registro de Saída no prazo estabelecido no MOC, será considerada a data de emissão da NF-e como data de saída. (Ajustes SINIEF 07/05 e 17/16).
+
+Seção II
 
 Do Documento Auxiliar da NF-e (DANFE)
 
@@ -1632,11 +2202,9 @@ II - deve ser consignado no campo observações a expressão: “DANFE emitido e
 
 **§ 9º** Ainda que formalmente regular, não é considerado idôneo o DANFE que tiver sido emitido ou utilizado com dolo, fraude, simulação ou erro que possibilite, mesmo que a terceiro, o não pagamento do imposto ou qualquer outra vantagem indevida. (Ajuste SINIEF 7/05)
 
-**§ 10.** A partir de 1º de março de 2022, na hipótese de venda ocorrida fora do estabelecimento, o DANFE poderá ser impresso em qualquer tipo de papel, exceto papel jornal, em tamanho inferior ao A4 (210 x 297 mm), caso em que será denominado “DANFE Simplificado”, devendo ser observadas as definições constantes no MOC. (Ajustes SINIEF 07/05 e 02/21)
+~~**§ 10.** A partir de 1º de março de 2022, na hipótese de venda ocorrida fora do estabelecimento, o DANFE poderá ser impresso em qualquer tipo de papel, exceto papel jornal, em tamanho inferior ao A4 (210 x 297 mm), caso em que será denominado “DANFE Simplificado”, devendo ser observadas as definições constantes no MOC. (Ajustes SINIEF 07/05 e 02/21)~~
 
-**§ 10.** A partir de 3 de agosto de 2026, na hipótese de venda ocorrida fora do estabelecimento, o DANFE poderá ser impresso em qualquer tipo de papel, exceto papel jornal, em tamanho inferior ao A4 (210 x 297 mm), caso em que será denominado “DANFE Simplificado”, exceto
-
-na hipótese prevista no § 20, observadas as definições constantes no MOC. (Ajustes SINIEF 7/05, e 14/26) (Redação dada pelo Decreto nº 35.661, de 2026)
+**§ 10.** A partir de 3 de agosto de 2026, na hipótese de venda ocorrida fora do estabelecimento, o DANFE poderá ser impresso em qualquer tipo de papel, exceto papel jornal, em tamanho inferior ao A4 (210 x 297 mm), caso em que será denominado “DANFE Simplificado”, exceto na hipótese prevista no § 20, observadas as definições constantes no MOC. (Ajustes SINIEF 7/05, e 14/26) (Redação dada pelo Decreto nº 35.661, de 2026)
 
 **§ 11.** As alterações de leiaute do DANFE permitidas são as previstas no MOC. (Ajustes SINIEF 07/05 e 17/16)
 
@@ -1644,55 +2212,57 @@ na hipótese prevista no § 20, observadas as definições constantes no MOC. (A
 
 **§ 13.** O DANFE utilizado para acompanhar o trânsito de mercadorias acobertado por NF-e será impresso em uma única via. (Aj. SINIEF 07/05 e 08/10)
 
-**§ 14.** O DANFE não poderá conter informações que não existam no arquivo XML da NFe com exceção das hipóteses previstas no MOC. (Ajustes SINIEF 07/05 e 17/16)
+**§ 14.** O DANFE não poderá conter informações que não existam no arquivo XML da NF-e com exceção das hipóteses previstas no MOC. (Ajustes SINIEF 07/05 e 17/16)
 
 **§ 15.** No trânsito de mercadorias realizado no modal ferroviário, acobertado por NF-e, fica dispensada a impressão do respectivo DANFE, desde que emitido o MDF-e e sempre apresentados quando solicitado pelo fisco. (Ajustes SINIEF 07/05 e 05/17)
 
 **§ 16.** Na hipótese de venda ocorrida fora do estabelecimento em que o contribuinte opte pela emissão de NF-e no momento da entrega da mercadoria, poderá ser dispensada a impressão do DANFE, exceto nos casos de contingência ou quando solicitado pelo adquirente. (Ajustes SINIEF 07/05 e 17/16)
 
-§ 16-A. Nas operações realizadas por produtores rurais, exceto nos casos de contingência com uso de Formulário de Segurança ou quando solicitado pelo adquirente, o DANFE poderá, de forma alternativa à impressão em papel, ser apresentado em meio eletrônico, seguindo a disposição gráfica especificada no MOC. (Ajustes SINIEF 7/05 e 4/25) (Incluído pelo Decreto nº 34.586, de 2025)
+**§ 16-A.** Nas operações realizadas por produtores rurais, exceto nos casos de contingência com uso de Formulário de Segurança ou quando solicitado pelo adquirente, o DANFE poderá, de forma alternativa à impressão em papel, ser apresentado em meio eletrônico, seguindo a disposição gráfica especificada no MOC. (Ajustes SINIEF 7/05 e 4/25) (Incluído pelo Decreto nº 34.586, de 2025)
 
-§ 16-B. A partir de 3 de novembro de 2025, nas operações de varejo presenciais ou entrega em domicílio, nas quais o destinatário precise ser identificado pelo Cadastro Nacional da Pessoa Jurídica - CNPJ, exceto nos casos de contingência previstos no art. 41 deste Anexo ou quando solicitado pelo adquirente, o DANFE poderá, de forma alternativa à impressão em papel, ser apresentado em meio eletrônico, seguindo a disposição gráfica especificada no MOC. (Ajustes SINIEF nºs 7/05 e 13/25) (Incluído pelo Decreto nº 34.834, de 2025)
+~~**§ 16-B.** A partir de 3 de novembro de 2025, nas operações de varejo presenciais ou entrega em domicílio, nas quais o destinatário precise ser identificado pelo Cadastro Nacional da Pessoa Jurídica - CNPJ, exceto nos casos de contingência previstos no art. 41 deste Anexo ou quando solicitado pelo adquirente, o DANFE poderá, de forma alternativa à impressão em papel, ser apresentado em meio eletrônico, seguindo a disposição gráfica especificada no MOC. (Ajustes SINIEF nºs 7/05 e 13/25)~~ (Incluído pelo Decreto nº 34.834, de 2025)
 
-§ 16-B. A partir de 5 de janeiro de 2026, nas operações de varejo presenciais ou entrega em domicílio, nas quais o destinatário precise ser identificado pelo Cadastro Nacional da Pessoa Jurídica CNPJ, exceto nos casos de contingência previstos no art. 41 deste Anexo ou quando solicitado pelo adquirente, o DANFE poderá, de forma alternativa à impressão em papel, ser apresentado em meio eletrônico, seguindo a disposição gráfica especificada no MOC. (Ajustes SINIEF 7/05 e 29/25) (Redação dada pelo Decreto nº 35.160, de 2025)
+~~**§ 16-B.** A partir de 5 de janeiro de 2026, nas operações de varejo presenciais ou entrega em domicílio, nas quais o destinatário precise ser identificado pelo Cadastro Nacional da Pessoa Jurídica - CNPJ, exceto nos casos de contingência previstos no art. 41 deste Anexo ou quando solicitado pelo adquirente, o DANFE poderá, de forma alternativa à impressão em papel, ser apresentado em meio eletrônico, seguindo a disposição gráfica especificada no MOC. (Ajustes SINIEF 7/05 e 29/25~~) (Redação dada pelo Decreto nº 35.160, de 2025)
 
-§ 16-B. A partir de 4 de maio de 2026, nas operações de varejo presenciais ou entrega em domicílio, nas quais o destinatário precise ser identificado pelo Cadastro Nacional da Pessoa Jurídica CNPJ, exceto nos casos de contingência previstos no art. 41 deste Anexo ou quando solicitado pelo adquirente, o DANFE poderá, de forma alternativa à impressão em papel, ser apresentado em meio eletrônico, seguindo a disposição gráfica especificada no MOC. (Ajustes SINIEF 7/05 e 45/25) (Redação dada pelo Decreto nº 35.256, de 2026)
+~~**§ 16-B.** A partir de 4 de maio de 2026, nas operações de varejo presenciais ou entrega em domicílio, nas quais o destinatário precise ser identificado pelo Cadastro Nacional da Pessoa Jurídica - CNPJ, exceto nos casos de contingência previstos no art. 41 deste Anexo ou quando solicitado pelo adquirente, o DANFE poderá, de forma alternativa à impressão em papel, ser apresentado em meio eletrônico, seguindo a disposição gráfica especificada no MOC. (Ajustes SINIEF 7/05 e 45/25)~~ (Redação dada pelo Decreto nº 35.256, de 2026)
 
-§ 16-B. A partir de 3 de agosto de 2026, nas operações de varejo presenciais e entrega em domicílio, nas quais o destinatário precise ser identificado pelo Cadastro Nacional da Pessoa Jurídica – CNPJ, o DANFE Simplificado – Tipo 2 pode, de forma alternativa à impressão em papel, ser apresentado em meio eletrônico, seguindo a disposição gráfica especificada no MOC, exceto nos casos de contingência previstos no art. 41 ou quando solicitado pelo adquirente. (Ajustes SINIEF 7/05, 13/25 e 10/26) (Redação dada pelo Decreto nº 35.661, de 2026)
+**§ 16-B.** A partir de 3 de agosto de 2026, nas operações de varejo presenciais e entrega em domicílio, nas quais o destinatário precise ser identificado pelo Cadastro Nacional da Pessoa Jurídica – CNPJ, o DANFE Simplificado – Tipo 2 pode, de forma alternativa à impressão em papel, ser apresentado em meio eletrônico, seguindo a disposição gráfica especificada no MOC, exceto nos casos de contingência previstos no art. 41 ou quando solicitado pelo adquirente. (Ajustes SINIEF 7/05, 13/25 e 10/26) (Redação dada pelo Decreto nº 35.661, de 2026)
 
-**§ 17.** A partir de 1º de março de 2022, nas operações de venda a varejo para consumidor final, por meio eletrônico, venda por telemarketing ou processos semelhantes, o DANFE poderá ser impresso em qualquer tipo de papel, exceto papel jornal, em tamanho inferior ao A4 (210 x 297 mm), caso em que será denominado “DANFE Simplificado - Etiqueta”, devendo ser observadas as definições constantes no MOC. (Ajustes SINIEF 07/05 e 02/21)
+~~**§ 17.** A partir de 1º de março de 2022, nas operações de venda a varejo para consumidor final, por meio eletrônico, venda por telemarketing ou processos semelhantes, o DANFE poderá ser impresso em qualquer tipo de papel, exceto papel jornal, em tamanho inferior ao A4 (210 x 297 mm), caso em que será denominado “DANFE Simplificado - Etiqueta”, devendo ser observadas as definições constantes no MOC. (Ajustes SINIEF 07/05 e 02/21)~~
 
-**§ 17.** O DANFE poderá ser impresso em qualquer tipo de papel, exceto papel jornal, em tamanho inferior ao A4 (210 x 297 mm), caso em que será denominado “DANFE Simplificado Etiqueta”, devendo ser observadas as definições constantes no MOC. (Ajustes SINIEF 07/05 e 58/22) (Redação dada pelo Decreto nº 32.394, de 2023, efeitos a partir de 1º/02/2023)
+~~**§ 17.** O DANFE poderá ser impresso em qualquer tipo de papel, exceto papel jornal, em tamanho inferior ao A4 (210 x 297 mm), caso em que será denominado “DANFE Simplificado - Etiqueta”, devendo ser observadas as definições constantes no MOC. (Ajustes SINIEF 07/05 e 58/22)~~ (Redação dada pelo Decreto nº 32.394, de 2023, efeitos a partir de 1º/02/2023)
 
 **§ 17.** A partir de 3 de agosto de 2026, o DANFE poderá ser impresso em qualquer tipo de papel, exceto papel jornal, em tamanho inferior ao A4 (210 x 297 mm), caso em que será denominado “DANFE Simplificado – Etiqueta”, exceto nas hipóteses previstas nos § 10 e § 20, observadas as definições constantes no MOC. (Ajustes SINIEF 7/05, e 14/26) (Redação dada pelo Decreto nº 35.661, de 2026)
 
-§ 17-A. Poderá ser suprimida a informação do valor total da NF-e no DANFE Simplificado – Etiqueta. (Ajustes SINIEF 07/05 e 58/22) (Incluído pelo Decreto nº 32.394, de 2023, efeitos a partir de 1º/02/2023)
+**§ 17-A.** Poderá ser suprimida a informação do valor total da NF-e no DANFE Simplificado – Etiqueta. (Ajustes SINIEF 07/05 e 58/22) (Incluído pelo Decreto nº 32.394, de 2023, efeitos a partir de 1º/02/2023)
 
-§ 17-B. Quando exigido pelo fisco nas operações de que trata o § 17 deste artigo, deverá ser apresentado, em meio eletrônico, o DANFE previsto no caput, seguindo a disposição gráfica especificada no MOC. (Ajustes SINIEF 07/05 e 58/22) (Incluído pelo Decreto nº 32.394, de 2023, efeitos a partir de 1º/02/2023)
+**§ 17-B.** Quando exigido pelo fisco nas operações de que trata o § 17 deste artigo, deverá ser apresentado, em meio eletrônico, o DANFE previsto no caput, seguindo a disposição gráfica especificada no MOC. (Ajustes SINIEF 07/05 e 58/22) (Incluído pelo Decreto nº 32.394, de 2023, efeitos a partir de 1º/02/2023)
 
-**§ 18.** A partir de 1º de março de 2022, nas operações de que trata o § 17 deste artigo:
+~~**§ 18.** A partir de 1º de março de 2022, nas operações de que trata o § 17 deste artigo:~~
 
 **§ 18.** Nas operações de venda a varejo para consumidor final, por meio eletrônico, venda por telemarketing ou processos semelhantes, o DANFE poderá, de forma alternativa à impressão em papel, ser apresentado em meio eletrônico, seguindo a disposição gráfica especificada no MOC, desde que tenha sido emitido o MDF-e relativo ao transporte das mercadorias relacionadas na respectiva NF-e, exceto nos casos de contingência com uso de Formulário de Segurança ou quando solicitado pelo adquirente. (Ajustes SINIEF 07/05 e 58/22) (Redação dada pelo Decreto nº 32.394, de 2023, efeitos a partir de 1º/02/2023)
 
-I - exceto nos casos de contingência com uso de Formulário de Segurança ou quando solicitado pelo adquirente, o DANFE poderá, de forma alternativa à impressão em papel, ser apresentado em meio eletrônico, seguindo a disposição gráfica especificada no MOC, desde que tenha sido emitido o MDF-e relativo ao transporte das mercadorias relacionadas na respectiva NF-e; (Revogado pelo Decreto nº 32.394, de 2023, efeitos a partir de 1º/02/2023)
+~~I - exceto nos casos de contingência com uso de Formulário de Segurança ou quando solicitado pelo adquirente, o DANFE poderá, de forma alternativa à impressão em papel, ser apresentado em meio eletrônico, seguindo a disposição gráfica especificada no MOC, desde que tenha sido emitido o MDF-e relativo ao transporte das mercadorias relacionadas na respectiva NF-e;~~ (Revogado pelo Decreto nº 32.394, de 2023, efeitos a partir de 1º/02/2023)
 
-II - o emissor do documento deverá enviar o DANFE em arquivo eletrônico ao consumidor final, seguindo a disposição gráfica especificada no MOC. (Ajustes SINIEF 07/05 e 02/21) (Revogado pelo Decreto nº 32.394, de 2023, efeitos a partir de 1º/02/2023)
+~~II - o emissor do documento deverá enviar o DANFE em arquivo eletrônico ao consumidor final, seguindo a disposição gráfica especificada no MOC. (Ajustes SINIEF 07/05 e 02/21)~~ (Revogado pelo Decreto nº 32.394, de 2023, efeitos a partir de 1º/02/2023)
 
 **§ 19.** Nas operações de que tratam os §§ 17 e 18, o emissor do documento deverá enviar o DANFE em arquivo eletrônico ao consumidor final, seguindo a disposição gráfica especificada no MOC. (Ajustes SINIEF 07/05 e 58/22) (Incluído pelo Decreto nº 32.394, de 2023, efeitos a partir de 1º/02/2023)
 
-**§ 20.** Na hipótese de operações de varejo presenciais e entrega em domicílio, nas quais o adquirente precise ser identificado pelo Cadastro Nacional da Pessoa Jurídica – CNPJ, o DANFE poderá ser impresso em qualquer tipo de papel, exceto papel jornal, em tamanho inferior ao A4 (210 x 297 mm), caso em que será denominado “DANFE Simplificado – Varejo”, devendo ser observadas as definições constantes no MOC. (Ajustes SINIEF 7/05 e 12/25) (Incluído pelo Decreto nº 34.868, de 2025, com produção de efeitos a partir de 3 de novembro de 2025)
+~~**§ 20.** Na hipótese de operações de varejo presenciais e entrega em domicílio, nas quais o adquirente precise ser identificado pelo Cadastro Nacional da Pessoa Jurídica – CNPJ, o DANFE poderá ser impresso em qualquer tipo de papel, exceto papel jornal, em tamanho inferior ao A4 (210 x 297 mm), caso em que será denominado “DANFE Simplificado – Varejo”, devendo ser observadas as definições constantes no MOC. (Ajustes SINIEF 7/05 e 12/25)~~ (Incluído pelo Decreto nº 34.868, de 2025, com produção de efeitos a partir de 3 de novembro de 2025)
 
-**§ 20.** A partir de 5 de janeiro de 2026, na hipótese de operações de varejo presenciais e entrega em domicílio, nas quais o adquirente precise ser identificado pelo Cadastro Nacional da Pessoa
+~~**§ 20.** A partir de 5 de janeiro de 2026, na hipótese de operações de varejo presenciais e entrega em domicílio, nas quais o adquirente precise ser identificado pelo Cadastro Nacional da Pessoa Jurídica – CNPJ, o DANFE poderá ser impresso em qualquer tipo de papel, exceto papel jornal, em tamanho inferior ao A4 (210 x 297 mm), caso em que será denominado “DANFE Simplificado – Varejo”, devendo ser observadas as definições constantes no MOC. (Ajustes SINIEF 7/05 e 28/25)~~ (Redação dada pelo Decreto nº 35.160, de 2025)
 
-Jurídica – CNPJ, o DANFE poderá ser impresso em qualquer tipo de papel, exceto papel jornal, em tamanho inferior ao A4 (210 x 297 mm), caso em que será denominado “DANFE Simplificado – Varejo”, devendo ser observadas as definições constantes no MOC. (Ajustes SINIEF 7/05 e 28/25) (Redação dada pelo Decreto nº 35.160, de 2025)
+~~**§ 20.** A partir de 4 de maio de 2026, na hipótese de operações de varejo presenciais e entrega em domicílio, nas quais o adquirente precise ser identificado pelo Cadastro Nacional da Pessoa Jurídica – CNPJ, o DANFE poderá ser impresso em qualquer tipo de papel, exceto papel jornal, em tamanho inferior ao A4 (210 x 297 mm), caso em que será denominado “DANFE Simplificado – Varejo”, devendo ser observadas as definições constantes no MOC. (Ajustes SINIEF 7/05 e 44/25)~~ (Redação dada pelo Decreto nº 35.256, de 2026)
 
-**§ 20.** A partir de 4 de maio de 2026, na hipótese de operações de varejo presenciais e entrega em domicílio, nas quais o adquirente precise ser identificado pelo Cadastro Nacional da Pessoa Jurídica – CNPJ, o DANFE poderá ser impresso em qualquer tipo de papel, exceto papel jornal, em tamanho inferior ao A4 (210 x 297 mm), caso em que será denominado “DANFE Simplificado – Varejo”, devendo ser observadas as definições constantes no MOC. (Ajustes SINIEF 7/05 e 44/25) (Redação dada pelo Decreto nº 35.256, de 2026)
+**§ 20.** A partir de 3 de agosto de 2026, na hipótese em que o contribuinte opte pela emissão de uma NF-e nas operações previstas para emissão de uma NFC-e, o DANFE poderá ser impresso conforme o disposto no art. 72, § 2º, caso em que será denominado “DANFE Simplificado – Tipo 2”, devendo ser observadas as definições constantes no MOC. (Ajustes SINIEF 7/05, 12/25 e 13/26) (Redação dada pelo Decreto nº 35.661, de 2026)
 
-**§ 20.** A partir de 3 de agosto de 2026, na hipótese em que o contribuinte opte pela emissão de uma NF-e nas operações previstas para emissão de uma NFC-e, o DANFE poderá ser impresso conforme o disposto no art. 72, § 2º, caso em que será denominado “DANFE Simplificado – Tipo 2”, devendo ser observadas as definições constantes no MOC. (Ajustes SINIEF 7/05, 12/25 e 13/26) (Redação dada pelo Decreto nº 35.661, de 2026) Seção III Das Disposições Finais
+Seção III
+
+Das Disposições Finais
 
 **Art. 50.** A partir de 1º de dezembro de 2021, as NF-e canceladas devem ser escriturados, sem valores monetários. (Ajustes SINIEF 07/05 e 38/21)
 
-**§ 1º** As NF-e canceladas, denegadas e os números inutilizados devem ser escriturados, sem valores monetários, de acordo com a legislação tributária vigente. (Revogado pelo Decreto nº 33.129, de 2023)
+~~**§ 1º** As NF-e canceladas, denegadas e os números inutilizados devem ser escriturados, sem valores monetários, de acordo com a legislação tributária vigente~~. (Revogado pelo Decreto nº 33.129, de 2023)
 
 **§ 2º** Nos casos em que o remetente esteja obrigado à emissão de NF-e, é vedado ao destinatário a aceitação de qualquer outro documento em sua substituição, exceto nos casos previstos na legislação estadual.
 
@@ -1710,13 +2280,27 @@ Jurídica – CNPJ, o DANFE poderá ser impresso em qualquer tipo de papel, exce
 
 **§ 3º** A aplicação reiterada de suspensões, conforme especificado no MOC, poderá determinar o bloqueio do acesso do contribuinte ao ambiente autorizador.
 
-**§ 4º** O restabelecimento do acesso aos ambientes autorizadores ao contribuinte que tenha sofrido o bloqueio dependerá de liberação realizada pela Secretaria de Estado da Tributação (SET). (Ajustes SINIEF 07/05 e 33/20) Seção III-A Da Emissão da Nota Fiscal Eletrônica – NF-e, Modelo 55, em Substituição à Nota Fiscal de Consumidor Eletrônica – NFC-e, Modelo 65, nas Operações a Consumidor Final, Pessoa Física ou Jurídica, que Permitam Aproveitamento de Crédito do ICMS (Ajuste SINIEF 23/26) (Incluída pelo Decreto nº 35.865, de 2026)
+**§ 4º** O restabelecimento do acesso aos ambientes autorizadores ao contribuinte que tenha sofrido o bloqueio dependerá de liberação realizada pela Secretaria de Estado da Tributação (SET). (Ajustes SINIEF 07/05 e 33/20)
+
+Seção III-A
+
+Da Emissão da Nota Fiscal Eletrônica – NF-e, Modelo 55, em Substituição à Nota Fiscal de Consumidor Eletrônica – NFC-e, Modelo 65, nas Operações a Consumidor Final, Pessoa Física ou Jurídica, que Permitam Aproveitamento de Crédito do ICMS
+
+(Ajuste SINIEF 23/26) (Incluída pelo Decreto nº 35.865, de 2026)
 
 **Art. 51-A.** A partir de 5 de outubro de 2026, nas operações promovidas por contribuintes varejistas que permitam aproveitamento de crédito do Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação – ICMS pelo adquirente, será obrigatória a emissão da Nota Fiscal Eletrônica – NF-e, modelo 55, em substituição à Nota Fiscal de Consumidor Eletrônica – NFC-e, modelo 65. (Ajuste SINIEF 23/26) (Incluído pelo Decreto nº 35.865, de 2026)
 
 **§ 1º** Para fins do disposto nesta Seção, o contribuinte pode utilizar o Documento Auxiliar da Nota Fiscal Eletrônica – DANFE Simplificado – Tipo 2, conforme previsto nos § 16-B e § 20 do art. 49 deste Anexo.
 
-**§ 2º** A emissão da NF-e nos termos desta Seção é condição para o aproveitamento do crédito do ICMS pelo adquirente, vedada a apropriação do crédito com procedimento diverso ao adotado neste artigo. (Ajuste SINIEF 23/26) (Incluído pelo Decreto nº 35.865, de 2026) Seção IV Da Nota Fiscal Modelo 1 e 1-A Subseção I Das Disposições Gerais
+**§ 2º** A emissão da NF-e nos termos desta Seção é condição para o aproveitamento do crédito do ICMS pelo adquirente, vedada a apropriação do crédito com procedimento diverso ao adotado neste artigo. (Ajuste SINIEF 23/26) (Incluído pelo Decreto nº 35.865, de 2026)
+
+Seção IV
+
+Da Nota Fiscal Modelo 1 e 1-A
+
+Subseção I
+
+Das Disposições Gerais
 
 **Art. 52.** A nota fiscal conterá, nos quadros e campos próprios, observada a disposição gráfica dos modelos 1 e 1-A, as seguintes indicações:
 
@@ -1746,7 +2330,7 @@ k) número de inscrição estadual do substituto tributário na Unidade da Feder
 
 l) número da inscrição estadual;
 
-m) denominação “nota fiscal”;
+m) denominação “nota fiscal”;
 
 n) a indicação da operação, se de entrada ou de saída;
 
@@ -1832,7 +2416,7 @@ j) valor total da nota fiscal;
 
 VI - no quadro “Transportador/Volumes Transportados”:
 
-a) nome ou razão social do transportador e a expressão “Autônomo”, se for o caso;
+a) nome ou razão social do transportador e a expressão “Autônomo”, se for o caso;
 
 b) condição de pagamento do frete: se por conta do emitente ou do destinatário;
 
@@ -1870,9 +2454,7 @@ b) no campo “Reservado ao Fisco” - indicações estabelecidas pelo fisco da 
 
 c) número de controle do formulário, no caso de nota fiscal emitida por processamento eletrônico de dados;
 
-VIII - no rodapé ou na lateral direita da nota fiscal: o nome, o endereço e os números de inscrição estadual e no CNPJ, do impressor da nota; a data e a quantidade da impressão; o número de
-
-ordem da primeira e da última nota impressa e respectiva série, quando for o caso; e o número da Autorização para Impressão de Documentos Fiscais;
+VIII - no rodapé ou na lateral direita da nota fiscal: o nome, o endereço e os números de inscrição estadual e no CNPJ, do impressor da nota; a data e a quantidade da impressão; o número de ordem da primeira e da última nota impressa e respectiva série, quando for o caso; e o número da Autorização para Impressão de Documentos Fiscais;
 
 IX - no comprovante de entrega dos produtos, que deverá integrar apenas a 1ª via da nota fiscal, na forma do canhoto destacável:
 
@@ -1882,7 +2464,7 @@ b) data do recebimento dos produtos;
 
 c) identificação e assinatura do recebedor dos produtos;
 
-d) a expressão “Nota Fiscal”;
+d) a expressão “Nota Fiscal”;
 
 e) número de ordem da nota fiscal.
 
@@ -1890,17 +2472,17 @@ e) número de ordem da nota fiscal.
 
 I - os quadros terão largura mínima de 20,3cm, exceto os quadros:
 
-a) “Destinatário/Remetente”, que terá largura mínima de 17,2 cm;
+a) “Destinatário/Remetente”, que terá largura mínima de 17,2 cm;
 
 b) “Dados Adicionais”, no modelo 1-A;
 
 II - o campo “Reservado ao Fisco” terá tamanho mínimo de 8,0 cm x 3,0 cm, em qualquer sentido;
 
-III - os campos “CNPJ”, “Inscrição Estadual do Substituto Tributário”, “Inscrição Estadual”, do quadro “Emitente”, e os campos “CNPJ/CPF” e “Inscrição Estadual”, do quadro “Destinatário/Remetente”, terão largura mínima de 4,4 cm;
+III - os campos “CNPJ”, “Inscrição Estadual do Substituto Tributário”, “Inscrição Estadual”, do quadro “Emitente”, e os campos “CNPJ/CPF” e “Inscrição Estadual”, do quadro “Destinatário/Remetente”, terão largura mínima de 4,4 cm;
 
 **§ 2º** Serão impressas tipograficamente as indicações:
 
-I - das alíneas “a” a “h”, “m”, “n”, “p”, “q” e “r” do inciso I do caput deste artigo, devendo as indicações das alíneas “a”, “h” e “m” ser impressas, no mínimo, em corpo “8”, não condensado;
+I - das alíneas “a” a “h”, “m”, “n”, “p”, “q” e “r” do inciso I do caput deste artigo, devendo as indicações das alíneas “a”, “h” e “m” ser impressas, no mínimo, em corpo “8”, não condensado;
 
 II - do inciso VIII do caput deste artigo, devendo ser impressas, no mínimo, em corpo “5”, não condensado;
 
@@ -1948,9 +2530,7 @@ II - a nota fiscal deverá conter as indicações do número e da data do romane
 
 **§ 17.** Nas operações não alcançadas pelo disposto na alínea “c” do inciso IV do caput deste artigo, será obrigatória somente a indicação do correspondente capítulo da Nomenclatura Comum do Mercosul/Sistema Harmonizado (NCM/SH). (Conv. s/nº/1970 e Ajuste SINIEF 11/09)
 
-**§ 18.** Tratando-se de destinatário não contribuinte do imposto, a entrega da mercadoria em local situado na mesma unidade federada de destino poderá ser efetuada em qualquer de seus domicílios
-
-ou em domicílio de outra pessoa, desde que esta também não seja contribuinte do imposto e o local da efetiva entrega esteja expressamente indicado no documento fiscal relativo à operação. (Conv. s/nº/1970 e Ajuste SINIEF 01/14) (Vigente até 30/11/2023 em virtude da nova redação dada pelo Decreto nº 33.151, de 2023)
+~~**§ 18.** Tratando-se de destinatário não contribuinte do imposto, a entrega da mercadoria em local situado na mesma unidade federada de destino poderá ser efetuada em qualquer de seus domicílios ou em domicílio de outra pessoa, desde que esta também não seja contribuinte do imposto e o local da efetiva entrega esteja expressamente indicado no documento fiscal relativo à operação. (Conv. s/nº/1970 e Ajuste SINIEF 01/14~~) (Vigente até 30/11/2023 em virtude da nova redação dada pelo Decreto nº 33.151, de 2023)
 
 **§ 18.** A partir de 1º de dezembro de 2023, tratando-se de destinatário não contribuinte do imposto, a entrega da mercadoria poderá ser efetuada em qualquer de seus domicílios ou em domicílio de outra pessoa, desde que esta também não seja contribuinte do imposto e o local da efetiva entrega esteja expressamente indicado no documento fiscal relativo à operação. (Conv. s/nº/1970 e Ajuste SINIEF 38/23) (Redação dada pelo Decreto nº 33.151, de 2023, com efeitos a partir de 1º/12/2023)
 
@@ -1966,7 +2546,7 @@ III - no quadro "Dados Adicionais", do campo "Informações Complementares", o v
 
 **§ 1º** O disposto no inciso III do caput deste artigo também se aplica às operações com substituição tributária.
 
-**§ 2º** Nos documentos fiscais relativos às prestações de serviço de comunicação deverão constar o valor do imposto correspondente à aplicação do adicional de dois pontos percentuais e a respectiva base de cálculo. (Revogado pelo Decreto nº 34.283, de 2024)
+~~**§ 2º** Nos documentos fiscais relativos às prestações de serviço de comunicação deverão constar o valor do imposto correspondente à aplicação do adicional de dois pontos percentuais e a respectiva base de cálculo.~~ (Revogado pelo Decreto nº 34.283, de 2024)
 
 **§ 3º** A Nota Fiscal será emitida, no mínimo em 3 vias. (Ajuste SINIEF 3/94)
 
@@ -1992,17 +2572,27 @@ III - a 3ª via acompanhará as mercadorias, devendo ser retida pelo fisco, onde
 
 I - adoção de séries distintas;
 
-II - troca do modelo 1 para 1-A e vice-versa. Subseção II Da Validade das Notas Fiscais
+II - troca do modelo 1 para 1-A e vice-versa.
+
+Subseção II
+
+Da Validade das Notas Fiscais
 
 **Art. 55.** Os documentos fiscais perderão sua validade se não forem utilizados nos seguintes prazos:
 
-I - 24 (vinte e quatro) meses, contados da data de expedição da Autorização de Impressão de Documentos FiscaisAIDF, quando emitidas a máquina ou manuscrito.
+I - 24 (vinte e quatro) meses, contados da data de expedição da Autorização de Impressão de Documentos Fiscais- AIDF, quando emitidas a máquina ou manuscrito.
 
 II - 48 (quarenta e oito) meses, contados da data de expedição da Autorização de Impressão de Documentos Fiscais, quando impressos em formulários contínuos.
 
 **§ 1º** Para atendimento ao disposto no caput deste artigo, o documento fiscal deve conter de forma impressa, tipograficamente, a data limite para emissão.
 
-**§ 2º** Encerrado o prazo de validade previsto neste artigo, os documentos fiscais ainda não utilizados serão cancelados pelo próprio contribuinte, que conservará todas as vias dos mesmos e consignará o ato na coluna "Observações" da folha específica do Registro de Utilização de Documentos Fiscais e Termos de Ocorrências. Subseção III Da Carta de Correção (Convênio SINIEF sem nº/70 e Ajuste SINIEF 01/07)
+**§ 2º** Encerrado o prazo de validade previsto neste artigo, os documentos fiscais ainda não utilizados serão cancelados pelo próprio contribuinte, que conservará todas as vias dos mesmos e consignará o ato na coluna "Observações" da folha específica do Registro de Utilização de Documentos Fiscais e Termos de Ocorrências.
+
+Subseção III
+
+Da Carta de Correção
+
+(Convênio SINIEF sem nº/70 e Ajuste SINIEF 01/07)
 
 **Art. 56.** Fica permitida a utilização de carta de correção, para regularização de erro ocorrido na emissão de documento fiscal, desde que o erro não esteja relacionado com: (Convênio SINIEF sem nº/70 e Ajuste SINIEF 01/07)
 
@@ -2014,19 +2604,31 @@ III - a data de emissão ou de saída;
 
 IV - campos da nota fiscal de exportação informados na Declaração Única de Exportação (DU-E);
 
-V - a inclusão ou alteração de parcelas de vendas a prazo. (Conv. SINIEF s/nº e Ajuste SINIEF 45/20) * CAPÍTULO IV
+V - a inclusão ou alteração de parcelas de vendas a prazo. (Conv. SINIEF s/nº e Ajuste SINIEF 45/20)
 
-DA NOTA FISCAL DE CONSUMIDOR FINAL (Retificado no DOE nº 15.502, de 05/09/2023) Seção I Da Nota Fiscal de Consumidor Eletrônica - NFC-e Subseção I Das Disposições Gerais
+\* CAPÍTULO IV
 
-**Art. 57.** Nota Fiscal de Consumidor Eletrônica (NFC-e), modelo 65, é o documento emitido antes da ocorrência do fato gerador e armazenado eletronicamente, de existência apenas digital, com o intuito de documentar operações e prestações, cuja validade jurídica é garantida pela assinatura digital do emitente e autorização de uso pela administração tributária. (Ajuste SINIEF 19/16)
+DA NOTA FISCAL DE CONSUMIDOR FINAL
+
+(Retificado no DOE nº 15.502, de 05/09/2023)
+
+Seção I
+
+Da Nota Fiscal de Consumidor Eletrônica - NFC-e
+
+Subseção I
+
+Das Disposições Gerais
+
+~~**Art. 57.** Nota Fiscal de Consumidor Eletrônica (NFC-e), modelo 65, é o documento emitido antes da ocorrência do fato gerador e armazenado eletronicamente, de existência apenas digital, com o intuito de documentar operações e prestações, cuja validade jurídica é garantida pela assinatura digital do emitente e autorização de uso pela administração tributária. (Ajuste SINIEF 19/16)~~
 
 **Art. 57.** Considera-se Nota Fiscal de Consumidor Eletrônica (NFC-e) o documento emitido e armazenado eletronicamente, de existência apenas digital, com o intuito de documentar operações e prestações, cuja validade jurídica é garantida por uma assinatura eletrônica qualificada e pela autorização de uso por parte da administração tributária, antes da ocorrência do fato gerador. (Ajuste SINIEF 19/16 e 21/22) (Redação dada pelo Decreto nº 32.137, de 2022, com vigência a partir de 07/11/2022)
 
 **§ 1º** A NFC-e é documento hábil para acobertar operações e prestações internas de vendas no varejo a consumidor final, exceto nos casos em que a emissão de NF-e, modelo 55, seja obrigatória.
 
-§ 1º-A A assinatura eletrônica qualificada, referida no caput deste artigo, deve pertencer: (Incluído pelo Decreto nº 32.137, de 2022, com vigência a partir de 07/11/2022)
+**§ 1º-A** A assinatura eletrônica qualificada, referida no caput deste artigo, deve pertencer: (Incluído pelo Decreto nº 32.137, de 2022, com vigência a partir de 07/11/2022)
 
-I - ao CNPJ de qualquer dos estabelecimentos do contribuinte; ou
+~~I - ao CNPJ de qualquer dos estabelecimentos do contribuinte; ou~~
 
 I - ao CPF do contribuinte ou CNPJ de qualquer um dos estabelecimentos do contribuinte; ou (Ajustes SINIEF 19/16 e 19/24) (Redação dada pelo Decreto nº 33.923, de 2024)
 
@@ -2042,27 +2644,27 @@ II - mercadorias destinadas a entidade da administração pública;
 
 III - mercadorias adquiridas para revendas por contribuintes do ICMS.
 
-**§ 4º** A NFC-e, além das demais informações previstas na legislação, deverá conter a seguinte indicação: “Nota Fiscal de Consumidor EletrônicaNFC-e. (Ajuste SINIEF 19/16)
+**§ 4º** A NFC-e, além das demais informações previstas na legislação, deverá conter a seguinte indicação: “Nota Fiscal de Consumidor Eletrônica- NFC-e. (Ajuste SINIEF 19/16)
 
 **§ 5º** É obrigatório informar na NFC-e as formas de pagamento utilizadas na transação comercial acobertada pelo documento fiscal eletrônico.
 
 **§ 6º** Caso o pagamento seja efetuado com uso de cartão de crédito ou débito, é obrigatório informar na NFC-e o CNPJ da credenciadora do cartão, a bandeira da operadora do cartão e o número de autorização da operação.
 
-**§ 7º** Os revendedores varejistas de combustíveis enquadrados no código da CNAE 47318/00 deverão informar na NFC-e o valor do encerrante, no início e no final do abastecimento, e os números do bico, da bomba e do tanque de abastecimento.
+**§ 7º** Os revendedores varejistas de combustíveis enquadrados no código da CNAE 4731-8/00 deverão informar na NFC-e o valor do encerrante, no início e no final do abastecimento, e os números do bico, da bomba e do tanque de abastecimento.
 
 **§ 8º** Aplicam-se à NFC-e, no que couber, as normas do Convênio SINIEF s/nº, de 15 de dezembro de 1970. (Ajuste SINIEF 19/16)
 
 **§ 9º** A partir de 1º de setembro de 2021, as NFC-e canceladas devem ser escrituradas, sem valores monetários. (Ajustes SINIEF 19/16 e 34/21)
 
-**§ 10.** O contribuinte atacadista deverá emitir nota fiscal de consumidor eletrônicas – NFCe, modelo 65, nas operações destinadas à pessoa física, contendo identificação do CPF do destinatário quando se tratar de operação com valor a partir de R$ 500,00 (quinhentos reais).
+**§ 10.** O contribuinte atacadista deverá emitir nota fiscal de consumidor eletrônicas – NFC-e, modelo 65, nas operações destinadas à pessoa física, contendo identificação do CPF do destinatário quando se tratar de operação com valor a partir de R$ 500,00 (quinhentos reais).
 
 **§ 11.** Os contribuintes com atividades de restaurantes e similares, bares, cafés, hotéis, motéis, e oficinas de manutenção com fornecimento de peças deverão utilizar um aplicativo para Emissão da NFC-e com funcionalidade de controle do fornecimento de cada produto, considerando a quantidade, o preço unitário e a “conta cliente” ao qual está sendo destinado os produtos, mantendo no banco de dados os respectivos arquivos até a emissão da NFC-e respectiva, não podendo, até a emissão deste documento, realizar controle contábil ou financeiro referente aos produtos fornecidos, podendo, no entanto, efetuar reserva de mercadoria no controle de estoque. (Incluído pelo Decreto nº 33.129, de 2023)
 
-**§ 12.** A partir de 3 de novembro de 2025, nas operações com mercadorias em que o destinatário precise ser identificado pelo Cadastro Nacional da Pessoa Jurídica – CNPJ, deverá ser utilizada a Nota Fiscal eletrônica – NF-e, modelo 55, prevista no Ajuste SINIEF 7, de 30 de setembro de 2005. (Ajustes SINIEF 19/16 e 11/25) (Incluído pelo Decreto nº 34.868, de 2025)
+~~**§ 12.** A partir de 3 de novembro de 2025, nas operações com mercadorias em que o destinatário precise ser identificado pelo Cadastro Nacional da Pessoa Jurídica – CNPJ, deverá ser utilizada a Nota Fiscal eletrônica – NF-e, modelo 55, prevista no Ajuste SINIEF 7, de 30 de setembro de 2005. (Ajustes SINIEF 19/16 e 11/25)~~ (Incluído pelo Decreto nº 34.868, de 2025)
 
-**§ 12.** A partir de 5 de janeiro de 2026, nas operações com mercadorias em que o destinatário precise ser identificado pelo Cadastro Nacional da Pessoa Jurídica – CNPJ, deverá ser utilizada a Nota Fiscal eletrônica – NF-e, modelo 55, prevista no Ajuste SINIEF 7, de 30 de setembro de 2005. (Ajustes SINIEF 19/16 e 30/25) (Redação dada pelo Decreto nº 35.160, de 2025)
+~~**§ 12.** A partir de 5 de janeiro de 2026, nas operações com mercadorias em que o destinatário precise ser identificado pelo Cadastro Nacional da Pessoa Jurídica – CNPJ, deverá ser utilizada a Nota Fiscal eletrônica – NF-e, modelo 55, prevista no Ajuste SINIEF 7, de 30 de setembro de 2005. (Ajustes SINIEF 19/16 e 30/25)~~ (Redação dada pelo Decreto nº 35.160, de 2025)
 
-**§ 12.** A partir de 4 de maio de 2026, nas operações com mercadorias em que o destinatário precise ser identificado pelo Cadastro Nacional da Pessoa Jurídica – CNPJ, deverá ser utilizada a Nota Fiscal eletrônica – NF-e, modelo 55, prevista no Ajuste SINIEF 7, de 30 de setembro de 2005. (Ajustes SINIEF 19/16 e 43/25) (Redação dada pelo Decreto nº 35.256, de 2026) (Revogado pelo Decreto nº 35.661, de 2026, efeitos a partir de 9 de abril de 2026)
+~~**§ 12.** A partir de 4 de maio de 2026, nas operações com mercadorias em que o destinatário precise ser identificado pelo Cadastro Nacional da Pessoa Jurídica – CNPJ, deverá ser utilizada a Nota Fiscal eletrônica – NF-e, modelo 55, prevista no Ajuste SINIEF 7, de 30 de setembro de 2005. (Ajustes SINIEF 19/16 e 43/25)~~ (Redação dada pelo Decreto nº 35.256, de 2026) (Revogado pelo Decreto nº 35.661, de 2026, efeitos a partir de 9 de abril de 2026)
 
 **Art. 58.** A NFC-e será emitida pelo contribuinte obrigado ao seu uso ou que tenha optado, ficando vedada a emissão dos documentos indicados a seguir:
 
@@ -2072,7 +2674,11 @@ II - Cupom Fiscal emitido por equipamento Emissor de Cupom Fiscal (ECF).
 
 III - Nota Fiscal, modelo 4. (Ajustes SINIEF 19/16 e 54/22) (Incluído pelo Decreto nº 32.394, de 2023, efeitos a partir de 1º/02/2023)
 
-**Parágrafo único.** A vedação prevista no inciso I do caput deste artigo, não se aplica na hipótese de emissão para acobertar as operações realizadas fora do estabelecimento ou por razões de força maior ou caso fortuito, tal como falta de energia elétrica. Subseção II Da Habilitação
+**Parágrafo único.** A vedação prevista no inciso I do caput deste artigo, não se aplica na hipótese de emissão para acobertar as operações realizadas fora do estabelecimento ou por razões de força maior ou caso fortuito, tal como falta de energia elétrica.
+
+Subseção II
+
+Da Habilitação
 
 **Art. 59.** A emissão da NFC-e fica condicionada à habilitação do contribuinte e ao seu prévio credenciamento para emissão da NF-e, modelo 55. (Ajuste SINIEF 19/16)
 
@@ -2088,35 +2694,29 @@ II - de ofício, quando efetuada pela administração Tributária.
 
 **§ 4º** O credenciamento para emissão de NFC-e a que se refere o caput deste artigo poderá ser suspenso por iniciativa da Administração Tributária, na hipótese de identificação de operações ou prestações realizadas com indícios de fraude, simulação ou irregularidades fiscais.
 
-**Art. 60.** O Manual de Orientação do Contribuinte (MOC), disciplinando a definição das especificações e critérios técnicos necessários para a integração entre o Portal da SET e os sistemas de informações das empresas emissoras de NFC-e, será publicado através Ato COTEPE específico. (Ajuste SINIEF 19/16)
+~~**Art. 60.** O Manual de Orientação do Contribuinte (MOC), disciplinando a definição das especificações e critérios técnicos necessários para a integração entre o Portal da SET e os sistemas de informações das empresas emissoras de NFC-e, será publicado através Ato COTEPE específico. (Ajuste SINIEF 19/16)~~
 
-**Parágrafo único.** Nota técnica publicada em sítio eletrônico poderá esclarecer questões referentes ao MOC. (Ajuste SINIEF 19/16) Subseção III Da Emissão
+~~**Parágrafo único.** Nota técnica publicada em sítio eletrônico poderá esclarecer questões referentes ao MOC. (Ajuste SINIEF 19/16)~~
+
+**Art. 60.** A partir de 1º de novembro de 2026, as especificações e os critérios técnicos necessários para a integração entre o Portal da Secretaria de Estado da Fazenda – SEFAZ e os sistemas de informações das empresas emissoras de NFC-e são definidos no MOC da NFC-e. (Ajustes SINIEF 19/16 e 38/26) (Redação dada pelo Decreto nº 36.041, de 2026)
+
+**§ 1º** Nota técnica publicada em sítio eletrônico poderá esclarecer questões referentes ao MOC. (Ajustes SINIEF 19/16 e 38/26) (Parágrafo único transformado em § 1º pelo Decreto nº 36.041, de 2026)
+
+**§ 2º** A versão online do MOC da NFC-e é disponibilizada, em meio eletrônico, pelo Estado do Paraná. (Ajustes SINIEF 19/16 e 38/26) (Incluído pelo Decreto nº 36.041, de 2026)
+
+Subseção III
+
+Da Emissão
 
 **Art. 61.** A NFC-e deverá ser emitida com base em leiaute estabelecido no MOC, por meio de software desenvolvido ou adquirido pelo contribuinte, observadas as seguintes formalidades: (Ajuste SINIEF 19/16)
 
-I - arquivo digital (Extended Markup Language);
-
-da
-
-NFC-e
-
-deverá
-
-ser
-
-elaborado
-
-no
-
-padrão
-
-XML
+I - arquivo digital da NFC-e deverá ser elaborado no padrão XML (Extended Markup Language);
 
 II - a numeração da NFC-e será sequencial de 1 a 999.999.999, por estabelecimento e por série, devendo ser reiniciada quando atingido esse limite;
 
-III - a NFC-e deverá conter um código numérico, gerado pelo emitente, que comporá a chave de acesso de identificação da NFC-e, juntamente com o CNPJ do emitente, número e série da NFCe;
+~~III - a NFC-e deverá conter um código numérico, gerado pelo emitente, que comporá a chave de acesso de identificação da NFC-e, juntamente com o CNPJ do emitente, número e série da NFC-e;~~
 
-IV - a NFC-e deverá ser assinada pelo emitente com assinatura digital certificada por entidade credenciada pela Infraestrutura de Chaves Públicas Brasileira (ICP-Brasil), contendo o número do CNPJ de qualquer dos estabelecimentos do contribuinte, a fim de garantir a autoria do documento digital;
+~~IV - a NFC-e deverá ser assinada pelo emitente com assinatura digital certificada por entidade credenciada pela Infraestrutura de Chaves Públicas Brasileira (ICP-Brasil), contendo o número do CNPJ de qualquer dos estabelecimentos do contribuinte, a fim de garantir a autoria do documento digital;~~
 
 III - a NFC-e deverá conter um código numérico, gerado pelo emitente, que comporá a chave de acesso de identificação da NFC-e, juntamente com o CPF ou CNPJ do emitente, número e série da NFC-e; (Ajustes SINIEF 19/16 e 19/24) (Redação dada pelo Decreto nº 33.923, de 2024)
 
@@ -2142,11 +2742,11 @@ g) uTrib: Unidade de medida da apresentação do item para comercialização no 
 
 h) vUnTrib: Conversão do valor unitário comercial à unidade de medida da apresentação do item para comercialização no varejo, devendo, quando aplicável, referenciar a menor unidade identificável por código GTIN;
 
-i) os valores obtidos pela multiplicação entre os campos das alíneas “c” e “e” e as alíneas “f” e “h” devem produzir o mesmo resultado;
+i) os valores obtidos pela multiplicação entre os campos das alíneas “c” e “e” e as alíneas “f” e “h” devem produzir o mesmo resultado;
 
-VII - identificação do destinatário, a qual será feita pelo CNPJ ou CPF ou, tratando-se de estrangeiro, documento de identificação admitido na legislação civil, nas seguintes situações:
+~~VII - identificação do destinatário, a qual será feita pelo CNPJ ou CPF ou, tratando-se de estrangeiro, documento de identificação admitido na legislação civil, nas seguintes situações:~~
 
-VII - identificação do destinatário, a qual será feita pelo CPF ou, tratando-se de estrangeiro, documento de identificação admitido na legislação civil, nas seguintes situações: (Ajustes SINIEF 19/16 e 11/25) (Redação dada ao caput pelo Decreto nº 34.868, de 2025, com produção de efeitos a partir de 3 de novembro de 2025)
+~~VII - identificação do destinatário, a qual será feita pelo CPF ou, tratando-se de estrangeiro, documento de identificação admitido na legislação civil, nas seguintes situações: (Ajustes SINIEF 19/16 e 11/25)~~ (Redação dada ao caput pelo Decreto nº 34.868, de 2025, com produção de efeitos a partir de 3 de novembro de 2025)
 
 VII - identificação do destinatário, a qual será feita pelo CNPJ ou CPF ou, tratando-se de estrangeiro, documento de identificação admitido na legislação civil, nas seguintes situações: (Ajustes SINIEF 19/16 e 12/26) (Redação dada pelo Decreto nº 35.661, de 2026)
 
@@ -2154,7 +2754,7 @@ a) nas operações com valor igual ou superior a R$ 10.000,00 (dez mil reais);
 
 b) nas operações com valor inferior a R$ 10.000,00 (dez mil reais), quando solicitado pelo adquirente;
 
-c) nas entregas em domicílio, hipótese em que deverá constar a informação do respectivo endereço;
+~~c) nas entregas em domicílio, hipótese em que deverá constar a informação do respectivo endereço;~~
 
 c) a partir de 3 de agosto de 2026, nas operações não presenciais, hipótese em que deverá constar a informação do respectivo endereço; (Ajustes SINIEF 19/16 e 9/26) (Redação dada pelo Decreto nº 35.661, de 2026)
 
@@ -2190,7 +2790,7 @@ X - os proprietários das marcas dos produtos que possuem GTIN devem disponibili
 
 XI - para o cumprimento do disposto no inciso X do caput deste artigo, os proprietários das marcas devem autorizar as instituições responsáveis pela administração, outorga de licenças e gerenciamento do padrão de identificação de produtos GTIN, ou outros assemelhados, a repassar, mediante convênio, as informações diretamente para a SVRS; (Ajustes SINIEF 19/16 e 26/19)
 
-XII - a partir de 4 de abril de 2022, a NFC-e, modelo 65, deverá conter a identificação do número do CPF ou CNPJ do intermediador ou agenciador da transação comercial realizada em ambiente virtual ou presencial, observado o § 7º deste artigo. (Ajustes SINIEF 19/16 e 20/21)
+~~XII - a partir de 4 de abril de 2022, a NFC-e, modelo 65, deverá conter a identificação do número do CPF ou CNPJ do intermediador ou agenciador da transação comercial realizada em ambiente virtual ou presencial, observado o § 7º deste artigo. (Ajustes SINIEF 19/16 e 20/21)~~
 
 XII - a partir de 4 de abril de 2022, a NFC-e, modelo 65, deverá conter a identificação do número do CNPJ do intermediador ou agenciador da transação comercial realizada em ambiente virtual ou presencial, observado o § 7º deste artigo; (Ajustes SINIEF 19/16 e 20/21) (Redação dada pelo Decreto nº 32.352, de 2022)
 
@@ -2228,15 +2828,19 @@ II - ter seu uso autorizado por meio de concessão de Autorização de Uso da NF
 
 I - é resultado da aplicação de regras formais especificadas no MOC e não implica a convalidação das informações tributárias contidas na NFC-e;
 
-II - até 31 de agosto de 2021, identifica de forma única, pelo prazo decadencial estabelecido pela legislação tributária, uma NFC-e através do conjunto de informações formado por CNPJ do emitente, número, série e ambiente de autorização; (Ajuste SINIEF 19/16, 19/19 e 18/20)
+~~II - até 31 de agosto de 2021, identifica de forma única, pelo prazo decadencial estabelecido pela legislação tributária, uma NFC-e através do conjunto de informações formado por CNPJ do emitente, número, série e ambiente de autorização; (Ajuste SINIEF 19/16, 19/19 e 18/20)~~
 
 II - até 3 de setembro de 2023, identifica de forma única, pelo prazo decadencial estabelecido pela legislação tributária, uma NFC-e através do conjunto de informações formado por CNPJ do emitente, número, série e ambiente de autorização; (Ajustes SINIEF 19/16, 19/19 e 19/22) (Redação dada pelo Decreto nº 32.137, de 2022, com vigência a partir de 07/11/2022)
 
-III - a partir de 1º de setembro de 2021, identifica uma NFC-e de forma única, pelo prazo decadencial estabelecido neste Decreto, por meio do conjunto de informações formado por CNPJ do emitente, número, série e tipo de emissão. (Ajustes SINIEF 19/16, 19/19 e 18/20)
+~~III - a partir de 1º de setembro de 2021, identifica uma NFC-e de forma única, pelo prazo decadencial estabelecido neste Decreto, por meio do conjunto de informações formado por CNPJ do emitente, número, série e tipo de emissão. (Ajustes SINIEF 19/16, 19/19 e 18/20)~~
 
-III - a partir de 4 de setembro de 2023, identifica uma NFC-e de forma única, pelo prazo decadencial estabelecido neste Decreto, por meio do conjunto de informações formado por CNPJ do emitente, número, série e tipo de emissão. (Ajustes SINIEF 19/16, 19/19 e 19/22) (Redação dada pelo Decreto nº 32.137, de 2022, com vigência a partir de 07/11/2022)
+~~III - a partir de 4 de setembro de 2023, identifica uma NFC-e de forma única, pelo prazo decadencial estabelecido neste Decreto, por meio do conjunto de informações formado por CNPJ do emitente, número, série e tipo de emissão. (Ajustes SINIEF 19/16, 19/19 e 19/22) (Redação dada pelo Decreto nº 32.137, de 2022, com vigência a partir de 07/11/2022)~~
 
-III - identifica uma NFC-e de forma única, pelo prazo decadencial estabelecido pela legislação tributária, por meio do conjunto de informações formado por CPF ou CNPJ do emitente, número, série e tipo de emissão. (Ajustes SINIEF 19/16 e 32/24) (Redação dada pelo Decreto nº 34.283, de 2024) Subseção IV Da Autorização
+III - identifica uma NFC-e de forma única, pelo prazo decadencial estabelecido pela legislação tributária, por meio do conjunto de informações formado por CPF ou CNPJ do emitente, número, série e tipo de emissão. (Ajustes SINIEF 19/16 e 32/24) (Redação dada pelo Decreto nº 34.283, de 2024)
+
+Subseção IV
+
+Da Autorização
 
 **Art. 63.** Para fins de concessão da Autorização de Uso da NFC-e, devem ser analisados, os seguintes elementos: (Ajuste SINIEF 19/16)
 
@@ -2256,7 +2860,7 @@ VI - a numeração do documento.
 
 **§ 2º** Os Sistemas de Autorização da NFC-e deverão validar as informações descritas nos campos cEAN e cEANTrib, junto ao Cadastro Centralizado de GTIN da organização legalmente responsável pelo licenciamento do respectivo código de barras, devendo ser rejeitadas as NFC-e em casos de não conformidades das informações contidas no Cadastro Centralizado de GTIN.
 
-**§ 3º** As validações de que trata o § 2º deste artigo terão início nos prazos previstos no Ajuste SINIEF 19/16 e suas alterações.
+~~**§ 3º** As validações de que trata o § 2º deste artigo terão início nos prazos previstos no Ajuste SINIEF 19/16 e suas alterações.~~
 
 **§ 3º** As validações de que trata o § 2º devem observar as definições constantes no MOC. (Ajustes SINIEF 19/16 e 6/24) (Redação dada pelo Decreto nº 33.966, de 2024)
 
@@ -2298,27 +2902,37 @@ g) irregularidade fiscal do emitente da NFC-e, a partir de 4 de setembro de 2023
 
 **§ 7º** Quando solicitado no momento da ocorrência da operação, o emitente da NFC-e deverá encaminhar ou disponibilizar download do arquivo da NFC-e e seu respectivo Protocolo de Autorização de Uso ao adquirente.
 
-**§ 8º** Para os efeitos do inciso II do caput deste artigo, considera-se irregular a situação do contribuinte, emitente do documento fiscal, que, nos termos deste Decreto, estiver impedido de praticar operações na condição de contribuinte do ICMS. Subseção V Da Consulta
+**§ 8º** Para os efeitos do inciso II do caput deste artigo, considera-se irregular a situação do contribuinte, emitente do documento fiscal, que, nos termos deste Decreto, estiver impedido de praticar operações na condição de contribuinte do ICMS.
+
+Subseção V
+
+Da Consulta
 
 **Art. 65.** Após a concessão de Autorização de Uso da NFC-e, de que trata o inciso I do caput do art. 64 deste Anexo, a administração tributária deste Estado disponibilizará consulta relativa à NFC-e. (Ajuste SINIEF 19/16)
 
 **§ 1º** A consulta à NFC-e será disponibilizada, pelo prazo mínimo de 180 (cento e oitenta) dias em sítio eletrônico na internet mediante a informação da chave de acesso ou via leitura do “QR Code”.
 
-**§ 2º** Após o prazo previsto no § 1º deste artigo, a consulta à NFC-e poderá ser substituída pela prestação de informações parciais que identifiquem a NFC-e (número, data de emissão, valor e sua situação, CNPJ do emitente e identificação do destinatário quando essa informação constar do documento eletrônico), que ficarão disponíveis pelo prazo decadencial. (Ajuste SINIEF 19/16)
+~~**§ 2º** Após o prazo previsto no § 1º deste artigo, a consulta à NFC-e poderá ser substituída pela prestação de informações parciais que identifiquem a NFC-e (número, data de emissão, valor e sua situação, CNPJ do emitente e identificação do destinatário quando essa informação constar do documento eletrônico), que ficarão disponíveis pelo prazo decadencial. (Ajuste SINIEF 19/16)~~
 
 **§ 2º** Após o prazo previsto no § 1º, a consulta à NFC-e poderá ser substituída pela prestação de informações parciais que identifiquem a NFC-e (número, data de emissão, valor e sua situação, CPF ou CNPJ do emitente e identificação do destinatário quando essa informação constar do documento eletrônico), que ficarão disponíveis pelo prazo decadencial. (Ajustes SINIEF nºs 19/16 e 32/24) (Redação dada pelo Decreto nº 34.283, de 2024)
 
 **§ 3º** A disponibilização completa dos campos exibidos na consulta de que trata o caput deste artigo será por meio de acesso restrito e vinculada à relação do consulente com a operação descrita na NFC-e consultada, nos termos do MOC. (Ajuste SINIEF 19/16 e 15/18)
 
-**§ 4º** A relação do consulente com a operação descrita na NFC-e consultada a que se refere o § 3º deste artigo deve ser identificada por meio de certificado digital ou de acesso identificado do consulente ao portal da SET ou ao ambiente nacional disponibilizado pela RFB. (Ajuste SINIEF 19/16 e 15/18) Subseção VI
+**§ 4º** A relação do consulente com a operação descrita na NFC-e consultada a que se refere o § 3º deste artigo deve ser identificada por meio de certificado digital ou de acesso identificado do consulente ao portal da SET ou ao ambiente nacional disponibilizado pela RFB. (Ajuste SINIEF 19/16 e 15/18)
+
+Subseção VI
 
 Da Manutenção do Arquivo
 
 **Art. 66.** O emitente deverá manter a NFC-e em arquivo digital, sob sua guarda e responsabilidade, pelo prazo decadencial, mesmo que fora da empresa, devendo ser disponibilizado para o fisco ou consumidor final quando solicitado. (Ajuste SINIEF 19/16)
 
-**Parágrafo único.** O emitente de NFC-e deverá guardar pelo prazo decadencial o DANFENFC-e que acompanhou o retorno de mercadoria não entregue ao destinatário e que contenha o motivo do fato em seu verso. (Ajuste SINIEF 19/16) Subseção VII Da Contingência
+**Parágrafo único.** O emitente de NFC-e deverá guardar pelo prazo decadencial o DANFE-NFC-e que acompanhou o retorno de mercadoria não entregue ao destinatário e que contenha o motivo do fato em seu verso. (Ajuste SINIEF 19/16)
 
-**Art. 67.** Quando em decorrência de problemas técnicos não for possível transmitir a NFCe para a unidade federada do emitente, ou obter resposta à solicitação de Autorização de Uso da NFC-e, o contribuinte deverá efetuar geração prévia do documento fiscal eletrônico em contingência e autorização posterior, conforme definições constantes no MOC.
+Subseção VII
+
+Da Contingência
+
+**Art. 67.** Quando em decorrência de problemas técnicos não for possível transmitir a NFC-e para a unidade federada do emitente, ou obter resposta à solicitação de Autorização de Uso da NFC-e, o contribuinte deverá efetuar geração prévia do documento fiscal eletrônico em contingência e autorização posterior, conforme definições constantes no MOC.
 
 **§ 1º** Na hipótese de ocorrer o que prevê o caput deste artigo, o contribuinte deverá observar o que segue:
 
@@ -2338,7 +2952,7 @@ IV - considera-se emitida a NFC-e em contingência, tendo como condição resolu
 
 **§ 2º** É vedada:
 
-I - a reutilização, em contingência, de número de NFC-e transmitida com tipo de emissão “Normal”;
+I - a reutilização, em contingência, de número de NFC-e transmitida com tipo de emissão “Normal”;
 
 II - a inutilização de numeração de NFC-e emitida em contingência.
 
@@ -2362,9 +2976,9 @@ II - Informações das NFC-e emitidas, contendo, no mínimo, para cada NFC-e:
 
 a) chave de Acesso;
 
-b) CNPJ ou CPF do destinatário, quando ele for identificado;
+~~b) CNPJ ou CPF do destinatário, quando ele for identificado;~~
 
-b) CPF do destinatário, quando ele for identificado; (Ajustes SINIEF 19/16 e 11/25) (Redação dada pelo Decreto nº 34.868, de 2025, com produção de efeitos a partir de 3 de novembro de 2025)
+~~b) CPF do destinatário, quando ele for identificado; (Ajustes SINIEF 19/16 e 11/25)~~ (Redação dada pelo Decreto nº 34.868, de 2025, com produção de efeitos a partir de 3 de novembro de 2025)
 
 b) CNPJ ou CPF do destinatário, quando ele for identificado; (Ajustes SINIEF 19/16 e 12/26) (Redação dada pelo Decreto nº 35.661, de 2026)
 
@@ -2410,15 +3024,17 @@ e) outras falhas no preenchimento ou no leiaute do arquivo do EPEC.
 
 I - solicitar o cancelamento, nos termos do art. 70 deste Anexo, das NFC-e que retornaram com Autorização de Uso e cujas operações foram acobertadas por NFC-e emitidas em contingência ou não se efetivaram; (Ajustes SINIEF 19/16 e 07/18)
 
-II - solicitar a inutilização, nos termos do art. 71 deste Anexo, da numeração das NFC-e que não foram autorizadas nem denegadas. (Ajuste SINIEF 19/16)
+~~II - solicitar a inutilização, nos termos do art. 71 deste Anexo, da numeração das NFC-e que não foram autorizadas nem denegadas. (Ajuste SINIEF 19/16)~~
 
 II - solicitar a inutilização, nos termos do art. 71 deste Anexo, da numeração das NFC-e que não foram autorizadas, a partir de 4 de setembro de 2023. (Ajustes SINIEF 19/16 e 10/23) (Redação dada pelo Decreto nº 32.691, de 2023)
 
-Subseção VIII Dos Eventos
+Subseção VIII
 
-**Art. 69.** A ocorrência relacionada com uma NFC-e denomina-se “Evento da NFCe”. (Ajuste SINIEF 19/16)
+Dos Eventos
 
-**§ 1º** O Cancelamento de uma NFC-e é um evento da NFC-e.
+**Art. 69.** A ocorrência relacionada com uma NFC-e denomina-se “Evento da NFC-e”. (Ajuste SINIEF 19/16)
+
+~~**§ 1º** O Cancelamento de uma NFC-e é um evento da NFC-e.~~
 
 **§ 1º** Os eventos relacionados a uma NFC-e são: (Redação dada pelo Decreto nº 32.691, de 2023)
 
@@ -2432,7 +3048,11 @@ IV - Cancelamento do Evento de Conciliação Financeira, registro do emitente da
 
 **§ 2º** A ocorrência do evento deve ser registrada pelo emitente.
 
-**§ 3º** Os eventos serão exibidos na consulta definida do art. 65 deste Anexo, conjuntamente com a NFC-e a que se referem. (Ajuste SINIEF 19/16) Subseção IX Do Cancelamento
+**§ 3º** Os eventos serão exibidos na consulta definida do art. 65 deste Anexo, conjuntamente com a NFC-e a que se referem. (Ajuste SINIEF 19/16)
+
+Subseção IX
+
+Do Cancelamento
 
 **Art. 70.** O emitente poderá solicitar o cancelamento da NFC-e, desde que não tenha havido a saída da mercadoria, em prazo não superior a 30 (trinta) minutos, contados a partir do momento em que foi concedida a Autorização de Uso da NFC-e de que trata o caput do art. 63 deste Anexo. (Ajustes SINIEF 19/16 e 07/18)
 
@@ -2442,7 +3062,7 @@ IV - Cancelamento do Evento de Conciliação Financeira, registro do emitente da
 
 I - atender ao leiaute estabelecido no MOC;
 
-II - ser assinado pelo emitente com assinatura digital, certificada por entidade credenciada pela Infraestrutura de Chaves Públicas Brasileira - ICP-Brasil, contendo o número do CNPJ de qualquer dos estabelecimentos do contribuinte, a fim de garantir a autoria do documento digital.
+~~II - ser assinado pelo emitente com assinatura digital, certificada por entidade credenciada pela Infraestrutura de Chaves Públicas Brasileira - ICP-Brasil, contendo o número do CNPJ de qualquer dos estabelecimentos do contribuinte, a fim de garantir a autoria do documento digital.~~
 
 II - ser assinado pelo emitente com assinatura digital, certificada por entidade credenciada pela Infraestrutura de Chaves Públicas Brasileira - ICP-Brasil, contendo o número do CPF ou CNPJ de qualquer dos estabelecimentos do contribuinte, a fim de garantir a autoria do documento digital. (Ajustes SINIEF nºs 19/16 e 32/24) (Redação dada pelo Decreto nº 34.283, de 2024)
 
@@ -2452,23 +3072,29 @@ II - ser assinado pelo emitente com assinatura digital, certificada por entidade
 
 **§ 5º** Na hipótese prevista no inciso I do art. 68, o emitente poderá solicitar o cancelamento da NFC-e, desde que tenha sido emitida uma outra NFC-e em contingência para acobertar a mesma operação, em prazo não superior a 168 (cento e sessenta e oito) horas, contado do momento em que foi concedida a Autorização de Uso da NFC-e de que trata o caput do art. 63, ambos deste Anexo.
 
-**§ 6º** O cancelamento de que trata o § 5º deste artigo será efetuado por meio do registro de evento correspondente e deverá fazer referência à outra NFC-e emitida em contingência que tenha acobertado a operação. (Ajustes SINIEF 19/16 e 07/18) Subseção X Da Inutilização de Número
+**§ 6º** O cancelamento de que trata o § 5º deste artigo será efetuado por meio do registro de evento correspondente e deverá fazer referência à outra NFC-e emitida em contingência que tenha acobertado a operação. (Ajustes SINIEF 19/16 e 07/18)
+
+Subseção X
+
+Da Inutilização de Número
 
 **Art. 71.** O contribuinte deverá solicitar, mediante Pedido de Inutilização de Número da NFC-e, até o 10 (décimo) dia do mês subsequente, a inutilização de números de NFC-e não utilizados, na eventualidade de quebra de sequência da numeração da NFC-e. (Ajuste SINIEF 19/16)
 
-**§ 1º** O Pedido de Inutilização de Número da NFC-e deverá ser assinado pelo emitente com assinatura digital, certificada por entidade credenciada pela Infraestrutura de Chaves Públicas Brasileira ICP-Brasil, contendo o número do CNPJ de qualquer dos estabelecimentos do contribuinte, a fim de garantir a autoria do documento digital.
+~~**§ 1º** O Pedido de Inutilização de Número da NFC-e deverá ser assinado pelo emitente com assinatura digital, certificada por entidade credenciada pela Infraestrutura de Chaves Públicas Brasileira - ICP-Brasil, contendo o número do CNPJ de qualquer dos estabelecimentos do contribuinte, a fim de garantir a autoria do documento digital.~~
 
-**§ 1º** O Pedido de Inutilização de Número da NFC-e deverá ser assinado pelo emitente com assinatura digital, certificada por entidade credenciada pela Infraestrutura de Chaves Públicas Brasileira ICP-Brasil, contendo o número do CPF ou CNPJ de qualquer dos estabelecimentos do contribuinte, a fim de garantir a autoria do documento digital. (Ajustes SINIEF nºs 19/16 e 32/24) (Redação dada pelo Decreto nº 34.283, de 2024)
+**§ 1º** O Pedido de Inutilização de Número da NFC-e deverá ser assinado pelo emitente com assinatura digital, certificada por entidade credenciada pela Infraestrutura de Chaves Públicas Brasileira - ICP-Brasil, contendo o número do CPF ou CNPJ de qualquer dos estabelecimentos do contribuinte, a fim de garantir a autoria do documento digital. (Ajustes SINIEF nºs 19/16 e 32/24) (Redação dada pelo Decreto nº 34.283, de 2024)
 
 **§ 2º** A transmissão do Pedido de Inutilização de Número da NFC-e, será efetivada via Internet, por meio de protocolo de segurança ou criptografia.
 
-**§ 3º** A cientificação do resultado do Pedido de Inutilização de Número da NFC-e será feita mediante protocolo de que trata o § 2º deste artigo, disponibilizado ao emitente, via Internet, contendo, conforme o caso, os números das NFC-e, a data e a hora do recebimento da solicitação pela administração
-
-tributária da unidade federada do emitente e o número do protocolo, podendo ser autenticado mediante assinatura digital gerada com certificação digital da administração tributária ou outro mecanismo de confirmação de recebimento. (Ajuste SINIEF 19/16)
+**§ 3º** A cientificação do resultado do Pedido de Inutilização de Número da NFC-e será feita mediante protocolo de que trata o § 2º deste artigo, disponibilizado ao emitente, via Internet, contendo, conforme o caso, os números das NFC-e, a data e a hora do recebimento da solicitação pela administração tributária da unidade federada do emitente e o número do protocolo, podendo ser autenticado mediante assinatura digital gerada com certificação digital da administração tributária ou outro mecanismo de confirmação de recebimento. (Ajuste SINIEF 19/16)
 
 **§ 4º** Na hipótese de a administração tributária da unidade federada do emitente utilizar ambiente de autorização disponibilizado através de infraestrutura tecnológica de outra unidade federada, a administração tributária autorizadora deverá disponibilizar acesso às inutilizações de número de NFC-e para a unidade federada do emitente, bem como para a RFB. (Ajuste SINIEF 19/16)
 
-**§ 5º** A partir de 1º de setembro de 2021, a transmissão do arquivo digital da NFC-e nos termos do art. 67 deste Anexo implica cancelamento de Pedido de Inutilização de Número da NFC-e já cientificado do resultado que trata o § 3º deste artigo. (Ajustes SINIEF 19/16 e 04/21) Seção II Do Documento Auxiliar da NFC-e (DANFE-NFC-e)
+**§ 5º** A partir de 1º de setembro de 2021, a transmissão do arquivo digital da NFC-e nos termos do art. 67 deste Anexo implica cancelamento de Pedido de Inutilização de Número da NFC-e já cientificado do resultado que trata o § 3º deste artigo. (Ajustes SINIEF 19/16 e 04/21)
+
+Seção II
+
+Do Documento Auxiliar da NFC-e (DANFE-NFC-e)
 
 **Art. 72.** O Documento Auxiliar da NFC-e (DANFE-NFC-e), conforme leiaute estabelecido no “Manual de Especificações Técnicas do DANFE – NFC-e e QR Code”, deve ser utilizado para representar as operações acobertadas por NFC-e ou para facilitar a consulta prevista no art. 65 deste Anexo. (Ajuste SINIEF 19/16)
 
@@ -2476,31 +3102,41 @@ tributária da unidade federada do emitente e o número do protocolo, podendo se
 
 **§ 2º** O DANFE-NFC-e deverá:
 
-I - ser impresso em papel com largura mínima de 56 mm e altura mínima suficiente para conter todas as seções especificadas no “Manual de Especificações Técnicas do DANFE-NFC-e e QR Code”, com tecnologia que garanta sua legibilidade pelo prazo mínimo de seis meses; (Ajustes SINIEF 19/16 e 07/18)
+I - ser impresso em papel com largura mínima de 56 mm e altura mínima suficiente para conter todas as seções especificadas no “Manual de Especificações Técnicas do DANFE-NFC-e e QR Code”, com tecnologia que garanta sua legibilidade pelo prazo mínimo de seis meses; (Ajustes SINIEF 19/16 e 07/18)
 
-II - conter um código bidimensional com mecanismo de autenticação digital que possibilite a identificação da autoria do DANFE-NFC-e conforme padrões técnicos estabelecidos no “Manual de Especificações Técnicas do DANFE – NFC-e e QR Code”;
+II - conter um código bidimensional com mecanismo de autenticação digital que possibilite a identificação da autoria do DANFE-NFC-e conforme padrões técnicos estabelecidos no “Manual de Especificações Técnicas do DANFE – NFC-e e QR Code”;
 
 III - conter a impressão do número do protocolo de concessão da Autorização de Uso, conforme definido no “Manual de Especificações Técnicas do DANFE-NFC-e e QR Code”, ressalvadas as hipóteses previstas do art. 67 deste Anexo.
 
 **§ 3º** Se o adquirente concordar, o DANFE-NFC-e poderá:
 
-I - ter sua impressão substituída pelo envio em formato eletrônico ou pelo envio da chave de acesso do documento fiscal a qual ele se refere;
+~~I - ter sua impressão substituída pelo envio em formato eletrônico ou pelo envio da chave de acesso do documento fiscal a qual ele se refere;~~
 
 I - ter sua impressão substituída: (Redação dada pelo Decreto nº 33.005, de 2023)
 
 a) pelo envio em formato eletrônico ou pelo envio da chave de acesso do documento fiscal a qual ele se refere; ou
 
-b) por consulta disponibilizada em programas de cidadania fiscal ou em outros meios, desde que:
+~~b) por consulta disponibilizada em programas de cidadania fiscal ou em outros meios, desde que:~~
 
-b) a partir de 1º de fevereiro de 2025, por consulta disponibilizada pela Secretaria de Estado da Fazenda - SEFAZ, por meio do aplicativo Nota Potiguar disponibilizado em plataformas eletrônicas, desde que: (Ajustes SINIEF nºs 19/16 e 32/24) (Redação dada pelo Decreto nº 34.283, de 2024) 1. o adquirente informe o CPF ou CNPJ;
+b) a partir de 1º de fevereiro de 2025, por consulta disponibilizada pela Secretaria de Estado da Fazenda - SEFAZ, por meio do aplicativo Nota Potiguar disponibilizado em plataformas eletrônicas, desde que: (Ajustes SINIEF nºs 19/16 e 32/24) (Redação dada pelo Decreto nº 34.283, de 2024)
 
-1. o adquirente informe o CPF; (Ajustes SINIEF 19/16 e 11/25) (Redação dada pelo Decreto nº 34.868, de 2025, com produção de efeitos a partir de 3 de novembro de 2025)
+~~1. o adquirente informe o CPF ou CNPJ;~~
 
-1. o adquirente informe o CPF ou CNPJ; (Ajustes SINIEF 19/16 e 12/26) (Redação dada pelo Decreto nº 35.661, de 2026) 2. a NFC-e não seja emitida em contingência; 3. se o adquirente solicitar, haja o envio do DANFE-NFC-e em formato eletrônico ou da respectiva chave de acesso; (Ajustes SINIEF 19/16 e 20/23) (Redação dada pelo Decreto nº 33.005, de 2023)
+~~1. o adquirente informe o CPF; (Ajustes SINIEF 19/16 e 11/25)~~ (Redação dada pelo Decreto nº 34.868, de 2025, com produção de efeitos a partir de 3 de novembro de 2025)
+
+1. o adquirente informe o CPF ou CNPJ; (Ajustes SINIEF 19/16 e 12/26) (Redação dada pelo Decreto nº 35.661, de 2026)
+
+2. a NFC-e não seja emitida em contingência;
+
+3. se o adquirente solicitar, haja o envio do DANFE-NFC-e em formato eletrônico ou da respectiva chave de acesso; (Ajustes SINIEF 19/16 e 20/23) (Redação dada pelo Decreto nº 33.005, de 2023)
 
 II - ser impresso de forma resumida, sem identificação detalhada das mercadorias adquiridas, conforme especificado no “Manual de Especificações Técnicas do DANFE – NFC-e e QR Code”. (Ajuste SINIEF 19/16)
 
-**§ 4º** A expressão “NÃO É DOCUMENTO FISCAL” ou expressão similar deve constar, de forma destacada e legível, nos documentos não fiscais relacionados à NFC-e entregues ao consumidor final. (Ajustes SINIEF nºs 19/16 e 32/24). (Incluído pelo Decreto nº 34.283, de 2024) Seção III Das Disposições Finais
+**§ 4º** A expressão “NÃO É DOCUMENTO FISCAL” ou expressão similar deve constar, de forma destacada e legível, nos documentos não fiscais relacionados à NFC-e entregues ao consumidor final. (Ajustes SINIEF nºs 19/16 e 32/24). (Incluído pelo Decreto nº 34.283, de 2024)
+
+Seção III
+
+Das Disposições Finais
 
 **Art. 73.** As administrações tributárias autorizadoras de NFC-e poderão suspender ou bloquear o acesso ao seu ambiente autorizador ao contribuinte que praticar, mesmo que de maneira não intencional, o consumo de tal ambiente em desacordo com os padrões estabelecidos no MOC. (Ajustes SINIEF 19/16 e 36/20)
 
@@ -2510,13 +3146,17 @@ II - ser impresso de forma resumida, sem identificação detalhada das mercadori
 
 **§ 3º** A aplicação reiterada de suspensões, conforme especificado no MOC, poderá determinar o bloqueio do acesso do contribuinte ao ambiente autorizador. (Ajustes SINIEF 19/16 e 36/20)
 
-**§ 4º** O restabelecimento do acesso aos ambientes autorizadores ao contribuinte que tenha sofrido o bloqueio dependerá de liberação realizada pela Secretaria de Estado da Tributação (SET). (Ajustes SINIEF 19/16 e 36/20) Seção IV Da Nota Fiscal de Venda a Consumidor – Modelo 2
+**§ 4º** O restabelecimento do acesso aos ambientes autorizadores ao contribuinte que tenha sofrido o bloqueio dependerá de liberação realizada pela Secretaria de Estado da Tributação (SET). (Ajustes SINIEF 19/16 e 36/20)
+
+Seção IV
+
+Da Nota Fiscal de Venda a Consumidor – Modelo 2
 
 **Art. 74.** A Nota Fiscal de Venda a Consumidor, modelo 2, deve conter as seguintes indicações:
 
-I - denominação “Nota Fiscal de Venda a Consumidor”;
+I - denominação “Nota Fiscal de Venda a Consumidor”;
 
-II - número de ordem, série “D” e número da via;
+II - número de ordem, série “D” e número da via;
 
 III - data de emissão;
 
@@ -2542,7 +3182,11 @@ VII - nome, endereço, números de inscrição estadual e do CNPJ do impressor d
 
 I - a mercadoria seja destinada a uso ou consumo; e
 
-II - o valor da operação não ultrapasse a um por cento do limite definido na alínea ‘a’ do inciso II do caput do art. 23 da Lei Federal n.º 8.666, de 21 de junho de 1993. (Ajuste SINIEF 16/11) Seção V Procedimentos a Serem Adotados na Emissão de Documentos Fiscais para Esclarecimentos ao Consumidor
+II - o valor da operação não ultrapasse a um por cento do limite definido na alínea ‘a’ do inciso II do caput do art. 23 da Lei Federal n.º 8.666, de 21 de junho de 1993. (Ajuste SINIEF 16/11)
+
+Seção V
+
+Procedimentos a Serem Adotados na Emissão de Documentos Fiscais para Esclarecimentos ao Consumidor
 
 **Art. 76.** O contribuinte que optar por emitir documento fiscal com a informação do valor aproximado da totalidade dos tributos federais, estaduais e municipais, cuja incidência influa na formação do preço de venda de mercadoria ou serviço oferecido ao consumidor, conforme previsto no art. 1º, § 2º, da Lei Federal n.º 12.741, de 8 de dezembro de 2012, deverá atender o disposto neste artigo.
 
@@ -2550,11 +3194,23 @@ II - o valor da operação não ultrapasse a um por cento do limite definido na 
 
 I - na emissão de documento fiscal eletrônico, em campo próprio, conforme especificado no MOC, em Nota Técnica ou em Ato COTEPE;
 
-II - na emissão dos demais documentos fiscais, logo após a respectiva descrição, enquanto o valor total dos tributos deve ser informado no campo ‘Informações Complementares’ ou equivalente. Seção VI Das Informações Relativas às Transações com Cartões de Débito, Crédito, de Loja (private label) e Demais Instrumentos de Pagamento Eletrônicos Subseção I Da Informação em Documento Fiscal
+II - na emissão dos demais documentos fiscais, logo após a respectiva descrição, enquanto o valor total dos tributos deve ser informado no campo ‘Informações Complementares’ ou equivalente.
 
-**Art. 77.** Os estabelecimentos que exerçam a atividade de venda ou revenda de mercadorias ou bens, ou de prestação de serviços em que o adquirente ou tomador seja pessoa física ou jurídica não contribuinte do ICMS, estão obrigados a informar no documento fiscal emitido a forma de pagamento utilizada na transação comercial. (Conv. ICMS 134/16)
+Seção VI
 
-**Art. 77.** Os estabelecimentos que exerçam a atividade de venda ou revenda de mercadorias ou bens, ou de prestação de serviços em que o adquirente ou tomador seja pessoa física ou jurídica não contribuinte do ICMS, estão obrigados ao uso das tecnologias de pagamento e de controle de varejo. (Convs. ICMS 134/16 e 52/24) (Redação dada pelo Decreto nº 33.966, de 2024) Subseção II Das Informações Fornecidas pelas Instituições Financeiras
+Das Informações Relativas às Transações com Cartões de Débito, Crédito, de Loja (private label) e Demais Instrumentos de Pagamento Eletrônicos
+
+Subseção I
+
+Da Informação em Documento Fiscal
+
+~~**Art. 77.** Os estabelecimentos que exerçam a atividade de venda ou revenda de mercadorias ou bens, ou de prestação de serviços em que o adquirente ou tomador seja pessoa física ou jurídica não contribuinte do ICMS, estão obrigados a informar no documento fiscal emitido a forma de pagamento utilizada na transação comercial. (Conv. ICMS 134/16)~~
+
+**Art. 77.** Os estabelecimentos que exerçam a atividade de venda ou revenda de mercadorias ou bens, ou de prestação de serviços em que o adquirente ou tomador seja pessoa física ou jurídica não contribuinte do ICMS, estão obrigados ao uso das tecnologias de pagamento e de controle de varejo. (Convs. ICMS 134/16 e 52/24) (Redação dada pelo Decreto nº 33.966, de 2024)
+
+Subseção II
+
+Das Informações Fornecidas pelas Instituições Financeiras
 
 **Art. 78.** Até 31 de dezembro de 2019, as instituições financeiras e de pagamento, integrantes ou não do Sistema de Pagamentos Brasileiro (SPB), fornecerão à SET, até o último dia do mês subsequente, todas as informações relativas às operações realizadas pelos beneficiários de pagamentos que utilizem os instrumentos de pagamento de que trata esta Seção, conforme leiaute previsto no Protocolo ECF 04/01, de 24 de setembro de 2001, observado o art. 81 deste Anexo. (Conv. ICMS 134/16 e 148/18)
 
@@ -2564,7 +3220,7 @@ II - na emissão dos demais documentos fiscais, logo após a respectiva descriç
 
 **Art. 79.** Em virtude de procedimento administrativo, poderá ser solicitado, independente da territorialidade, em arquivo impresso ou eletrônico, as informações dispostas no art. 82 deste Anexo, bem como poderão solicitar informações complementares dos beneficiários de pagamento, estabelecimentos e usuários de seus serviços. (Conv. ICMS 134/16 e 71/20)
 
-**Art. 80.** A obrigação disposta no art. 78 deste Anexo poderá ser transferida à instituição ou arranjo distinta daquela responsável pelo cadastramento do estabelecimento ou prestador de serviço, visando agrupar ou simplificar os procedimentos, desde que seja mantida a segurança e a inviolabilidade do sigilo das informações. (Conv. ICMS 134/16)
+~~**Art. 80.** A obrigação disposta no art. 78 deste Anexo poderá ser transferida à instituição ou arranjo distinta daquela responsável pelo cadastramento do estabelecimento ou prestador de serviço, visando agrupar ou simplificar os procedimentos, desde que seja mantida a segurança e a inviolabilidade do sigilo das informações. (Conv. ICMS 134/16)~~
 
 **Art. 80.** A obrigação disposta no art. 81 deste Anexo poderá ser transferida a instituição ou arranjo distinta daquela responsável pelo cadastramento do estabelecimento ou prestador de serviço, visando agrupar ou simplificar os procedimentos, desde que seja mantida a segurança e a inviolabilidade do sigilo das informações. (Convs. ICMS 134/16 e 166/22) (Redação dada pelo Decreto nº 32.352, de 2022)
 
@@ -2574,7 +3230,7 @@ II - na emissão dos demais documentos fiscais, logo após a respectiva descriç
 
 **§ 2º** As instituições e intermediadores de que trata o caput deste artigo fornecerão as informações previstas nesta Seção, em função de cada operação ou prestação, sem indicação do consumidor da mercadoria ou serviço, exceto nos casos de importação.
 
-**§ 3º** As instituições definidas no caput deste artigo informarão a este Estado a não ocorrência de transações de pagamento no período por meio de arquivo com finalidade “remessa de arquivo zerado”. (Convs. ICMS 134/16 e 188/19)
+~~**§ 3º** As instituições definidas no caput deste artigo informarão a este Estado a não ocorrência de transações de pagamento no período por meio de arquivo com finalidade “remessa de arquivo zerado”. (Convs. ICMS 134/16 e 188/19)~~
 
 **§ 3º** As instituições e intermediadores definidos no caput deste artigo informarão a este Estado a não ocorrência de transações de pagamento no período por meio de arquivo com finalidade “remessa de arquivo zerado”. (Convs. ICMS 134/16 e 71/20) (Redação dada pelo Decreto nº 32.352, de 2022)
 
@@ -2592,9 +3248,9 @@ V - janeiro, fevereiro e março de 2023 até o último dia do mês de agosto de 
 
 VI - abril, maio e junho de 2023 até o último dia do mês de setembro de 2023;
 
-VII - agosto e setembro de 2023 até o último dia do mês de outubro de 2023;
+~~VII - agosto e setembro de 2023 até o último dia do mês de outubro de 2023;~~
 
-VIII - envio dos arquivos dos meses subsequentes a outubro de 2023 obedecerá ao disposto no caput deste artigo. (Convs. ICMS 134/16 e 50/22)
+~~VIII - envio dos arquivos dos meses subsequentes a outubro de 2023 obedecerá ao disposto no caput deste artigo. (Convs. ICMS 134/16 e 50/22)~~
 
 VII - julho e agosto de 2023 até o último dia do mês de outubro de 2023; (Redação dada pelo Decreto nº 32.352, de 2022)
 
@@ -2620,13 +3276,27 @@ VIII - setembro de 2023 e meses subsequentes, conforme prazo estabelecido no cap
 
 **§ 1º** Para fins de aplicação deste artigo, serão utilizados os dados constantes na Declaração de Informações de Meios de Pagamentos - DIMP ou em outras bases oficiais para realizar o cadastramento inicial de ofício dessas instituições no Domicílio Tributário Eletrônico - DT-e, conforme previsto nos arts. 74 e 75 deste Decreto.
 
-**§ 2º** As instituições e intermediadores definidos no caput deverão manter seus dados cadastrais atualizados, conforme disposto na legislação tributária deste Estado. (Convs. ICMS nºs 134/16 e 101/25) (Incluído pelo Decreto nº 34.834, de 2025) Seção VII Do Cupom Fiscal
+**§ 2º** As instituições e intermediadores definidos no caput deverão manter seus dados cadastrais atualizados, conforme disposto na legislação tributária deste Estado. (Convs. ICMS nºs 134/16 e 101/25) (Incluído pelo Decreto nº 34.834, de 2025)
+
+Seção VII
+
+Do Cupom Fiscal
 
 **Art. 83.** O Cupom Fiscal é documento hábil para acobertar as operações de venda de mercadorias a consumidor final até 31 de dezembro de 2017. (Convs. ICMS 85/01, 15/03 e 29/07)
 
 **§ 1º** As normas pertinentes ao Cupom Fiscal, bem como as de uso de equipamento Emissor de Cupom Fiscal (ECF) estão disciplinadas no Anexo 006 deste Decreto.
 
-**§ 2º** O Cupom Fiscal Bilhete de Passagem poderá ser emitido por contribuintes usuários de ECF até o dia anterior à data de início da obrigatoriedade de emissão do Bilhete de Passagem Eletrônico (BP-e). * CAPÍTULO V DAS OPERAÇÕES REALIZADAS POR PRODUTOR RURAL (Retificado no DOE nº 15.502, de 05/09/2023) Seção I Da Nota Fiscal do Produtor
+**§ 2º** O Cupom Fiscal Bilhete de Passagem poderá ser emitido por contribuintes usuários de ECF até o dia anterior à data de início da obrigatoriedade de emissão do Bilhete de Passagem Eletrônico (BP-e).
+
+\* CAPÍTULO V
+
+DAS OPERAÇÕES REALIZADAS POR PRODUTOR RURAL
+
+(Retificado no DOE nº 15.502, de 05/09/2023)
+
+Seção I
+
+Da Nota Fiscal do Produtor
 
 **Art. 84.** Os estabelecimentos de produtor rural inscrito na condição de contribuinte especial conforme previsto no inciso IV do § 5º do art. 83 deste Decreto, devem emitir Nota Fiscal de Produtor, modelo 4:
 
@@ -2664,7 +3334,7 @@ i) a natureza da operação de que decorrer a saída ou a entrada, tais como: ve
 
 j) o número de inscrição estadual;
 
-l) a denominação “Nota Fiscal de Produtor”;
+l) a denominação “Nota Fiscal de Produtor”;
 
 m) o número de ordem da Nota Fiscal de Produtor;
 
@@ -2678,7 +3348,7 @@ q) a data da efetiva saída ou entrada da mercadoria no estabelecimento;
 
 r) a hora da efetiva saída da mercadoria do estabelecimento;
 
-IIno quadro “DESTINATÁRIO”:
+II- no quadro “DESTINATÁRIO”:
 
 a) o nome ou razão social;
 
@@ -2768,7 +3438,7 @@ b) a data do recebimento dos produtos;
 
 c) a identificação e assinatura do recebedor dos produtos;
 
-d) a expressão “NOTA FISCAL DE PRODUTOR”;
+d) a expressão “NOTA FISCAL DE PRODUTOR”;
 
 e) o número de ordem da Nota Fiscal de Produtor.
 
@@ -2776,9 +3446,9 @@ e) o número de ordem da Nota Fiscal de Produtor.
 
 **§ 2º** Serão impressas tipograficamente as indicações:
 
-I - das alíneas “a” a “h” e “j” a “o” do inciso I do caput deste artigo, devendo as indicações das alíneas “a” a “h”, “j” e “l” ser impressas, no mínimo, em corpo “8”, não condensado;
+I - das alíneas “a” a “h” e “j” a “o” do inciso I do caput deste artigo, devendo as indicações das alíneas “a” a “h”, “j” e “l” ser impressas, no mínimo, em corpo “8”, não condensado;
 
-II - do inciso VII do caput deste artigo, devendo as indicações ser impressas, no mínimo, em corpo “5”, não condensado;
+II - do inciso VII do caput deste artigo, devendo as indicações ser impressas, no mínimo, em corpo “5”, não condensado;
 
 III - das alíneas “d” e “e” do inciso VIII do caput deste artigo.
 
@@ -2804,7 +3474,7 @@ II - a impressão de pautas no quadro "DADOS DO PRODUTO" de modo a facilitar o s
 
 **§ 11.** Serão dispensadas as indicações do inciso III do caput deste artigo se estas constarem de romaneio, que passará a constituir parte inseparável da Nota Fiscal de Produtor, desde que obedecidos os requisitos abaixo:
 
-I - o romaneio deverá conter, no mínimo, as indicações das alíneas “a” a “e”, “h”, “j”, “m”, “n”, “p” e “q” do inciso I; do inciso II; da alínea “e” do inciso IV; das alíneas “a” a “h” do inciso V e do inciso VII todos do caput deste artigo;
+I - o romaneio deverá conter, no mínimo, as indicações das alíneas “a” a “e”, “h”, “j”, “m”, “n”, “p” e “q” do inciso I; do inciso II; da alínea “e” do inciso IV; das alíneas “a” a “h” do inciso V e do inciso VII todos do caput deste artigo;
 
 II - a Nota Fiscal de Produtor deverá conter as indicações do número e da data do romaneio e, este, do número e da data daquela.
 
@@ -2832,7 +3502,11 @@ d) a 4ª. via acompanhará as mercadorias, devendo ser retida pelo fisco, no pri
 
 **§ 1º** Fica facultado à Secretaria de Estado da Tributação exigir número maior de vias.
 
-**§ 2º** O produtor rural poderá utilizar cópia reprográfica da 1ª via da Nota Fiscal de Produtor, quando a legislação exigir via adicional, exceto quando esta deva acobertar o trânsito da mercadoria. Seção II Da Nota Fiscal Avulsa (NFA-e)
+**§ 2º** O produtor rural poderá utilizar cópia reprográfica da 1ª via da Nota Fiscal de Produtor, quando a legislação exigir via adicional, exceto quando esta deva acobertar o trânsito da mercadoria.
+
+Seção II
+
+Da Nota Fiscal Avulsa (NFA-e)
 
 **Art. 87.** A Nota Fiscal Avulsa Eletrônica (NFA-e) será emitida por meio da Unidade Virtual de Tributação (UVT), para:
 
@@ -2878,13 +3552,23 @@ IV - o número do documento fiscal que acobertar a circulação das mercadorias 
 
 V - os locais de início e fim da prestação do serviço.
 
-**§ 2º** A escrituração e a utilização do crédito fiscal pelo contratante ou tomador do serviço, quando for o caso, nas hipóteses deste artigo, serão feitas com base no documento de arrecadação. * CAPÍTULO VI DAS OPERAÇÕES REALIZADAS POR DISTRIBUIDORA DE ENERGIA ELÉTRICA (Retificado no DOE nº 15.502, de 05/09/2023) Seção I Da Nota Fiscal Conta de Energia Elétrica
+**§ 2º** A escrituração e a utilização do crédito fiscal pelo contratante ou tomador do serviço, quando for o caso, nas hipóteses deste artigo, serão feitas com base no documento de arrecadação.
+
+\* CAPÍTULO VI
+
+DAS OPERAÇÕES REALIZADAS POR DISTRIBUIDORA DE ENERGIA ELÉTRICA
+
+(Retificado no DOE nº 15.502, de 05/09/2023)
+
+Seção I
+
+Da Nota Fiscal Conta de Energia Elétrica
 
 **Art. 92.** A Nota Fiscal/Conta de Energia Elétrica, modelo 6, é utilizada por quaisquer estabelecimentos que promoverem saída de energia elétrica. (Conv. SINIEF 6/89)
 
 **§ 1º** O documento referido no caput deste artigo, contém, no mínimo, as seguintes indicações:
 
-I - a denominação: “Nota Fiscal/Conta de Energia Elétrica”;
+I - a denominação: “Nota Fiscal/Conta de Energia Elétrica”;
 
 II - a identificação do emitente: nome, endereço, e inscrição estadual e no CNPJ;
 
@@ -2926,9 +3610,17 @@ I - a 1ª via é entregue ao destinatário;
 
 II - a 2ª via fica em poder do emitente para exibição ao Fisco.
 
-**Parágrafo único.** A 2ª via do documento previsto no caput será dispensada, desde que o estabelecimento emitente mantenha, em arquivo eletrônico, os dados relativos a Nota Fiscal/Conta de Energia Elétrica. (Ajuste SINIEF 10/04) Seção II Da Nota Fiscal de Energia Elétrica Eletrônica (NF3e) Subseção I Das Disposições Gerais
+**Parágrafo único.** A 2ª via do documento previsto no caput será dispensada, desde que o estabelecimento emitente mantenha, em arquivo eletrônico, os dados relativos a Nota Fiscal/Conta de Energia Elétrica. (Ajuste SINIEF 10/04)
 
-**Art. 94.** A partir de 1º de setembro de 2022, é obrigatório o uso da Nota Fiscal de Energia Elétrica Eletrônica (NF3e), modelo 66, que deverá ser utilizada pelos contribuintes do ICMS em substituição à Nota Fiscal/Conta de Energia Elétrica, modelo 6. (Ajustes SINIEF 1/19 e 12/22)
+Seção II
+
+Da Nota Fiscal de Energia Elétrica Eletrônica (NF3e)
+
+Subseção I
+
+Das Disposições Gerais
+
+~~**Art. 94.** A partir de 1º de setembro de 2022, é obrigatório o uso da Nota Fiscal de Energia Elétrica Eletrônica (NF3e), modelo 66, que deverá ser utilizada pelos contribuintes do ICMS em substituição à Nota Fiscal/Conta de Energia Elétrica, modelo 6. (Ajustes SINIEF 1/19 e 12/22)~~
 
 **Art. 94.** A partir de 1º de outubro de 2022, é obrigatório o uso da Nota Fiscal de Energia Elétrica Eletrônica (NF3e), modelo 66, que deverá ser utilizada pelos contribuintes do ICMS em substituição à Nota Fiscal/Conta de Energia Elétrica, modelo 6. (Ajustes SINIEF 1/19 e 16/22) (Redação dada pelo Decreto nº 32.137, de 2022, com vigência a partir de 07/11/2022)
 
@@ -2936,13 +3628,19 @@ II - a 2ª via fica em poder do emitente para exibição ao Fisco.
 
 **§ 2º** Fica vedada a emissão da Nota Fiscal/Conta de Energia Elétrica, modelo 6, quando o contribuinte for credenciado à emissão de Nota Fiscal de Energia Elétrica Eletrônica - NF3e. (Ajuste SINIEF 01/19)
 
-**§ 3º** O Manual de Orientação do Contribuinte - MOC, disciplinando a definição das especificações e critérios técnicos necessários para a integração entre o portal da SET e os sistemas de informações das empresas emissoras de NF3e, será publicado através de Ato COTEPE/ICMS específico.
+~~**§ 3º** O Manual de Orientação do Contribuinte - MOC, disciplinando a definição das especificações e critérios técnicos necessários para a integração entre o portal da SET e os sistemas de informações das empresas emissoras de NF3e, será publicado através de Ato COTEPE/ICMS específico~~.
+
+**§ 3º** A partir de 1º de novembro de 2026, as especificações e os critérios técnicos necessários para a integração entre o Portal da Secretaria de Estado da Fazenda – SEFAZ e os sistemas de informações das empresas emissoras de NF3e são definidos no MOC da NF3e. (Ajustes SINIEF 1/19 e 33/26) (Redação dada pelo Decreto nº 36.041, de 2026)
 
 **§ 4º** Nota técnica publicada em sítio eletrônico do portal da NF3e poderá esclarecer questões referentes ao MOC. (Ajuste SINIEF 01/19)
 
+**§ 4º-A** A versão online do MOC da NF3e é disponibilizada, em meio eletrônico, pelo Estado do Paraná. (Ajustes SINIEF 1/19 e 33/26) (Incluído pelo Decreto nº 36.041, de 2026)
+
 **§ 5º** É vedada a escrituração de NF3e que contenha apenas itens sem a indicação de Código de Situação Tributária (CST). (Ajustes SINIEF 1/19 e 7/23) (Incluído pelo Decreto nº 32.691, de 2023)
 
-Subseção II Do Credenciamento
+Subseção II
+
+Do Credenciamento
 
 **Art. 95.** Para emissão da NF3e, o contribuinte deve estar previamente credenciado.
 
@@ -2950,27 +3648,15 @@ Subseção II Do Credenciamento
 
 I - voluntário, quando solicitado pelo contribuinte;
 
-II - de ofício, quando efetuado pela administração tributária. (Ajuste SINIEF 01/19) Subseção III Da Emissão
+II - de ofício, quando efetuado pela administração tributária. (Ajuste SINIEF 01/19)
+
+Subseção III
+
+Da Emissão
 
 **Art. 96.** A NF3e deve ser emitida com base em leiaute estabelecido no MOC, por meio de software desenvolvido ou adquirido pelo contribuinte, observadas as seguintes formalidades: (Ajuste SINIEF 01/19)
 
-I - o arquivo digital (Extensible Markup Language);
-
-da
-
-NF3e
-
-deve
-
-ser
-
-elaborado
-
-no
-
-padrão
-
-XML
+I - o arquivo digital da NF3e deve ser elaborado no padrão XML (Extensible Markup Language);
 
 II - a numeração da NF3e será sequencial e crescente de 1 a 999.999.999, por estabelecimento e por série, devendo ser reiniciada quando atingido esse limite;
 
@@ -3004,7 +3690,11 @@ II - identifica, de forma única, pelo prazo decadencial estabelecido pela legis
 
 **Art. 98.** A transmissão do arquivo digital da NF3e deve ser efetuada via internet, por meio de protocolo de segurança ou criptografia, com utilização de software desenvolvido ou adquirido pelo contribuinte. (Ajuste SINIEF 01/19)
 
-**Parágrafo único.** A transmissão referida no caput deste artigo implica na solicitação de concessão de Autorização de Uso da NF3e. (Ajuste SINIEF 01/19) Subseção IV Da Autorização
+**Parágrafo único.** A transmissão referida no caput deste artigo implica na solicitação de concessão de Autorização de Uso da NF3e. (Ajuste SINIEF 01/19)
+
+Subseção IV
+
+Da Autorização
 
 **Art. 99.** Previamente à concessão da Autorização de Uso da NF3e, serão analisados no mínimo, os seguintes elementos:
 
@@ -3050,9 +3740,17 @@ f) outras falhas no preenchimento ou no leiaute do arquivo da NF3e.
 
 **§ 7º** Para os efeitos do disposto na alínea “a” do inciso II do § 1º deste artigo, considera-se irregular a situação do contribuinte, emitente do documento fiscal, que, nos termos deste Decreto, estiver impedido de praticar operações na condição de contribuinte do ICMS.
 
-**§ 8º** A administração tributária da unidade autorizadora poderá disponibilizar a NF3e ou informações parciais, observado o sigilo fiscal, para outros órgãos da administração direta, indireta, fundações e autarquias, que necessitem de informações da NF3e para desempenho de suas atividades, mediante prévio convênio ou protocolo. (Ajuste SINIEF 01/19) Subseção V Da Manutenção do Arquivo
+**§ 8º** A administração tributária da unidade autorizadora poderá disponibilizar a NF3e ou informações parciais, observado o sigilo fiscal, para outros órgãos da administração direta, indireta, fundações e autarquias, que necessitem de informações da NF3e para desempenho de suas atividades, mediante prévio convênio ou protocolo. (Ajuste SINIEF 01/19)
 
-**Art. 100.** O emitente deve manter a NF3e em arquivo digital, sob sua guarda e responsabilidade, pelo prazo decadencial, mesmo que fora da empresa, devendo ser disponibilizado para a administração tributária quando solicitado. Subseção VI Do Documento Auxiliar da NF3e (DANF3E)
+Subseção V
+
+Da Manutenção do Arquivo
+
+**Art. 100.** O emitente deve manter a NF3e em arquivo digital, sob sua guarda e responsabilidade, pelo prazo decadencial, mesmo que fora da empresa, devendo ser disponibilizado para a administração tributária quando solicitado.
+
+Subseção VI
+
+Do Documento Auxiliar da NF3e (DANF3E)
 
 **Art. 101.** O Documento Auxiliar da NF3e (DANF3E), conforme leiaute estabelecido no MOC, deve ser utilizado para representar as operações acobertadas por NF3e ou para facilitar a consulta prevista no art. 108 deste Anexo.
 
@@ -3064,7 +3762,11 @@ I - conter um código bidimensional com mecanismo de autenticação digital que 
 
 II - conter a impressão do número do protocolo de concessão da Autorização de Uso, conforme definido no MOC, ressalvadas as hipóteses previstas para emissão em contingência.
 
-**§ 3º** Se o destinatário concordar, o DANF3E pode ter sua impressão substituída pelo seu envio em formato eletrônico. Subseção VII Da Contingência
+**§ 3º** Se o destinatário concordar, o DANF3E pode ter sua impressão substituída pelo seu envio em formato eletrônico.
+
+Subseção VII
+
+Da Contingência
 
 **Art. 102.** Quando, em decorrência de problemas técnicos, não for possível transmitir a NF3e ou obter resposta à solicitação de Autorização de Uso da NF3e, o contribuinte pode operar em contingência, efetuando a geração prévia do documento fiscal eletrônico em contingência e autorização posterior, conforme definições constantes no MOC.
 
@@ -3094,7 +3796,11 @@ IV - considera-se emitida a NF3e em contingência, tendo como condição resolut
 
 **Art. 103.** Em relação às NF3e que foram transmitidas antes da contingência e ficaram pendentes de retorno, o emitente deve, após a cessação das falhas, solicitar o cancelamento das NF3e que retornaram com Autorização de Uso e cujas operações não se efetivaram ou foram acobertadas por NF3e emitidas em contingência.
 
-**Art. 104.** O emitente poderá alterar, eliminar ou acrescentar itens de Notas Fiscais de Energia Elétrica emitidas em períodos de apuração anteriores, obrigatoriamente referenciando o documento a ser modificado e a respectiva indicação do item objeto da alteração ou eliminação. (Ajuste SINIEF 01/19 e 46/20) Subseção VIII Dos Eventos
+**Art. 104.** O emitente poderá alterar, eliminar ou acrescentar itens de Notas Fiscais de Energia Elétrica emitidas em períodos de apuração anteriores, obrigatoriamente referenciando o documento a ser modificado e a respectiva indicação do item objeto da alteração ou eliminação. (Ajuste SINIEF 01/19 e 46/20)
+
+Subseção VIII
+
+Dos Eventos
 
 **Art. 105.** A ocorrência relacionada com uma NF3e denomina-se “Evento da NF3e”.
 
@@ -3110,7 +3816,11 @@ III - Substituição de NF3e.
 
 **§ 3º** Os eventos indicados nos incisos II e III do § 1º deste artigo devem ser registrados pela unidade federada autorizadora ou por órgãos da administração pública direta ou indireta que a ela prestem este serviço.
 
-**§ 4º** Os eventos serão exibidos na consulta definida no art. 108 deste Anexo, conjuntamente com a NF3e a que se referem. Subseção IX Do Cancelamento
+**§ 4º** Os eventos serão exibidos na consulta definida no art. 108 deste Anexo, conjuntamente com a NF3e a que se referem.
+
+Subseção IX
+
+Do Cancelamento
 
 **Art. 106.** O emitente pode solicitar o cancelamento da NF3e até o último dia do mês da sua emissão.
 
@@ -3124,25 +3834,35 @@ II - ser assinado pelo emitente com assinatura digital, certificada por entidade
 
 **§ 3º** A transmissão do Pedido de Cancelamento de NF3e será efetivada via internet, por meio de protocolo de segurança ou criptografia por meio de software desenvolvido ou adquirido pelo contribuinte.
 
-**§ 4º** A cientificação do resultado do Pedido de Cancelamento de NF3e será feita mediante protocolo de que trata o § 3º deste artigo, disponibilizado ao emitente, via internet, contendo, conforme o caso, a chave de acesso, o número da NF3e, a data e a hora do recebimento da solicitação pela administração tributária e o número do protocolo, podendo ser autenticado mediante assinatura digital
-
-gerada com certificação digital da administração tributária ou outro mecanismo de confirmação de recebimento.
+**§ 4º** A cientificação do resultado do Pedido de Cancelamento de NF3e será feita mediante protocolo de que trata o § 3º deste artigo, disponibilizado ao emitente, via internet, contendo, conforme o caso, a chave de acesso, o número da NF3e, a data e a hora do recebimento da solicitação pela administração tributária e o número do protocolo, podendo ser autenticado mediante assinatura digital gerada com certificação digital da administração tributária ou outro mecanismo de confirmação de recebimento.
 
 **§ 6º** Poderá ser recepcionado o pedido de cancelamento:
 
 I - em até 120 (cento e vinte) horas após a data estabelecida no caput deste artigo;
 
-II - de forma extemporânea, quando excedido os limites de que tratam o caput deste artigo ou o inciso I deste parágrafo. Subseção X Do Ajuste de Itens de NF3e Anteriores
+II - de forma extemporânea, quando excedido os limites de que tratam o caput deste artigo ou o inciso I deste parágrafo.
+
+Subseção X
+
+Do Ajuste de Itens de NF3e Anteriores
 
 **Art. 107.** Na hipótese de emissão da NF3e com alteração, eliminação ou acréscimo de itens de Notas Fiscais de Energia Elétrica referente a períodos de apuração anteriores, o evento “Ajuste de Itens de Notas Fiscais de Energia Elétrica anteriores”, previsto no inciso II do § 1º do art. 105 deste Anexo, deve referenciar o documento a ser modificado e o respectivo item objeto da alteração ou eliminação. (Ajuste SINIEF 01/19 e 30/21)
 
-**Parágrafo único.** Nas hipóteses previstas nesta Seção, pode ser emitida uma NF3e substituta, devendo ser referenciado o documento substituído. (Ajuste SINIEF 01/19 e 46/20) Subseção XI Da Consulta
+**Parágrafo único.** Nas hipóteses previstas nesta Seção, pode ser emitida uma NF3e substituta, devendo ser referenciado o documento substituído. (Ajuste SINIEF 01/19 e 46/20)
+
+Subseção XI
+
+Da Consulta
 
 **Art. 108.** Após a concessão de Autorização de Uso da NF3e, a SET disponibilizará consulta relativa à NF3e.
 
 **§ 1º** A consulta de que trata o caput deste artigo conterá dados resumidos necessários para identificar a condição da NF3e perante a unidade federada autorizadora, devendo exibir os eventos vinculados à respectiva NF3e.
 
-**§ 2º** A unidade federada autorizadora poderá, opcionalmente, disponibilizar também os dados completos da NF3e, desde que por meio de acesso restrito e vinculado à relação do consulente com a operação documentada na NF3e, devendo o consulente ser identificado por meio de certificado digital ou de acesso identificado aos portais das administrações tributárias. Subseção XII Das Disposições Finais
+**§ 2º** A unidade federada autorizadora poderá, opcionalmente, disponibilizar também os dados completos da NF3e, desde que por meio de acesso restrito e vinculado à relação do consulente com a operação documentada na NF3e, devendo o consulente ser identificado por meio de certificado digital ou de acesso identificado aos portais das administrações tributárias.
+
+Subseção XII
+
+Das Disposições Finais
 
 **Art. 109.** Na hipótese de haver determinação judicial com efeito sobre os dados contidos na NF3e, devem ser informados, nos campos próprios, o número do processo judicial e os valores originais, desconsiderando os efeitos da respectiva decisão judicial.
 
@@ -3154,11 +3874,23 @@ II - de forma extemporânea, quando excedido os limites de que tratam o caput de
 
 **§ 3º** A aplicação reiterada de suspensões, conforme especificado no MOC, poderá determinar o bloqueio do acesso do contribuinte ao ambiente autorizador.
 
-**§ 4º** O restabelecimento do acesso aos ambientes autorizadores ao contribuinte que tenha sofrido o bloqueio dependerá de liberação realizada pela administração tributária deste Estado. (Ajuste SINIEF 01/19 e 41/20) * CAPÍTULO VII DOS DOCUMENTOS FISCAIS EMITIDOS NA PRESTAÇÃO DE SERVIÇOS DE TRANSPORTES (Retificado no DOE nº 15.502, de 05/09/2023)
+**§ 4º** O restabelecimento do acesso aos ambientes autorizadores ao contribuinte que tenha sofrido o bloqueio dependerá de liberação realizada pela administração tributária deste Estado. (Ajuste SINIEF 01/19 e 41/20)
 
-Seção I Do Conhecimento de Transporte Eletrônico (CT-e) Subseção I Das Disposições Gerais
+\* CAPÍTULO VII
 
-**Art. 111.** O Conhecimento de Transporte Eletrônico (CT-e), modelo 57, previsto no inciso XXVII do art. 1º deste Anexo, é o documento emitido antes da ocorrência do fato gerador e armazenado eletronicamente, de existência apenas digital, com o intuito de documentar prestações de serviço de transporte de cargas, cuja validade jurídica é garantida pela assinatura digital do emitente e pela autorização de uso pela administração tributária. (Ajustes SINIEF 09/07 e 32/19)
+DOS DOCUMENTOS FISCAIS EMITIDOS NA PRESTAÇÃO DE SERVIÇOS DE TRANSPORTES
+
+(Retificado no DOE nº 15.502, de 05/09/2023)
+
+Seção I
+
+Do Conhecimento de Transporte Eletrônico (CT-e)
+
+Subseção I
+
+Das Disposições Gerais
+
+~~**Art. 111.** O Conhecimento de Transporte Eletrônico (CT-e), modelo 57, previsto no inciso XXVII do art. 1º deste Anexo, é o documento emitido antes da ocorrência do fato gerador e armazenado eletronicamente, de existência apenas digital, com o intuito de documentar prestações de serviço de transporte de cargas, cuja validade jurídica é garantida pela assinatura digital do emitente e pela autorização de uso pela administração tributária. (Ajustes SINIEF 09/07 e 32/19)~~
 
 **Art. 111.** Considera-se Conhecimento de Transporte Eletrônico (CT-e) modelo 57, previsto no inciso XXVII do art. 1º deste Anexo, o documento emitido e armazenado eletronicamente, de existência apenas digital, com o intuito de documentar operações e prestações, cuja validade jurídica é garantida por uma assinatura eletrônica qualificada e pela autorização de uso por parte da administração tributária, antes da ocorrência do fato gerador. (Ajustes SINIEF 09/07 e 22/22) (Redação dada pelo Decreto nº 32.137, de 2022, com vigência a partir de 07/11/2022)
 
@@ -3178,7 +3910,7 @@ VI - Nota Fiscal de Serviço de Transporte, modelo 7, quando utilizada em transp
 
 VII - Conhecimento de Transporte Multimodal de Cargas (CTMC), modelo 26.
 
-§ 1º-A A assinatura eletrônica qualificada e a assinatura digital do contribuinte, referidas no caput deste artigo, devem pertencer: (Incluído pelo Decreto nº 32.137, de 2022, com vigência a partir de 07/11/2022)
+**§ 1º-A** A assinatura eletrônica qualificada e a assinatura digital do contribuinte, referidas no caput deste artigo, devem pertencer: (Incluído pelo Decreto nº 32.137, de 2022, com vigência a partir de 07/11/2022)
 
 I - ao CPF do contribuinte ou CNPJ de qualquer dos estabelecimentos do contribuinte; ou
 
@@ -3208,11 +3940,21 @@ I - o DACTE dos transportes anteriormente realizados; e
 
 II - o DACTE do multimodal.
 
-**§ 10.** O disposto no inciso II do § 9º deste artigo, não se aplica no caso de contingência com uso de FS-DA previsto no inciso III do caput do art. 122 deste Anexo. (Revogado pelo Decreto nº 35.256, de 2026)
+~~**§ 10.** O disposto no inciso II do § 9º deste artigo, não se aplica no caso de contingência com uso de FS-DA previsto no inciso III do caput do art. 122 deste Anexo.~~ (Revogado pelo Decreto nº 35.256, de 2026)
 
-**§ 11.** As empresas que estão obrigadas a recolher o ICMS do frete por substituição tributária, inclusive as empresas que realizam operações com sal marinho ficam obrigadas ao uso do CTe.
+**§ 11.** As empresas que estão obrigadas a recolher o ICMS do frete por substituição tributária, inclusive as empresas que realizam operações com sal marinho ficam obrigadas ao uso do CT-e.
 
-**§ 12.** O disposto neste artigo não se aplica ao Microempreendedor Individual - MEI, de que trata o art.18-A da Lei Complementar nº 123, de 14 de dezembro de 2006. (Ajustes SINIEF 09/07 e 14/12) Subseção II Do Credenciamento
+**§ 12.** O disposto neste artigo não se aplica ao Microempreendedor Individual - MEI, de que trata o art.18-A da Lei Complementar nº 123, de 14 de dezembro de 2006. (Ajustes SINIEF 09/07 e 14/12)
+
+**Art. 111-A.** A partir de 1º de novembro de 2026, as especificações e os critérios técnicos necessários para a integração entre o Portal da Secretaria de Estado da Fazenda – SEFAZ e os sistemas de informações das empresas emissoras de CT-e são definidos no MOC do CT-e. (Ajustes SINIEF 9/07 e 36/26) (Incluído pelo Decreto nº 36.041, de 2026)
+
+**§ 1º** Nota técnica publicada no Portal Nacional do CT-e poderá esclarecer questões referentes ao MOC.
+
+**§ 2º** A versão online do MOC do CT-e é disponibilizada, em meio eletrônico, pelo Estado do Paraná. (Ajustes SINIEF 9/07 e 36/26) (Incluído pelo Decreto nº 36.041, de 2026)
+
+Subseção II
+
+Do Credenciamento
 
 **Art. 112.** Para emissão do CT-e, o contribuinte deverá solicitar, previamente, seu credenciamento através da Unidade Virtual de Tributação (UVT), no sítio da Secretaria de Estado da Tributação. (Ajuste SINIEF 09/07)
 
@@ -3232,7 +3974,11 @@ II - fase de produção, com emissão de CT-e assinado digitalmente, com plena v
 
 **§ 4º** O contribuinte credenciado deverá observar a legislação pertinente e, especialmente, as instruções contidas no MOC, para o CT-e .(Ajustes SINIEF 09/07 e 14/12)
 
-**§ 5º** É vedada a emissão dos documentos discriminados nos incisos do § 1º do art. 111 deste Anexo, por contribuinte credenciado à emissão de CT-e, exceto se houver disposição expressa neste Anexo. Subseção III Da Emissão
+**§ 5º** É vedada a emissão dos documentos discriminados nos incisos do § 1º do art. 111 deste Anexo, por contribuinte credenciado à emissão de CT-e, exceto se houver disposição expressa neste Anexo.
+
+Subseção III
+
+Da Emissão
 
 **Art. 113.** O CT-e deverá ser emitido com base em leiaute estabelecido no MOC, por meio de software desenvolvido ou adquirido pelo contribuinte. (Ajustes SINIEF 09/07 e 23/17)
 
@@ -3272,11 +4018,15 @@ II - identifica de forma única um CT-e através do conjunto de informações fo
 
 **§ 3º** Ainda que formalmente regular, será considerado documento fiscal inidôneo o CT-e que tiver sido emitido ou utilizado com dolo, fraude, simulação ou erro, que possibilite, mesmo que a terceiro, o não pagamento do imposto ou qualquer outra vantagem indevida.
 
-**§ 4º** Para os efeitos fiscais, os vícios de que trata o § 3º deste artigo atingem também o respectivo DACTE, impresso nos termos desta Seção, que também será considerado documento fiscal inidôneo. (Ajustes SINIEF 09/07 e 32/19)
+~~**§ 4º** Para os efeitos fiscais, os vícios de que trata o § 3º deste artigo atingem também o respectivo DACTE, impresso nos termos desta Seção, que também será considerado documento fiscal inidôneo. (Ajustes SINIEF 09/07 e 32/19)~~
 
 **§ 4º** Para os efeitos fiscais, os vícios de que trata o § 3º deste artigo atingem também o respectivo DACTE, que também será considerado inidôneo. (Ajustes SINIEF 07/09 e 50/22) (Redação dada pelo Decreto nº 32.394, de 2023, efeitos a partir de 1º/01/2023)
 
-**§ 5º** emitente do CT-e deverá encaminhar ou disponibilizar download do arquivo eletrônico do CT-e e seu respectivo protocolo de autorização ao tomador do serviço, observado leiaute e padrões técnicos definidos no MOC (Ajustes SINIEF 09/07 e 14/12). Subseção IV Da Emissão do CT-e na Subcontratação
+**§ 5º** emitente do CT-e deverá encaminhar ou disponibilizar download do arquivo eletrônico do CT-e e seu respectivo protocolo de autorização ao tomador do serviço, observado leiaute e padrões técnicos definidos no MOC (Ajustes SINIEF 09/07 e 14/12).
+
+Subseção IV
+
+Da Emissão do CT-e na Subcontratação
 
 **Art. 115.** Ocorrendo subcontratação ou redespacho, na emissão do CT-e, para efeito de aplicação do disposto nesta Subseção, considera-se: (Ajustes SINIEF 09/07 e 10/16)
 
@@ -3300,7 +4050,7 @@ I - a chave do CT-e do transportador contratante;
 
 II - os campos destinados à informação da documentação da prestação do serviço de transporte do transportador contratante. (Ajustes SINIEF 09/07 e 14/12)
 
-**Art. 115-A** A partir de 1º de outubro de 2024, nas prestações de serviços de transporte intermunicipal ou interestadual de mercadorias, que envolvam diversos remetentes ou destinatários, e um único tomador de serviço, o transportador poderá emitir um único CT-e, denominado nesta situação de Conhecimento de Transporte Eletrônico Simplificado (CT-e Simplificado) referente a todas as prestações realizadas para este tomador, por veículo e por viagem: (Ajustes SINIEF 9/07 e 46/23) (Incluído pelo Decreto nº 33.327, de 2024)
+~~**Art. 115-A** A partir de 1º de outubro de 2024, nas prestações de serviços de transporte intermunicipal ou interestadual de mercadorias, que envolvam diversos remetentes ou destinatários, e um único tomador de serviço, o transportador poderá emitir um único CT-e, denominado nesta situação de Conhecimento de Transporte Eletrônico Simplificado (CT-e Simplificado) referente a todas as prestações realizadas para este tomador, por veículo e por viagem: (Ajustes SINIEF 9/07 e 46/23) (Incluído pelo Decreto nº 33.327, de 2024)~~
 
 **Art. 115-A.** Nas prestações de serviços de transporte intermunicipal ou interestadual de mercadorias, que envolvam diversos remetentes ou destinatários, e um único tomador de serviço, o transportador poderá emitir, antes do início da prestação de serviço de transporte, um único CT-e, denominado nesta situação de Conhecimento de Transporte Eletrônico Simplificado – CT-e Simplificado referente a todas as prestações a serem realizadas para este tomador. (Ajustes SINIEF 9/07 e 17/24) (Redação dada pelo Decreto nº 33.923, de 2024)
 
@@ -3312,9 +4062,9 @@ II - as mercadorias transportadas estejam acobertadas por notas fiscais eletrôn
 
 III - as prestações de serviço de transporte iniciem na mesma unidade federada;
 
-IV - as prestações de serviço de transporte terminem na mesma unidade federada.
+~~IV - as prestações de serviço de transporte terminem na mesma unidade federada.~~
 
-IV - as prestações de serviço de transporte terminem no mesmo município; (Ajustes SINIEF 9/07 e 8/25) (Redação dada pelo Decreto nº 34.586, de 2025, a partir de 4 de agosto de 2025)
+~~IV - as prestações de serviço de transporte terminem no mesmo município; (Ajustes SINIEF 9/07 e 8/25)~~ (Redação dada pelo Decreto nº 34.586, de 2025, a partir de 4 de agosto de 2025)
 
 IV - as prestações de serviço de transporte terminem na mesma unidade federada; (Ajustes SINIEF 9/07 e 26/26) (Redação dada pelo Decreto nº 35.865, de 2026, efeitos a partir de 1º de setembro de 2026)
 
@@ -3326,13 +4076,13 @@ VII - as prestações de serviço de transporte possuam o mesmo código de benef
 
 **§ 2º** Na emissão do CT-e Simplificado, fica dispensado o preenchimento dos campos destinados ao remetente e destinatário, podendo ser utilizado no redespacho e na subcontratação. (Ajustes SINIEF 9/07 e 46/23) (Incluído pelo Decreto nº 33.327, de 2024)
 
-**§ 3º** A partir 1º de junho de 2026, no CT-e Simplificado, a correção de valores indicados a menor deverá ser realizada exclusivamente mediante a emissão de um CT-e de substituição, vedada a utilização de CT-e de complemento de valores, sendo que a substituição poderá ser efetuada em virtude
+**§ 3º** A partir 1º de junho de 2026, no CT-e Simplificado, a correção de valores indicados a menor deverá ser realizada exclusivamente mediante a emissão de um CT-e de substituição, vedada a utilização de CT-e de complemento de valores, sendo que a substituição poderá ser efetuada em virtude de erro devidamente comprovado, e desde que não descaracterize a prestação do serviço. (Incluído pelo Decreto nº 35.661, de 2026)
 
-de erro devidamente comprovado, e desde que não descaracterize a prestação do serviço. (Incluído pelo Decreto nº 35.661, de 2026)
+**§ 4º** O procedimento previsto no § 3º dispensa o registro do evento de que trata o art. 128, § 1º, inciso XV. (Ajustes SINIEF 9/07 e 4/26) (Incluído pelo Decreto nº 35.661, de 2026)
 
-**§ 4º** O procedimento previsto no § 3º dispensa o registro do evento de que trata o art. 128,
+Subseção V
 
-§ 1º, inciso XV. (Ajustes SINIEF 9/07 e 4/26) (Incluído pelo Decreto nº 35.661, de 2026) Subseção V Da Autorização
+Da Autorização
 
 **Art. 116.** O contribuinte credenciado deverá solicitar a concessão de Autorização de Uso do CT-e mediante transmissão do arquivo digital do CT-e via Internet, por meio de protocolo de segurança ou criptografia, com utilização de software desenvolvido ou adquirido pelo contribuinte. (Ajustes SINIEF 09/07 e 23/17)
 
@@ -3376,7 +4126,7 @@ g) outras falhas no preenchimento ou no leiaute do arquivo do CT-e;
 
 h) a partir de 3 de abril de 2023, a irregularidade fiscal do emitente do CT-e; (Ajustes SINIEF 09/07 e 31/22) (Incluído pelo Decreto nº 32.352, de 2022)
 
-II - da denegação da Autorização de Uso do CT-e, em virtude de irregularidade fiscal do emitente; (Revogado pelo Decreto nº 32.352, de 2022)
+~~II - da denegação da Autorização de Uso do CT-e, em virtude de irregularidade fiscal do emitente;~~ (Revogado pelo Decreto nº 32.352, de 2022)
 
 III - da concessão da Autorização de Uso do CT-e.
 
@@ -3394,11 +4144,15 @@ II - será permitido, ao interessado, nova transmissão do arquivo do CT-e nas h
 
 **§ 5º** Para os efeitos do inciso II do caput deste artigo, considera-se irregular a situação do contribuinte que, nos termos deste Decreto, estiver impedido de praticar operações ou prestações na condição de contribuinte do ICMS.
 
-**§ 6º** Em caso de denegação da Autorização de Uso do CT-e: (Revogado pelo Decreto nº 32.352, de 2022)
+~~**§ 6º** Em caso de denegação da Autorização de Uso do CT-e:~~ (Revogado pelo Decreto nº 32.352, de 2022)
 
-I - o arquivo digital transmitido ficará arquivado na administração tributária para consulta, identificado como “Denegada a Autorização de Uso”. (Revogado pelo Decreto nº 32.352, de 2022)
+~~I - o arquivo digital transmitido ficará arquivado na administração tributária para consulta, identificado como “Denegada a Autorização de Uso”.~~ (Revogado pelo Decreto nº 32.352, de 2022)
 
-II - não será possível sanar a irregularidade e solicitar nova Autorização de Uso do CT-e que contenha a mesma numeração. (Revogado pelo Decreto nº 32.352, de 2022) Subseção VI Da Consulta
+~~II - não será possível sanar a irregularidade e solicitar nova Autorização de Uso do CT-e que contenha a mesma numeração.~~ (Revogado pelo Decreto nº 32.352, de 2022)
+
+Subseção VI
+
+Da Consulta
 
 **Art. 119.** A Secretaria de Estado da Tributação (SET) disponibilizará, às empresas autorizadas à emissão de CT-e, consulta eletrônica referente à situação cadastral dos contribuintes do ICMS deste Estado, conforme padrão estabelecido no MOC.
 
@@ -3412,31 +4166,37 @@ II - não será possível sanar a irregularidade e solicitar nova Autorização 
 
 **§ 4º** A disponibilização completa dos campos exibidos na consulta de que trata o caput deste artigo, será por meio de acesso restrito e vinculada à relação do consulente com a operação descrita no CT-e consultado, nos termos do MOC. (Ajuste SINIEF 09/07 e 17/18)
 
-**§ 5º** A relação do consulente com a operação descrita no CT-e consultado a que se refere o
-
-**§ 4º** e o caput deste artigo, deve ser identificada por meio de certificado digital ou de acesso identificado do consulente ao portal da SET ou ao ambiente nacional disponibilizado pela Receita Federal do Brasil. (Ajuste SINIEF 09/07 e 17/18)
+**§ 5º** A relação do consulente com a operação descrita no CT-e consultado a que se refere o § 4º e o caput deste artigo, deve ser identificada por meio de certificado digital ou de acesso identificado do consulente ao portal da SET ou ao ambiente nacional disponibilizado pela Receita Federal do Brasil. (Ajuste SINIEF 09/07 e 17/18)
 
 **§ 6º** As restrições previstas nos §§ 4º e 5º deste artigo não se aplicam nas prestações de serviço de transporte:
 
 I - que tenham como emitente ou destinatário a União, Estados, Distrito Federal e Municípios, bem como suas fundações e autarquias, quando as consultas forem realizadas no Portal Nacional do CT-e;
 
-II - em que o tomador do serviço for pessoa física ou pessoa jurídica não contribuinte do ICMS. (Ajustes SINIEF 09/07 e 03/21) Subseção VII Da Manutenção do Arquivo
+II - em que o tomador do serviço for pessoa física ou pessoa jurídica não contribuinte do ICMS. (Ajustes SINIEF 09/07 e 03/21)
+
+Subseção VII
+
+Da Manutenção do Arquivo
 
 **Art. 121.** O transportador e o tomador do serviço de transporte deverão manter em arquivo digital os CT-e pelo prazo estabelecido na legislação tributária para a guarda dos documentos fiscais, devendo ser apresentados à Administração Tributária, quando solicitado (Ajuste SINIEF 09/07).
 
 **§ 1º** O tomador do serviço deverá, antes do aproveitamento de eventual crédito do imposto, verificar a validade e autenticidade do CT-e e a existência de Autorização de Uso do CT-e, através da consulta prevista no art. 120 deste Anexo.
 
-**§ 2º** Quando o tomador for contribuinte não credenciado à emissão de documentos fiscais eletrônicos poderá, alternativamente ao disposto no caput deste artigo, manter em arquivo o DACTE relativo ao CT-e da prestação. (Ajustes SINIEF 09/07 e 32/19) Subseção VIII Da Contingência
+**§ 2º** Quando o tomador for contribuinte não credenciado à emissão de documentos fiscais eletrônicos poderá, alternativamente ao disposto no caput deste artigo, manter em arquivo o DACTE relativo ao CT-e da prestação. (Ajustes SINIEF 09/07 e 32/19)
+
+Subseção VIII
+
+Da Contingência
 
 **Art. 122.** Quando em decorrência de problemas técnicos não for possível transmitir o CT-e para a SET, ou obter resposta à solicitação de Autorização de Uso do CT-e, o contribuinte deverá gerar novo arquivo, conforme definido no MOC-DACTE, informando que o respectivo CT-e foi emitido em contingência e adotar uma das seguintes medidas: (Ajustes SINIEF 09/07 e 14/12)
 
-I - transmitir o Evento Prévio de Emissão em Contingência (EPEC), para o Sistema de Sefaz Virtual de Contingência (SVC), nos termos do art. 123 deste Anexo; (Ajustes SINIEF 09/07 e 14/12) (Revogado pelo Decreto nº 35.865, de 2026, efeitos a partir de 5 de outubro de 2026)
+~~I - transmitir o Evento Prévio de Emissão em Contingência (EPEC), para o Sistema de Sefaz Virtual de Contingência (SVC), nos termos do art. 123 deste Anexo; (Ajustes SINIEF 09/07 e 14/12)~~ (Revogado pelo Decreto nº 35.865, de 2026, efeitos a partir de 5 de outubro de 2026)
 
-II - imprimir o DACTE em Formulário de Segurança - Documento Auxiliar (FS-DA), observado o disposto em Convênio ICMS; (Ajustes SINIEF 09/07 e 10/16) (Revogado pelo Decreto nº 35.256, de 2026)
+~~II - imprimir o DACTE em Formulário de Segurança - Documento Auxiliar (FS-DA), observado o disposto em Convênio ICMS; (Ajustes SINIEF 09/07 e 10/16)~~ (Revogado pelo Decreto nº 35.256, de 2026)
 
 III - transmitir o CT-e para o Sistema de Sefaz Virtual de Contingência (SVC). (Ajustes SINIEF 09/07 e 14/12)
 
-IV - operar em contingência off-line, indicando o tipo de emissão como contingência offline, conforme definições constantes no MOC, devendo ainda: (Ajustes SINIEF 9/07 e 26/26) (Incluído pelo Decreto nº 35.865, de 2026)
+IV - operar em contingência off-line, indicando o tipo de emissão como contingência off-line, conforme definições constantes no MOC, devendo ainda: (Ajustes SINIEF 9/07 e 26/26) (Incluído pelo Decreto nº 35.865, de 2026)
 
 a) imprimir o DACTE em papel comum, constando no corpo a expressão: “EMITIDO EM CONTINGÊNCIA OFF-LINE”;
 
@@ -3452,25 +4212,23 @@ III - ser mantida em arquivo pelo tomador no prazo estabelecido na legislação 
 
 **§ 2º** Presume-se inábil o DACTE impresso nos termos do § 1º, quando não houver a regular recepção do EPEC pela SVC.(Ajustes SINIEF 09/07 e 14/12) (Revogado pelo Decreto nº 35.865, de 2026, efeitos a partir de 5 de outubro de 2026)
 
-**§ 3º** Na hipótese do inciso III do caput deste artigo, o Formulário de Segurança Documento Auxiliar (FS-DA) deverá ser utilizado para impressão de no mínimo três vias do DACTE, constando no corpo a expressão “DACTE em Contingência - impresso em decorrência de problemas técnicos”, tendo a seguinte destinação: (Ajustes SINIEF 09/07 e 32/19) (Revogado pelo Decreto nº 35.256, de 2026)
+~~**§ 3º** Na hipótese do inciso III do caput deste artigo, o Formulário de Segurança - Documento Auxiliar (FS-DA) deverá ser utilizado para impressão de no mínimo três vias do DACTE, constando no corpo a expressão “DACTE em Contingência - impresso em decorrência de problemas técnicos”, tendo a seguinte destinação: (Ajustes SINIEF 09/07 e 32/19)~~ (Revogado pelo Decreto nº 35.256, de 2026)
 
-I - acompanhar o veículo durante a prestação do serviço;
+~~I - acompanhar o veículo durante a prestação do serviço;~~
 
-II - ser mantida em arquivo pelo emitente pelo prazo estabelecido na legislação tributária para a guarda dos documentos fiscais;
+~~II - ser mantida em arquivo pelo emitente pelo prazo estabelecido na legislação tributária para a guarda dos documentos fiscais;~~
 
-III - ser mantida em arquivo pelo tomador pelo prazo estabelecido na legislação tributária para a guarda de documentos fiscais; (Revogado pelo Decreto nº 35.256, de 2026)
+~~III - ser mantida em arquivo pelo tomador pelo prazo estabelecido na legislação tributária para a guarda de documentos fiscais;~~ (Revogado pelo Decreto nº 35.256, de 2026)
 
-**§ 4º** Nas hipóteses dos incisos I e II do caput deste artigo, fica dispensada a impressão da 3ª via caso o tomador do serviço seja o destinatário da carga, devendo o tomador manter a via que acompanhou o trânsito da carga.
+~~**§ 4º** Nas hipóteses dos incisos I e II do caput deste artigo, fica dispensada a impressão da 3ª via caso o tomador do serviço seja o destinatário da carga, devendo o tomador manter a via que acompanhou o trânsito da carga.~~
 
 **§ 4º** Na hipótese do inciso I do caput, fica dispensada a impressão da 3ª via caso o tomador do serviço seja o destinatário da carga, devendo o tomador manter a via que acompanhou o trânsito da carga. (Ajustes SINIEF 9/07 e 12/23) (Redação dada pelo Decreto nº 35.256, de 2026) (Revogado pelo Decreto nº 35.865, de 2026, efeitos a partir de 5 de outubro de 2026)
 
-**§ 5º** Na hipótese do inciso III do caput deste artigo, fica dispensado o uso do Formulário de Segurança - Documento Auxiliar (FS-DA) para a impressão de vias adicionais do DACTE. (Ajustes SINIEF 09/07 e 32/19) (Revogado pelo Decreto nº 35.256, de 2026)
+~~**§ 5º** Na hipótese do inciso III do caput deste artigo, fica dispensado o uso do Formulário de Segurança - Documento Auxiliar (FS-DA) para a impressão de vias adicionais do DACTE. (Ajustes SINIEF 09/07 e 32/19)~~ (Revogado pelo Decreto nº 35.256, de 2026)
 
-**§ 6º** Na hipótese dos incisos I ou II do caput deste artigo, imediatamente após a cessação dos problemas técnicos que impediram a transmissão ou recepção do retorno da autorização do CT-e, e até o prazo limite definido no MOC, contado a partir da emissão do CT-e de que trata o §13 deste artigo,
+~~**§ 6º** Na hipótese dos incisos I ou II do caput deste artigo, imediatamente após a cessação dos problemas técnicos que impediram a transmissão ou recepção do retorno da autorização do CT-e, e até o prazo limite definido no MOC, contado a partir da emissão do CT-e de que trata o §13 deste artigo, o emitente deverá transmitir à transmitir à SET os CT-e gerados em contingência. (Ajustes SINIEF 09/07 e 10/16)~~
 
-o emitente deverá transmitir à transmitir à SET os CT-e gerados em contingência. (Ajustes SINIEF 09/07 e 10/16)
-
-**§ 6º** Na hipótese do inciso I do caput, imediatamente após a cessação dos problemas técnicos que impediram a transmissão ou recepção do retorno da autorização do CT-e, e até o prazo limite definido no MOC, contado a partir da emissão do CT-e de que trata o § 13, o emitente deverá transmitir à administração tributária de sua vinculação os CT-e gerados em contingência. (Ajustes SINIEF 9/07 e 12/23) (Redação dada pelo Decreto nº 35.256, de 2026) (Revogado pelo Decreto nº 35.865, de 2026, efeitos a partir de 5 de outubro de 2026)
+~~**§ 6º** Na hipótese do inciso I do caput, imediatamente após a cessação dos problemas técnicos que impediram a transmissão ou recepção do retorno da autorização do CT-e, e até o prazo limite definido no MOC, contado a partir da emissão do CT-e de que trata o § 13, o emitente deverá transmitir à administração tributária de sua vinculação os CT-e gerados em contingência. (Ajustes SINIEF 9/07 e 12/23)~~ (Redação dada pelo Decreto nº 35.256, de 2026) (Revogado pelo Decreto nº 35.865, de 2026, efeitos a partir de 5 de outubro de 2026)
 
 **§ 7º** Se o CT-e transmitido nos termos do § 6º deste artigo vier a ser rejeitado pela administração tributária, o contribuinte deverá: (Revogado pelo Decreto nº 35.876, de 2026, efeitos a partir de 5 de outubro de 2026)
 
@@ -3484,21 +4242,37 @@ c) a data de emissão ou de saída;
 
 II - solicitar Autorização de Uso do CT-e;
 
-III - imprimir o DACTE correspondente ao CT-e autorizado, no mesmo tipo de papel utilizado para imprimir o DACTE original, caso a geração saneadora da irregularidade do CT-e tenha promovido alguma alteração no DACTE; (Ajustes SINIEF 09/07 e 32/19)
+~~III - imprimir o DACTE correspondente ao CT-e autorizado, no mesmo tipo de papel utilizado para imprimir o DACTE original, caso a geração saneadora da irregularidade do CT-e tenha promovido alguma alteração no DACTE; (Ajustes SINIEF 09/07 e 32/19)~~
 
 III - imprimir o DACTE correspondente ao CT-e autorizado, no mesmo tipo de papel utilizado para imprimir o DACTE original, caso a geração saneadora da irregularidade do CT-e tenha promovido alguma alteração no DACTE, observado o disposto no art. 129 deste Anexo; (Ajustes SINIEF 09/07 e 50/22) (Redação dada pelo Decreto nº 32.394, de 2023, efeitos a partir de 1º/01/2023)
 
-IV - providenciar, junto ao tomador, a entrega do CT-e autorizado bem como do novo DACTE impresso nos termos do inciso III deste parágrafo, caso a geração saneadora da irregularidade do CT-e tenha promovido alguma alteração no DACTE. (Ajustes SINIEF 09/07 e 32/19)
+~~IV - providenciar, junto ao tomador, a entrega do CT-e autorizado bem como do novo DACTE impresso nos termos do inciso III deste parágrafo, caso a geração saneadora da irregularidade do CT-e tenha promovido alguma alteração no DACTE. (Ajustes SINIEF 09/07 e 32/19)~~
 
 IV - providenciar, junto ao tomador, a entrega do CT-e autorizado bem como do novo DACTE impresso nos termos do inciso III deste parágrafo, caso a geração saneadora da irregularidade do CT-e tenha promovido alguma alteração no DACTE, observado o disposto no art. 129 deste Anexo. (Ajustes SINIEF 09/07 e 50/22) (Redação dada pelo Decreto nº 32.394, de 2023, efeitos a partir de 1º/01/2023)
 
-**§ 8º** O tomador deverá manter em arquivo pelo prazo decadencial estabelecido neste Decreto junto à via mencionada no inciso III do § 1º ou no inciso III do § 3º, a via do DACTE recebidos nos termos do inciso IV do § 7º todos deste artigo. (Ajustes SINIEF 09/07 e 32/19)
+**§ 7º-A** Se o CT-e transmitido nos termos da alínea “b” do inciso IV do caput vier a ser rejeitado pela administração tributária, o contribuinte deverá: (Ajustes SINIEF 9/07 e 36/26) (Incluído pelo Decreto nº 36.041, de 2026)
 
-**§ 8º** O tomador deverá manter em arquivo pelo prazo decadencial estabelecido pela legislação tributária junto à via mencionada no inciso III do § 1º, a via do DACTE recebidos nos termos do inciso IV do § 7º. (Ajustes SINIEF 9/07 e 12/23) (Redação dada pelo Decreto nº 35.256, de 2026)
+I - gerar novamente o arquivo com a mesma numeração e série, sanando a irregularidade desde que não se altere:
+
+a) as variáveis que determinam o valor do imposto, tais como: base de cálculo, alíquota, diferença de preço, quantidade, valor da operação ou da prestação;
+
+b) a correção de dados cadastrais que implique mudança do emitente, tomador, remetente ou do destinatário; e
+
+c) a data de emissão ou de saída;
+
+II - solicitar Autorização de Uso do CT-e;
+
+III - imprimir o DACTE correspondente ao CT-e autorizado, no mesmo tipo de papel utilizado para imprimir o DACTE original, caso a geração saneadora da irregularidade do CT-e tenha promovido alguma alteração no DACTE, observado o disposto no art. 129 deste Anexo; e (Ajustes SINIEF 9/07 e 50/22)
+
+IV - providenciar, junto ao tomador, a entrega do CT-e autorizado bem como do novo DACTE impresso nos termos do inciso III, caso a geração saneadora da irregularidade do CT-e tenha promovido alguma alteração no DACTE, observado o disposto no art. 129 deste Anexo. (Ajustes SINIEF 9/07 e 50/22) (Incluído pelo Decreto nº 36.041, de 2026)
+
+~~**§ 8º** O tomador deverá manter em arquivo pelo prazo decadencial estabelecido neste Decreto junto à via mencionada no inciso III do § 1º ou no inciso III do § 3º, a via do DACTE recebidos nos termos do inciso IV do § 7º todos deste artigo. (Ajustes SINIEF 09/07 e 32/19)~~
+
+~~**§ 8º** O tomador deverá manter em arquivo pelo prazo decadencial estabelecido pela legislação tributária junto à via mencionada no inciso III do § 1º, a via do DACTE recebidos nos termos do inciso IV do § 7º. (Ajustes SINIEF 9/07 e 12/23)~~ (Redação dada pelo Decreto nº 35.256, de 2026)
 
 **§ 8º** A partir de 1º de setembro de 2026, o tomador deverá manter em arquivo pelo prazo decadencial estabelecido pela legislação tributária o DACTE recebido nos termos do inciso IV do § 7º. (Ajustes SINIEF 9/07 e 26/26) (Redação dada pelo Decreto nº 35.865, de 2026)
 
-**§ 9º** Se decorrido o prazo limite de transmissão do CT-e, referido no § 6º, o tomador não puder confirmar a existência da Autorização de Uso do CT-e correspondente, deverá comunicar o fato à administração tributária do seu domicílio dentro do prazo de 30 (trinta) dias.
+~~**§ 9º** Se decorrido o prazo limite de transmissão do CT-e, referido no § 6º, o tomador não puder confirmar a existência da Autorização de Uso do CT-e correspondente, deverá comunicar o fato à administração tributária do seu domicílio dentro do prazo de 30 (trinta) dias.~~ (Revogado pelo Decreto nº 36.041, de 2026)
 
 **§ 10.** Na hipótese prevista no inciso III do caput deste artigo, a administração tributária da unidade federada emitente poderá autorizar o CT-e utilizando-se da infraestrutura tecnológica de outra unidade federada.
 
@@ -3508,9 +4282,9 @@ IV - providenciar, junto ao tomador, a entrega do CT-e autorizado bem como do no
 
 **§ 13.** Considera-se emitido o CT-e em contingência, tendo como condição resolutória a sua autorização de uso: (Ajustes SINIEF 09/07 e 14/12)
 
-I - na hipótese do inciso I do caput deste artigo, no momento da regular recepção do EPEC pela SVC; (Revogado pelo Decreto nº 35.865, de 2026, efeitos a partir de 5 de outubro de 2026)
+~~I - na hipótese do inciso I do caput deste artigo, no momento da regular recepção do EPEC pela SVC;~~ (Revogado pelo Decreto nº 35.865, de 2026, efeitos a partir de 5 de outubro de 2026)
 
-II - na hipótese do inciso III do caput deste artigo, no momento da impressão do respectivo DACTE em contingência. (Ajustes SINIEF 09/07 e 32/19) (Revogado pelo Decreto nº 35.256, de 2026)
+~~II - na hipótese do inciso III do caput deste artigo, no momento da impressão do respectivo DACTE em contingência. (Ajustes SINIEF 09/07 e 32/19)~~ (Revogado pelo Decreto nº 35.256, de 2026)
 
 III - na hipótese do inciso IV do caput, no momento da impressão do respectivo DACTE em contingência off-line. (Ajustes SINIEF 9/07 e 26/26) (Redação dada pelo Decreto nº 35.865, de 2026, efeitos a partir de 5 de outubro de 2026)
 
@@ -3518,7 +4292,7 @@ III - na hipótese do inciso IV do caput, no momento da impressão do respectivo
 
 I - solicitar o cancelamento do CT-e que retornar com Autorização de Uso e cuja prestação de serviço não se efetivaram ou que for acobertada por CT-e emitido em contingência;
 
-II - solicitar a Inutilização da numeração do CT-e que não for autorizado nem denegado. (Revogado pelo Decreto nº 32.352, de 2022, a partir de 1º de junho de 2023)
+~~II - solicitar a Inutilização da numeração do CT-e que não for autorizado nem denegado.~~ (Revogado pelo Decreto nº 32.352, de 2022, a partir de 1º de junho de 2023)
 
 **§ 15.** As seguintes informações farão parte do arquivo do CT-e:
 
@@ -3532,23 +4306,7 @@ III - identificar, dentre as alternativas do caput deste artigo, qual foi a util
 
 **Art. 123.** O Evento Prévio de Emissão em Contingência (EPEC) deverá ser gerado com base em leiaute estabelecido no MOC-DACTE, observadas as seguintes formalidades: (Ajustes SINIEF 09/07 e 14/12) (Revogado pelo Decreto nº 35.876, de 2026, efeitos a partir de 5 de outubro de 2026)
 
-I - o arquivo digital (Extended Markup Language);
-
-do
-
-EPEC
-
-deverá
-
-ser
-
-elaborado
-
-no
-
-padrão
-
-XML
+I - o arquivo digital do EPEC deverá ser elaborado no padrão XML (Extended Markup Language);
 
 II - a transmissão do arquivo digital do EPEC deverá ser efetuada via internet;
 
@@ -3606,7 +4364,11 @@ II - da regular recepção do arquivo do EPEC (Ajustes SINIEF 09/07 e 14/12).
 
 **§ 6º** A SVC deverá transmitir o EPEC para o Ambiente Nacional da RFB, que o disponibilizará para as UF envolvidas. (Ajustes SINIEF 09/07 e 14/12)
 
-**§ 7º** Em caso de rejeição do arquivo digital do EPEC, o mesmo não será arquivado na SVC para consulta. (Ajustes SINIEF 09/07 e 14/12) Subseção IX Do Cancelamento
+**§ 7º** Em caso de rejeição do arquivo digital do EPEC, o mesmo não será arquivado na SVC para consulta. (Ajustes SINIEF 09/07 e 14/12)
+
+Subseção IX
+
+Do Cancelamento
 
 **Art. 124.** Após a concessão de Autorização de Uso do CT-e, o emitente poderá solicitar o cancelamento do CT-e, no prazo não superior a 168 horas, desde que não tenha iniciado a prestação de serviço de transporte, observadas as demais normas da legislação pertinente. (Ajustes SINIEF 09/07 e 14/12)
 
@@ -3622,19 +4384,27 @@ II - da regular recepção do arquivo do EPEC (Ajustes SINIEF 09/07 e 14/12).
 
 **§ 6º** Após o cancelamento do CT-e, a administração tributária que recebeu o pedido deverá transmitir os respectivos documentos de cancelamento de CT-e para as administrações tributárias e entidades interessadas na prestação do serviço.
 
-**§ 7º** Caso tenha sido emitida Carta de Correção Eletrônica relativa a determinado CTe, este não poderá ser cancelado. (Ajustes SINIEF 09/07 e 04/09) Subseção X Da Inutilização de Número (Revogado pelo Decreto nº 32.352, de 2022, a partir de 1º de junho de 2023)
+**§ 7º** Caso tenha sido emitida Carta de Correção Eletrônica relativa a determinado CT-e, este não poderá ser cancelado. (Ajustes SINIEF 09/07 e 04/09)
 
-**Art. 125.** O emitente deverá solicitar, mediante Pedido de Inutilização de Número do CTe, até o 10º (décimo) dia do mês subsequente, a inutilização de números de CT-e não utilizados, na eventualidade de quebra de sequência da numeração do CT-e. (Ajustes SINIEF 09/07 e 04/09) (Revogado pelo Decreto nº 32.352, de 2022, a partir de 1º de junho de 2023)
+~~Subseção X~~
 
-**§ 1º** O Pedido de Inutilização de Número do CT-e deverá atender ao leiaute estabelecido no MOC-DACTE e ser assinado pelo emitente com assinatura digital certificada por entidade credenciada pela Infraestrutura de Chaves Públicas Brasileira (ICP-Brasil), contendo o nº do CNPJ de qualquer dos estabelecimentos do contribuinte, a fim de garantir a autoria do documento digital. (Ajustes SINIEF 09/07 e 14/12) (Revogado pelo Decreto nº 32.352, de 2022, a partir de 1º de junho de 2023)
+~~Da Inutilização de Número~~
 
-**§ 2º** A transmissão do Pedido de Inutilização de Número do CT-e, será efetivada via Internet, por meio de protocolo de segurança ou criptografia. (Revogado pelo Decreto nº 32.352, de 2022, a partir de 1º de junho de 2023)
+(Revogado pelo Decreto nº 32.352, de 2022, a partir de 1º de junho de 2023)
 
-**§ 3º** A cientificação do resultado do Pedido de Inutilização de Número do CT-e será feita mediante protocolo disponibilizado ao emitente, via Internet, contendo, conforme o caso, o número do CT-e, a data e a hora do recebimento da solicitação pela SET e o número do protocolo, podendo ser autenticado mediante assinatura digital gerada com certificação digital da administração tributária ou outro mecanismo de confirmação de recebimento. (Ajustes SINIEF 09/07 e 04/09) (Revogado pelo Decreto nº 32.352, de 2022, a partir de 1º de junho de 2023)
+~~**Art. 125.** O emitente deverá solicitar, mediante Pedido de Inutilização de Número do CT-e, até o 10º (décimo) dia do mês subsequente, a inutilização de números de CT-e não utilizados, na eventualidade de quebra de sequência da numeração do CT-e. (Ajustes SINIEF 09/07 e 04/09)~~ (Revogado pelo Decreto nº 32.352, de 2022, a partir de 1º de junho de 2023)
 
-**§ 4º** A transmissão do arquivo digital do CT-e, nos termos do art. 113 deste Anexo, implica cancelamento de Pedido de Inutilização de Número do CT-e já cientificado do resultado que trata o § 3º deste artigo. (Ajustes SINIEF 09/07 e 03/21) (Revogado pelo Decreto nº 32.352, de 2022, a partir de 1º de junho de 2023)
+~~**§ 1º** O Pedido de Inutilização de Número do CT-e deverá atender ao leiaute estabelecido no MOC-DACTE e ser assinado pelo emitente com assinatura digital certificada por entidade credenciada pela Infraestrutura de Chaves Públicas Brasileira (ICP-Brasil), contendo o nº do CNPJ de qualquer dos estabelecimentos do contribuinte, a fim de garantir a autoria do documento digital. (Ajustes SINIEF 09/07 e 14/12)~~ (Revogado pelo Decreto nº 32.352, de 2022, a partir de 1º de junho de 2023)
 
-Subseção XI Da Carta de Correção Eletrônica (CC-e)
+~~**§ 2º** A transmissão do Pedido de Inutilização de Número do CT-e, será efetivada via Internet, por meio de protocolo de segurança ou criptografia.~~ (Revogado pelo Decreto nº 32.352, de 2022, a partir de 1º de junho de 2023)
+
+~~**§ 3º** A cientificação do resultado do Pedido de Inutilização de Número do CT-e será feita mediante protocolo disponibilizado ao emitente, via Internet, contendo, conforme o caso, o número do CT-e, a data e a hora do recebimento da solicitação pela SET e o número do protocolo, podendo ser autenticado mediante assinatura digital gerada com certificação digital da administração tributária ou outro mecanismo de confirmação de recebimento. (Ajustes SINIEF 09/07 e 04/09)~~ (Revogado pelo Decreto nº 32.352, de 2022, a partir de 1º de junho de 2023)
+
+~~**§ 4º** A transmissão do arquivo digital do CT-e, nos termos do art. 113 deste Anexo, implica cancelamento de Pedido de Inutilização de Número do CT-e já cientificado do resultado que trata o § 3º deste artigo. (Ajustes SINIEF 09/07 e 03/21)~~ (Revogado pelo Decreto nº 32.352, de 2022, a partir de 1º de junho de 2023)
+
+Subseção XI
+
+Da Carta de Correção Eletrônica (CC-e)
 
 **Art. 126.** Após a concessão da Autorização de Uso do CT-e, o emitente poderá sanar erros em campos específicos do CT-e, por meio de Carta de Correção Eletrônica (CC-e), transmitida à Administração Tributária da unidade federada do emitente, desde que o erro não esteja relacionado com: (Ajustes SINIEF 09/07 e 04/09)
 
@@ -3654,59 +4424,63 @@ III - a data de emissão ou de saída.
 
 **§ 5º** A SET, quando do recebimento do CC-e, deverá transmiti-lo às administrações tributárias e entidades interessadas na prestação do serviço.
 
-**§ 6º** O protocolo de que trata o § 3º não implica validação das informações contidas na
-
-CC-e. (Ajustes SINIEF 09/07 e 04/09)
+**§ 6º** O protocolo de que trata o § 3º não implica validação das informações contidas na CC-e. (Ajustes SINIEF 09/07 e 04/09)
 
 **§ 7º** O arquivo eletrônico da CC-e, com a respectiva informação do registro do evento, deve ser disponibilizado pelo emitente ao tomador do serviço.
 
-**§ 8º** Fica vedada a utilização da Carta de Correção em papel para sanar erros em campos específicos do CT-e. Subseção XII Da Anulação de Valores Da Substituição de Valores (Redação dada pelo Decreto nº 32.352, de 2022)
+**§ 8º** Fica vedada a utilização da Carta de Correção em papel para sanar erros em campos específicos do CT-e.
 
-**Art. 127.** Para a anulação de valores relativos à prestação de serviço de transporte, em virtude de erro devidamente comprovado como exigido neste Anexo, e desde que não descaracterize a prestação, deverá ser observado: (Ajustes SINIEF 09/07 e 10/16)
+Subseção XII
+
+~~Da Anulação de Valores~~
+
+Da Substituição de Valores
+
+(Redação dada pelo Decreto nº 32.352, de 2022)
+
+~~**Art. 127.** Para a anulação de valores relativos à prestação de serviço de transporte, em virtude de erro devidamente comprovado como exigido neste Anexo, e desde que não descaracterize a prestação, deverá ser observado: (Ajustes SINIEF 09/07 e 10/16)~~
 
 **Art. 127.** A partir de 3 de abril de 2023, para a substituição de valores relativos à prestação de serviço de transporte, em virtude de erro devidamente comprovado como exigido neste Anexo, e desde que não descaracterize a prestação, deverá ser observado: (Ajustes SINIEF 09/07 e 31/22) (Redação dada pelo Decreto nº 32.352, de 2022)
 
-I - na hipótese do tomador de serviço ser contribuinte do ICMS: (Revogado pelo Decreto nº 32.352, de 2022)
+~~I - na hipótese do tomador de serviço ser contribuinte do ICMS:~~ (Revogado pelo Decreto nº 32.352, de 2022)
 
-a) o tomador deverá emitir documento fiscal próprio, pelos valores totais do serviço e do tributo, consignando como natureza da operação "Anulação de valor relativo à aquisição de serviço de transporte", informando o número do CT-e emitido com erro, os valores anulados e o motivo, podendo consolidar as informações de um mesmo período de apuração em um único documento fiscal, devendo a primeira via do documento ser enviada ao transportador; (Revogado pelo Decreto nº 32.352, de 2022)
+~~a) o tomador deverá emitir documento fiscal próprio, pelos valores totais do serviço e do tributo, consignando como natureza da operação "Anulação de valor relativo à aquisição de serviço de transporte", informando o número do CT-e emitido com erro, os valores anulados e o motivo, podendo consolidar as informações de um mesmo período de apuração em um único documento fiscal, devendo a primeira via do documento ser enviada ao transportador;~~ (Revogado pelo Decreto nº 32.352, de 2022)
 
-b) após receber o documento referido na alínea "a" deste inciso, o transportador deverá emitir um CT-e substituto, referenciando o CT-e emitido com erro e consignando a expressão "Este documento substitui o CT-e número e data em virtude de (especificar o motivo do erro)"; (Revogado pelo Decreto nº 32.352, de 2022)
+~~b) após receber o documento referido na alínea "a" deste inciso, o transportador deverá emitir um CT-e substituto, referenciando o CT-e emitido com erro e consignando a expressão "Este documento substitui o CT-e número e data em virtude de (especificar o motivo do erro)";~~ (Revogado pelo Decreto nº 32.352, de 2022)
 
-II - na hipótese de tomador de serviço não ser contribuinte do ICMS: (Revogado pelo Decreto nº 32.352, de 2022)
+~~II - na hipótese de tomador de serviço não ser contribuinte do ICMS:~~ (Revogado pelo Decreto nº 32.352, de 2022)
 
-a) o tomador deverá emitir declaração mencionando o número e data de emissão do CT-e emitido com erro, bem como o motivo do erro, podendo consolidar as informações de um mesmo período de apuração em uma ou mais declarações; (Revogado pelo Decreto nº 32.352, de 2022)
+~~a) o tomador deverá emitir declaração mencionando o número e data de emissão do CT-e emitido com erro, bem como o motivo do erro, podendo consolidar as informações de um mesmo período de apuração em uma ou mais declarações;~~ (Revogado pelo Decreto nº 32.352, de 2022)
 
-b) após receber o documento referido na alínea "a" deste inciso, o transportador deverá emitir um CT-e de anulação para cada CT-e emitido com erro, referenciando-o, adotando os mesmos valores totais do serviço e do tributo, consignando como natureza da operação "Anulação de valor relativo à prestação de serviço de transporte", informando o número do CT-e emitido com erro e o motivo; (Revogado pelo Decreto nº 32.352, de 2022)
+~~b) após receber o documento referido na alínea "a" deste inciso, o transportador deverá emitir um CT-e de anulação para cada CT-e emitido com erro, referenciando-o, adotando os mesmos valores totais do serviço e do tributo, consignando como natureza da operação "Anulação de valor relativo à prestação de serviço de transporte", informando o número do CT-e emitido com erro e o motivo;~~ (Revogado pelo Decreto nº 32.352, de 2022)
 
-c) após emitir o documento referido na alínea "b" deste inciso, o transportador deverá emitir um CT-e substituto, referenciando o CT-e emitido com erro e consignando a expressão "Este documento substitui o CT-e número e data em virtude de (especificar o motivo do erro)”. (Revogado pelo Decreto nº 32.352, de 2022)
+~~c) após emitir o documento referido na alínea "b" deste inciso, o transportador deverá emitir um CT-e substituto, referenciando o CT-e emitido com erro e consignando a expressão "Este documento substitui o CT-e número e data em virtude de (especificar o motivo do erro)”.~~ (Revogado pelo Decreto nº 32.352, de 2022)
 
-III - alternativamente às hipóteses previstas nos incisos I e II do caput deste artigo, poderá ser utilizado o seguinte procedimento:
+~~III - alternativamente às hipóteses previstas nos incisos I e II do caput deste artigo, poderá ser utilizado o seguinte procedimento:~~
 
 III - deverá ser utilizado o seguinte procedimento: (Redação dada pelo Decreto nº 32.352, de 2022)
 
 a) o tomador registrará o evento XV do § 1º do art. 128 deste Anexo;
 
-b) após o registro do evento referido na alínea “a” deste inciso, o transportador emitirá um CT-e de anulação para cada CT-e emitido com erro, referenciando-o, adotando os mesmos valores totais do serviço e do tributo, consignando como natureza da operação “Anulação de valor relativo à prestação de serviço de transporte”, informando o número do CT-e emitido com erro e o motivo; (Revogado pelo Decreto nº 32.352, de 2022)
+~~b) após o registro do evento referido na alínea “a” deste inciso, o transportador emitirá um CT-e de anulação para cada CT-e emitido com erro, referenciando-o, adotando os mesmos valores totais do serviço e do tributo, consignando como natureza da operação “Anulação de valor relativo à prestação de serviço de transporte”, informando o número do CT-e emitido com erro e o motivo~~; (Revogado pelo Decreto nº 32.352, de 2022)
 
-c) após a emissão do documento referido na alínea “b” deste inciso, o transportador emitirá um CT-e substituto, referenciando o CT-e emitido com erro e consignando a expressão “Este documento substitui o CT-e (número e data) em virtude de (especificar o motivo do erro)”.
+~~c) após a emissão do documento referido na alínea “b” deste inciso, o transportador emitirá um CT-e substituto, referenciando o CT-e emitido com erro e consignando a expressão “Este documento substitui o CT-e (número e data) em virtude de (especificar o motivo do erro)”.~~
 
 c) após o registro do evento referido na alínea “a” deste inciso, o transportador emitirá um CT-e substituto, referenciando o CT-e emitido com erro e consignando a expressão "Este documento substitui o CT-e número e data em virtude de (especificar o motivo do erro)”. (Ajustes SINIEF 09/07 e 31/22) (Redação dada pelo Decreto nº 32.352, de 2022)
 
 **§ 1º** O transportador poderá utilizar-se do eventual crédito decorrente do procedimento previsto neste artigo somente após a emissão do CT-e substituto, observada a legislação.
 
-**§ 2º** Na hipótese em que a legislação vedar o destaque do imposto pelo tomador contribuinte do ICMS, deverá ser adotado o procedimento previsto no inciso II do caput deste artigo, substituindo-se a declaração prevista na alínea “a” do referido inciso, por documento fiscal emitido
-
-pelo tomador que deverá indicar, no campo "Informações Adicionais", a base de cálculo, o imposto destacado e o número do CT-e emitido com erro. (Revogado pelo Decreto nº 32.352, de 2022)
+~~**§ 2º** Na hipótese em que a legislação vedar o destaque do imposto pelo tomador contribuinte do ICMS, deverá ser adotado o procedimento previsto no inciso II do caput deste artigo, substituindo-se a declaração prevista na alínea “a” do referido inciso, por documento fiscal emitido pelo tomador que deverá indicar, no campo "Informações Adicionais", a base de cálculo, o imposto destacado e o número do CT-e emitido com erro.~~ (Revogado pelo Decreto nº 32.352, de 2022)
 
 **§ 3º** O disposto neste artigo não se aplica nas hipóteses de erro passível de correção mediante carta de correção ou emissão de documento fiscal complementar.
 
-**§ 4º** Para cada CT-e emitido com erro somente é possível a emissão de um CT-e de anulação e um substituto, que não poderão ser cancelados. (Ajustes SINIEF 09/07 e 04/09)
+~~**§ 4º** Para cada CT-e emitido com erro somente é possível a emissão de um CT-e de anulação e um substituto, que não poderão ser cancelados. (Ajustes SINIEF 09/07 e 04/09)~~
 
-**§ 5º** O prazo para autorização do CT-e de anulação assim como o respectivo CT-e de Substituição será de 60 (sessenta) dias contados da data da autorização de uso do CT-e a ser corrigido. (Ajustes SINIEF 09/07 e 10/16)
+~~**§ 5º** O prazo para autorização do CT-e de anulação assim como o respectivo CT-e de Substituição será de 60 (sessenta) dias contados da data da autorização de uso do CT-e a ser corrigido. (Ajustes SINIEF 09/07 e 10/16)~~
 
-**§ 6º** O prazo para emissão do documento de anulação de valores ou do registro de um dos eventos citados no inciso III, alínea “a” do caput deste artigo, será de 45 (quarenta e cinco) dias contados da data da autorização de uso do CT-e a ser corrigido.
+~~**§ 6º** O prazo para emissão do documento de anulação de valores ou do registro de um dos eventos citados no inciso III, alínea “a” do caput deste artigo, será de 45 (quarenta e cinco) dias contados da data da autorização de uso do CT-e a ser corrigido.~~
 
-**§ 7º** O tomador do serviço não contribuinte, alternativamente à declaração mencionada no inciso II alínea “a” do caput deste artigo, poderá registrar o evento relacionado no inciso III alínea “a” ambos do caput deste artigo. (Ajustes SINIEF 09/07 e 10/16)
+~~**§ 7º** O tomador do serviço não contribuinte, alternativamente à declaração mencionada no inciso II alínea “a” do caput deste artigo, poderá registrar o evento relacionado no inciso III alínea “a” ambos do caput deste artigo. (Ajustes SINIEF 09/07 e 10/16)~~
 
 **§ 4º** Para cada CT-e emitido com erro somente é possível a emissão de um CT-e substituto, que não poderá ser cancelado. (Ajustes SINIEF 09/07 e 31/22) (Redação dada pelo Decreto nº 32.352, de 2022)
 
@@ -3716,21 +4490,19 @@ pelo tomador que deverá indicar, no campo "Informações Adicionais", a base de
 
 **§ 7º** O tomador do serviço não contribuinte, poderá registrar o evento relacionado no inciso III alínea “a” caput deste artigo. (Ajustes SINIEF 09/07 e 31/22) (Redação dada pelo Decreto nº 32.352, de 2022)
 
-§ 7º-A O tomador de serviço do CT-e original estabelecido no exterior fica dispensado de registrar o evento citado na alínea “a” do inciso III do caput deste artigo. (Ajustes SINIEF 9/07 e 17/24) (Incluído pelo Decreto nº 33.923, de 2024)
+**§ 7º-A** O tomador de serviço do CT-e original estabelecido no exterior fica dispensado de registrar o evento citado na alínea “a” do inciso III do caput deste artigo. (Ajustes SINIEF 9/07 e 17/24) (Incluído pelo Decreto nº 33.923, de 2024)
 
 **§ 8º** Para alterar o tomador de serviço informado indevidamente no CT-e, em virtude de erro devidamente comprovado, deverá ser observado:
 
-I - o tomador indicado no CT-e original deverá registrar o evento previsto no inciso XV do
+I - o tomador indicado no CT-e original deverá registrar o evento previsto no inciso XV do §1º do art. 128 deste Anexo;
 
-**§1º** do art. 128 deste Anexo;
+~~II - após o registro do evento referido no inciso I, deste parágrafo, o transportador deverá emitir um CT-e de anulação para cada CT-e emitido com erro, referenciando-o, adotando os mesmos valores totais do serviço e do tributo, consignando como natureza da operação “Anulação de valor relativo à prestação de serviço de transporte”, informando o número do CT-e emitido com erro e o motivo;~~ (Revogado pelo Decreto nº 32.352, de 2022)
 
-II - após o registro do evento referido no inciso I, deste parágrafo, o transportador deverá emitir um CT-e de anulação para cada CT-e emitido com erro, referenciando-o, adotando os mesmos valores totais do serviço e do tributo, consignando como natureza da operação “Anulação de valor relativo à prestação de serviço de transporte”, informando o número do CT-e emitido com erro e o motivo; (Revogado pelo Decreto nº 32.352, de 2022)
-
-III - após a emissão do documento referido no inciso II deste parágrafo, o transportador deverá emitir um CT-e substituto, referenciando o CT-e emitido com erro e consignando a expressão “Este documento substitui o CT-e “número” de “data” em virtude de tomador informado erroneamente”.
+~~III - após a emissão do documento referido no inciso II deste parágrafo, o transportador deverá emitir um CT-e substituto, referenciando o CT-e emitido com erro e consignando a expressão “Este documento substitui o CT-e “número” de “data” em virtude de tomador informado erroneamente”.~~
 
 III - após o registro do evento referido no inciso I deste parágrafo, o transportador deverá emitir um CT-e substituto, referenciando o CT-e emitido com erro e consignando a expressão "Este documento substitui o CT-e “número” de “data” em virtude de tomador informado erroneamente”. (Ajustes SINIEF 09/07 e 31/22) (Redação dada pelo Decreto nº 32.352, de 2022)
 
-§ 8º-A O tomador de serviço do CT-e original estabelecido no exterior fica dispensado de registrar o evento citado no inciso I do § 8º deste artigo. (Ajustes SINIEF 9/07 e 17/24) (Incluído pelo Decreto nº 33.923, de 2024)
+**§ 8º-A** O tomador de serviço do CT-e original estabelecido no exterior fica dispensado de registrar o evento citado no inciso I do § 8º deste artigo. (Ajustes SINIEF 9/07 e 17/24) (Incluído pelo Decreto nº 33.923, de 2024)
 
 **§ 9º** O transportador poderá utilizar-se do eventual crédito decorrente do procedimento previsto no § 8º deste artigo somente após a emissão do CT-e substituto.
 
@@ -3740,9 +4512,13 @@ III - após o registro do evento referido no inciso I deste parágrafo, o transp
 
 **§ 12.** O tomador do serviço do CT-e de substituição poderá ser diverso do consignado no CT-e original, desde que o estabelecimento tenha sido referenciado anteriormente como remetente, destinatário, expedidor ou recebedor.
 
-**§ 13.** Além do disposto no § 12 deste artigo, o tomador do serviço do CT-e de substituição poderá ser um estabelecimento diverso do anteriormente indicado, desde que pertencente a alguma das empresas originalmente consignadas como remetente, destinatário, tomador, expedidor ou recebedor no CT-e original, e desde que localizado na mesma UF do tomador original. (Ajustes SINIEF 09/07 e 08/17) Subseção XIII Dos Eventos
+**§ 13.** Além do disposto no § 12 deste artigo, o tomador do serviço do CT-e de substituição poderá ser um estabelecimento diverso do anteriormente indicado, desde que pertencente a alguma das empresas originalmente consignadas como remetente, destinatário, tomador, expedidor ou recebedor no CT-e original, e desde que localizado na mesma UF do tomador original. (Ajustes SINIEF 09/07 e 08/17)
 
-**Art. 128.** A ocorrência de fatos relacionados com um CT-e denomina-se “Evento do CTe”.
+Subseção XIII
+
+Dos Eventos
+
+**Art. 128.** A ocorrência de fatos relacionados com um CT-e denomina-se “Evento do CT-e”.
 
 **§ 1º** Os eventos relacionados a um CT-e são:
 
@@ -3770,7 +4546,7 @@ XI - cancelado CT-e Complementar, registro de que houve o cancelamento de um CT-
 
 XII - autorizado CT-e de Substituição, registro de que este CT-e foi referenciado em um CT-e de substituição;
 
-XIII - autorizado CT-e de Anulação, registro de que este CT-e foi referenciado em um CTe de anulação; (Revogado pelo Decreto nº 32.352, de 2022)
+~~XIII - autorizado CT-e de Anulação, registro de que este CT-e foi referenciado em um CT-e de anulação;~~ (Revogado pelo Decreto nº 32.352, de 2022)
 
 XIV - autorizado CT-e com serviço vinculado ao multimodal, registro de que o CT-e foi referenciado em um CT-e vinculado ao multimodal;
 
@@ -3778,11 +4554,11 @@ XV - prestação de serviço em desacordo com o informado no CT-e, manifestaçã
 
 XVI - manifestação do Fisco, registro realizado pela autoridade fiscal com referência ao conteúdo ou à situação do CT-e;
 
-XVII - autorizado Redespacho, registro de que um CT-e de redespacho foi referenciado em um CT-e com tipo de serviço normal; (Revogado pelo Decreto nº 33.005, de 2023)
+~~XVII - autorizado Redespacho, registro de que um CT-e de redespacho foi referenciado em um CT-e com tipo de serviço normal;~~ (Revogado pelo Decreto nº 33.005, de 2023)
 
-XVIII - autorizado Redespacho Intermediário, registro de que um CT-e de redespacho intermediário foi referenciado em um CT-e com tipo de serviço normal; (Revogado pelo Decreto nº 33.005, de 2023)
+~~XVIII - autorizado Redespacho Intermediário, registro de que um CT-e de redespacho intermediário foi referenciado em um CT-e com tipo de serviço normal;~~ (Revogado pelo Decreto nº 33.005, de 2023)
 
-XIX - autorizado Subcontratação, registro de que um CT-e de subcontratação foi referenciado em um CT-e com tipo de serviço normal (Ajustes SINIEF 09/07 e 10/16).; (Revogado pelo Decreto nº 33.005, de 2023)
+~~XIX - autorizado Subcontratação, registro de que um CT-e de subcontratação foi referenciado em um CT-e com tipo de serviço normal (Ajustes SINIEF 09/07 e 10/16).;~~ (Revogado pelo Decreto nº 33.005, de 2023)
 
 XX - Comprovante de Entrega do CT-e, registro de entrega da mercadoria, pelo transportador, mediante a captura eletrônica de informações relacionadas com a confirmação da entrega da carga; (Ajustes SINIEF 09/07 e 12/19)
 
@@ -3826,17 +4602,19 @@ II - pelo tomador do serviço do CT-e, modelos 57, o evento “prestação de se
 
 **§ 7º** O registro do Insucesso na Entrega do CT-e realizado pelo transportador, nos termos do inciso XXII, substitui a indicação do motivo do retorno no verso do documento de que trata o art. 133 deste Anexo. (Ajustes SINIEF 07/09 e 50/22). (Incluído pelo Decreto nº 32.394, de 2023, efeitos a partir de 1º/01/2023)
 
-Subseção XIV Do Documento Auxiliar do CT-e (DACTE)
+Subseção XIV
 
-**Art. 129.** Os Documentos Auxiliares do CT-e (DACTE) previsto no inciso XXVIII do caput do art. 1º deste Anexo, conforme leiaute estabelecido no Manual de Orientação do Contribuinte (MOC-DACTE), para acompanhar a carga durante o transporte ou para facilitar a consulta do CT-e, modelo 57. (Ajustes SINIEF 09/07)
+Do Documento Auxiliar do CT-e (DACTE)
 
-**Art. 129.** O Documento Auxiliar do CT-e (DACTE), previsto no inciso XXVIII do caput do art. 1º deste Anexo, poderá ser apresentado em meio eletrônico, seguindo a disposição gráfica especificada no MOC, desde que tenha sido emitido o MDF-e, exceto no caso de contingência com uso de Formulário de Segurança, ou quando solicitado pelo tomador. (Ajustes SINIEF 07/09 e 50/22) (Redação dada pelo Decreto nº 32.394, de 2023, efeitos a partir de 1º/01/2023)
+~~**Art. 129.** Os Documentos Auxiliares do CT-e (DACTE) previsto no inciso XXVIII do caput do art. 1º deste Anexo, conforme leiaute estabelecido no Manual de Orientação do Contribuinte (MOC-DACTE), para acompanhar a carga durante o transporte ou para facilitar a consulta do CT-e, modelo 57. (Ajustes SINIEF 09/07)~~
+
+~~**Art. 129.** O Documento Auxiliar do CT-e (DACTE), previsto no inciso XXVIII do caput do art. 1º deste Anexo, poderá ser apresentado em meio eletrônico, seguindo a disposição gráfica especificada no MOC, desde que tenha sido emitido o MDF-e, exceto no caso de contingência com uso de Formulário de Segurança, ou quando solicitado pelo tomador. (Ajustes SINIEF 07/09 e 50/22)~~ (Redação dada pelo Decreto nº 32.394, de 2023, efeitos a partir de 1º/01/2023)
 
 **Art. 129.** O DACTE poderá ser apresentado em meio eletrônico, seguindo a disposição gráfica especificada no MOC, desde que tenha sido emitido o MDF-e, exceto quando solicitada a impressão do DACTE pelo tomador. (Ajustes SINIEF nºs 9/07 e 16/25) (Redação dada pelo Decreto nº 34.834, de 2025)
 
 **§ 1º** O DACTE:
 
-I - deverá ter formato mínimo A5 (210 x 148 mm) e máximo ofício 2 (230 x 330 mm), impresso em papel, exceto papel jornal, podendo ser utilizadas folhas soltas, formulário de segurança, Formulário de Segurança para Impressão de Documento Auxiliar de Documento Fiscal Eletrônico (FSDA) ou formulário contínuo ou pré-impresso, e possuir títulos e informações dos campos grafados de modo que seus dizeres e indicações estejam legíveis;
+~~I - deverá ter formato mínimo A5 (210 x 148 mm) e máximo ofício 2 (230 x 330 mm), impresso em papel, exceto papel jornal, podendo ser utilizadas folhas soltas, formulário de segurança, Formulário de Segurança para Impressão de Documento Auxiliar de Documento Fiscal Eletrônico (FS-DA) ou formulário contínuo ou pré-impresso, e possuir títulos e informações dos campos grafados de modo que seus dizeres e indicações estejam legíveis;~~
 
 I - deverá ter formato mínimo A5 (210 x 148 mm) e máximo ofício 2 (230 x 330 mm), impresso em papel, exceto papel jornal, podendo ser utilizadas folhas soltas e possuir títulos e informações dos campos grafados de modo que seus dizeres e indicações estejam legíveis; (Ajustes SINIEF 9/07 e 12/23) (Redação dada pelo Decreto nº 35.256, de 2026)
 
@@ -3866,13 +4644,15 @@ III - no transporte rodoviário de cargas destinadas a consumidor final. (Ajuste
 
 IV - no transporte aéreo. (Ajustes SINIEF 9/07 e 5/22)
 
-**§ 8º** O disposto no § 7º deste artigo não se aplica no caso da contingência com uso de FSDA. (Ajustes SINIEF 09/07 e 13/12)
+**§ 8º** O disposto no § 7º deste artigo não se aplica no caso da contingência com uso de FS-DA. (Ajustes SINIEF 09/07 e 13/12)
 
 **§ 9º** O disposto no § 7º deste artigo aplica-se também nas prestações internas de serviços de transportes de cargas. (Incluído pelo Decreto nº 32.137, de 2022, com vigência a partir de 07/11/2022)
 
 **§ 10.** Na hipótese de emissão em contingência off-line o DACTE deve conter um código bidimensional com mecanismo de autenticação digital que possibilite a identificação da autoria do DACTE conforme padrões técnicos estabelecidos no MOC. (Ajustes SINIEF 9/07 e 26/26) (Incluído pelo Decreto nº 35.865, de 2026, efeitos a partir de 5 de outubro de 2026)
 
-Subseção XV Das Disposições Finais
+Subseção XV
+
+Das Disposições Finais
 
 **Art. 130.** Para efeito de aplicação desta Seção, em relação à prestação de serviço de transporte, considera-se: (Conv. SINIEF 06/89, e Ajuste SINIEF 02/08)
 
@@ -3892,7 +4672,9 @@ IV - emitente, o prestador de serviço de transporte que emite o documento fisca
 
 **Art. 131.** Os CT-e cancelados devem ser escriturados, sem valores monetários. (Ajustes SINIEF 09/07 e 39/21)
 
-**Parágrafo único.** Os CT-e que forem diferenciados somente pelo ambiente de autorização, deverão ser regularmente escriturados nos termos da legislação vigente, acrescentando-se informação explicando as razões para essa ocorrência. (Ajustes SINIEF 09/07 e 14/12) * Art.132. A emissão do conhecimento de transporte relativo a cada prestação pode ser dispensada pelo Fisco estadual, mediante regime especial conforme previsto no art. 602 deste Decreto, na hipótese de transporte vinculado a contrato que envolva repetidas prestações de serviço, desde que seja emitido um CT-e englobando as prestações realizadas para um único tomador, por veículo e por viagem. (Retificado no DOE nº 15.378, de 03/03/2023)
+**Parágrafo único.** Os CT-e que forem diferenciados somente pelo ambiente de autorização, deverão ser regularmente escriturados nos termos da legislação vigente, acrescentando-se informação explicando as razões para essa ocorrência. (Ajustes SINIEF 09/07 e 14/12)
+
+\* Art.132. A emissão do conhecimento de transporte relativo a cada prestação pode ser dispensada pelo Fisco estadual, mediante regime especial conforme previsto no art. 602 deste Decreto, na hipótese de transporte vinculado a contrato que envolva repetidas prestações de serviço, desde que seja emitido um CT-e englobando as prestações realizadas para um único tomador, por veículo e por viagem. (Retificado no DOE nº 15.378, de 03/03/2023)
 
 **Art. 133.** No retorno de mercadorias ou bens, por qualquer motivo não entregue ao destinatário, o DACTE referente ao Conhecimento de Transporte original serve para acobertar a prestação de retorno ao remetente, desde que observado o motivo no seu verso.
 
@@ -3906,15 +4688,23 @@ IV - emitente, o prestador de serviço de transporte que emite o documento fisca
 
 **§ 3º** A aplicação reiterada de suspensões, conforme especificado no MOC, poderá determinar o bloqueio do acesso do contribuinte ao ambiente autorizador.
 
-**§ 4º** O restabelecimento do acesso aos ambientes autorizadores ao contribuinte que tenha sofrido o bloqueio dependerá de liberação realizada pela Secretaria de Estado da Tributação (SET). (Ajustes SINIEF 09/07 e 42/20) Seção II Do Conhecimento de Transporte Eletrônico para Outros Serviços (CT-e OS) e o Documento Auxiliar do CT-e Outros Serviços (Ajuste SINIEF 36/19) Subseção I Das Disposições Gerais
+**§ 4º** O restabelecimento do acesso aos ambientes autorizadores ao contribuinte que tenha sofrido o bloqueio dependerá de liberação realizada pela Secretaria de Estado da Tributação (SET). (Ajustes SINIEF 09/07 e 42/20)
+
+Seção II
+
+Do Conhecimento de Transporte Eletrônico para Outros Serviços (CT-e OS) e o Documento Auxiliar do CT-e Outros Serviços (Ajuste SINIEF 36/19)
+
+Subseção I
+
+Das Disposições Gerais
 
 **Art. 136.** O Conhecimento de Transporte Eletrônico para Outros Serviços (CT-e OS), modelo 67, previsto no inciso XXXIII do caput do art. 1º deste Anexo, deverá ser emitido pelos contribuintes do ICMS, em substituição à Nota Fiscal de Serviço de Transporte, modelo 7: (Ajuste SINIEF 36/19)
 
-I - por agência de viagem ou por transportador, sempre que executar, em veículo próprio ou afretado, serviço de transporte intermunicipal, interestadual ou internacional, de pessoas;
+~~I - por agência de viagem ou por transportador, sempre que executar, em veículo próprio ou afretado, serviço de transporte intermunicipal, interestadual ou internacional, de pessoas;~~
 
-I - por transportador de valores para englobar, em relação a cada tomador de serviço, as prestações realizadas, desde que dentro do período de apuração do imposto;
+~~I - por transportador de valores para englobar, em relação a cada tomador de serviço, as prestações realizadas, desde que dentro do período de apuração do imposto;~~
 
-III - por transportador de passageiro para englobar, no final do período de apuração do imposto, os documentos de excesso de bagagem emitidos durante o mês.
+~~III - por transportador de passageiro para englobar, no final do período de apuração do imposto, os documentos de excesso de bagagem emitidos durante o mês.~~
 
 I - por agência de viagem ou por transportador, sempre que executar, em veículo próprio ou afretado, serviço de transporte intermunicipal, interestadual ou internacional, de pessoas; (Redação dada pelo Decreto nº 34.586, de 2025)
 
@@ -3932,11 +4722,23 @@ III - por transportador de passageiro para englobar, no final do período de apu
 
 **§ 5º** O disposto nesta Seção não se aplica ao Microempreendedor Individual (MEI), de que trata o art.18-A da Lei Complementar nº 123, de 14 de dezembro de 2006.
 
-**§ 6º** Nota técnica publicada no Portal Nacional do CT-e poderá esclarecer questões referentes ao MOC-CT-e. (Ajuste SINIEF 36/19) Subseção II Do Credenciamento
+**§ 6º** Nota técnica publicada no Portal Nacional do CT-e poderá esclarecer questões referentes ao MOC-CT-e. (Ajuste SINIEF 36/19)
+
+**§ 7º** A partir de 1º de novembro de 2026, as especificações e os critérios técnicos necessários para a integração entre o Portal da Secretaria de Estado da Fazenda – SEFAZ e os sistemas de informações das empresas emissoras de CT-e são definidos no MOC do CT-e. (Ajustes SINIEF 36/19 e 37/26) (Incluído pelo Decreto nº 36.041, de 2026)
+
+**§ 8º** A versão online do MOC do CT-e é disponibilizada, em meio eletrônico, pelo Estado do Paraná. (Ajustes SINIEF 9/07 e 36/26) (Incluído pelo Decreto nº 36.041, de 2026)
+
+Subseção II
+
+Do Credenciamento
 
 **Art. 137.** Para emissão do CT-e OS, o contribuinte deverá solicitar, previamente, seu credenciamento através da UVT. (Ajuste SINIEF 36/19)
 
-**Parágrafo único.** É vedada a emissão da Nota Fiscal de Serviço de Transporte, modelo 7 por contribuinte credenciado à emissão de CT-e OS, exceto quando houver permissão específica neste Anexo. (Ajuste SINIEF 36/19) Subseção III Da Emissão
+**Parágrafo único.** É vedada a emissão da Nota Fiscal de Serviço de Transporte, modelo 7 por contribuinte credenciado à emissão de CT-e OS, exceto quando houver permissão específica neste Anexo. (Ajuste SINIEF 36/19)
+
+Subseção III
+
+Da Emissão
 
 **Art. 138.** O CT-e OS deverá ser emitido com base em leiaute estabelecido no MOC-CT-e, por meio de software desenvolvido ou adquirido pelo contribuinte. (Ajuste SINIEF 36/19)
 
@@ -3956,7 +4758,11 @@ IV - ser assinado digitalmente pelo emitente.
 
 **§ 4º** Quando o transportador efetuar prestação de serviço de transporte iniciada em unidade federada diversa daquela em que possui credenciamento para a emissão do CT-e OS, deverá utilizar séries distintas, observado o disposto no § 2º do art. 139 deste Anexo.
 
-**§ 5º** A partir de 1º de janeiro de 2022, deve ser indicado no CT-e OS o Código de Regime Tributário (CRT) de que trata o Anexo III do Convênio s/nº, de 15 de dezembro de 1970. (Ajuste SINIEF 36/19) Subseção IV Da Autorização
+**§ 5º** A partir de 1º de janeiro de 2022, deve ser indicado no CT-e OS o Código de Regime Tributário (CRT) de que trata o Anexo III do Convênio s/nº, de 15 de dezembro de 1970. (Ajuste SINIEF 36/19)
+
+Subseção IV
+
+Da Autorização
 
 **Art. 139.** O contribuinte credenciado deverá solicitar a concessão de Autorização de Uso do CT-e OS mediante transmissão do arquivo digital do CT-e OS via internet, por meio de protocolo de segurança ou criptografia, com utilização de software desenvolvido ou adquirido pelo contribuinte. (Ajuste SINIEF 36/19)
 
@@ -3998,7 +4804,7 @@ g) outras falhas no preenchimento ou no leiaute do arquivo do CT-e OS;
 
 h) irregularidade fiscal do emitente do CT-e OS, a partir de 4 de setembro de 2023. (Ajuste SINIEF 9/23) (Incluído pelo Decreto nº 32.691, de 2023)
 
-II - da denegação da Autorização de Uso do CT-e OS, em virtude de irregularidade fiscal do emitente do CT-e OS; (Revogado pelo Decreto nº 32.691, de 2023, a partir de 4 de setembro de 2023)
+~~II - da denegação da Autorização de Uso do CT-e OS, em virtude de irregularidade fiscal do emitente do CT-e OS;~~ (Revogado pelo Decreto nº 32.691, de 2023, a partir de 4 de setembro de 2023)
 
 III - da concessão da Autorização de Uso do CT-e OS.
 
@@ -4010,7 +4816,7 @@ III - da concessão da Autorização de Uso do CT-e OS.
 
 **§ 5º** Rejeitado o arquivo digital, o mesmo não será arquivado na administração tributária para consulta, sendo permitida, ao interessado, nova transmissão do arquivo do CT-e OS nas hipóteses das alíneas “a”, “b”, “e” ou “f” do inciso I do § 1º deste artigo.
 
-**§ 6º** Denegada a Autorização de Uso do CT-e OS, o arquivo digital transmitido ficará arquivado na administração tributária para consulta, identificado como “Denegada a Autorização de Uso”. (Revogado pelo Decreto nº 32.691, de 2023, a partir de 4 de setembro de 2023)
+~~**§ 6º** Denegada a Autorização de Uso do CT-e OS, o arquivo digital transmitido ficará arquivado na administração tributária para consulta, identificado como “Denegada a Autorização de Uso”~~. (Revogado pelo Decreto nº 32.691, de 2023, a partir de 4 de setembro de 2023)
 
 **§ 7º** No caso do § 6º deste artigo, não será possível sanar a irregularidade e solicitar nova Autorização de Uso do CT-e OS que contenha a mesma numeração.
 
@@ -4028,11 +4834,13 @@ II - identifica de forma única um CT-e OS através do conjunto de informações
 
 **§ 1º** Ainda que formalmente regular, será considerado documento fiscal inidôneo o CT-e OS que tiver sido emitido ou utilizado com dolo, fraude, simulação ou erro, que possibilite, mesmo que a terceiro, o não-pagamento do imposto ou qualquer outra vantagem indevida.
 
-**§ 2º** Para os efeitos fiscais, os vícios de que trata o § 1º deste artigo atingem também o respectivo DACTE OS, impresso nos termos desta Seção, que também será considerado documento fiscal inidôneo. (Ajuste SINIEF 36/19)
+~~**§ 2º** Para os efeitos fiscais, os vícios de que trata o § 1º deste artigo atingem também o respectivo DACTE OS, impresso nos termos desta Seção, que também será considerado documento fiscal inidôneo. (Ajuste SINIEF 36/19)~~
 
 **§ 2º** Para os efeitos fiscais, os vícios de que trata o § 1º atingem também o respectivo DACTE OS, que também será considerado inidôneo. (Ajustes SINIEF 36/19 e 49/22) (Redação dada pelo Decreto nº 32.394, de 2023, efeitos a partir de 1º/01/2023)
 
-Subseção V Do Documento Auxiliar do CT-e Outros Serviços (DACTE OS)
+Subseção V
+
+Do Documento Auxiliar do CT-e Outros Serviços (DACTE OS)
 
 **Art. 142.** O Documento Auxiliar do CT-e Outros Serviços (DACTE OS) será emitido conforme leiaute estabelecido no MOC-CT-e, para acompanhar o veículo durante a prestação do serviço de transporte na situação prevista no inciso I do art. 136 ou para facilitar a consulta do CT-e OS, prevista no art. 149, ambos deste Anexo. (Ajuste SINIEF 36/19)
 
@@ -4056,73 +4864,79 @@ IV - será utilizado para acompanhar a prestação do serviço durante o transpo
 
 **§ 6º** É permitida a impressão, fora do DACTE OS, de informações complementares de interesse do emitente e não existentes em seu leiaute. (Ajuste SINIEF 36/19)
 
-**§ 7º** O DACTE OS poderá ser apresentado em meio eletrônico, seguindo a disposição gráfica especificada no MOC, exceto no caso de contingência com uso de Formulário de Segurança, ou quando solicitado pelo tomador. (Ajustes SINIEF 36/19 e 49/22) (Incluído pelo Decreto nº 32.394, de 2023, efeitos a partir de 1º/01/2023)
+~~**§ 7º** O DACTE OS poderá ser apresentado em meio eletrônico, seguindo a disposição gráfica especificada no MOC, exceto no caso de contingência com uso de Formulário de Segurança, ou quando solicitado pelo tomador. (Ajustes SINIEF 36/19 e 49/22)~~ (Incluído pelo Decreto nº 32.394, de 2023, efeitos a partir de 1º/01/2023)
 
-**§ 7º** Quando solicitado pelo tomador, o DACTE OS poderá ser apresentado em meio eletrônico, seguindo a disposição gráfica especificada no MOC. (Ajuste SINIEF 36/19 e 1/25) (Redação dada pelo Decreto nº 34.586, de 2025)
+~~**§ 7º** Quando solicitado pelo tomador, o DACTE OS poderá ser apresentado em meio eletrônico, seguindo a disposição gráfica especificada no MOC. (Ajuste SINIEF 36/19 e 1/25~~) (Redação dada pelo Decreto nº 34.586, de 2025)
 
 **§ 7º** O DACTE OS poderá ser apresentado em meio eletrônico, seguindo a disposição gráfica especificada no MOC, exceto quando solicitada a impressão do DACTE OS pelo tomador. (Ajustes SINIEF nºs. 36/19 e 17/25) (Redação dada pelo Decreto nº 34.834, de 2025)
 
 **§ 8º** Na hipótese de emissão em contingência off-line, o DACTE deve conter um código bidimensional com mecanismo de autenticação digital que possibilite a identificação da autoria do DACTE conforme padrões técnicos estabelecidos no MOC. (Ajustes SINIEF 36/19 e 24/26) (Incluído pelo Decreto nº 35.865, de 2026)
 
-Subseção VI Da Manutenção do Arquivo
+Subseção VI
+
+Da Manutenção do Arquivo
 
 **Art. 143.** O transportador e o tomador do serviço de transporte deverão manter em arquivo digital os CT-e OS pelo prazo decadencial previsto neste Decreto, para a guarda dos documentos fiscais, devendo ser apresentados à administração tributária, quando solicitado. (Ajuste SINIEF 36/19)
 
 **§ 1º** O tomador do serviço deverá, antes do aproveitamento de eventual crédito do imposto, verificar a validade e autenticidade do CT-e OS e a existência de Autorização de Uso do CT-e OS.
 
-**§ 2º** Quando o tomador for contribuinte não credenciado à emissão de documentos fiscais eletrônicos poderá, alternativamente ao disposto no caput deste artigo, manter em arquivo o DACTE OS relativo ao CT-e OS da prestação. (Ajuste SINIEF 36/19) Subseção VII Da Contingência
+**§ 2º** Quando o tomador for contribuinte não credenciado à emissão de documentos fiscais eletrônicos poderá, alternativamente ao disposto no caput deste artigo, manter em arquivo o DACTE OS relativo ao CT-e OS da prestação. (Ajuste SINIEF 36/19)
 
-**Art. 144.** Quando em decorrência de problemas técnicos não for possível transmitir o CTe OS para esta Secretaria, ou obter resposta à solicitação de Autorização de Uso do CT-e OS, o contribuinte deverá gerar novo arquivo, conforme definido no MOC-CT-e, informando que o respectivo CT-e OS foi emitido em contingência e adotar uma das seguintes medidas: (Ajuste SINIEF 36/19)
+Subseção VII
 
-I - imprimir o DACTE em Formulário de Segurança - Documento Auxiliar - FS-DA; (Revogado pelo Decreto nº 34.586, de 2025)
+Da Contingência
+
+**Art. 144.** Quando em decorrência de problemas técnicos não for possível transmitir o CT-e OS para esta Secretaria, ou obter resposta à solicitação de Autorização de Uso do CT-e OS, o contribuinte deverá gerar novo arquivo, conforme definido no MOC-CT-e, informando que o respectivo CT-e OS foi emitido em contingência e adotar uma das seguintes medidas: (Ajuste SINIEF 36/19)
+
+~~I - imprimir o DACTE em Formulário de Segurança - Documento Auxiliar - FS-DA;~~ (Revogado pelo Decreto nº 34.586, de 2025)
 
 II - transmitir o CT-e OS para o Sistema de Sefaz Virtual de Contingência - SVC.
 
-III - operar em contingência off-line, indicando o tipo de emissão como contingência offline, conforme definições constantes no MOC, devendo adotar as seguintes medidas: (Incluído pelo Decreto nº 35.865, de 2026, efeitos a partir de 5 de outubro de 2026)
+III - operar em contingência off-line, indicando o tipo de emissão como contingência off-line, conforme definições constantes no MOC, devendo adotar as seguintes medidas: (Incluído pelo Decreto nº 35.865, de 2026, efeitos a partir de 5 de outubro de 2026)
 
-a) imprimir o DACTE OS em papel comum, constando no corpo a expressão: “EMITIDO EM CONTINGÊNCIA OFF-LINE”;
+a) imprimir o DACTE OS em papel comum, constando no corpo a expressão: “EMITIDO EM CONTINGÊNCIA OFF-LINE”;
 
 b) transmitir o CT-e OS imediatamente após a cessação dos problemas técnicos que impediram a sua transmissão ou a recepção da Autorização de Uso do CT-e OS, respeitado o prazo máximo definido no MOC. (Ajustes SINIEF 36/19 e 24/26) (Incluído pelo Decreto nº 35.865, de 2026, efeitos a partir de 5 de outubro de 2026)
 
-**§ 1º** Na hipótese do inciso I do caput deste artigo, o FS-DA deverá ser utilizado para impressão de no mínimo duas vias do DACTE OS, constando no corpo a expressão “DACTE OS em Contingência - impresso em decorrência de problemas técnicos”, tendo a seguinte destinação: (Revogado pelo Decreto nº 34.586, de 2025)
+~~**§ 1º** Na hipótese do inciso I do caput deste artigo, o FS-DA deverá ser utilizado para impressão de no mínimo duas vias do DACTE OS, constando no corpo a expressão “DACTE OS em Contingência - impresso em decorrência de problemas técnicos”, tendo a seguinte destinação:~~ (Revogado pelo Decreto nº 34.586, de 2025)
 
-I - acompanhar o veículo durante a prestação do serviço;
+~~I - acompanhar o veículo durante a prestação do serviço;~~
 
-II - ser mantida em arquivo pelo emitente pelo prazo decadencial previsto neste Decreto, para a guarda dos documentos fiscais;
+~~II - ser mantida em arquivo pelo emitente pelo prazo decadencial previsto neste Decreto, para a guarda dos documentos fiscais;~~
 
-III - ser mantida em arquivo pelo tomador pelo prazo decadencial previsto neste Decreto, para a guarda de documentos fiscais. (Revogado pelo Decreto nº 34.586, de 2025)
+~~III - ser mantida em arquivo pelo tomador pelo prazo decadencial previsto neste Decreto, para a guarda de documentos fiscais.~~ (Revogado pelo Decreto nº 34.586, de 2025)
 
-**§ 2º** Nas hipóteses dos incisos I, II e III do § 1º deste artigo, fica dispensada a impressão da 3ª via caso o tomador do serviço seja o destinatário, devendo o tomador manter a via que acompanhou o trânsito.
+~~**§ 2º** Nas hipóteses dos incisos I, II e III do § 1º deste artigo, fica dispensada a impressão da 3ª via caso o tomador do serviço seja o destinatário, devendo o tomador manter a via que acompanhou o trânsito.~~
 
 **§ 2º** Na hipótese do inciso II do caput, fica dispensada a impressão da 3ª via caso o tomador do serviço seja o destinatário, devendo o tomador manter a via que acompanhou o trânsito. (Ajustes SINIEF 36/19 e 1/25) (Redação dada pelo Decreto nº 34.586, de 2025)
 
-**§ 3º** Na hipótese do inciso I do caput deste artigo, fica dispensado o uso do FS-DA para a impressão de vias adicionais do DACTE OS. (Revogado pelo Decreto nº 34.586, de 2025)
+~~**§ 3º** Na hipótese do inciso I do caput deste artigo, fica dispensado o uso do FS-DA para a impressão de vias adicionais do DACTE OS.~~ (Revogado pelo Decreto nº 34.586, de 2025)
 
-**§ 4º** Na hipótese do inciso I do caput deste artigo, imediatamente após a cessação dos problemas técnicos que impediram a transmissão ou recepção do retorno da autorização do CT-e OS, e até o prazo limite definido no MOC-CT-e, contado a partir da emissão do CT-e OS de que trata o § 11 deste artigo, o emitente deverá transmitir os CT-e OS gerados em contingência. (Revogado pelo Decreto nº 34.586, de 2025)
+~~**§ 4º** Na hipótese do inciso I do caput deste artigo, imediatamente após a cessação dos problemas técnicos que impediram a transmissão ou recepção do retorno da autorização do CT-e OS, e até o prazo limite definido no MOC-CT-e, contado a partir da emissão do CT-e OS de que trata o § 11 deste artigo, o emitente deverá transmitir os CT-e OS gerados em contingência.~~ (Revogado pelo Decreto nº 34.586, de 2025)
 
-**§ 5º** Se o CT-e OS transmitido nos termos do § 4º deste artigo vier a ser rejeitado pela administração tributária, o contribuinte deverá: (Revogado pelo Decreto nº 34.586, de 2025)
+~~**§ 5º** Se o CT-e OS transmitido nos termos do § 4º deste artigo vier a ser rejeitado pela administração tributária, o contribuinte deverá:~~ (Revogado pelo Decreto nº 34.586, de 2025)
 
-I - gerar novamente o arquivo com a mesma numeração e série, sanando a irregularidade desde que não se altere:
+~~I - gerar novamente o arquivo com a mesma numeração e série, sanando a irregularidade desde que não se altere:~~
 
-a) as variáveis que determinam o valor do imposto tais como: base de cálculo, alíquota, diferença de preço, quantidade, valor da prestação;
+~~a) as variáveis que determinam o valor do imposto tais como: base de cálculo, alíquota, diferença de preço, quantidade, valor da prestação;~~
 
-b) a correção de dados cadastrais que implique mudança do emitente ou tomador;
+~~b) a correção de dados cadastrais que implique mudança do emitente ou tomador;~~
 
-c) a data de emissão ou de saída;
+~~c) a data de emissão ou de saída;~~
 
-II - solicitar Autorização de Uso do CT-e OS;
+~~II - solicitar Autorização de Uso do CT-e OS;~~
 
-III - imprimir o DACTE OS correspondente ao CT-e OS autorizado, no mesmo tipo de papel utilizado para imprimir o DACTE OS original, caso a geração saneadora da irregularidade do CT-e OS tenha promovido alguma alteração no DACTE OS;
+~~III - imprimir o DACTE OS correspondente ao CT-e OS autorizado, no mesmo tipo de papel utilizado para imprimir o DACTE OS original, caso a geração saneadora da irregularidade do CT-e OS tenha promovido alguma alteração no DACTE OS;~~
 
-III - imprimir o DACTE OS correspondente ao CT-e OS autorizado, no mesmo tipo de papel utilizado para imprimir o DACTE OS original, caso a geração saneadora da irregularidade do CT-e OS tenha promovido alguma alteração no DACTE OS, observado o disposto no § 7º do art. 142, deste Anexo; (Ajustes SINIEF 36/19 e 49/22) (Redação dada pelo Decreto nº 32.394, de 2023, efeitos a partir de 1º/01/2023)
+~~III - imprimir o DACTE OS correspondente ao CT-e OS autorizado, no mesmo tipo de papel utilizado para imprimir o DACTE OS original, caso a geração saneadora da irregularidade do CT-e OS tenha promovido alguma alteração no DACTE OS, observado o disposto no § 7º do art. 142, deste Anexo; (Ajustes SINIEF 36/19 e 49/22)~~ (Redação dada pelo Decreto nº 32.394, de 2023, efeitos a partir de 1º/01/2023)
 
-IV - providenciar, junto ao tomador, a entrega do CT-e OS autorizado bem como do novo DACTE OS impresso nos termos do inciso III deste parágrafo, caso a geração saneadora da irregularidade do CT-e OS tenha promovido alguma alteração no DACTE OS.
+~~IV - providenciar, junto ao tomador, a entrega do CT-e OS autorizado bem como do novo DACTE OS impresso nos termos do inciso III deste parágrafo, caso a geração saneadora da irregularidade do CT-e OS tenha promovido alguma alteração no DACTE OS.~~
 
-IV - providenciar, junto ao tomador, a entrega do CT-e OS autorizado bem como do novo DACTE OS impresso nos termos do inciso III deste parágrafo, caso a geração saneadora da irregularidade do CT-e OS tenha promovido alguma alteração no DACTE OS, observado o disposto no § 7º do art. 142, deste Anexo. (Ajustes SINIEF 36/19 e 49/22) (Redação dada pelo Decreto nº 32.394, de 2023, efeitos a partir de 1º/01/2023) (Revogado pelo Decreto nº 34.586, de 2025)
+~~IV - providenciar, junto ao tomador, a entrega do CT-e OS autorizado bem como do novo DACTE OS impresso nos termos do inciso III deste parágrafo, caso a geração saneadora da irregularidade do CT-e OS tenha promovido alguma alteração no DACTE OS, observado o disposto no § 7º do art. 142, deste Anexo. (Ajustes SINIEF 36/19 e 49/22)~~ (Redação dada pelo Decreto nº 32.394, de 2023, efeitos a partir de 1º/01/2023) (Revogado pelo Decreto nº 34.586, de 2025)
 
-**§ 6º** O tomador deverá manter em arquivo, pelo prazo decadencial, junto à via mencionada no inciso III do § 1º deste artigo, a via do DACTE OS recebidos nos termos do inciso IV do § 5º deste artigo. (Revogado pelo Decreto nº 34.586, de 2025)
+~~**§ 6º** O tomador deverá manter em arquivo, pelo prazo decadencial, junto à via mencionada no inciso III do § 1º deste artigo, a via do DACTE OS recebidos nos termos do inciso IV do § 5º deste artigo.~~ (Revogado pelo Decreto nº 34.586, de 2025)
 
-**§ 7º** Se decorrido o prazo limite de transmissão do CT-e OS, referido no § 4º deste artigo, o tomador não puder confirmar a existência da Autorização de Uso do CT-e OS correspondente, deverá comunicar o fato à administração tributária do seu domicílio dentro do prazo de 30 (trinta) dias. (Revogado pelo Decreto nº 34.586, de 2025)
+~~**§ 7º** Se decorrido o prazo limite de transmissão do CT-e OS, referido no § 4º deste artigo, o tomador não puder confirmar a existência da Autorização de Uso do CT-e OS correspondente, deverá comunicar o fato à administração tributária do seu domicílio dentro do prazo de 30 (trinta) dias.~~ (Revogado pelo Decreto nº 34.586, de 2025)
 
 **§ 8º** Na hipótese prevista no inciso II do caput deste artigo, a administração tributária da unidade federada do emitente poderá autorizar o CT-e OS utilizando-se da infraestrutura tecnológica de outra unidade federada.
 
@@ -4130,13 +4944,13 @@ IV - providenciar, junto ao tomador, a entrega do CT-e OS autorizado bem como do
 
 **§ 10.** O contribuinte deverá registrar a ocorrência de problema técnico, conforme definido no MOC-CT-e.
 
-**§ 11.** Na hipótese do inciso I do caput deste artigo, considera-se emitido o CT-e OS em contingência no momento da impressão do respectivo DACTE OS em contingência, tendo como condição resolutória a sua autorização de uso. (Revogado pelo Decreto nº 34.586, de 2025)
+~~**§ 11.** Na hipótese do inciso I do caput deste artigo, considera-se emitido o CT-e OS em contingência no momento da impressão do respectivo DACTE OS em contingência, tendo como condição resolutória a sua autorização de uso.~~ (Revogado pelo Decreto nº 34.586, de 2025)
 
 **§ 12.** Em relação ao CT-e OS transmitido antes da contingência e pendente de retorno, o emitente deverá, após a cessação do problema:
 
 I - solicitar o cancelamento, do CT-e OS que retornar com Autorização de Uso e cuja prestação de serviço não se efetivaram ou que for acobertada por CT-e OS emitido em contingência;
 
-II - solicitar a inutilização, da numeração do CT-e OS que não for autorizado nem denegado. (Revogado pelo Decreto nº 32.352, de 2022, a partir de 1º de junho de 2023)
+~~II - solicitar a inutilização, da numeração do CT-e OS que não for autorizado nem denegado.~~ (Revogado pelo Decreto nº 32.352, de 2022, a partir de 1º de junho de 2023)
 
 **§ 13.** As seguintes informações farão parte do arquivo do CT-e OS:
 
@@ -4166,7 +4980,11 @@ IV - providenciar, junto ao tomador, a entrega do CT-e OS autorizado bem como do
 
 **§ 16.** Na hipótese do inciso III do caput, considera-se emitido o CT-e OS em contingência no momento da impressão do respectivo DACTE OS em contingência off-line, tendo como condição resolutória a sua autorização de uso. (Incluído pelo Decreto nº 35.865, de 2026)
 
-**§ 17.** O tomador deverá manter em arquivo pelo prazo decadencial estabelecido pela legislação tributária o DACTE OS recebido nos termos do inciso IV do § 15. (Ajustes SINIEF 36/19 e 24/26) (Incluído pelo Decreto nº 35.865, de 2026) Subseção VIII Do Cancelamento
+**§ 17.** O tomador deverá manter em arquivo pelo prazo decadencial estabelecido pela legislação tributária o DACTE OS recebido nos termos do inciso IV do § 15. (Ajustes SINIEF 36/19 e 24/26) (Incluído pelo Decreto nº 35.865, de 2026)
+
+Subseção VIII
+
+Do Cancelamento
 
 **Art. 145.** Após a concessão de Autorização de Uso do CT-e OS, o emitente poderá solicitar o cancelamento do CT-e OS, no prazo não superior a 168 (cento e sessenta e oito) horas, observadas as demais normas da legislação pertinente. (Ajuste SINIEF 36/19)
 
@@ -4188,17 +5006,25 @@ IV - providenciar, junto ao tomador, a entrega do CT-e OS autorizado bem como do
 
 **§ 9º** Poderá ser autorizado o cancelamento do CT-e OS, quando emitido para englobar as prestações de serviço de transporte realizadas em determinado período.
 
-**§ 10.** Na hipótese prevista no § 9º deste artigo, o contribuinte deverá, no mesmo prazo previsto no caput deste artigo, contado a partir da data de autorização do cancelamento, emitir novo CT-e OS, referenciando o CT-e OS cancelado. (Ajuste SINIEF 36/19) Subseção IX Da Inutilização de Número (Revogado pelo Decreto nº 32.352, de 2022)
+**§ 10.** Na hipótese prevista no § 9º deste artigo, o contribuinte deverá, no mesmo prazo previsto no caput deste artigo, contado a partir da data de autorização do cancelamento, emitir novo CT-e OS, referenciando o CT-e OS cancelado. (Ajuste SINIEF 36/19)
 
-**Art. 146.** O emitente deverá solicitar, mediante Pedido de Inutilização de Número do CTe OS, até o 10º (décimo) dia do mês subsequente, a inutilização de números de CT-e OS não utilizados, na eventualidade de quebra de sequência da numeração. (Ajuste SINIEF 36/19) (Revogado pelo Decreto nº 32.352, de 2022)
+~~Subseção IX~~
 
-**§ 1º** O Pedido de Inutilização de Número do CT-e OS deverá atender ao leiaute estabelecido no MOC-CT-e e ser assinado pelo emitente com assinatura digital certificada por entidade credenciada pela ICP-Brasil, contendo o número do CNPJ de qualquer dos estabelecimentos do contribuinte, a fim de garantir a autoria do documento digital. (Revogado pelo Decreto nº 32.352, de 2022)
+~~Da Inutilização de Número~~
 
-**§ 2º** A transmissão do Pedido de Inutilização de Número do CT-e OS, será efetivada via Internet, por meio de protocolo de segurança ou criptografia. (Revogado pelo Decreto nº 32.352, de 2022)
+(Revogado pelo Decreto nº 32.352, de 2022)
 
-**§ 3º** A cientificação do resultado do Pedido de Inutilização de Número do CT-e OS será feita mediante protocolo disponibilizado ao emitente, via Internet, contendo, conforme o caso, o número do CT-e OS, a data e a hora do recebimento da solicitação pela administração tributária e o número do protocolo, podendo ser autenticado mediante assinatura digital gerada com certificação digital da administração tributária ou outro mecanismo de confirmação de recebimento. (Ajuste SINIEF 36/19) (Revogado pelo Decreto nº 32.352, de 2022)
+~~**Art. 146.** O emitente deverá solicitar, mediante Pedido de Inutilização de Número do CT-e OS, até o 10º (décimo) dia do mês subsequente, a inutilização de números de CT-e OS não utilizados, na eventualidade de quebra de sequência da numeração. (Ajuste SINIEF 36/19)~~ (Revogado pelo Decreto nº 32.352, de 2022)
 
-Subseção X Da Carta de Correção Eletrônica (CC-e)
+~~**§ 1º** O Pedido de Inutilização de Número do CT-e OS deverá atender ao leiaute estabelecido no MOC-CT-e e ser assinado pelo emitente com assinatura digital certificada por entidade credenciada pela ICP-Brasil, contendo o número do CNPJ de qualquer dos estabelecimentos do contribuinte, a fim de garantir a autoria do documento digital.~~ (Revogado pelo Decreto nº 32.352, de 2022)
+
+~~**§ 2º** A transmissão do Pedido de Inutilização de Número do CT-e OS, será efetivada via Internet, por meio de protocolo de segurança ou criptografia.~~ (Revogado pelo Decreto nº 32.352, de 2022)
+
+~~**§ 3º** A cientificação do resultado do Pedido de Inutilização de Número do CT-e OS será feita mediante protocolo disponibilizado ao emitente, via Internet, contendo, conforme o caso, o número do CT-e OS, a data e a hora do recebimento da solicitação pela administração tributária e o número do protocolo, podendo ser autenticado mediante assinatura digital gerada com certificação digital da administração tributária ou outro mecanismo de confirmação de recebimento. (Ajuste SINIEF 36/19)~~ (Revogado pelo Decreto nº 32.352, de 2022)
+
+Subseção X
+
+Da Carta de Correção Eletrônica (CC-e)
 
 **Art. 147.** Após a concessão da Autorização de Uso do CT-e OS, de que trata o inciso III do § 1º do art. 136 deste Anexo, o emitente poderá sanar erros em campos específicos do CT-e OS, observado o disposto no art. 126 deste Anexo, por meio de Carta de Correção Eletrônica - CC-e. (Ajuste SINIEF 36/19)
 
@@ -4216,59 +5042,61 @@ Subseção X Da Carta de Correção Eletrônica (CC-e)
 
 **§ 7º** O arquivo eletrônico da CC-e, com a respectiva informação do registro do evento, deve ser disponibilizado pelo emitente ao tomador do serviço.
 
-**§ 8º** Fica vedada a utilização da Carta de Correção em papel para sanar erros em campos específicos do CT-e OS. (Ajuste SINIEF 36/19) Subseção XI Da Anulação de Valores
+**§ 8º** Fica vedada a utilização da Carta de Correção em papel para sanar erros em campos específicos do CT-e OS. (Ajuste SINIEF 36/19)
 
-**Art. 148.** Para a anulação de valores relativos à prestação de serviço de transporte, em virtude de erro devidamente comprovado como exigido neste Anexo, e desde que não descaracterize a prestação, deverá ser observado: (Ajuste SINIEF 36/19)
+Subseção XI
+
+Da Anulação de Valores
+
+~~**Art. 148.** Para a anulação de valores relativos à prestação de serviço de transporte, em virtude de erro devidamente comprovado como exigido neste Anexo, e desde que não descaracterize a prestação, deverá ser observado: (Ajuste SINIEF 36/19)~~
 
 **Art. 148.** A partir de 3 de abril de 2023, para a substituição de valores relativos à prestação de serviço de transporte, em virtude de erro devidamente comprovado como exigido neste Anexo, e desde que não descaracterize a prestação, deverá ser observado: (Ajustes SINIEF 36/19 e 24/22) (Redação dada pelo Decreto nº 32.137, de 2022, com vigência a partir de 07/11/2022)
 
-I - na hipótese do tomador de serviço ser contribuinte do ICMS: (Revogado pelo Decreto nº 32.137, de 2022, com vigência a partir de 07/11/2022)
+~~I - na hipótese do tomador de serviço ser contribuinte do ICMS~~: (Revogado pelo Decreto nº 32.137, de 2022, com vigência a partir de 07/11/2022)
 
-a) o tomador deverá emitir documento fiscal próprio, pelos valores totais do serviço e do tributo, consignando como natureza da operação "Anulação de valor relativo à aquisição de serviço de transporte", informando o número do CT-e OS emitido com erro, os valores anulados e o motivo, podendo consolidar as informações de um mesmo período de apuração em um único documento fiscal, devendo a primeira via do documento ser enviada ao transportador;
+~~a) o tomador deverá emitir documento fiscal próprio, pelos valores totais do serviço e do tributo, consignando como natureza da operação "Anulação de valor relativo à aquisição de serviço de transporte", informando o número do CT-e OS emitido com erro, os valores anulados e o motivo, podendo consolidar as informações de um mesmo período de apuração em um único documento fiscal, devendo a primeira via do documento ser enviada ao transportador~~;
 
-b) após receber o documento referido na alínea "a" deste inciso, o transportador deverá emitir um CT-e OS substituto, referenciando o CT-e OS emitido com erro e consignando a expressão "Este documento substitui o CT-e OS nº XXXXXXX, Série XXX, Data dd/mm/aaaa, em virtude de (especificar o motivo do erro)";
+~~b) após receber o documento referido na alínea "a" deste inciso, o transportador deverá emitir um CT-e OS substituto, referenciando o CT-e OS emitido com erro e consignando a expressão "Este documento substitui o CT-e OS nº XXXXXXX, Série XXX, Data dd/mm/aaaa, em virtude de (especificar o motivo do erro)"~~;
 
-II - na hipótese de tomador de serviço não ser contribuinte do ICMS: (Revogado pelo Decreto nº 32.137, de 2022, com vigência a partir de 07/11/2022)
+~~II - na hipótese de tomador de serviço não ser contribuinte do ICMS~~: (Revogado pelo Decreto nº 32.137, de 2022, com vigência a partir de 07/11/2022)
 
-a) o tomador deverá emitir declaração mencionando o número e data de emissão do CT-e OS emitido com erro, bem como o motivo do erro, podendo consolidar as informações de um mesmo período de apuração em uma ou mais declarações;
+~~a) o tomador deverá emitir declaração mencionando o número e data de emissão do CT-e OS emitido com erro, bem como o motivo do erro, podendo consolidar as informações de um mesmo período de apuração em uma ou mais declarações~~;
 
-b) após receber o documento referido na alínea "a" deste inciso, o transportador deverá emitir um CT-e OS de anulação para cada CT-e OS emitido com erro, referenciando-o, adotando os mesmos valores totais do serviço e do tributo, consignando como natureza da operação "Anulação de valor relativo à prestação de serviço de transporte", informando o número do CT-e OS emitido com erro e o motivo;
+~~b) após receber o documento referido na alínea "a" deste inciso, o transportador deverá emitir um CT-e OS de anulação para cada CT-e OS emitido com erro, referenciando-o, adotando os mesmos valores totais do serviço e do tributo, consignando como natureza da operação "Anulação de valor relativo à prestação de serviço de transporte", informando o número do CT-e OS emitido com erro e o motivo~~;
 
-c) após emitir o documento referido na alínea "b" deste inciso, o transportador deverá emitir um CT-e OS substituto, referenciando o CT-e OS emitido com erro e consignando a expressão "Este documento substitui o CT-e OS nº XXXXXXX, Série XXX, Data dd/mm/aaaa, em virtude de (especificar o motivo do erro)”;
+~~c) após emitir o documento referido na alínea "b" deste inciso, o transportador deverá emitir um CT-e OS substituto, referenciando o CT-e OS emitido com erro e consignando a expressão "Este documento substitui o CT-e OS nº XXXXXXX, Série XXX, Data dd/mm/aaaa, em virtude de (especificar o motivo do erro)”;~~
 
-III - alternativamente às hipóteses previstas nos incisos I e II deste artigo poderá ser utilizado o seguinte procedimento:
+~~III - alternativamente às hipóteses previstas nos incisos I e II deste artigo poderá ser utilizado o seguinte procedimento:~~
 
 III - deverá ser utilizado o seguinte procedimento: (Ajustes SINIEF 36/19 e 24/22) (Redação dada pelo Decreto nº 32.137, de 2022, com vigência a partir de 07/11/2022)
 
 a) o tomador registrará o evento VII do art. 150 deste Anexo;
 
-b) após o registro do evento referido na alínea “a” deste inciso, o transportador emitirá um CT-e OS de anulação para cada CT-e OS emitido com erro, referenciando-o, adotando os mesmos valores totais do serviço e do tributo, consignando como natureza da operação "Anulação de valor relativo à
+~~b) após o registro do evento referido na alínea “a” deste inciso, o transportador emitirá um CT-e OS de anulação para cada CT-e OS emitido com erro, referenciando-o, adotando os mesmos valores totais do serviço e do tributo, consignando como natureza da operação "Anulação de valor relativo à prestação de serviço de transporte", informando o número do CT-e OS emitido com erro e o motivo~~; (Revogada pelo Decreto nº 32.137, de 2022, com vigência a partir de 07/11/2022)
 
-prestação de serviço de transporte", informando o número do CT-e OS emitido com erro e o motivo; (Revogada pelo Decreto nº 32.137, de 2022, com vigência a partir de 07/11/2022)
-
-c) após a emissão do documento referido na alínea "b" deste inciso, o transportador emitirá um CT-e OS substituto, referenciando o CT-e OS emitido com erro e consignando a expressão "Este documento substitui o CT-e OS nº XXXXXXX, Série XXX, Data dd/mm/aaaa, em virtude de (especificar o motivo do erro)".
+~~c) após a emissão do documento referido na alínea "b" deste inciso, o transportador emitirá um CT-e OS substituto, referenciando o CT-e OS emitido com erro e consignando a expressão "Este documento substitui o CT-e OS nº XXXXXXX, Série XXX, Data dd/mm/aaaa, em virtude de (especificar o motivo do erro)".~~
 
 c) após o registro do evento referido na alínea “a” deste inciso, o transportador emitirá um CT-e OS substituto, referenciando o CT-e OS emitido com erro e consignando a expressão "Este documento substitui o CT-e OS número e data em virtude de (especificar o motivo do erro)”. (Ajustes SINIEF 36/19 e 24/22) (Redação dada pelo Decreto nº 32.137, de 2022, com vigência a partir de 07/11/2022)
 
 **§ 1º** O transportador poderá utilizar-se do eventual crédito decorrente do procedimento previsto neste artigo somente após a emissão do CT-e OS substituto.
 
-**§ 2º** Na hipótese em que a legislação vedar o destaque do imposto pelo tomador contribuinte do ICMS, deverá ser adotado o procedimento previsto no inciso II do caput deste artigo, substituindo-se a declaração prevista na alínea “a” do inciso II do caput deste artigo por documento fiscal emitido pelo tomador que deverá indicar, no campo "Informações Adicionais", a base de cálculo, o imposto destacado e o número do CT-e OS emitido com erro. : (Revogado pelo Decreto nº 32.137, de 2022, com vigência a partir de 07/11/2022)
+~~**§ 2º** Na hipótese em que a legislação vedar o destaque do imposto pelo tomador contribuinte do ICMS, deverá ser adotado o procedimento previsto no inciso II do caput deste artigo, substituindo-se a declaração prevista na alínea “a” do inciso II do caput deste artigo por documento fiscal emitido pelo tomador que deverá indicar, no campo "Informações Adicionais", a base de cálculo, o imposto destacado e o número do CT-e OS emitido com erro~~. : (Revogado pelo Decreto nº 32.137, de 2022, com vigência a partir de 07/11/2022)
 
 **§ 3º** O disposto neste artigo não se aplica nas hipóteses de erro passível de correção mediante CC-e ou emissão de documento fiscal complementar.
 
-**§ 4º** Para cada CT-e OS emitido com erro somente é possível a emissão de um CT-e OS de anulação e um substituto, que não poderão ser cancelados.
+~~**§ 4º** Para cada CT-e OS emitido com erro somente é possível a emissão de um CT-e OS de anulação e um substituto, que não poderão ser cancelados.~~
 
 **§ 4º** Para cada CT-e OS emitido com erro somente é possível a emissão de um CT-e OS substituto, que não poderá ser cancelado. (Ajustes SINIEF 36/19 e 24/22) (Redação dada pelo Decreto nº 32.137, de 2022, com vigência a partir de 07/11/2022)
 
-**§ 5º** O prazo para autorização do CT-e OS de anulação assim como o respectivo CT-e OS de substituição será de 60 (sessenta) dias contados da data da autorização de uso do CT-e OS a ser corrigido.
+~~**§ 5º** O prazo para autorização do CT-e OS de anulação assim como o respectivo CT-e OS de substituição será de 60 (sessenta) dias contados da data da autorização de uso do CT-e OS a ser corrigido.~~
 
 **§ 5º** O prazo para autorização do CT-e OS de Substituição será de 60 (sessenta) dias contados da data da autorização de uso do CT-e a ser corrigido. (Ajustes SINIEF 36/19 e 24/22) (Redação dada pelo Decreto nº 32.137, de 2022, com vigência a partir de 07/11/2022)
 
-**§ 6º** O prazo para emissão do documento de anulação de valores ou do registro do evento citado na alínea “a” do inciso III do caput deste artigo será de 45 (quarenta e cinco) dias contados da data da autorização de uso do CT-e OS a ser corrigido.
+~~**§ 6º** O prazo para emissão do documento de anulação de valores ou do registro do evento citado na alínea “a” do inciso III do caput deste artigo será de 45 (quarenta e cinco) dias contados da data da autorização de uso do CT-e OS a ser corrigido.~~
 
 **§ 6º** O prazo para registro do evento citado na alínea “a” do inciso III do caput deste artigo será de 45 (quarenta e cinco) dias contados da data da autorização de uso do CT-e OS a ser corrigido. (Ajustes SINIEF 36/19 e 24/22) (Redação dada pelo Decreto nº 32.137, de 2022, com vigência a partir de 07/11/2022)
 
-**§ 7º** O tomador do serviço não contribuinte, alternativamente à declaração mencionada na alínea “a” do inciso II do caput deste artigo, poderá registrar o evento relacionado na alínea “a” do inciso III, também do caput deste artigo. (Ajuste SINIEF 36/19)
+~~**§ 7º** O tomador do serviço não contribuinte, alternativamente à declaração mencionada na alínea “a” do inciso II do caput deste artigo, poderá registrar o evento relacionado na alínea “a” do inciso III, também do caput deste artigo. (Ajuste SINIEF 36/19)~~
 
 **§ 7º** O tomador do serviço não contribuinte poderá registrar o evento relacionado na alínea “a” do inciso III do caput deste artigo. (Ajustes SINIEF 36/19 e 24/22) (Redação dada pelo Decreto nº 32.137, de 2022, com vigência a partir de 07/11/2022)
 
@@ -4282,15 +5110,15 @@ Da Consulta
 
 **§ 2º** A consulta prevista no caput deste artigo poderá ser efetuada pelo interessado, mediante informação da chave de acesso do CT-e OS.
 
-**§ 3º** A consulta prevista no caput deste artigo poderá ser subsidiariamente, no ambiente nacional disponibilizado pela RFB ou pela SVRS.
-
-efetuada
-
-também,
+**§ 3º** A consulta prevista no caput deste artigo poderá ser efetuada também, subsidiariamente, no ambiente nacional disponibilizado pela RFB ou pela SVRS.
 
 **§ 4º** A disponibilização completa dos campos exibidos na consulta de que trata o caput deste artigo será por meio de acesso restrito e vinculada à relação do consulente com a prestação descrita no CT-e OS consultado, nos termos do MOC-CT-e.
 
-**§ 5º** A relação do consulente com a operação descrita no CT-e OS consultado a que se refere o § 4º deste artigo deve ser identificada por meio de certificado digital ou de acesso identificado do consulente ao portal da Secretaria de Estado da Tributação (SET) ou ao ambiente nacional disponibilizado pela RFB. (Ajuste SINIEF 36/19) Subseção XIII Dos Eventos
+**§ 5º** A relação do consulente com a operação descrita no CT-e OS consultado a que se refere o § 4º deste artigo deve ser identificada por meio de certificado digital ou de acesso identificado do consulente ao portal da Secretaria de Estado da Tributação (SET) ou ao ambiente nacional disponibilizado pela RFB. (Ajuste SINIEF 36/19)
+
+Subseção XIII
+
+Dos Eventos
 
 **Art. 150.** A ocorrência de fatos relacionados com um CT-e OS denomina-se “Evento do CT-e OS”. (Ajuste SINIEF 36/19)
 
@@ -4298,21 +5126,21 @@ também,
 
 I - Cancelamento;
 
-II - Carta de Correção EletrônicaCC-e;
+II - Carta de Correção Eletrônica- CC-e;
 
 III - Autorizado CT-e OS Complementar, registro de que o CT-e OS foi referenciado em um CT-e OS complementar;
 
-IV - Cancelado CT-e OS Complementar, registro de que houve o cancelamento de um CTe OS complementar que referencia o CT-e OS original;
+IV - Cancelado CT-e OS Complementar, registro de que houve o cancelamento de um CT-e OS complementar que referencia o CT-e OS original;
 
 V - Autorizado CT-e OS de Substituição, registro de que este CT-e OS foi referenciado em um CT-e OS de substituição;
 
-VI - Autorizado CT-e OS de Anulação, registro de que este CT-e OS foi referenciado em um CT-e OS de anulação; : (Revogado pelo Decreto nº 32.137, de 2022)
+~~VI - Autorizado CT-e OS de Anulação, registro de que este CT-e OS foi referenciado em um CT-e OS de anulação;~~ : (Revogado pelo Decreto nº 32.137, de 2022)
 
 VII - Prestação de serviço em desacordo com o informado no CT-e OS, manifestação do tomador de serviço declarando que a prestação descrita do CT-e OS não foi descrita conforme acordado;
 
 VIII - Manifestação do Fisco, registro realizado pela autoridade fiscal com referência ao conteúdo ou à situação do CT-e OS;
 
-IX - Informações da GTV, registro das informações constantes nas Guias de Transporte de Valores - GTV; (Revogado pelo Decreto nº 33.005, de 2023, a partir de 1/10/2023)
+~~IX - Informações da GTV, registro das informações constantes nas Guias de Transporte de Valores - GTV;~~ (Revogado pelo Decreto nº 33.005, de 2023, a partir de 1/10/2023)
 
 X - a partir de 1º de outubro de 2023, cancelamento da prestação de serviço em desacordo, registro de que houve o cancelamento do evento de prestação de serviço em desacordo pelo tomador. (Ajustes SINIEF 36/19 e 21/23) (Incluído pelo Decreto nº 33.005, de 2023)
 
@@ -4340,7 +5168,11 @@ II - pelo tomador do serviço do CT-e OS, o evento “prestação de serviço em
 
 **§ 6º** A administração tributária pode registrar os eventos previstos nos incisos III, IV, V, VI e VIII, do § 1º deste artigo. (Ajuste SINIEF 36/19)
 
-**Art. 151.** A Secretaria de Estado da Tributação (SET) disponibilizará, às empresas autorizadas à emissão de CT-e OS, consulta eletrônica referente à situação cadastral dos contribuintes do ICMS deste Estado, conforme padrão estabelecido no MOC-CT-e. (Ajuste SINIEF 36/19) Subseção XIV Das Disposições Finais
+**Art. 151.** A Secretaria de Estado da Tributação (SET) disponibilizará, às empresas autorizadas à emissão de CT-e OS, consulta eletrônica referente à situação cadastral dos contribuintes do ICMS deste Estado, conforme padrão estabelecido no MOC-CT-e. (Ajuste SINIEF 36/19)
+
+Subseção XIV
+
+Das Disposições Finais
 
 **Art. 152.** Aplicam-se ao CT-e OS, no que couber, as normas do Convênio SINIEF 06/89 e demais disposições tributárias relativas a cada modal. (Ajuste SINIEF 36/19)
 
@@ -4356,9 +5188,17 @@ II - pelo tomador do serviço do CT-e OS, o evento “prestação de serviço em
 
 **§ 3º** A aplicação reiterada de suspensões, conforme especificado no MOC, poderá determinar o bloqueio do acesso do contribuinte ao ambiente autorizador.
 
-**§ 4º** O restabelecimento do acesso aos ambientes autorizadores ao contribuinte que tenha sofrido o bloqueio dependerá de liberação realizada pela Secretaria de Estado da Tributação (SET). (Ajustes SINIEF 36/19 e 34/20) Seção III Do Manifesto Eletrônico de Documentos Fiscais (MDF-e) Subseção I Das Disposições Gerais
+**§ 4º** O restabelecimento do acesso aos ambientes autorizadores ao contribuinte que tenha sofrido o bloqueio dependerá de liberação realizada pela Secretaria de Estado da Tributação (SET). (Ajustes SINIEF 36/19 e 34/20)
 
-**Art. 156.** O Manifesto Eletrônico de Documentos Fiscais (MDF-e), modelo 58, previsto no inciso XXIX do caput do art. 1º deste Anexo, é o documento fiscal eletrônico, de existência apenas digital, cuja validade jurídica é garantida pela assinatura digital do emitente e Autorização de Uso de MDF-e pela administração tributária que deve ser utilizado pelos contribuintes do ICMS em substituição ao Manifesto de Carga, modelo 25. (Ajuste SINIEF 21/10)
+Seção III
+
+Do Manifesto Eletrônico de Documentos Fiscais (MDF-e)
+
+Subseção I
+
+Das Disposições Gerais
+
+~~**Art. 156.** O Manifesto Eletrônico de Documentos Fiscais (MDF-e), modelo 58, previsto no inciso XXIX do caput do art. 1º deste Anexo, é o documento fiscal eletrônico, de existência apenas digital, cuja validade jurídica é garantida pela assinatura digital do emitente e Autorização de Uso de MDF-e pela administração tributária que deve ser utilizado pelos contribuintes do ICMS em substituição ao Manifesto de Carga, modelo 25. (Ajuste SINIEF 21/10)~~
 
 **Art. 156.** O Manifesto Eletrônico de Documentos Fiscais (MDF-e), modelo 58, previsto no inciso XXIX do caput do art. 1º deste Anexo, é o documento fiscal eletrônico, de existência apenas digital, cuja validade jurídica é garantida por uma assinatura eletrônica qualificada e pela autorização de uso por parte da administração tributária. (Ajustes SINIEF 21/10 e 23/22) (Nova redação pelo Decreto nº 32.137, de 2022, com vigência a partir de 07/11/2022)
 
@@ -4366,7 +5206,11 @@ II - pelo tomador do serviço do CT-e OS, o evento “prestação de serviço em
 
 I - ao CPF do contribuinte ou CNPJ de qualquer dos estabelecimentos do contribuinte; ou
 
-II - a Provedor de Serviços de Pedido de Autorização de Uso contratado pelo contribuinte, nos termos do Ajuste SINIEF nº 9, de 2022. (Ajustes SINIEF 21/10 e 23/22) Subseção II Da Emissão
+II - a Provedor de Serviços de Pedido de Autorização de Uso contratado pelo contribuinte, nos termos do Ajuste SINIEF nº 9, de 2022. (Ajustes SINIEF 21/10 e 23/22)
+
+Subseção II
+
+Da Emissão
 
 **Art. 157.** O MDF-e deverá ser emitido com base em leiaute estabelecido no Manual de Orientação do Contribuinte (MOC-MDF-e), por meio de software desenvolvido ou adquirido pelo contribuinte, devendo, no mínimo: (Ajustes SINIEF 21/10 e 24/17)
 
@@ -4388,7 +5232,13 @@ V - ser assinado digitalmente pelo emitente, com certificação digital realizad
 
 **§ 4º** A responsabilidade pela informação de que trata o § 3º será atribuída ao emitente do MDF-e, nos termos do art. 158. (Ajuste SINIEF 3/26) (Incluído pelo Decreto nº 35.463, de 2026)
 
-**Art. 158.** O MDF-e deve ser emitido: (Ajustes SINIEF 21/10 e 09/15)
+**Art. 157-A.** A partir de 1º de novembro de 2026, as especificações e os critérios técnicos necessários para a integração entre o Portal da Secretaria de Estado da Fazenda – SEFAZ e os sistemas de informações das empresas emissoras de MDF-e são definidos no MOC do MDF-e. (Ajustes SINIEF 21/10 e 32/26) (Incluído pelo Decreto nº 36.041, de 2026)
+
+**§ 1º** Nota técnica publicada no Portal Nacional do Manifesto Eletrônico de Documentos Fiscais – MDF-e poderá esclarecer questões referentes ao Manual de Integração MDF-e - Contribuinte.
+
+**§ 2º** A versão online do MOC do MDF-e é disponibilizada, em meio eletrônico, pelo Estado do Paraná. (Ajustes SINIEF 21/10 e 32/26) (Incluído pelo Decreto nº 36.041, de 2026)
+
+~~**Art. 158.** O MDF-e deve ser emitido: (Ajustes SINIEF 21/10 e 09/15)~~
 
 **Art. 158.** O MDF-e deverá ser emitido no término do carregamento e antes do início do transporte: (Ajustes SINIEF 21/10 e 45/23) (Redação dada pelo Decreto nº 33.327, de 2024)
 
@@ -4398,19 +5248,19 @@ II - pelo contribuinte emitente de NF-e, modelo 55, no transporte de bens ou mer
 
 **§ 1º** O MDF-e deve ser emitido nas situações descritas no caput deste artigo, e sempre que haja transbordo, redespacho, subcontratação ou substituição do veículo, de contêiner ou inclusão de novas mercadorias ou documentos fiscais, bem como na hipótese de retenção imprevista de parte da carga transportada.
 
-**§ 2º** Deverão ser emitidos tantos MDF-e distintos quantas forem as unidades federadas de descarregamento, agregando, por MDF-e, os documentos referentes às cargas a serem descarregadas em cada uma delas. (Ajustes SINIEF 21/10 e 20/14)
+~~**§ 2º** Deverão ser emitidos tantos MDF-e distintos quantas forem as unidades federadas de descarregamento, agregando, por MDF-e, os documentos referentes às cargas a serem descarregadas em cada uma delas. (Ajustes SINIEF 21/10 e 20/14)~~
 
-**§ 2º** Deverão ser emitidos tantos MDF-e distintos quantas forem as unidades federadas de descarregamento, agregando, por MDF-e, os documentos referentes às cargas a serem descarregadas em cada uma delas, exceto quando o transporte for: (Ajustes SINIEF nºs 21/10 e 26/24) (Redação dada pelo Decreto nº 34.283, de 2024)
+~~**§ 2º** Deverão ser emitidos tantos MDF-e distintos quantas forem as unidades federadas de descarregamento, agregando, por MDF-e, os documentos referentes às cargas a serem descarregadas em cada uma delas, exceto quando o transporte for: (Ajustes SINIEF nºs 21/10 e 26/24)~~ (Redação dada pelo Decreto nº 34.283, de 2024)
 
 **§ 2º** Deverá ser emitido um MDF-e distinto para cada unidade federada de descarregamento, agregando, em cada MDF-e, os documentos referentes às cargas destinadas à respectiva unidade federada. (Ajustes SINIEF 21/10 e 27/25) (Redação dada pelo Decreto nº 35.160, de 2025)
 
 **§ 2º** A partir 1º de junho de 2026, deve ser emitido um MDF-e distinto para cada unidade federada de descarregamento, agregando, em cada MDF-e, os documentos referentes às cargas a serem descarregadas em cada uma delas. (Ajustes SINIEF 21/10 e 5/26) (Redação dada pelo Decreto nº 35.661, de 2026)
 
-I - de carga própria, acobertada por NF-e, e carga de terceiros, acobertada por CT-e; (Incluído pelo Decreto nº 34.283, de 2024) (Revogado pelo Decreto nº 35.160, de 2025)
+~~I - de carga própria, acobertada por NF-e, e carga de terceiros, acobertada por CT-e; (Incluído pelo Decreto nº 34.283, de 2024)~~ (Revogado pelo Decreto nº 35.160, de 2025)
 
-II - realizado por Transportador Autônomo de Cargas acobertado por MDF-e emitido por diferentes contratantes. (Ajustes SINIEF nºs 21/10 e 26/24) (Incluído pelo Decreto nº 34.283, de 2024) (Revogado pelo Decreto nº 35.160, de 2025)
+~~II - realizado por Transportador Autônomo de Cargas acobertado por MDF-e emitido por diferentes contratantes. (Ajustes SINIEF nºs 21/10 e 26/24)~~ (Incluído pelo Decreto nº 34.283, de 2024) (Revogado pelo Decreto nº 35.160, de 2025)
 
-§ 2º-A A Excepcionalmente ao disposto no § 2º, poderá ser emitido mais de um MDF-e pela unidade federada de descarregamento, quando o transporte: (Incluído dada pelo Decreto nº 35.160, de 2025)
+**§ 2º-A** A Excepcionalmente ao disposto no § 2º, poderá ser emitido mais de um MDF-e pela unidade federada de descarregamento, quando o transporte: (Incluído dada pelo Decreto nº 35.160, de 2025)
 
 I - envolver, simultaneamente, carga própria, acobertada por NF-e, e carga de terceiros, acobertada por CT-e;
 
@@ -4442,9 +5292,13 @@ a) Microempreendedor Individual (MEI) de que trata o art. 18-A da Lei Complement
 
 b) pessoa física ou jurídica não inscrita no cadastro de contribuintes do ICMS;
 
-c) produtor rural, acobertadas por Nota Fiscal Avulsa Eletrônica (NFA-e), modelo 55;
+~~c) produtor rural, acobertadas por Nota Fiscal Avulsa Eletrônica (NFA-e), modelo 55;~~
 
-c) produtor rural, acobertadas por: (Redação dada pelo Decreto nº 32.394, de 2023) 1. Nota Fiscal Avulsa Eletrônica - NFA-e, modelo 55; 2. Nota Fiscal Eletrônica - NF-e, modelo 55, emitida por meio do Regime Especial Nota Fiscal Fácil; (Ajustes SINIEF 21/10 e 48/22)
+c) produtor rural, acobertadas por: (Redação dada pelo Decreto nº 32.394, de 2023)
+
+1. Nota Fiscal Avulsa Eletrônica - NFA-e, modelo 55;
+
+2. Nota Fiscal Eletrônica - NF-e, modelo 55, emitida por meio do Regime Especial Nota Fiscal Fácil; (Ajustes SINIEF 21/10 e 48/22)
 
 d) contratante do serviço de transporte, nos casos em que o transportador autônomo de cargas emita o MDF-e pelo Regime Especial Nota Fiscal Fácil, na forma prevista no Ajuste SINIEF 37/19; (Ajustes SINIEF 21/10 e 08/21)
 
@@ -4460,13 +5314,15 @@ d) contratante do serviço de transporte, nos casos em que o transportador autô
 
 **Art. 160.** O arquivo digital do MDF-e só poderá ser utilizado como documento fiscal após ter seu uso autorizado por meio de Autorização de Uso do MDF-e, nos termos do inciso II do caput do art. 162 deste Anexo. (Ajuste SINIEF 21/10)
 
-**§ 1º** Ainda que formalmente regular, será considerado documento fiscal inidôneo o MDFe que tiver sido emitido ou utilizado com dolo, fraude, simulação ou erro, que possibilite, mesmo que a terceiro, o não pagamento do imposto ou qualquer outra vantagem indevida.
+**§ 1º** Ainda que formalmente regular, será considerado documento fiscal inidôneo o MDF-e que tiver sido emitido ou utilizado com dolo, fraude, simulação ou erro, que possibilite, mesmo que a terceiro, o não pagamento do imposto ou qualquer outra vantagem indevida.
 
-**§ 2º** Para os efeitos fiscais, os vícios de que trata o § 1º deste artigo atingem também o respectivo DAMDFE, impresso nos termos desta Seção, que também será considerado documento fiscal inidôneo. (Ajuste SINIEF 21/10)
+~~**§ 2º** Para os efeitos fiscais, os vícios de que trata o § 1º deste artigo atingem também o respectivo DAMDFE, impresso nos termos desta Seção, que também será considerado documento fiscal inidôneo. (Ajuste SINIEF 21/10)~~
 
 **§ 2º** Para os efeitos fiscais, os vícios de que trata o § 1º atingem também o respectivo DAMDFE, que será considerado inidôneo. (Ajustes SINIEF 21/10 e 48/22) (Redação dada pelo Decreto nº 32.394, de 2023, efeitos a partir de 1º/01/2023)
 
-Subseção III Da Autorização
+Subseção III
+
+Da Autorização
 
 **Art. 161.** Previamente à concessão da Autorização de Uso do MDF-e, a administração tributária competente analisará, no mínimo, os seguintes elementos: (Ajuste SINIEF 21/10)
 
@@ -4516,13 +5372,13 @@ II - a unidade federada que esteja indicada como percurso;
 
 III - Superintendência da Zona Franca de Manaus (SUFRAMA), se o descarregamento for localizado nas áreas incentivadas;
 
-IV - Agência Nacional de Transportes Terrestres (ANTT), no desempenho de suas atividades regulatórias do transporte rodoviário de cargas. (Ajustes SINIEF 21/10 e 23/19)
+~~IV - Agência Nacional de Transportes Terrestres (ANTT), no desempenho de suas atividades regulatórias do transporte rodoviário de cargas. (Ajustes SINIEF 21/10 e 23/19)~~
 
 IV - a Agência Nacional de Transportes Terrestres (ANTT), no desempenho de suas atividades regulatórias do transporte rodoviário e ferroviário de cargas; (Ajustes SINIEF 21/10 e 23/23) (Redação dada pelo Decreto nº 33.005, de 2023)
 
 V - a Secretaria Especial da Receita Federal do Brasil (RFB), no desempenho de suas atividades e nas inter-relações com órgãos públicos de controle do contrabando e descaminho. (Ajustes SINIEF 21/10 e 01/2020)
 
-**Parágrafo único.** As informações dos MDF-e que acobertam o transporte rodoviário de cargas, de interesse da Agência Nacional de Transportes Terrestres (ANTT), serão fornecidas mediante o mascaramento das chaves de acesso dos documentos vinculados, por meio da infraestrutura da Sefaz Virtual do Rio Grande do Sul, respeitadas as condições para preservação do sigilo fiscal, nos termos dos arts. 197 e 198 do Código Tributário Nacional. (Ajustes SINIEF 21/10 e 23/19) (Revogado pelo Decreto nº 33.005, de 2023)
+~~**Parágrafo único.** As informações dos MDF-e que acobertam o transporte rodoviário de cargas, de interesse da Agência Nacional de Transportes Terrestres (ANTT), serão fornecidas mediante o mascaramento das chaves de acesso dos documentos vinculados, por meio da infraestrutura da Sefaz Virtual do Rio Grande do Sul, respeitadas as condições para preservação do sigilo fiscal, nos termos dos arts. 197 e 198 do Código Tributário Nacional. (Ajustes SINIEF 21/10 e 23/19)~~ (Revogado pelo Decreto nº 33.005, de 2023)
 
 **§ 1º** As informações dos MDF-e que acobertam o transporte rodoviário de cargas, de interesse da Agência Nacional de Transportes Terrestres (ANTT), serão fornecidas mediante o mascaramento das chaves de acesso dos documentos vinculados, por meio da infraestrutura da Sefaz Virtual do Rio Grande do Sul, respeitadas as condições para preservação do sigilo fiscal, nos termos dos arts. 197 e 198 do Código Tributário Nacional. (Ajustes SINIEF 21/10 e 23/19) (Incluído pelo Decreto nº 33.005, de 2023)
 
@@ -4536,29 +5392,37 @@ V - a Secretaria Especial da Receita Federal do Brasil (RFB), no desempenho de s
 
 **§ 3º** A aplicação reiterada de suspensões, conforme especificado no MOC, poderá determinar o bloqueio do acesso do contribuinte ao ambiente autorizador.
 
-**§ 4º** O restabelecimento do acesso aos ambientes autorizadores ao contribuinte que tenha sofrido o bloqueio dependerá de liberação realizada pela Secretaria de Estado da Tributação (SET). (Ajustes SINIEF 21/10 e 35/20) Subseção IV Da Contingência
+**§ 4º** O restabelecimento do acesso aos ambientes autorizadores ao contribuinte que tenha sofrido o bloqueio dependerá de liberação realizada pela Secretaria de Estado da Tributação (SET). (Ajustes SINIEF 21/10 e 35/20)
+
+Subseção IV
+
+Da Contingência
 
 **Art. 165.** Quando em decorrência de problemas técnicos não for possível transmitir o arquivo do MDF-e para esta Secretaria, ou obter resposta à solicitação de Autorização de Uso do MDF-e, o contribuinte poderá operar em contingência, gerando novo arquivo indicando o tipo de emissão como contingência, conforme definições constantes no MOC-MDF-e, e adotar as seguintes medidas: (Ajuste SINIEF 21/10 e 15/12)
 
-I - imprimir o DAMDFE em papel comum constando no corpo a expressão: “Contingência”;
+I - imprimir o DAMDFE em papel comum constando no corpo a expressão: “Contingência”;
 
-II - transmitir o MDF-e imediatamente após a cessação dos problemas técnicos que impediram a sua transmissão ou recepção da Autorização de Uso do MDF-e, respeitado o prazo máximo previsto no MOC-MDF-e; (Ajuste SINIEF 21/10 e 15/12)
+~~II - transmitir o MDF-e imediatamente após a cessação dos problemas técnicos que impediram a sua transmissão ou recepção da Autorização de Uso do MDF-e, respeitado o prazo máximo previsto no MOC-MDF-e; (Ajuste SINIEF 21/10 e 15/12)~~
 
 II - transmitir o MDF-e imediatamente após a cessação dos problemas técnicos que impediram a sua transmissão ou recepção da Autorização de Uso do MDF-e, respeitado o prazo máximo de 168 (cento e sessenta e oito) horas, contadas a partir da emissão do MDF-e. (Ajustes SINIEF 21/10 e 12/13) (Redação dada pelo Decreto nº 33.349, de 2024)
 
 III - se o MDF-e transmitido nos termos do inciso II do caput deste artigo vier a ser rejeitado pela administração tributária, o contribuinte deverá:
 
-a) sanar a irregularidade que motivou a rejeição e regerá o arquivo com a mesma numeração e série;
+~~a) sanar a irregularidade que motivou a rejeição e regerá o arquivo com a mesma numeração e série;~~
 
 a) sanar a irregularidade que motivou a rejeição e regerar o arquivo com a mesma numeração e série, mantendo o mesmo tipo de emissão do documento original; (Ajustes SINIEF 21/10 e 12/13) (Redação dada pelo Decreto nº 33.349, de 2024)
 
-b) solicitar nova Autorização de Uso do MDF-e. (Ajuste SINIEF 21/10)
+solicitar nova Autorização de Uso do MDF-e. (Ajuste SINIEF 21/10)
 
 **§ 1º** Considera-se emitido o MDF-e em contingência no momento da impressão do respectivo DAMDFE em contingência, tendo como condição resolutória a sua autorização de uso. (Ajustes SINIEF 21/10 e 12/13) (Incluído pelo Decreto nº 33.349, de 2024)
 
-**§ 2º** É vedada a reutilização, em contingência, de número do MDF-e transmitido com tipo de emissão normal. (Ajustes SINIEF 21/10 e 12/13) (Incluído pelo Decreto nº 33.349, de 2024) Subseção V Do Cancelamento
+**§ 2º** É vedada a reutilização, em contingência, de número do MDF-e transmitido com tipo de emissão normal. (Ajustes SINIEF 21/10 e 12/13) (Incluído pelo Decreto nº 33.349, de 2024)
 
-**Art. 166.** Após a concessão de Autorização de Uso do MDF-e, o emitente poderá solicitar o cancelamento do MDF-e, desde que não tenha iniciado o transporte, observadas as demais normas da legislação pertinente. (Ajustes SINIEF 21/10 e 15/12)
+Subseção V
+
+Do Cancelamento
+
+~~**Art. 166.** Após a concessão de Autorização de Uso do MDF-e, o emitente poderá solicitar o cancelamento do MDF-e, desde que não tenha iniciado o transporte, observadas as demais normas da legislação pertinente. (Ajustes SINIEF 21/10 e 15/12)~~
 
 **Art. 166.** Após a concessão de Autorização de Uso do MDF-e, o emitente poderá solicitar o cancelamento do MDF-e em prazo não superior a 24 (vinte e quatro) horas, contado do momento em que foi concedida a Autorização de Uso do MDF-e, desde que não tenha iniciado o transporte, observadas as demais normas da legislação pertinente. (Ajustes SINIEF 21/10 e 12/13) (Redação dada pelo Decreto nº 33.349, de 2024)
 
@@ -4566,7 +5430,7 @@ b) solicitar nova Autorização de Uso do MDF-e. (Ajuste SINIEF 21/10)
 
 **§ 2º** Para cada MDF-e a ser cancelado deverá ser solicitado um Pedido de Cancelamento de MDF-e distinto, atendido ao leiaute estabelecido no MOC-MDF-e.
 
-**§ 3º** O Pedido de Cancelamento de MDF-e deverá ser assinado pelo emitente com assinatura digital certificada por entidade credenciada pela Infraestrutura de Chaves Públicas Brasileira ICP-Brasil, contendo o CNPJ do estabelecimento emitente ou da matriz, a fim de garantir a autoria do documento digital.
+**§ 3º** O Pedido de Cancelamento de MDF-e deverá ser assinado pelo emitente com assinatura digital certificada por entidade credenciada pela Infraestrutura de Chaves Públicas Brasileira - ICP-Brasil, contendo o CNPJ do estabelecimento emitente ou da matriz, a fim de garantir a autoria do documento digital.
 
 **§ 4º** A transmissão do Pedido de Cancelamento de MDF-e será efetivada via Internet, por meio de protocolo de segurança ou criptografia, podendo ser realizada por meio de software desenvolvido ou adquirido pelo contribuinte. (Ajustes SINIEF 21/10 e 24/17)
 
@@ -4574,7 +5438,11 @@ b) solicitar nova Autorização de Uso do MDF-e. (Ajuste SINIEF 21/10)
 
 **§ 6º** Cancelado o MDF-e, a administração tributária que o cancelou deverá disponibilizar os respectivos eventos de Cancelamento de MDF-e às unidades federadas envolvidas. (Ajustes SINIEF 21/10 e 15/12)
 
-**§ 7º** Poderá ser recepcionado o pedido de cancelamento de forma extemporânea. (Ajustes SINIEF 21/10 e 04/17) Subseção VI Da Inutilização de Número
+**§ 7º** Poderá ser recepcionado o pedido de cancelamento de forma extemporânea. (Ajustes SINIEF 21/10 e 04/17)
+
+Subseção VI
+
+Da Inutilização de Número
 
 **Art. 164.** O emitente deverá solicitar, mediante Pedido de Inutilização de Número do MDF-e, até o 10º (décimo) dia do mês subsequente, a inutilização de números de MDF-e não utilizados, na eventualidade de quebra de sequência da numeração do MDF-e. (Ajuste SINIEF 21/10)
 
@@ -4582,7 +5450,11 @@ b) solicitar nova Autorização de Uso do MDF-e. (Ajuste SINIEF 21/10)
 
 **§ 2º** A transmissão do Pedido de Inutilização de Número do MDF-e, será efetivada via Internet, por meio de protocolo de segurança ou criptografia.
 
-**§ 3º** A cientificação do resultado do Pedido de Inutilização de Número do MDF-e será feita mediante protocolo disponibilizado ao transmissor, via Internet, contendo, conforme o caso, o número do MDF-e, a data e a hora do recebimento da solicitação pela administração tributária da unidade federada do contribuinte emitente e o número do protocolo, autenticado mediante assinatura digital que poderá ser gerada com certificação digital da administração tributária ou outro mecanismo de confirmação de recebimento. (Ajuste SINIEF 21/10). Subseção VII Dos Eventos
+**§ 3º** A cientificação do resultado do Pedido de Inutilização de Número do MDF-e será feita mediante protocolo disponibilizado ao transmissor, via Internet, contendo, conforme o caso, o número do MDF-e, a data e a hora do recebimento da solicitação pela administração tributária da unidade federada do contribuinte emitente e o número do protocolo, autenticado mediante assinatura digital que poderá ser gerada com certificação digital da administração tributária ou outro mecanismo de confirmação de recebimento. (Ajuste SINIEF 21/10).
+
+Subseção VII
+
+Dos Eventos
 
 **Art. 168.** A ocorrência de fatos relacionados com um MDF-e denomina-se “Evento do MDF-e”. (Ajustes SINIEF 21/10 e 20/14)
 
@@ -4620,15 +5492,19 @@ III - Inclusão de Motorista; e
 
 IV - inclusão de Documento Fiscal Eletrônico.
 
-**§ 4º** Sempre que houver troca, substituição ou inclusão de motorista, deverá ser registrado o evento de inclusão de motorista, conforme disposto no MOCMDF-e.
+**§ 4º** Sempre que houver troca, substituição ou inclusão de motorista, deverá ser registrado o evento de inclusão de motorista, conforme disposto no MOC- MDF-e.
 
 **§ 5º** Incluído o motorista, a administração tributária que autorizou o evento deverá disponibilizá-lo às unidades federadas envolvidas. (Ajustes SINIEF 21/10 e 20/14)
 
-**§ 6º** Na hipótese estabelecida no § 8º do art. 158 deste Anexo, o emitente deverá registrar o evento “Inclusão de Documento Fiscal Eletrônico”, conforme disposto no MOC - MDF-e. (Ajuste SINIEF 21/10 e 21/18) Subseção VIII Do Encerramento
+**§ 6º** Na hipótese estabelecida no § 8º do art. 158 deste Anexo, o emitente deverá registrar o evento “Inclusão de Documento Fiscal Eletrônico”, conforme disposto no MOC - MDF-e. (Ajuste SINIEF 21/10 e 21/18)
+
+Subseção VIII
+
+Do Encerramento
 
 **Art. 169.** O encerramento é o ato que estabelece o fim da vigência do MDF-e, por meio do registro do evento, conforme disposto no Manual de Orientação do Contribuinte (MDF-e), e deverá ocorrer:
 
-I - após o final do percurso descrito no documento;
+~~I - após o final do percurso descrito no documento;~~
 
 I - ao término do último descarregamento descrito no documento; (Ajustes SINIEF 21/10 e 45/23) (Redação dada pelo Decreto nº 33.327, de 2024)
 
@@ -4642,7 +5518,11 @@ IV - no caso de inclusão de novas mercadorias para a mesma UF de descarregament
 
 **§ 2º** Encerrado o MDF-e, a administração tributária que autorizou o evento de encerramento ou o tenha encerrado de ofício deverá disponibilizá-lo às unidades federadas envolvidas. (Ajustes SINIEF 21/10 e 04/18)
 
-**§ 3º** O MDF-e pode ser encerrado pelo transportador declarado no documento quando, ocorridas as situações descritas nos incisos do caput deste artigo, o emitente não tenha providenciado o encerramento, ficando o transportador responsável pelos efeitos jurídicos deste evento. (Ajustes SINIEF 21/10 e 45/23) (Incluído pelo Decreto nº 33.327, de 2024) Subseção IX Do Documento Auxiliar do MDF-e (DAMDFE)
+**§ 3º** O MDF-e pode ser encerrado pelo transportador declarado no documento quando, ocorridas as situações descritas nos incisos do caput deste artigo, o emitente não tenha providenciado o encerramento, ficando o transportador responsável pelos efeitos jurídicos deste evento. (Ajustes SINIEF 21/10 e 45/23) (Incluído pelo Decreto nº 33.327, de 2024)
+
+Subseção IX
+
+Do Documento Auxiliar do MDF-e (DAMDFE)
 
 **Art. 170.** O Documento Auxiliar do MDF-e (DAMDFE) previsto no inciso XXX do caput do art. 1º deste Anexo, tem a finalidade de acompanhar a carga durante o transporte e possibilitar ao fisco o controle dos documentos fiscais vinculados ao MDF-e. (Ajuste SINIEF 21/10 e 15/12)
 
@@ -4658,9 +5538,9 @@ III - poderá conter outros elementos gráficos, desde que não prejudiquem a le
 
 **§ 3º** As alterações de leiaute do DAMDFE permitidas são as previstas no Manual de Orientação do Contribuinte (MDF-e).
 
-**§ 4º** Na prestação de serviço de transporte de cargas, ficam permitidas a emissão do MDFe e a impressão do DAMDFE para os momentos abaixo indicados, relativamente:
+~~**§ 4º** Na prestação de serviço de transporte de cargas, ficam permitidas a emissão do MDF-e e a impressão do DAMDFE para os momentos abaixo indicados, relativamente:~~
 
-**§ 4º** Na prestação de serviço de transporte de cargas, ficam permitidas a emissão do MDFe e a impressão do DAMDFE, observado o §5º deste artigo, para os momentos abaixo indicados, relativamente: (Redação dada pelo Decreto nº 32.394, de 2023, efeitos a partir de 1º/01/2023)
+**§ 4º** Na prestação de serviço de transporte de cargas, ficam permitidas a emissão do MDF-e e a impressão do DAMDFE, observado o §5º deste artigo, para os momentos abaixo indicados, relativamente: (Redação dada pelo Decreto nº 32.394, de 2023, efeitos a partir de 1º/01/2023)
 
 I - ao modal aéreo, em até três horas após a decolagem da aeronave, ficando a carga retida, sob responsabilidade do transportador aéreo, até sua emissão; (Ajuste SINIEF 03/19)
 
@@ -4668,29 +5548,41 @@ II - à navegação de cabotagem, após a partida da embarcação, desde que a e
 
 III - ao modal ferroviário, no transporte de cargas fungíveis destinadas à formação de lote para exportação no âmbito do Porto Organizado de Santos, após a partida da composição, desde que a emissão e a correspondente impressão ocorram durante o transporte ou quando da chegada ao destino final da carga. (Ajustes SINIEF 21/10 e 23/21)
 
-**§ 5º** No transporte de cargas realizado no modal ferroviário, fica dispensada a impressão do DAMDFE, devendo ser disponibilizado em meio eletrônico, quando solicitado pelo fisco. (Ajustes SINIEF 21/10 e 04/17)
+~~**§ 5º** No transporte de cargas realizado no modal ferroviário, fica dispensada a impressão do DAMDFE, devendo ser disponibilizado em meio eletrônico, quando solicitado pelo fisco. (Ajustes SINIEF 21/10 e 04/17)~~
 
 **§ 5º** O DAMDFE poderá ser apresentado em meio eletrônico, seguindo a disposição gráfica especificada no MOC, exceto no caso de MDF-e emitido em contingência. (Ajustes SINIEF 21/10 e 48/22) (Redação dada pelo Decreto nº 32.394, de 2023, efeitos a partir de 1º/01/2023)
 
-**§ 6º** O disposto no § 5º deste artigo aplica-se também nas prestações internas de serviços de transportes de cargas. (Incluído pelo Decreto nº 32.137, de 2022, com vigência a partir de 07/11/2022) (Revogado pelo Decreto nº 32.394, de 2023, efeitos a partir de 1º/01/2023)
+~~**§ 6º** O disposto no § 5º deste artigo aplica-se também nas prestações internas de serviços de transportes de cargas.~~ (Incluído pelo Decreto nº 32.137, de 2022, com vigência a partir de 07/11/2022) (Revogado pelo Decreto nº 32.394, de 2023, efeitos a partir de 1º/01/2023)
 
-Subseção X Das Disposições Finais
+Subseção X
 
-**Art. 171.** Aplicam-se ao MDF-e, no que couber, as normas do Convênio SINIEF 06/89, e demais disposições tributárias que regulam cada modal. (Ajuste SINIEF 21/10) Seção IV Da Declaração de Conteúdo Eletrônica (DC-e) e a Declaração Auxiliar de Conteúdo Eletrônica (DACE) (Ajuste SINIEF 05/21) Subseção I Das Disposições Gerais
+Das Disposições Finais
 
-**Art. 172.** A partir de 1º de março de 2023, fica instituída a Declaração de Conteúdo eletrônica (DC-e) para ser utilizada no transporte de bens e mercadorias na hipótese de não ser exigida documentação fiscal. (Ajustes SINIEF 05/21 e 45/21)
+**Art. 171.** Aplicam-se ao MDF-e, no que couber, as normas do Convênio SINIEF 06/89, e demais disposições tributárias que regulam cada modal. (Ajuste SINIEF 21/10)
 
-**Art. 172.** A partir de 1º de março de 2024, fica instituída a Declaração de Conteúdo eletrônica (DC-e) para ser utilizada no transporte de bens e mercadorias na hipótese de não ser exigida documentação fiscal. (Ajustes SINIEF 05/21 e 56/22) (Redação dada pelo Decreto nº 32.394, de 2023)
+Seção IV
 
-**Art. 172.** A partir de 1º de março de 2025, fica instituída a Declaração de Conteúdo eletrônica (DC-e) para ser utilizada no transporte de bens e mercadorias na hipótese de não ser exigida documentação fiscal. (Ajustes SINIEF 5/21 e 48/23) (Redação dada pelo Decreto nº 33.327, de 2024)
+Da Declaração de Conteúdo Eletrônica (DC-e) e a Declaração Auxiliar de Conteúdo Eletrônica (DACE) (Ajuste SINIEF 05/21)
+
+Subseção I
+
+Das Disposições Gerais
+
+~~**Art. 172.** A partir de 1º de março de 2023, fica instituída a Declaração de Conteúdo eletrônica (DC-e) para ser utilizada no transporte de bens e mercadorias na hipótese de não ser exigida documentação fiscal. (Ajustes SINIEF 05/21 e 45/21)~~
+
+~~**Art. 172.** A partir de 1º de março de 2024, fica instituída a Declaração de Conteúdo eletrônica (DC-e) para ser utilizada no transporte de bens e mercadorias na hipótese de não ser exigida documentação fiscal. (Ajustes SINIEF 05/21 e 56/22)~~ (Redação dada pelo Decreto nº 32.394, de 2023)
+
+~~**Art. 172.** A partir de 1º de março de 2025, fica instituída a Declaração de Conteúdo eletrônica (DC-e) para ser utilizada no transporte de bens e mercadorias na hipótese de não ser exigida documentação fiscal. (Ajustes SINIEF 5/21 e 48/23)~~ (Redação dada pelo Decreto nº 33.327, de 2024)
 
 **Art. 172.** Fica instituída a Declaração de Conteúdo eletrônica – DC-e, para ser utilizada no transporte de bens e mercadorias na hipótese de não ser exigida documentação fiscal. (Ajustes SINIEF 5/21 e 48/23) (Redação dada pelo Decreto nº 35.160, de 2025)
 
+**Art. 172.** Fica instituída a Declaração de Conteúdo eletrônica – DC-e, para ser utilizada no transporte de bens e mercadorias na hipótese de não ser exigida outra documentação fiscal específica. (Ajustes SINIEF 5/21 e 35/26) (Redação dada pelo Decreto nº 36.041, de 2026)
+
 **Parágrafo único.** Considera-se DC-e o documento emitido e armazenado eletronicamente, de existência apenas digital, utilizada para documentar o transporte de bens e mercadorias, cuja validade jurídica é garantida pela autorização de uso e assinatura digital, antes do início do transporte. (Ajuste SINIEF 05/21)
 
-**Art. 173.** A DC-e deve ser emitida:
+~~**Art. 173.** A DC-e deve ser emitida:~~
 
-**Art. 173.** A DC-e deve ser, obrigatoriamente, emitida: (Ajustes SINIEF 5/21 e 16/24) (Redação dada pelo Decreto nº 33.923, de 2024)
+~~**Art. 173.** A DC-e deve ser, obrigatoriamente, emitida: (Ajustes SINIEF 5/21 e 16/24)~~ (Redação dada pelo Decreto nº 33.923, de 2024)
 
 **Art. 173.** A partir de 6 de abril de 2026, a DC-e deve ser, obrigatoriamente, emitida: (Ajustes SINIEF 5/21 e 22/25) (Redação dada pelo Decreto nº 35.160, de 2025)
 
@@ -4698,9 +5590,37 @@ I - em substituição à declaração de conteúdo de que trata o § 4º do art.
 
 II - por pessoa física e jurídica, não contribuinte, no transporte de bens e mercadorias. (Ajuste SINIEF 05/21)
 
-**Art. 174.** Ato COTEPE/ICMS publicará o Manual de Orientação da Declaração de Conteúdo eletrônica (MODC), disciplinando a definição das especificações e critérios técnicos necessários para a emissão da DC-e.
+**Parágrafo único.** A partir de 1º de novembro de 2026, a obrigatoriedade prevista no caput não se aplica no transporte: (Ajustes SINIEF 5/21 e 35/26) (Incluído pelo Decreto nº 36.041, de 2026)
 
-**Parágrafo único.** Nota técnica publicada no Portal Nacional da DC-e pode esclarecer questões referentes ao MODC. (Ajuste SINIEF 05/21) Subseção II Da Emissão
+I - realizado em veículo próprio do remetente, dentro deste Estado, quando não houver transferência de titularidade:
+
+a) de bens entre estabelecimentos, unidades ou locais de atividade pertencentes à mesma pessoa jurídica não contribuinte do ICMS; ou
+
+b) de bens de uso residencial ou pessoal pertencentes ao remetente;
+
+II - de bem de uso pessoal que esteja sendo portado ou acompanhado pelo respectivo proprietário ou possuidor, sem finalidade comercial;
+
+III - de documento físico em papel, assim entendido contrato, certidão, documento pessoal, processo, correspondência ou outro de natureza semelhante, ainda que acondicionado em malote, envelope ou embalagem;
+
+IV - de bem ou material acompanhado de documento exigido em legislação específica ou expedido por órgão ou entidade da administração pública direta ou indireta, que identifique, no mínimo, o remetente, o destinatário e o objeto transportado;
+
+V - de remessa internacional, quando acompanhado de declaração ou documento aduaneiro próprio e, quando exigíveis, dos respectivos comprovantes de recolhimento; ou
+
+VI - de amostra, material biológico ou material destinado a exame, análise ou diagnóstico, quando acompanhado de requisição, protocolo, manifesto, relação de remessa ou documento equivalente que identifique, no mínimo, a origem, o destino e o material transportado. (Ajustes SINIEF 5/21 e 35/26) (Incluído pelo Decreto nº 36.041, de 2026)
+
+~~**Art. 174.** Ato COTEPE/ICMS publicará o Manual de Orientação da Declaração de Conteúdo eletrônica (MODC), disciplinando a definição das especificações e critérios técnicos necessários para a emissão da DC-e.~~
+
+~~**Parágrafo único.** Nota técnica publicada no Portal Nacional da DC-e pode esclarecer questões referentes ao MODC. (Ajuste SINIEF 05/21)~~
+
+**Art. 174.** A partir de 1º de novembro de 2026, as especificações e os critérios técnicos necessários para a emissão da DC-e são definidos no Manual de Orientação do Contribuinte da DC-e – MODC. (Ajustes SINIEF 5/21 e 35/26) (Redação dada pelo Decreto nº 36.041, de 2026)
+
+**§ 1º** Nota técnica publicada no Portal Nacional da DC-e poderá esclarecer questões referentes ao MODC. (Ajustes SINIEF 5/21 e 35/26) (Parágrafo único transformado em §1º pelo Decreto nº 36.041, de 2026)
+
+**§ 2º** A versão online do MODC é disponibilizada, em meio eletrônico, pelo Estado do Paraná. (Ajustes SINIEF 5/21 e 35/26) (Incluído pelo Decreto nº 36.041, de 2026)
+
+Subseção II
+
+Da Emissão
 
 **Art. 175.** Para a emissão da DC-e, o usuário emitente deverá solicitar previamente, o seu credenciamento através da UVT.
 
@@ -4718,7 +5638,11 @@ II - por pessoa física e jurídica, não contribuinte, no transporte de bens e 
 
 **§ 2º** A DC-e não pode ser alterada após ter seu uso autorizado pela administração tributária. (Ajuste SINIEF 05/21)
 
-**§ 3º** Fica dispensada a guarda do arquivo digital da DC-e, desde que a DC-e esteja autorizada pela administração tributária. (Ajustes SINIEF nºs 5/21 e 30/24) (Incluído pelo Decreto nº 34.283, de 2024) Subseção III Da Declaração Auxiliar de Conteúdo Eletrônica (DACE)
+**§ 3º** Fica dispensada a guarda do arquivo digital da DC-e, desde que a DC-e esteja autorizada pela administração tributária. (Ajustes SINIEF nºs 5/21 e 30/24) (Incluído pelo Decreto nº 34.283, de 2024)
+
+Subseção III
+
+Da Declaração Auxiliar de Conteúdo Eletrônica (DACE)
 
 **Art. 177.** A Declaração Auxiliar de Conteúdo Eletrônica (DACE) fica instituída, conforme leiaute estabelecido no MODC, para acompanhar o transporte acobertado pela DC-e.
 
@@ -4734,9 +5658,17 @@ II - impressão do número de protocolo de concessão de Autorização de Uso da
 
 I - destinatário;
 
-II - transportador contratado. (Ajuste SINIEF 05/21) Subseção IV Da Consulta
+II - transportador contratado. (Ajuste SINIEF 05/21)
 
-**Art. 179.** A Secretaria de Estado da Tributação (SET) disponibilizará consulta relativa à DC-e que tiver seu uso autorizado, seguindo critérios técnicos estabelecidos no MODC. (Ajuste SINIEF 05/21) Subseção V Do Cancelamento
+Subseção IV
+
+Da Consulta
+
+**Art. 179.** A Secretaria de Estado da Tributação (SET) disponibilizará consulta relativa à DC-e que tiver seu uso autorizado, seguindo critérios técnicos estabelecidos no MODC. (Ajuste SINIEF 05/21)
+
+Subseção V
+
+Do Cancelamento
 
 **Art. 180.** Em prazo não superior a 24h (vinte e quatro horas), contadas do momento em que foi concedida a autorização pela administração tributária, o usuário emitente pode solicitar o cancelamento da respectiva DC-e, desde que não se tenha iniciado o transporte.
 
@@ -4744,19 +5676,37 @@ II - transportador contratado. (Ajuste SINIEF 05/21) Subseção IV Da Consulta
 
 **§ 2º** O pedido de cancelamento da DC-e deve atender o leiaute estabelecido no MODC. (Ajuste SINIEF 05/21)
 
-**§ 3º** Na hipótese de emissão por sistemas eletrônicos disponibilizado pela ECT, prevista no art. 175, § 3º, o prazo de cancelamento será de até quinze dias contado do momento em que foi concedida a autorização pela administração tributária. (Ajustes SINIEF 5/21 e 6/25) (Incluído pelo Decreto nº 34.586, de 2025)
+~~**§ 3º** Na hipótese de emissão por sistemas eletrônicos disponibilizado pela ECT, prevista no art. 175, § 3º, o prazo de cancelamento será de até quinze dias contado do momento em que foi concedida a autorização pela administração tributária. (Ajustes SINIEF 5/21 e 6/25)~~ (Incluído pelo Decreto nº 34.586, de 2025)
 
-**§ 3º** A partir de 1º de fevereiro de 2026, na hipótese de emissão por sistemas eletrônicos disponibilizados por marketplaces e pela ECT, prevista no art. 175, § 3º, o prazo de cancelamento será de até quinze dias contados do momento em que foi concedida a autorização pela administração tributária. (Ajustes SINIEF 5/21 e 50/25) (Redação dada pelo Decreto nº 35.256, de 2026) Subseção VI Das Disposições Finais
+**§ 3º** A partir de 1º de fevereiro de 2026, na hipótese de emissão por sistemas eletrônicos disponibilizados por marketplaces e pela ECT, prevista no art. 175, § 3º, o prazo de cancelamento será de até quinze dias contados do momento em que foi concedida a autorização pela administração tributária. (Ajustes SINIEF 5/21 e 50/25) (Redação dada pelo Decreto nº 35.256, de 2026)
+
+Subseção VI
+
+Das Disposições Finais
 
 **Art. 181.** A DC-e e a DACE, além das demais informações previstas neste Anexo, devem conter as seguintes observações:
 
-I - “É contribuinte de ICMS qualquer pessoa física ou jurídica, que realize, com habitualidade ou em volume que caracterize intuito comercial, operações de circulação de mercadoria ou prestações de serviços de transportes interestadual e intermunicipal e de comunicação, ainda que as operações e prestações se iniciem no exterior, conforme art. 4º da Lei Complementar nº 87/96.”;
+I - “É contribuinte de ICMS qualquer pessoa física ou jurídica, que realize, com habitualidade ou em volume que caracterize intuito comercial, operações de circulação de mercadoria ou prestações de serviços de transportes interestadual e intermunicipal e de comunicação, ainda que as operações e prestações se iniciem no exterior, conforme art. 4º da Lei Complementar nº 87/96.”;
 
 II - “Constitui crime contra a ordem tributária suprimir ou reduzir tributo, ou contribuição social e qualquer acessório: quando negar ou deixar de fornecer, quando obrigatório, nota fiscal ou documento equivalente, relativa a venda de mercadoria ou prestação de serviço, efetivamente realizada ou fornecê-la em desacordo com a legislação, sob pena de reclusão de dois a cinco anos, e multa, conforme inciso V do art. 1º da Lei nº 8.137/90”. (Ajuste SINIEF 05/21)
 
 **Art. 182.** A DACE deve ser afixada, sempre que possível, de forma visível, junto à embalagem dos bens e mercadorias a serem transportados. (Ajuste SINIEF 05/21)
 
-**Art. 183.** As normas do art. 422 deste Decreto aplicam-se, no que couber, à DC-e e à DACE. (Ajuste SINIEF 05/21) * CAPÍTULO VIII DO BILHETE DE PASSAGEM E NOTA DE BAGAGEM (Retificado no DOE nº 15.502, de 05/09/2023) Seção I Do Bilhete de Passagem Eletrônico, modelo 63, e o Documento Auxiliar do Bilhete de Passagem Eletrônico. Subseção I Das Disposições Gerais
+**Art. 183.** As normas do art. 422 deste Decreto aplicam-se, no que couber, à DC-e e à DACE. (Ajuste SINIEF 05/21)
+
+\* CAPÍTULO VIII
+
+DO BILHETE DE PASSAGEM E NOTA DE BAGAGEM
+
+(Retificado no DOE nº 15.502, de 05/09/2023)
+
+Seção I
+
+Do Bilhete de Passagem Eletrônico, modelo 63, e o Documento Auxiliar do Bilhete de Passagem Eletrônico.
+
+Subseção I
+
+Das Disposições Gerais
 
 **Art. 184.** O Bilhete de Passagem Eletrônico (BP-e), modelo 63, previsto no inciso XXXVII do caput do art. 1º deste Anexo poderá ser utilizado, pelos contribuintes do ICMS em substituição ao: (Ajuste SINIEF 01/17)
 
@@ -4772,7 +5722,7 @@ V - Resumo do Movimento Diário, modelo 18. (Ajustes SINIEF 01/17 e 21/19)
 
 **§ 1º** Considera-se Bilhete de Passagem Eletrônico (BP-e), o documento emitido e armazenado eletronicamente, de existência apenas digital, com o intuito de documentar as prestações de serviço de transporte de passageiros, cuja validade jurídica é garantida pela assinatura digital do emitente e autorização de uso pela administração tributária, antes da ocorrência do fato gerador.
 
-**§ 2º** Fica vedada a emissão de quaisquer dos documentos relacionados nos incisos do caput deste artigo, quando o contribuinte for credenciado à emissão de Bilhete de Passagem EletrônicoBP-e.
+**§ 2º** Fica vedada a emissão de quaisquer dos documentos relacionados nos incisos do caput deste artigo, quando o contribuinte for credenciado à emissão de Bilhete de Passagem Eletrônico- BP-e.
 
 **§ 3º** O uso do BP-e será obrigatório a partir de 1º de julho de 2019. (Ajustes SINIEF 01/17 e 22/18)
 
@@ -4780,21 +5730,13 @@ V - Resumo do Movimento Diário, modelo 18. (Ajustes SINIEF 01/17 e 21/19)
 
 **§ 5º** Consideram-se locais de início da prestação de transporte de passageiros aqueles onde se iniciarem trechos de viagem indicado no bilhete de passagem.
 
-**§ 6º** A partir de 1º de julho de 2026, deverá ser emitido BP-e nas prestações de serviço de transporte intermunicipal, interestadual ou internacional de caráter semiurbano e metropolitano, inclusive quando realizadas em linha regular, com cobrança da passagem por meio de contadores, catracas ou sistemas equivalentes, mediante credenciamento específico para este tipo de emissão. (Ajustes SINIEF 1/17 e 36/25) (Incluído pelo Decreto nº 35.256, de 2026) Subseção II Da Emissão
+**§ 6º** A partir de 1º de julho de 2026, deverá ser emitido BP-e nas prestações de serviço de transporte intermunicipal, interestadual ou internacional de caráter semiurbano e metropolitano, inclusive quando realizadas em linha regular, com cobrança da passagem por meio de contadores, catracas ou sistemas equivalentes, mediante credenciamento específico para este tipo de emissão. (Ajustes SINIEF 1/17 e 36/25) (Incluído pelo Decreto nº 35.256, de 2026)
 
-**Art. 185.** Para emissão credenciado (Ajuste SINIEF 01/17).
+Subseção II
 
-do
+Da Emissão
 
-BP-e,
-
-contribuinte
-
-deverá
-
-estar
-
-previamente
+**Art. 185.** Para emissão do BP-e, o contribuinte deverá estar previamente credenciado (Ajuste SINIEF 01/17).
 
 **Parágrafo único.** O credenciamento a que se refere o caput deste artigo, poderá ser:
 
@@ -4802,9 +5744,15 @@ I - voluntário, quando solicitado pelo contribuinte;
 
 II - de ofício, quando efetuado pela Administração Tributária. (Ajuste SINIEF 01/17)
 
-**Art. 186.** O Manual de Orientação do Contribuinte (MOC) do BP-e, disciplinando a definição das especificações e critérios técnicos necessários para a integração entre o Portal da SET e os sistemas de informações das empresas emissoras de BP-e, será publicado através Ato COTEPE específico. (Ajuste SINIEF 01/17)
+~~**Art. 186.** O Manual de Orientação do Contribuinte (MOC) do BP-e, disciplinando a definição das especificações e critérios técnicos necessários para a integração entre o Portal da SET e os sistemas de informações das empresas emissoras de BP-e, será publicado através Ato COTEPE específico. (Ajuste SINIEF 01/17)~~
 
-**Parágrafo único.** Nota técnica publicada em sítio eletrônico poderá esclarecer questões referentes ao MOC. (Ajuste SINIEF 01/17)
+~~**Parágrafo único.** Nota técnica publicada em sítio eletrônico poderá esclarecer questões referentes ao MOC. (Ajuste SINIEF 01/17)~~
+
+**Art. 186.** A partir de 1º de novembro de 2026, as especificações e os critérios técnicos necessários para a integração entre o Portal da Secretaria de Estado da Fazenda – SEFAZ e os sistemas de informações das empresas emissoras de BP-e são definidos no MOC do BP-e. (Ajustes SINIEF 1/17 e 30/26) (Redação dada pelo Decreto nº 36.041, de 2026)
+
+**§ 1º** Nota técnica publicada em sítio eletrônico poderá esclarecer questões referentes ao MOC. (Ajustes SINIEF 1/17 e 30/26) (Parágrafo único transformado em §1º pelo Decreto nº 36.041, de 2026)
+
+**§ 2º** A versão online do MOC do BP-e é disponibilizada, em meio eletrônico, pelo Estado do Paraná. (Ajustes SINIEF 1/17 e 30/26) (Incluído pelo Decreto nº 36.041, de 2026)
 
 **Art. 187.** O BP-e deverá ser emitido com base em leiaute estabelecido no MOC, por meio de software desenvolvido ou adquirido pelo contribuinte, observadas as seguintes formalidades: (Ajuste SINIEF 01/17)
 
@@ -4828,7 +5776,11 @@ II - é vedada a utilização de subséries.
 
 **§ 3º** Para efeitos da composição da chave de acesso a que se refere o inciso II do caput deste artigo, na hipótese de o BP-e não possuir série, o campo correspondente deverá ser preenchido com zeros. (Ajuste SINIEF 01/17)
 
-**§ 4º** A partir de 1º de janeiro de 2022, o BP-e deverá conter o Código de Regime Tributário (CRT) previsto no Anexo III do Convênio s/nº, de 15 de dezembro de 1970. (Ajustes SINIEF 01/17 e 09/19) Subseção III Da Autorização
+**§ 4º** A partir de 1º de janeiro de 2022, o BP-e deverá conter o Código de Regime Tributário (CRT) previsto no Anexo III do Convênio s/nº, de 15 de dezembro de 1970. (Ajustes SINIEF 01/17 e 09/19)
+
+Subseção III
+
+Da Autorização
 
 **Art. 188.** O arquivo digital do BP-e só poderá ser utilizado como documento fiscal, após: (Ajuste SINIEF 01/17)
 
@@ -4902,9 +5854,17 @@ I - a unidade federada de destino da viagem, no caso de prestação interestadua
 
 II - a unidade federada onde ocorrer o embarque do passageiro, quando iniciado em unidade federada diferente do emitente;
 
-III - a Secretaria da Receita Federal do Brasil (RFB). (Ajuste SINIEF 01/17) Subseção IV Da Manutenção do Arquivo
+III - a Secretaria da Receita Federal do Brasil (RFB). (Ajuste SINIEF 01/17)
 
-**Art. 192.** O emitente deverá manter o BP-e em arquivo digital, sob sua guarda e responsabilidade, pelo prazo decadencial, mesmo que fora da empresa, devendo ser disponibilizado para a administração tributária quando solicitado. (Ajuste SINIEF 01/17) Subseção V Do Documento Auxiliar do BP-e (DABPE)
+Subseção IV
+
+Da Manutenção do Arquivo
+
+**Art. 192.** O emitente deverá manter o BP-e em arquivo digital, sob sua guarda e responsabilidade, pelo prazo decadencial, mesmo que fora da empresa, devendo ser disponibilizado para a administração tributária quando solicitado. (Ajuste SINIEF 01/17)
+
+Subseção V
+
+Do Documento Auxiliar do BP-e (DABPE)
 
 **Art. 193.** O Documento Auxiliar do BP-e (DABPE), conforme leiaute estabelecido no MOC do BP-e, será utilizado para facilitar as operações de embarque ou a consulta prevista no art. 201 deste Anexo. (Ajuste SINIEF 01/17)
 
@@ -4918,7 +5878,11 @@ II - conter um código bidimensional com mecanismo de autenticação digital que
 
 III - conter a impressão do número do protocolo de concessão da Autorização de Uso, conforme definido no MOC do BP-e, ressalvadas as hipóteses previstas no art. 194 deste Anexo.
 
-**§ 3º** Se o adquirente concordar, o DABPE poderá ter sua impressão substituída pelo envio em formato eletrônico ou pelo envio da chave de acesso do documento fiscal a qual ele se refere. (Ajuste SINIEF 01/17) Subseção VI Da Contingência
+**§ 3º** Se o adquirente concordar, o DABPE poderá ter sua impressão substituída pelo envio em formato eletrônico ou pelo envio da chave de acesso do documento fiscal a qual ele se refere. (Ajuste SINIEF 01/17)
+
+Subseção VI
+
+Da Contingência
 
 **Art. 194.** Quando em decorrência de problemas técnicos não for possível transmitir o BP-e para a unidade federada do emitente, ou obter resposta à solicitação de Autorização de Uso do BP-e, o contribuinte deverá operar em contingência, efetuando a geração prévia do documento fiscal eletrônico em contingência e autorização posterior, conforme definições constantes no MOC. (Ajuste SINIEF 01/17)
 
@@ -4944,7 +5908,11 @@ IV - considera-se emitido o BP-e em contingência no momento da impressão do re
 
 **§ 3º** No documento auxiliar do BP-e impresso deve constar “BP-e emitido em Contingência”. (Ajuste SINIEF 01/17)
 
-**Art. 195.** Em relação aos BP-e que foram transmitidos antes da contingência e ficaram pendentes de retorno, o emitente deverá, após a cessação das falhas, solicitar o cancelamento, nos termos do art. 197 deste Anexo, dos BP-e que retornaram com Autorização de Uso e a respectiva venda da passagem não se efetivou ou foi representada por BP-e emitido em contingência (Ajuste SINIEF 01/17). Subseção VII Dos Eventos
+**Art. 195.** Em relação aos BP-e que foram transmitidos antes da contingência e ficaram pendentes de retorno, o emitente deverá, após a cessação das falhas, solicitar o cancelamento, nos termos do art. 197 deste Anexo, dos BP-e que retornaram com Autorização de Uso e a respectiva venda da passagem não se efetivou ou foi representada por BP-e emitido em contingência (Ajuste SINIEF 01/17).
+
+Subseção VII
+
+Dos Eventos
 
 **Art. 196.** A ocorrência relacionada com um BP-e denomina-se “Evento do BP-e”. (Ajuste SINIEF 01/17)
 
@@ -4972,7 +5940,11 @@ II - ser assinado pelo emitente com assinatura digital, certificada por entidade
 
 **§ 6º** A transmissão do Evento de Excesso de Bagagem será efetivada via Internet, por meio de protocolo de segurança ou criptografia, podendo ser realizada por meio de software desenvolvido ou adquirido pelo contribuinte.
 
-**§ 7º** A cientificação do resultado da transmissão que trata o § 6º deste artigo será feita mediante protocolo, via Internet, contendo, conforme o caso, a chave de acesso, o número do BP-e, a data e a hora do recebimento da solicitação pela administração tributária e o número do protocolo, podendo ser autenticado mediante assinatura digital gerada com certificação digital da administração tributária ou outro mecanismo de confirmação de recebimento. (Ajustes SINIEF 01/17 e 21/19) Subseção VIII Do Cancelamento
+**§ 7º** A cientificação do resultado da transmissão que trata o § 6º deste artigo será feita mediante protocolo, via Internet, contendo, conforme o caso, a chave de acesso, o número do BP-e, a data e a hora do recebimento da solicitação pela administração tributária e o número do protocolo, podendo ser autenticado mediante assinatura digital gerada com certificação digital da administração tributária ou outro mecanismo de confirmação de recebimento. (Ajustes SINIEF 01/17 e 21/19)
+
+Subseção VIII
+
+Do Cancelamento
 
 **Art. 197.** O emitente poderá solicitar o cancelamento do BP-e até a data e hora de embarque para qual foi emitido o BP-e.
 
@@ -4986,7 +5958,11 @@ II - ser assinado pelo emitente com assinatura digital, certificada por entidade
 
 **§ 3º** A transmissão do Pedido de Cancelamento de BP-e será efetivada via Internet, por meio de protocolo de segurança ou criptografia, podendo ser realizada por meio de software desenvolvido ou adquirido pelo contribuinte.
 
-**§ 4º** A cientificação do resultado do Pedido de Cancelamento do BP-e será feita mediante protocolo de que trata o § 3º deste artigo, disponibilizado ao emitente, via Internet, contendo, conforme o caso, a chave de acesso, o número do BP-e, a data e a hora do recebimento da solicitação pela administração tributária e o número do protocolo, podendo ser autenticado mediante assinatura digital gerada com certificação digital da administração tributária ou outro mecanismo de confirmação de recebimento. Subseção IX Do Não Embarque
+**§ 4º** A cientificação do resultado do Pedido de Cancelamento do BP-e será feita mediante protocolo de que trata o § 3º deste artigo, disponibilizado ao emitente, via Internet, contendo, conforme o caso, a chave de acesso, o número do BP-e, a data e a hora do recebimento da solicitação pela administração tributária e o número do protocolo, podendo ser autenticado mediante assinatura digital gerada com certificação digital da administração tributária ou outro mecanismo de confirmação de recebimento.
+
+Subseção IX
+
+Do Não Embarque
 
 **Art. 198.** O emitente deverá registrar o evento de Não Embarque, caso o passageiro não faça a utilização do BP-e para embarque na data e hora nele constante. (Ajuste SINIEF 01/17)
 
@@ -5000,7 +5976,11 @@ II - ser assinado pelo emitente com assinatura digital, certificada por entidade
 
 **§ 3º** A transmissão do Evento de Não Embarque será efetivada via Internet, por meio de protocolo de segurança ou criptografia, podendo ser realizada por meio de software desenvolvido ou adquirido pelo contribuinte.
 
-**§ 4º** A cientificação do resultado da transmissão que trata o § 3º deste artigo será feita mediante protocolo, via Internet, contendo, conforme o caso, a chave de acesso, o número do BP-e, a data e a hora do recebimento da solicitação pela administração tributária e o número do protocolo, podendo ser autenticado mediante assinatura digital gerada com certificação digital da administração tributária ou outro mecanismo de confirmação de recebimento. (Ajuste SINIEF 01/17) Subseção X Da Remarcação
+**§ 4º** A cientificação do resultado da transmissão que trata o § 3º deste artigo será feita mediante protocolo, via Internet, contendo, conforme o caso, a chave de acesso, o número do BP-e, a data e a hora do recebimento da solicitação pela administração tributária e o número do protocolo, podendo ser autenticado mediante assinatura digital gerada com certificação digital da administração tributária ou outro mecanismo de confirmação de recebimento. (Ajuste SINIEF 01/17)
+
+Subseção X
+
+Da Remarcação
 
 **Art. 199.** Na hipótese do adquirente do BP-e solicitar a remarcação da viagem ou a transferência de passageiro, o emitente do BP-e deverá referenciar no bilhete substituto a chave de acesso do BP-e substituído, situação em que a administração tributária autorizadora fará o registro do Evento de Substituição no BP-e substituído, informando a chave de acesso do BP-e que foi remarcado. (Ajuste SINIEF 01/17)
 
@@ -5010,13 +5990,25 @@ I - no caso de transferência, se o passageiro estiver devidamente identificado;
 
 II - quando a substituição ocorrer após a data e hora do embarque nele constante, se o mesmo estiver assinalado com o Evento de não embarque;
 
-III - dentro do prazo de validade estipulado pela legislação federal ou estadual, conforme o caso, que regula o transporte de passageiros. (Ajuste SINIEF 01/17) Subseção XI Da Gratuidade do Bilhete de Passagem
+III - dentro do prazo de validade estipulado pela legislação federal ou estadual, conforme o caso, que regula o transporte de passageiros. (Ajuste SINIEF 01/17)
 
-**Art. 200.** No caso de um BP-e ser emitido com algum benefício de gratuidade ou redução de tarifa, instituído em lei federal para o transporte interestadual ou instituído em lei estadual para o transporte intermunicipal, será autorizado o BP-e somente com a correta identificação do passageiro. (Ajuste SINIEF 01/17) Subseção XII Da Consulta
+Subseção XI
+
+Da Gratuidade do Bilhete de Passagem
+
+**Art. 200.** No caso de um BP-e ser emitido com algum benefício de gratuidade ou redução de tarifa, instituído em lei federal para o transporte interestadual ou instituído em lei estadual para o transporte intermunicipal, será autorizado o BP-e somente com a correta identificação do passageiro. (Ajuste SINIEF 01/17)
+
+Subseção XII
+
+Da Consulta
 
 **Art. 201.** Após a concessão de Autorização de Uso, de que trata o inciso I do caput do art. 191 deste Anexo, a administração tributária da unidade federada do emitente disponibilizará consulta relativa ao BP-e.
 
-**Parágrafo único.** A consulta ao BP-e será disponibilizada pelo prazo mínimo de 12 (doze) meses a contar da data de autorização em sítio eletrônico na internet mediante a informação da chave de acesso ou via leitura do QR Code. (Ajuste SINIEF 01/17 e 18/18) Subseção XIII Das Disposições Finais
+**Parágrafo único.** A consulta ao BP-e será disponibilizada pelo prazo mínimo de 12 (doze) meses a contar da data de autorização em sítio eletrônico na internet mediante a informação da chave de acesso ou via leitura do QR Code. (Ajuste SINIEF 01/17 e 18/18)
+
+Subseção XIII
+
+Das Disposições Finais
 
 **Art. 202.** Aplicam-se ao BP-e, no que couber, as normas do Convênio SINIEF 06/89, de 21 de fevereiro de 1989, e demais disposições tributárias regentes relativas a cada modal. (Ajuste SINIEF 01/17 e 09/19)
 
@@ -5028,13 +6020,17 @@ III - dentro do prazo de validade estipulado pela legislação federal ou estadu
 
 **§ 3º** A aplicação reiterada de suspensões, conforme especificado no MOC, poderá determinar o bloqueio do acesso do contribuinte ao ambiente autorizador.
 
-**§ 4º** O restabelecimento do acesso aos ambientes autorizadores ao contribuinte que tenha sofrido o bloqueio dependerá de liberação realizada pela Secretaria de Estado da Tributação (SET). (Ajustes SINIEF 01/17 e 37/20) Seção II Do Bilhete de Passagem e Nota de Bagagem
+**§ 4º** O restabelecimento do acesso aos ambientes autorizadores ao contribuinte que tenha sofrido o bloqueio dependerá de liberação realizada pela Secretaria de Estado da Tributação (SET). (Ajustes SINIEF 01/17 e 37/20)
+
+Seção II
+
+Do Bilhete de Passagem e Nota de Bagagem
 
 **Art. 204.** O Bilhete de Passagem e Nota de Bagagem, modelo 15, são utilizados pelos transportadores que executarem transporte aeroviário Intermunicipal, interestadual e internacional, de passageiros.
 
 **§ 1º** O documento referido no caput deste artigo deve conter, no mínimo, as seguintes indicações:
 
-I - denominação: “Bilhete de Passagem e Nota de Bagagem”;
+I - denominação: “Bilhete de Passagem e Nota de Bagagem”;
 
 II - número de ordem, série, subsérie e número da via;
 
@@ -5054,7 +6050,7 @@ IX - valor da taxa e outros acréscimos;
 
 X - valor total da prestação;
 
-XI - a observação: “O passageiro manterá em seu poder este bilhete para fins de fiscalização em viagem”;
+XI - a observação: “O passageiro manterá em seu poder este bilhete para fins de fiscalização em viagem”;
 
 XII - nome, endereço e números de inscrição, estadual e no CNPJ, do impressor do documento, a data e a quantidade de impressão, número de ordem do primeiro e do último documento impressos, série e subsérie e número da “Autorização para Impressão de Documentos Fiscais”.
 
@@ -5072,7 +6068,11 @@ I - a 1ª via fica em poder do emitente para exibição ao fisco;
 
 II - a 2ª via é entregue ao passageiro que deve conservá-la durante a viagem.
 
-**Parágrafo único.** Podem ser acrescidas vias adicionais para os casos de venda com mais de um destino ou retorno, no mesmo bilhete de passagem. Seção III Do Resumo de Movimento Diário
+**Parágrafo único.** Podem ser acrescidas vias adicionais para os casos de venda com mais de um destino ou retorno, no mesmo bilhete de passagem.
+
+Seção III
+
+Do Resumo de Movimento Diário
 
 **Art. 207.** Os estabelecimentos executores de serviços de transporte intermunicipal, interestadual e internacional que possuírem inscrição centralizada, para fins de escrituração, no livro Registro de Saídas, dos documentos emitidos pelas agências, postos, filiais ou veículos devem adotar o “Resumo de Movimento Diário”, modelo 18, Anexo 014 deste Decreto.
 
@@ -5086,7 +6086,7 @@ II - a 2ª via é entregue ao passageiro que deve conservá-la durante a viagem.
 
 **Art. 208.** O documento referido no art. 207 deste Anexo, deve conter as seguintes indicações:
 
-I - denominação “Resumo de Movimento Diário”;
+I - denominação “Resumo de Movimento Diário”;
 
 II - número de ordem, série e subsérie e número da via;
 
@@ -5104,7 +6104,7 @@ VIII - codificação: contábil e fiscal;
 
 IX - valores fiscais : base de cálculo, alíquota e imposto debitado;
 
-Xvalores fiscais sem débito de imposto (isento ou não tributado e outros);
+X- valores fiscais sem débito de imposto (isento ou não tributado e outros);
 
 XI - soma das colunas IX e X;
 
@@ -5132,17 +6132,27 @@ I - no campo “Observações” ou no verso da AIDF sejam indicados os locais, 
 
 II - o estabelecimento mantenha controle de distribuição dos documentos citados no inciso anterior para os diversos locais de emissão;
 
-III - o estabelecimento inscrito centralize os registros e as informações fiscais e mantenha a disposição do fisco estadual, os documentos relativos a todos os locais envolvidos. Seção IV Do Transbordo de Cargas, Turistas, Pessoas e Passageiros
+III - o estabelecimento inscrito centralize os registros e as informações fiscais e mantenha a disposição do fisco estadual, os documentos relativos a todos os locais envolvidos.
+
+Seção IV
+
+Do Transbordo de Cargas, Turistas, Pessoas e Passageiros
 
 **Art. 212.** Para efeito de emissão de documento fiscal, não caracteriza o início de nova prestação de serviço de transporte o transbordo de cargas, de turistas, de pessoas ou de passageiros, realizado por empresa transportadora, ainda que com a intervenção de outro estabelecimento situado nesta ou em outra Unidade da Federação, desde que sejam utilizados veículos próprios, e que no documento fiscal respectivo sejam mencionados o local de transbordo e as condições que o ensejaram. (Conv. SINIEF 6/89 e Ajuste SINIEF 1/89)
 
-**Parágrafo único.** Considera-se veículo próprio, para os efeitos deste artigo, além daquele que se encontrar registrado em nome do prestador do serviço, o utilizado em regime de locação ou forma similar. Seção V Da Ordem de Coleta de Carga .
+**Parágrafo único.** Considera-se veículo próprio, para os efeitos deste artigo, além daquele que se encontrar registrado em nome do prestador do serviço, o utilizado em regime de locação ou forma similar.
+
+Seção V
+
+Da Ordem de Coleta de Carga
+
+.
 
 **Art. 213.** O estabelecimento transportador que executar serviço de coleta de carga no endereço do remetente, emite o documento “Ordem de Coleta de Carga”, modelo 20, Anexo 015 deste Decreto.
 
 **§ 1º** O documento referido no caput deste artigo deve conter, no mínimo, as seguintes indicações:
 
-I - denominação: “Ordem de Coleta de Cargas”;
+I - denominação: “Ordem de Coleta de Cargas”;
 
 II - número de ordem, série e subsérie e número da via;
 
@@ -5164,9 +6174,7 @@ IX - nome, endereço E números de inscrição, estadual e no CNPJ, do impressor
 
 **§ 3º** A Ordem de Coleta de Carga será de tamanho não inferior a 14,8 x 21,0 cm, em qualquer sentido.
 
-**§ 4º** A Ordem de Coleta de Carga será emitida antes da coleta da mercadoria e destina-se a documentar o trânsito ou transporte, intra ou intermunicipal, neste Estado, de cargas coletadas, do
-
-endereço do remetente até o do transportador, para efeito de emissão do respectivo conhecimento de transporte.
+**§ 4º** A Ordem de Coleta de Carga será emitida antes da coleta da mercadoria e destina-se a documentar o trânsito ou transporte, intra ou intermunicipal, neste Estado, de cargas coletadas, do endereço do remetente até o do transportador, para efeito de emissão do respectivo conhecimento de transporte.
 
 **§ 5º** Quando do recebimento da carga no estabelecimento do transportador que promoveu a coleta, é emitido, obrigatoriamente, o conhecimento de transporte correspondente a cada carga coletada.
 
@@ -5176,15 +6184,23 @@ I - a 1ª via acompanha a mercadoria coletada desde o endereço do remetente at�
 
 II - a 2ª via é entregue ao remetente;
 
-III - a 3ª via fica presa ao bloco para exibição ao Fisco. * CAPÍTULO IX DOS DOCUMENTOS FISCAIS RELATIVOS À PRESTAÇÃO DE SERVIÇOS DE COMUNICAÇÃO E TELECOMUNICAÇÃO (Retificado no DOE nº 15.502, de 05/09/2023)
+III - a 3ª via fica presa ao bloco para exibição ao Fisco.
 
-Seção I Da Nota Fiscal de Serviço de Comunicação
+\* CAPÍTULO IX
+
+DOS DOCUMENTOS FISCAIS RELATIVOS À PRESTAÇÃO DE SERVIÇOS DE COMUNICAÇÃO E TELECOMUNICAÇÃO
+
+(Retificado no DOE nº 15.502, de 05/09/2023)
+
+Seção I
+
+Da Nota Fiscal de Serviço de Comunicação
 
 **Art. 214.** A Nota Fiscal de Serviço de Comunicação, modelo 21, Anexo 017 deste Decreto, é utilizada por quaisquer estabelecimentos que prestam serviço de comunicação.
 
 **§ 1º** O documento referido no caput deste artigo deve conter, no mínimo, as seguintes indicações:
 
-I - denominação: “Nota Fiscal de Serviço de Comunicação”;
+I - denominação: “Nota Fiscal de Serviço de Comunicação”;
 
 II - número de ordem, série e subsérie e número da via;
 
@@ -5210,7 +6226,7 @@ XII - valor do ICMS;
 
 XIII - data ou período da prestação dos serviços;
 
-XIV - nome, endereço e número de inscrição estadual e no CNPJ, do impressor da Nota, data e quantidade de impressos, número de ordem da primeira e da última nota, impressas e respectivas série e subsérie, e número da “Autorização para Impressão de Documentos Fiscais”;
+XIV - nome, endereço e número de inscrição estadual e no CNPJ, do impressor da Nota, data e quantidade de impressos, número de ordem da primeira e da última nota, impressas e respectivas série e subsérie, e número da “Autorização para Impressão de Documentos Fiscais”;
 
 XV - a data limite para utilização; (Ajuste SINIEF 10/04)
 
@@ -5248,13 +6264,17 @@ III - a 3ª via fica presa ao bloco para exibição ao Fisco.
 
 **Parágrafo único.** Na impossibilidade de emissão de uma Nota Fiscal para cada um dos serviços prestados, estes podem ser englobados em um único documento, abrangendo um período nunca superior ao fixado para apuração do imposto.
 
-**Art. 219.** A Nota Fiscal de Serviço de Comunicação pode servir como fatura, feita a inclusão dos elementos necessários, caso em que a denominação passa a ser “Nota Fiscal-Fatura de Serviço de Comunicação”. Seção II Da Nota Fiscal de Serviço de Telecomunicações
+**Art. 219.** A Nota Fiscal de Serviço de Comunicação pode servir como fatura, feita a inclusão dos elementos necessários, caso em que a denominação passa a ser “Nota Fiscal-Fatura de Serviço de Comunicação”.
+
+Seção II
+
+Da Nota Fiscal de Serviço de Telecomunicações
 
 **Art. 220.** A Nota Fiscal de Serviço de Telecomunicações, modelo 22, Anexo 018 deste Decreto, é utilizada por quaisquer estabelecimentos que prestam serviços de telecomunicações.
 
 **§ 1º** O documento referido no caput deste artigo contém, no mínimo, as seguintes indicações:
 
-I - denominação: “Nota Fiscal de Serviços de Telecomunicações”;
+I - denominação: “Nota Fiscal de Serviços de Telecomunicações”;
 
 II - número de ordem, série e subsérie e número da via;
 
@@ -5318,15 +6338,29 @@ II - os documentos sejam disponibilizados no formato e com as mesmas caracterís
 
 III - o meio utilizado permita a impressão, pelo usuário do serviço;
 
-IV - os documentos fiscais disponibilizados em meio eletrônico atendam às demais exigências previstas nesta Seção. Seção III Da Nota Fiscal Fatura Eletrônica de Serviços de Comunicação (NFCom), modelo 62, e o Documento Auxiliar da Nota Fiscal Fatura Eletrônica de Serviços de Comunicação (DANFECOM) (Ajuste SINIEF nº 7/22) Seção III Da Nota Fiscal Nota Fiscal Fatura de Serviços de Comunicação Eletrônica - NFCom, modelo 62, e o Documento Auxiliar da Nota Fiscal Fatura de Serviços de Comunicação Eletrônica - DANFECOM (Ajustes SINIEF 7/22 e 28/22) (Redação dada pelo Decreto nº 35.632, de 2026) Subseção I Das Disposições Gerais
+IV - os documentos fiscais disponibilizados em meio eletrônico atendam às demais exigências previstas nesta Seção.
 
-**Art. 224.** A Nota Fiscal Fatura Eletrônica de Serviços de Comunicação Eletrônica (NFCom), modelo 62, é o documento emitido e armazenado eletronicamente, de existência apenas digital, com o intuito de documentar prestações relativas aos serviços de comunicação e telecomunicação, cuja validade jurídica é garantida pela assinatura digital qualificada do emitente e autorização de uso pela administração tributária. (Ajustes SINIEF nºs 07/22 e 28/22)
+~~Seção III~~
+
+~~Da Nota Fiscal Fatura Eletrônica de Serviços de Comunicação (NFCom), modelo 62, e o Documento Auxiliar da Nota Fiscal Fatura Eletrônica de Serviços de Comunicação (DANFE-COM) (Ajuste SINIEF nº 7/22)~~
+
+Seção III
+
+Da Nota Fiscal Nota Fiscal Fatura de Serviços de Comunicação Eletrônica - NFCom, modelo 62, e o Documento Auxiliar da Nota Fiscal Fatura de Serviços de Comunicação Eletrônica - DANFE-COM (Ajustes SINIEF 7/22 e 28/22)
+
+(Redação dada pelo Decreto nº 35.632, de 2026)
+
+Subseção I
+
+Das Disposições Gerais
+
+~~**Art. 224.** A Nota Fiscal Fatura Eletrônica de Serviços de Comunicação Eletrônica (NFCom), modelo 62, é o documento emitido e armazenado eletronicamente, de existência apenas digital, com o intuito de documentar prestações relativas aos serviços de comunicação e telecomunicação, cuja validade jurídica é garantida pela assinatura digital qualificada do emitente e autorização de uso pela administração tributária. (Ajustes SINIEF nºs 07/22 e 28/22~~)
 
 **Art. 224.** A Nota Fiscal Fatura de Serviços de Comunicação Eletrônica - NFCom, modelo 62, é o documento emitido e armazenado eletronicamente, de existência apenas digital, com o intuito de documentar prestações relativas aos serviços de comunicação e telecomunicação, cuja validade jurídica é garantida pela assinatura digital qualificada do emitente e autorização de uso pela administração tributária. (Ajustes SINIEF 7/22 e 28/22) (Redação dada ao caput pelo Decreto nº 35.632, de 2026)
 
-**§ 1º** A partir de 1º de julho de 2024, é obrigatório o uso da NFCom, que deverá ser utilizada pelos contribuintes do ICMS, em substituição aos seguintes documentos:
+~~**§ 1º** A partir de 1º de julho de 2024, é obrigatório o uso da NFCom, que deverá ser utilizada pelos contribuintes do ICMS, em substituição aos seguintes documentos:~~
 
-**§ 1º** A partir de 1º de abril de 2025, é obrigatório o uso da NFCom, que deverá ser utilizada pelos contribuintes do ICMS, em substituição aos seguintes documentos: (Ajustes SINIEF 7/22 e 49/23) (Redação dada pelo Decreto nº 33.327, de 2024)
+~~**§ 1º** A partir de 1º de abril de 2025, é obrigatório o uso da NFCom, que deverá ser utilizada pelos contribuintes do ICMS, em substituição aos seguintes documentos: (Ajustes SINIEF 7/22 e 49/23) (Redação dada pelo Decreto nº 33.327, de 2024)~~
 
 **§ 1º** A partir de 1º de novembro de 2025, é obrigatório o uso da NFCom, que deverá ser utilizada pelos contribuintes do ICMS, em substituição aos seguintes documentos: (Ajustes SINIEF nºs 7/22 e 34/24) (Redação dada pelo Decreto nº 34.283, de 2024)
 
@@ -5338,7 +6372,7 @@ II - Nota Fiscal de Serviço de Telecomunicação, modelo 22.
 
 **§ 3º** A partir de 1º de outubro de 2023, é vedada a escrituração de NFCom que contenha apenas itens sem a indicação de Código de Situação Tributária (CST). (Ajustes SINIEF 7/22 e 26/23 (Incluído pelo Decreto nº 33.005, de 2023)
 
-**§ 4º** Fica dispensada a emissão da NFCom na veiculação de textos, desenhos e outros materiais de propaganda e publicidade em livros, jornais, periódicos e nas modalidades de serviços de radiodifusão sonora e de sons e imagens de recepção livre e gratuita. (Ajustes SINIEF 7/22 e 7/24) (Incluído pelo Decreto nº 33.966, de 2024) (Revogado pelo Decreto nº 34.283, de 2024)
+~~**§ 4º** Fica dispensada a emissão da NFCom na veiculação de textos, desenhos e outros materiais de propaganda e publicidade em livros, jornais, periódicos e nas modalidades de serviços de radiodifusão sonora e de sons e imagens de recepção livre e gratuita. (Ajustes SINIEF 7/22 e 7/24)~~ (Incluído pelo Decreto nº 33.966, de 2024) (Revogado pelo Decreto nº 34.283, de 2024)
 
 **§ 5º** O prazo de obrigatoriedade previsto no § 1º poderá ser postergado para 1º de agosto de 2026 mediante regime especial, desde que: (Ajustes SINIEF 7/22 e 25/25) (Incluído pelo Decreto nº 35.160, de 2025)
 
@@ -5346,17 +6380,27 @@ I - o contribuinte, ou o seu grupo econômico, em novembro de 2025, esteja emiti
 
 II - emitam, posteriormente, na forma definida no regime especial, todas as NFCom relativas às cobranças e aos serviços prestados, nos quais foram emitidas notas fiscais modelos 21 ou 22, incluindo também as informações pertinentes ao Imposto sobre Bens e Serviços – IBS – e à Contribuição Social sobre Bens e Serviços – CBS. (Ajustes SINIEF 7/22 e 25/25) (Incluído pelo Decreto nº 35.160, de 2025)
 
-**§ 6º** Fica autorizada a escrituração consolidada (Registro D750) das Notas Fiscais Fatura de Serviços de Comunicação Eletrônica, NFCom, modelo 62, emitidas, excluídas as notas de substituição e de ajustes, que deverão ser escrituradas individualmente. (Redação dada pelo Decreto nº 35.632, de 2026, com produção de efeitos a partir de 1º de novembro de 2025) Subseção II Do Credenciamento
+**§ 6º** Fica autorizada a escrituração consolidada (Registro D750) das Notas Fiscais Fatura de Serviços de Comunicação Eletrônica, NFCom, modelo 62, emitidas, excluídas as notas de substituição e de ajustes, que deverão ser escrituradas individualmente. (Redação dada pelo Decreto nº 35.632, de 2026, com produção de efeitos a partir de 1º de novembro de 2025)
 
-**Art. 225.** Para emissão da NFCom, o contribuinte deve solicitar previamente credenciado através da UVT.
+**§ 7º** A partir de 1º de agosto de 2026, relativamente aos regimes especiais concedidos com fundamento no § 5º, o prazo de obrigatoriedade previsto no § 3º fica postergado para 31 de dezembro de 2026, aplicando-se exclusivamente ao ICMS, desde que: (Incluído pelo Decreto nº 36.041, de 2026)
+
+I - o contribuinte, ou o seu grupo econômico, em julho de 2026, esteja emitindo NFCom na proporção mínima de 80% (oitenta por cento) do volume total de documentos fiscais emitidos, considerando os modelos 21, 22 e 62, neste Estado; e
+
+II - permaneça observado o disposto no inciso II do § 5º. (Ajustes SINIEF 7/22 e 39/26) (Incluído pelo Decreto nº 36.041, de 2026)
+
+Subseção II
+
+Do Credenciamento
+
+~~**Art. 225.** Para emissão da NFCom, o contribuinte deve solicitar previamente credenciado através da UVT.~~
 
 **Art. 225.** Para emissão da NFCom, o contribuinte deverá solicitar previamente credenciamento através da Unidade Virtual de Tributação - UVT. (Ajustes SINIEF nºs 7/22 e 34/24) (Redação dada pelo Decreto nº 34.283, de 2024)
 
-**Parágrafo único.** O credenciamento a que se refere o caput pode ser:
+~~**Parágrafo único.** O credenciamento a que se refere o caput pode ser:~~
 
-I - voluntário, quando solicitado pelo contribuinte;
+~~I - voluntário, quando solicitado pelo contribuinte;~~
 
-II - de ofício, quando efetuado pela administração tributária. (Ajuste SINIEF 7/22)
+~~II - de ofício, quando efetuado pela administração tributária. (Ajuste SINIEF 7/22)~~
 
 **§ 1º** O credenciamento a que se refere o caput pode ser: (PU Transformado em § 1º pelo Decreto nº 34.283, de 2024)
 
@@ -5364,27 +6408,25 @@ I - voluntário, quando solicitado pelo contribuinte;
 
 II - de ofício, quando efetuado pela administração tributária. (Ajuste SINIEF 7/22)
 
-**§ 2°** Até a data de obrigatoriedade de uso da NFCom, o contribuinte poderá, concomitantemente, emitir a Nota Fiscal de Serviço de Comunicação - NFSC, modelo 21 e a Nota Fiscal de Serviço de Telecomunicações - NFST, modelo 22. (Ajustes SINIEF nºs 7/22 e 34/24) (Incluído pelo Decreto nº 34.283, de 2024) Subseção III Da Emissão
+**§ 2°** Até a data de obrigatoriedade de uso da NFCom, o contribuinte poderá, concomitantemente, emitir a Nota Fiscal de Serviço de Comunicação - NFSC, modelo 21 e a Nota Fiscal de Serviço de Telecomunicações - NFST, modelo 22. (Ajustes SINIEF nºs 7/22 e 34/24) (Incluído pelo Decreto nº 34.283, de 2024)
 
-**Art. 226.** O Manual de Orientação do Contribuinte (MOC), disciplinando a definição das especificações e critérios técnicos necessários para a integração entre os portais das administrações tributárias e os sistemas de informações das empresas emissoras de NFCom, será publicado através de Ato COTEPE/ICMS.
+Subseção III
 
-**Parágrafo único.** Nota técnica publicada em sítio eletrônico do portal da NFCom poderá esclarecer questões referentes ao MOC. (Ajuste SINIEF 7/22)
+Da Emissão
+
+~~**Art. 226.** O Manual de Orientação do Contribuinte (MOC), disciplinando a definição das especificações e critérios técnicos necessários para a integração entre os portais das administrações tributárias e os sistemas de informações das empresas emissoras de NFCom, será publicado através de Ato COTEPE/ICMS.~~
+
+~~**Parágrafo único.** Nota técnica publicada em sítio eletrônico do portal da NFCom poderá esclarecer questões referentes ao MOC. (Ajuste SINIEF 7/22)~~
+
+**Art. 226.** A partir de 1º de novembro de 2026, as especificações e os critérios técnicos necessários para a integração entre o Portal da Secretaria de Estado da Fazenda – SEFAZ e os sistemas de informações das empresas emissoras de NFCom são definidos no MOC da NFCom. (Ajustes SINIEF 7/22 e 39/26) (Redação dada pelo Decreto nº 36.041, de 2026)
+
+**§ 1º** Nota técnica publicada no Portal Nacional da NFCom poderá esclarecer questões referentes ao MOC da NFCom. (Ajustes SINIEF 7/22 e 39/26) (Parágrafo único transformado em § 1º pelo Decreto nº 36.041, de 2026)
+
+**§ 2º** A versão online do MOC da NFCom é disponibilizada, em meio eletrônico, pelo Estado do Paraná. (Ajustes SINIEF 7/22 e 39/26) (Incluído pelo Decreto nº 36.041, de 2026)
 
 **Art. 227.** A NFCom deve ser emitida com base em leiaute estabelecido no MOC, por meio de software desenvolvido ou adquirido pelo contribuinte, observadas as seguintes formalidades:
 
-I - o arquivo digital (Extensible Markup Language);
-
-da NFCom deve
-
-ser
-
-elaborado
-
-no
-
-padrão
-
-XML
+I - o arquivo digital da NFCom deve ser elaborado no padrão XML (Extensible Markup Language);
 
 II - a numeração será sequencial e crescente de 1 a 999.999.999, por estabelecimento e por série, devendo ser reiniciada quando atingido esse limite;
 
@@ -5394,7 +6436,11 @@ IV - a NFCom deve ser assinada pelo emitente com assinatura digital certificada 
 
 **§ 1º** As séries serão designadas por algarismos arábicos, em ordem crescente, observada a utilização de série única que será representada pelo número zero.
 
-**§ 2º** Poderá ser restringido a quantidade de séries. (Ajuste SINIEF 7/22) Subseção IV Da Autorização
+**§ 2º** Poderá ser restringido a quantidade de séries. (Ajuste SINIEF 7/22)
+
+Subseção IV
+
+Da Autorização
 
 **Art. 228.** Previamente à concessão da Autorização de uso da NFCom, serão analisados, no mínimo, os seguintes elementos:
 
@@ -5440,7 +6486,7 @@ f) outras falhas no preenchimento ou no leiaute do arquivo da NFCom.
 
 **§ 5º** Quando solicitado, o emitente deverá encaminhar ou disponibilizar download do arquivo da NFCom e seu respectivo protocolo de autorização de uso ao tomador do serviço.
 
-**§ 6º** Para os efeitos do disposto na alínea “a” do inciso II do caput deste artigo, considerase irregular a situação do contribuinte emitente do documento fiscal que, nos termos deste Decreto, estiver impedido de praticar operações na condição de contribuinte do ICMS.
+**§ 6º** Para os efeitos do disposto na alínea “a” do inciso II do caput deste artigo, considera-se irregular a situação do contribuinte emitente do documento fiscal que, nos termos deste Decreto, estiver impedido de praticar operações na condição de contribuinte do ICMS.
 
 **§ 7º** A NFCom emitida por contribuinte deste Estado será disponibilizada para a Secretaria Especial da Receita Federal do Brasil (SRFB), para uso em suas atividades de fiscalização e controle.
 
@@ -5464,19 +6510,29 @@ II - ter seu uso autorizado por meio de concessão de Autorização de uso da NF
 
 I - é resultado da aplicação de regras formais especificadas no MOC e não implica na convalidação das informações tributárias contidas na NFCom;
 
-II - identifica, de forma única, pelo prazo decadencial, uma NFCom através do conjunto de informações formado pelo CNPJ do emitente, número, série e ambiente de autorização. (Ajuste SINIEF 7/22) Subseção V Da Consulta
+II - identifica, de forma única, pelo prazo decadencial, uma NFCom através do conjunto de informações formado pelo CNPJ do emitente, número, série e ambiente de autorização. (Ajuste SINIEF 7/22)
+
+Subseção V
+
+Da Consulta
 
 **Art. 232.** Após a concessão de Autorização de uso da NFCom, de que trata o inciso I do art. 229 deste Anexo, será disponibilizada consulta relativa à NFCom.
 
 **§ 1º** A consulta de que trata o caput conterá dados resumidos necessários à identificação da condição da NFCom perante a unidade federada autorizadora, devendo exibir os eventos vinculados à respectiva NFCom, exceto os dados que permitam a identificação do tomador de serviços, os quais deverão ser apresentados parcialmente mascarados.
 
-**§ 2º** A unidade federada autorizadora poderá, opcionalmente, disponibilizar também os dados completos da NFCom, desde que por meio de acesso restrito e vinculado à relação do consulente com a prestação documentada na NFCom, devendo o consulente ser identificado por meio de certificado digital ou de acesso identificado aos portais das administrações tributárias. (Ajuste SINIEF 7/22) Subseção VI Da Manutenção do Arquivo
+**§ 2º** A unidade federada autorizadora poderá, opcionalmente, disponibilizar também os dados completos da NFCom, desde que por meio de acesso restrito e vinculado à relação do consulente com a prestação documentada na NFCom, devendo o consulente ser identificado por meio de certificado digital ou de acesso identificado aos portais das administrações tributárias. (Ajuste SINIEF 7/22)
 
-**Art. 233.** O emitente deve manter a NFCom em arquivo digital, sob sua guarda e responsabilidade, pelo prazo decadencial, mesmo que fora da empresa, devendo ser disponibilizado para a administração tributária quando solicitada. (Ajuste SINIEF 7/22) Subseção VII Da Contingência
+Subseção VI
 
-**Art. 234.** Quando, em decorrência de problemas técnicos, não for possível transmitir a NFCom para este Estado, ou obter resposta à solicitação de autorização de uso da NFCom, o
+Da Manutenção do Arquivo
 
-contribuinte pode operar em contingência, efetuando a geração prévia do documento fiscal eletrônico em contingência e autorização posterior, conforme definições constantes no MOC.
+**Art. 233.** O emitente deve manter a NFCom em arquivo digital, sob sua guarda e responsabilidade, pelo prazo decadencial, mesmo que fora da empresa, devendo ser disponibilizado para a administração tributária quando solicitada. (Ajuste SINIEF 7/22)
+
+Subseção VII
+
+Da Contingência
+
+**Art. 234.** Quando, em decorrência de problemas técnicos, não for possível transmitir a NFCom para este Estado, ou obter resposta à solicitação de autorização de uso da NFCom, o contribuinte pode operar em contingência, efetuando a geração prévia do documento fiscal eletrônico em contingência e autorização posterior, conforme definições constantes no MOC.
 
 **§ 1º** Na emissão em contingência, o contribuinte deve observar:
 
@@ -5500,7 +6556,11 @@ IV - considera-se emitida a NFCom em contingência, tendo como condição resolu
 
 **§ 3º** No DANFE-COM deve constar a expressão “Documento Emitido em Contingência”. (Ajuste SINIEF 7/22)
 
-**Art. 235.** Em relação às NFCom que foram transmitidas antes da contingência e ficaram pendentes de retorno, o emitente deve, após a cessação das falhas, solicitar o cancelamento das NFCom que retornaram com autorização de uso e cujas prestações não se efetivaram ou foram acobertadas por NFCom emitidas em contingência. (Ajuste SINIEF 7/22) Subseção VIII Dos Eventos
+**Art. 235.** Em relação às NFCom que foram transmitidas antes da contingência e ficaram pendentes de retorno, o emitente deve, após a cessação das falhas, solicitar o cancelamento das NFCom que retornaram com autorização de uso e cujas prestações não se efetivaram ou foram acobertadas por NFCom emitidas em contingência. (Ajuste SINIEF 7/22)
+
+Subseção VIII
+
+Dos Eventos
 
 **Art. 236.** A ocorrência relacionada com uma NFCom denomina-se “Evento da NFCom”.
 
@@ -5524,7 +6584,11 @@ VII - Substituída NFCom de Cofaturamento: registra, no documento que recebeu o 
 
 **§ 3º** Os eventos indicados nos incisos II a VII do § 1º devem ser registrados pela unidade federada autorizadora ou por órgãos da administração pública direta ou indireta que a ela prestem este serviço.
 
-**§ 4º** Os eventos serão exibidos na consulta definida do art. 232 deste Anexo, conjuntamente com a NFCom a que se referem. (Ajuste SINIEF 7/22) Subseção IX Do Cancelamento
+**§ 4º** Os eventos serão exibidos na consulta definida do art. 232 deste Anexo, conjuntamente com a NFCom a que se referem. (Ajuste SINIEF 7/22)
+
+Subseção IX
+
+Do Cancelamento
 
 **Art. 237.** O emitente pode solicitar o cancelamento da NFCom até 120 (cento e vinte) horas após o último dia do mês da sua autorização.
 
@@ -5546,7 +6610,11 @@ I - em até 120 (cento e vinte) horas após a data estabelecida no caput deste a
 
 II - de forma extemporânea, quando excedido os limites de que tratam o caput deste artigo ou o inciso I deste parágrafo.
 
-**§ 6º** A NFCom cancelada é dispensada de escrituração. (Ajuste SINIEF 7/22) Subseção X Do Documento Auxiliar da NFCom – (DANFE-COM)
+**§ 6º** A NFCom cancelada é dispensada de escrituração. (Ajuste SINIEF 7/22)
+
+Subseção X
+
+Do Documento Auxiliar da NFCom – (DANFE-COM)
 
 **Art. 238.** O Documento Auxiliar da Nota Fiscal Fatura de Serviços de Comunicação Eletrônica (DANFE-COM), será emitido conforme leiaute estabelecido no MOC, para representar as prestações acobertadas por NFCom. (Ajustes SINIEF nºs 07/22 e 28/22)
 
@@ -5558,13 +6626,17 @@ I - conter um código bidimensional com mecanismo de autenticação digital que 
 
 II - conter o número do protocolo de concessão da autorização de uso, conforme definido no MOC, ressalvada a hipótese prevista na cláusula décima primeira.
 
-**§ 3º** O DANFE-COM deverá ser disponibilizado ao destinatário na forma impressa ou eletrônica. (Ajuste SINIEF 7/22) Subseção XI Das Demais Disposições
+**§ 3º** O DANFE-COM deverá ser disponibilizado ao destinatário na forma impressa ou eletrônica. (Ajuste SINIEF 7/22)
+
+Subseção XI
+
+Das Demais Disposições
 
 **Art. 239.** Na hipótese de haver determinação judicial com efeito sobre os dados contidos na NFCom, devem ser informados, nos campos próprios, o número do processo judicial e os valores originais, desconsiderando os efeitos da respectiva decisão judicial. (Ajuste SINIEF 7/22)
 
 **Art. 240.** Na hipótese de prestação de serviços na modalidade pré-paga, o emitente deverá emitir em cada período tantas NFCom quantas forem as respectivas aquisições antecipadas de créditos, pelo valor integral adquirido.
 
-**Parágrafo único.** Nas situações em que os créditos referidos no caput tiverem utilização diversa de serviços de telecomunicação, o contribuinte poderá emitir, no período de apuração correspondente, uma NFCom de finalidade de ajuste, por terminal, detalhando por itens cada serviço diverso tomado, referenciando as chaves de acesso das respectivas NFCom anteriores a que se referem os créditos utilizados de forma diversa. (Ajuste SINIEF 7/22) (Revogado pelo Decreto nº 32.691, de 2023, a partir de 1º de junho de 2023)
+~~**Parágrafo único.** Nas situações em que os créditos referidos no caput tiverem utilização diversa de serviços de telecomunicação, o contribuinte poderá emitir, no período de apuração correspondente, uma NFCom de finalidade de ajuste, por terminal, detalhando por itens cada serviço diverso tomado, referenciando as chaves de acesso das respectivas NFCom anteriores a que se referem os créditos utilizados de forma diversa. (Ajuste SINIEF 7/22)~~ (Revogado pelo Decreto nº 32.691, de 2023, a partir de 1º de junho de 2023)
 
 **§ 1º** Nas situações em que os créditos referidos no caput tiverem utilização diversa de serviços de telecomunicação, o contribuinte poderá emitir, no período de apuração correspondente, NFCom de finalidade de ajuste, por terminal, detalhando por itens cada serviço diverso tomado, referenciando as chaves de acesso das respectivas NFCom anteriores a que se referem os créditos utilizados de forma diversa, a partir de 1º de junho de 2023. (Ajustes SINIEF 7/22 e 5/23) (Incluído pelo Decreto nº 32.691, de 2023)
 
@@ -5572,13 +6644,13 @@ II - conter o número do protocolo de concessão da autorização de uso, confor
 
 **Art. 241.** Nas hipóteses de estorno de débito admitidas neste Anexo, para recuperação do imposto destacado em NFCom anteriormente emitida, deverá ser observado o seguinte:
 
-I - caso a NFCom não seja cancelada e ocorra ressarcimento ao tomador do serviço e mediante dedução dos valores indevidamente pagos, nas NFCom subsequentes, o contribuinte efetuará a recuperação do imposto direta e exclusivamente no documento fiscal em que ocorrer o ressarcimento ao tomador do serviço, referenciando o número do item e a chave de acesso da NFCom que gerou os valores indevidamente pagos;
+~~I - caso a NFCom não seja cancelada e ocorra ressarcimento ao tomador do serviço e mediante dedução dos valores indevidamente pagos, nas NFCom subsequentes, o contribuinte efetuará a recuperação do imposto direta e exclusivamente no documento fiscal em que ocorrer o ressarcimento ao tomador do serviço, referenciando o número do item e a chave de acesso da NFCom que gerou os valores indevidamente pagos;~~
 
 I - caso a NFCom não seja cancelada e ocorra ressarcimento ao tomador do serviço e mediante dedução dos valores indevidamente pagos, nas NFCom subsequentes, o contribuinte efetuará a recuperação do imposto diretamente no documento fiscal em que ocorrer o ressarcimento ao tomador do serviço, referenciando o número do item e a chave de acesso da NFCom que gerou os valores indevidamente pagos; (Ajustes SINIEF nºs 7/22 e 34/24) (Redação dada pelo Decreto nº 34.283, de 2024)
 
-II - caso a NFCom seja emitida com erro e na ocorrência de não quitação do pagamento correspondente, o emitente poderá emitir uma NFCom de Substituição, referenciando a NFCom com erro e consignando no DANFE-COM a expressão "Este documento substitui a NFCom série, número e data em virtude de (especificar o motivo do erro);
+~~II - caso a NFCom seja emitida com erro e na ocorrência de não quitação do pagamento correspondente, o emitente poderá emitir uma NFCom de Substituição, referenciando a NFCom com erro e consignando no DANFE-COM a expressão "Este documento substitui a NFCom série, número e data em virtude de (especificar o motivo do erro);~~
 
-II - caso a NFCom seja emitida com erro, o emitente poderá emitir uma NFCom de Substituição, referenciando a NFCom com erro e consignando no DANFE-COM a expressão "Este documento substitui a NFCom série, número e data em virtude de (especificar o motivo do erro); (Ajustes SINIEF nºs 7/22 e 34/24) ( Redação dada pelo Decreto nº 34.283, de 2024)
+II - caso a NFCom seja emitida com erro, o emitente poderá emitir uma NFCom de Substituição, referenciando a NFCom com erro e consignando no DANFE-COM a expressão "Este documento substitui a NFCom série, número e data em virtude de (especificar o motivo do erro); (Ajustes SINIEF nºs 7/22 e 34/24) (Redação dada pelo Decreto nº 34.283, de 2024)
 
 III - nos casos em que não for possível o enquadramento nas situações dos incisos I e II, poderá ser emitida uma NFCom de finalidade de ajuste, observadas as disposições especificas neste Anexo.
 
@@ -5610,9 +6682,19 @@ a) fará a declaração do imposto devido, através de ajuste a débito e por em
 
 b) emitirá os documentos fiscais eletrônicos correspondentes (NFCom), em até 90 (noventa) dias do início da obrigatoriedade, realizando o estorno do imposto, através de ajuste a crédito, diretamente na escrituração fiscal;
 
-II - quando apenas o prestador do serviço cuja cobrança será efetuada por terceiro estiver utilizando a NFCom, fica dispensada a emissão do documento eletrônico, podendo ambas as empresas emitir a NFSC ou a NFST, conforme previsto no Convênio ICMS nº 115/03. (Ajustes SINIEF nºs 7/22 e 34/24) (Incluído pelo Decreto nº 34.283, de 2024) Seção IV Da Nota Fiscal eletrônica do Gás, modelo 76, e o Documento Auxiliar da Nota Fiscal eletrônica do Gás. (Ajuste SINIEF 38/25) (Incluída pelo Decreto nº 35.256, de 2026)
+II - quando apenas o prestador do serviço cuja cobrança será efetuada por terceiro estiver utilizando a NFCom, fica dispensada a emissão do documento eletrônico, podendo ambas as empresas emitir a NFSC ou a NFST, conforme previsto no Convênio ICMS nº 115/03. (Ajustes SINIEF nºs 7/22 e 34/24) (Incluído pelo Decreto nº 34.283, de 2024)
 
-Subseção I Das Disposições Gerais (Ajuste SINIEF 38/25) (Incluída pelo Decreto nº 35.256, de 2026)
+Seção IV
+
+Da Nota Fiscal eletrônica do Gás, modelo 76, e o Documento Auxiliar da Nota Fiscal eletrônica do Gás. (Ajuste SINIEF 38/25)
+
+(Incluída pelo Decreto nº 35.256, de 2026)
+
+Subseção I
+
+Das Disposições Gerais (Ajuste SINIEF 38/25)
+
+(Incluída pelo Decreto nº 35.256, de 2026)
 
 **Art. 243-A.** A Nota Fiscal Eletrônica do Gás – NFGas, modelo 76, é o documento a ser utilizada pelos contribuintes ICMS, nas operações com gás canalizado distribuído em redes urbanas. (Ajuste SINIEF 38/25) (Incluído pelo Decreto nº 35.256, de 2026)
 
@@ -5620,11 +6702,17 @@ Subseção I Das Disposições Gerais (Ajuste SINIEF 38/25) (Incluída pelo Decr
 
 **§ 2º** A NFGas deve conter todas as cobranças aos destinatários das operações com gás canalizado de que trata o caput.
 
-**§ 3º** A partir de 1º de julho de 2026, os contribuintes de que trata o caput ficam obrigados ao uso da NFGas a que se refere esta Seção. (Ajuste SINIEF 38/25) (Incluído pelo Decreto nº 35.256, de 2026)
+~~**§ 3º** A partir de 1º de julho de 2026, os contribuintes de que trata o caput ficam obrigados ao uso da NFGas a que se refere esta Seção. (Ajuste SINIEF 38/25)~~ (Incluído pelo Decreto nº 35.256, de 2026)
 
 **§ 3º** A partir de 3 de novembro de 2026, nas operações de que trata o caput, os contribuintes do ICMS ficam obrigados ao uso da NFGas a que se refere esta Seção, observado o disposto no § 4º. (Ajustes SINIEF 38/25 e 16/26) (Redação dada pelo Decreto nº 35.632, de 2026)
 
-**§ 4º** Até 4 de julho de 2027, poderá ser utilizada a Nota Fiscal Eletrônica - NF-e, modelo 55, em substituição à NFGas, modelo 76. (Ajustes SINIEF 38/25 e 16/26). (Incluído pelo Decreto nº 35.632, de 2026) Subseção II Do Credenciamento (Incluída pelo Decreto nº 35.256, de 2026)
+**§ 4º** Até 4 de julho de 2027, poderá ser utilizada a Nota Fiscal Eletrônica - NF-e, modelo 55, em substituição à NFGas, modelo 76. (Ajustes SINIEF 38/25 e 16/26). (Incluído pelo Decreto nº 35.632, de 2026)
+
+Subseção II
+
+Do Credenciamento
+
+(Incluída pelo Decreto nº 35.256, de 2026)
 
 **Art. 243-B.** Para emissão da NFGas, o contribuinte deve estar previamente credenciado e através da Unidade Virtual de Tributação – UVT. (Ajuste SINIEF 38/25) (Incluído pelo Decreto nº 35.256, de 2026)
 
@@ -5632,7 +6720,13 @@ Subseção I Das Disposições Gerais (Ajuste SINIEF 38/25) (Incluída pelo Decr
 
 I - voluntário, quando solicitado pelo contribuinte; e
 
-II - de ofício, quando efetuado pela administração tributária. (Ajuste SINIEF 38/25) (Incluído pelo Decreto nº 35.256, de 2026) Subseção III Da Emissão (Incluída pelo Decreto nº 35.256, de 2026)
+II - de ofício, quando efetuado pela administração tributária. (Ajuste SINIEF 38/25) (Incluído pelo Decreto nº 35.256, de 2026)
+
+Subseção III
+
+Da Emissão
+
+(Incluída pelo Decreto nº 35.256, de 2026)
 
 **Art. 243-C.** No sítio eletrônico do portal da NFGas, será dada publicidade ao Manual de Orientação do Contribuinte – MOC, disciplinando a definição das especificações e critérios técnicos necessários para a integração entre os portais das administrações tributárias e os sistemas de informações das empresas emissoras de NFGas. (Ajuste SINIEF 38/25) (Incluído pelo Decreto nº 35.256, de 2026)
 
@@ -5650,7 +6744,13 @@ IV - a NFGas deve ser assinada pelo emitente com assinatura digital certificada 
 
 **§ 1º** As séries são designadas por algarismos arábicos, em ordem crescente, observada a utilização de série única que será representada pelo número zero.
 
-**§ 2º** A administração tributária pode restringir a quantidade de séries. (Ajuste SINIEF 38/25) (Incluído pelo Decreto nº 35.256, de 2026) Subseção IV Da Autorização (Incluída pelo Decreto nº 35.256, de 2026)
+**§ 2º** A administração tributária pode restringir a quantidade de séries. (Ajuste SINIEF 38/25) (Incluído pelo Decreto nº 35.256, de 2026)
+
+Subseção IV
+
+Da Autorização
+
+(Incluída pelo Decreto nº 35.256, de 2026)
 
 **Art. 243-E.** O arquivo digital da NFGas só pode ser utilizado como documento fiscal, após: (Ajuste SINIEF 38/25) (Incluído pelo Decreto nº 35.256, de 2026)
 
@@ -5722,15 +6822,33 @@ f) outras falhas no preenchimento ou no leiaute do arquivo da NFGas.
 
 **§ 6º** Para os efeitos do disposto na alínea “a” do inciso II, considera-se irregular a situação do contribuinte emitente do documento fiscal que, nos termos da respectiva legislação estadual, estiver impedido de praticar operações na condição de contribuinte do ICMS.
 
-**§ 7º** Poderá ser disponibilizada a NFGas ou as informações parciais, observado o sigilo fiscal, para outros órgãos da administração direta, indireta, fundações e autarquias, que necessitem de informações da NFGas para desempenho de suas atividades, mediante convênio. (Ajuste SINIEF 38/25) (Incluído pelo Decreto nº 35.256, de 2026) Subseção V Da Manutenção do Arquivo (Incluída pelo Decreto nº 35.256, de 2026)
+**§ 7º** Poderá ser disponibilizada a NFGas ou as informações parciais, observado o sigilo fiscal, para outros órgãos da administração direta, indireta, fundações e autarquias, que necessitem de informações da NFGas para desempenho de suas atividades, mediante convênio. (Ajuste SINIEF 38/25) (Incluído pelo Decreto nº 35.256, de 2026)
 
-**Art. 243-I.** O emitente deverá manter a NFGas em arquivo digital, sob sua guarda e responsabilidade, pelo prazo estabelecido na legislação tributária, mesmo que fora da empresa, devendo ser disponibilizada para a administração tributária quando solicitada. (Ajuste SINIEF 38/25) (Incluído pelo Decreto nº 35.256, de 2026) Subseção VI Da Consulta (Incluída pelo Decreto nº 35.256, de 2026)
+Subseção V
+
+Da Manutenção do Arquivo
+
+(Incluída pelo Decreto nº 35.256, de 2026)
+
+**Art. 243-I.** O emitente deverá manter a NFGas em arquivo digital, sob sua guarda e responsabilidade, pelo prazo estabelecido na legislação tributária, mesmo que fora da empresa, devendo ser disponibilizada para a administração tributária quando solicitada. (Ajuste SINIEF 38/25) (Incluído pelo Decreto nº 35.256, de 2026)
+
+Subseção VI
+
+Da Consulta
+
+(Incluída pelo Decreto nº 35.256, de 2026)
 
 **Art. 243-J.** Após a concessão de Autorização de Uso da NFGas, será disponibilizada consulta relativa à NFGas. (Ajuste SINIEF 38/25) (Incluído pelo Decreto nº 35.256, de 2026)
 
 **§ 1º** A consulta de que trata o caput pode ser feita pelo destinatário, pelo emitente ou por terceiros autorizados.
 
-**§ 2º** A consulta deve permitir a visualização do conteúdo completo da NFGas, inclusive os dados da Autorização de Uso. (Ajuste SINIEF 38/25) (Incluído pelo Decreto nº 35.256, de 2026) Subseção VII Da Contingência (Incluída pelo Decreto nº 35.256, de 2026)
+**§ 2º** A consulta deve permitir a visualização do conteúdo completo da NFGas, inclusive os dados da Autorização de Uso. (Ajuste SINIEF 38/25) (Incluído pelo Decreto nº 35.256, de 2026)
+
+Subseção VII
+
+Da Contingência
+
+(Incluída pelo Decreto nº 35.256, de 2026)
 
 **Art. 243-K.** Quando, em decorrência de problemas técnicos, não for possível transmitir a NFGas, ou obter resposta à solicitação de Autorização de Uso da NFGas, o contribuinte pode operar em contingência, efetuando a geração prévia do documento fiscal eletrônico em contingência e autorização posterior, conforme definições constantes no MOC. (Ajuste SINIEF 38/25) (Incluído pelo Decreto nº 35.256, de 2026)
 
@@ -5758,7 +6876,13 @@ II - solicitar Autorização de Uso da NFGas.
 
 **§ 6º** Na hipótese de o emitente realizar a emissão da NFGas e a respectiva impressão do DANFGas, por meio de equipamento móvel no local da efetiva leitura, pode operar em contingência quando não houver conexão com o sistema autorizador, transmitindo a NFGAs gerada em contingência, assim que houver condições técnicas. (Ajuste SINIEF 38/25) (Incluído pelo Decreto nº 35.256, de 2026)
 
-**Art. 243-L.** Em relação à NFGas que foi transmitida antes da contingência e ficou pendente de retorno, o emitente deve, após a cessação das falhas, solicitar o cancelamento da NFGas que retornou com Autorização de Uso e cuja operação foi acobertada por NFGas emitida em contingência. (Ajuste SINIEF 38/25) (Incluído pelo Decreto nº 35.256, de 2026) Subseção VIII Dos Eventos (Incluída pelo Decreto nº 35.256, de 2026)
+**Art. 243-L.** Em relação à NFGas que foi transmitida antes da contingência e ficou pendente de retorno, o emitente deve, após a cessação das falhas, solicitar o cancelamento da NFGas que retornou com Autorização de Uso e cuja operação foi acobertada por NFGas emitida em contingência. (Ajuste SINIEF 38/25) (Incluído pelo Decreto nº 35.256, de 2026)
+
+Subseção VIII
+
+Dos Eventos
+
+(Incluída pelo Decreto nº 35.256, de 2026)
 
 **Art. 243-M.** A ocorrência relacionada com uma NFGas denomina-se “Evento da NFGas”. (Ajuste SINIEF 38/25) (Incluído pelo Decreto nº 35.256, de 2026)
 
@@ -5774,7 +6898,13 @@ I - pelo emitente, no caso do inciso I; e
 
 II - pela unidade federada autorizadora, no caso do inciso II.
 
-**§ 3º** Os eventos serão exibidos na consulta conjuntamente com a NFGas a que se referem. (Ajuste SINIEF 38/25) (Incluído pelo Decreto nº 35.256, de 2026) Subseção IX Do Cancelamento (Incluída pelo Decreto nº 35.256, de 2026)
+**§ 3º** Os eventos serão exibidos na consulta conjuntamente com a NFGas a que se referem. (Ajuste SINIEF 38/25) (Incluído pelo Decreto nº 35.256, de 2026)
+
+Subseção IX
+
+Do Cancelamento
+
+(Incluída pelo Decreto nº 35.256, de 2026)
 
 **Art. 243-N.** O emitente pode solicitar o cancelamento da NFGas até o prazo de até cento e vinte horas após o último dia do mês da sua autorização. (Ajuste SINIEF 38/25) (Incluído pelo Decreto nº 35.256, de 2026)
 
@@ -5788,7 +6918,13 @@ II - ser assinado pelo emitente com assinatura digital, certificada por entidade
 
 **§ 3º** A transmissão do pedido de cancelamento da NFGas efetiva-se via internet, por meio de protocolo de segurança ou criptografia por meio de software desenvolvido ou adquirido pelo contribuinte.
 
-**§ 4º** A cientificação do resultado do pedido de cancelamento da NFGas efetiva-se mediante protocolo de que trata o § 3º, disponibilizado ao emitente, via internet, contendo, conforme o caso, a chave de acesso, o número da NFGas, a data e a hora do recebimento da solicitação pela administração tributária e o número do protocolo, podendo ser autenticado mediante assinatura digital gerada com certificação digital da administração tributária ou outro mecanismo de confirmação de recebimento. (Ajuste SINIEF 38/25) (Incluído pelo Decreto nº 35.256, de 2026) Subseção X Da NFGas de Substituição (Incluída pelo Decreto nº 35.256, de 2026)
+**§ 4º** A cientificação do resultado do pedido de cancelamento da NFGas efetiva-se mediante protocolo de que trata o § 3º, disponibilizado ao emitente, via internet, contendo, conforme o caso, a chave de acesso, o número da NFGas, a data e a hora do recebimento da solicitação pela administração tributária e o número do protocolo, podendo ser autenticado mediante assinatura digital gerada com certificação digital da administração tributária ou outro mecanismo de confirmação de recebimento. (Ajuste SINIEF 38/25) (Incluído pelo Decreto nº 35.256, de 2026)
+
+Subseção X
+
+Da NFGas de Substituição
+
+(Incluída pelo Decreto nº 35.256, de 2026)
 
 **Art. 243-O.** Na hipótese da NFGas ser emitida com erro, o emitente pode emitir uma NFGas de Substituição, referenciando a NFGas com erro e consignando no DANFGas, a expressão "Este documento substitui a NFGas, série, número e data em virtude de (especificar o motivo do erro)”, observado: (Ajuste SINIEF 38/25) (Incluído pelo Decreto nº 35.256, de 2026)
 
@@ -5802,7 +6938,13 @@ II - o CNPJ do emitente da NFGas substituta deve ser igual ao informado na NFGas
 
 III - o destinatário da NFGas de substituição deve ser igual ao da NFGas original;
 
-IV - a NFGas de substituição deve ter o mesmo tipo de faturamento da NFGas a ser substituída. (Ajuste SINIEF 38/25) (Incluído pelo Decreto nº 35.256, de 2026) Subseção XI Do Documento Auxiliar da NFGas – DANFGas (Incluída pelo Decreto nº 35.256, de 2026)
+IV - a NFGas de substituição deve ter o mesmo tipo de faturamento da NFGas a ser substituída. (Ajuste SINIEF 38/25) (Incluído pelo Decreto nº 35.256, de 2026)
+
+Subseção XI
+
+Do Documento Auxiliar da NFGas – DANFGas
+
+(Incluída pelo Decreto nº 35.256, de 2026)
 
 **Art. 243-P.** O Documento Auxiliar da NFGas – DANFGas, será emitido conforme leiaute estabelecido no MOC, para representar as operações acobertas por NFGas. (Ajuste SINIEF 38/25) (Incluído pelo Decreto nº 35.256, de 2026)
 
@@ -5814,13 +6956,29 @@ I - um código bidimensional com mecanismo de autenticação digital que possibi
 
 II - o número do protocolo de concessão da autorização de Uso, conforme definido no MOC, ressalvada a hipótese de emissão em contingência.
 
-**§ 3º** O DANFGas deve ser disponibilizado ao destinatário na forma impressa ou eletrônica. (Ajuste SINIEF 38/25) (Incluído pelo Decreto nº 35.256, de 2026) *Subseção XII Das Demais Disposições (Incluída pelo Decreto nº 35.256, de 2026, que foi retificado no DOE nº 16.075, de 17/01/2026)
+**§ 3º** O DANFGas deve ser disponibilizado ao destinatário na forma impressa ou eletrônica. (Ajuste SINIEF 38/25) (Incluído pelo Decreto nº 35.256, de 2026)
 
-**Art. 243-Q.** Na hipótese de determinação judicial com efeito sobre os dados contidos na NFGas, devem ser informados, nos campos próprios, o número do processo judicial e os valores originais, desconsiderando os efeitos da respectiva decisão judicial. (Ajuste SINIEF 38/25) (Incluído pelo Decreto nº 35.256, de 2026) * CAPÍTULO X DA GUIA NACIONAL DE RECOLHIMENTO DE TRIBUTOS ESTADUAIS (Retificado no DOE nº 15.502, de 05/09/2023) Seção Única Da Guia Nacional de Recolhimento de Tributos Estaduais (GNRE ) On-Line
+\*Subseção XII
 
-**Art. 244.** A Guia Nacional de Recolhimento de Tributos Estaduais On-Line – GNRE OnLine, modelo 28, será utilizada para recolhimento de tributos devidos a unidade federada diversa da do domicílio do contribuinte, e conterá o seguinte: (Conv. SINIEF 6/89 e Ajuste SINIEF 01/10)
+Das Demais Disposições
 
-I - denominação “Guia Nacional de Recolhimento de Tributos Estaduais – GNRE OnLine”;
+(Incluída pelo Decreto nº 35.256, de 2026, que foi retificado no DOE nº 16.075, de 17/01/2026)
+
+**Art. 243-Q.** Na hipótese de determinação judicial com efeito sobre os dados contidos na NFGas, devem ser informados, nos campos próprios, o número do processo judicial e os valores originais, desconsiderando os efeitos da respectiva decisão judicial. (Ajuste SINIEF 38/25) (Incluído pelo Decreto nº 35.256, de 2026)
+
+\* CAPÍTULO X
+
+DA GUIA NACIONAL DE RECOLHIMENTO DE TRIBUTOS ESTADUAIS
+
+(Retificado no DOE nº 15.502, de 05/09/2023)
+
+Seção Única
+
+Da Guia Nacional de Recolhimento de Tributos Estaduais (GNRE ) On-Line
+
+**Art. 244.** A Guia Nacional de Recolhimento de Tributos Estaduais On-Line – GNRE On-Line, modelo 28, será utilizada para recolhimento de tributos devidos a unidade federada diversa da do domicílio do contribuinte, e conterá o seguinte: (Conv. SINIEF 6/89 e Ajuste SINIEF 01/10)
+
+I - denominação “Guia Nacional de Recolhimento de Tributos Estaduais – GNRE On-Line”;
 
 II - UF favorecida: sigla da unidade federada favorecida;
 
@@ -5828,7 +6986,7 @@ III - código da receita: identificação da receita tributária;
 
 IV - nº de controle: numero de controle do documento gerado pela UF favorecida;
 
-V - data de vencimento: dia, mês e ano (no formato DD/MM/AAAA) de vencimento da obrigação tributaria;
+V ‑ data de vencimento: dia, mês e ano (no formato DD/MM/AAAA) de vencimento da obrigação tributaria;
 
 VI - nº do documento de origem: numero do documento vinculado a origem da obrigação tributária;
 
@@ -5886,77 +7044,79 @@ XIX - autenticação: chancela indicativa do recolhimento da receita pelo agente
 
 XX - representação numérica do código de barras: espaço reservado para impressão do código de barras;
 
-XXI - código de barras: espaço reservado para impressão do código de barras.
+~~XXI - código de barras: espaço reservado para impressão do código de barras.~~
 
 XXI - código de Barras e/ou código PIX: espaço reservado para impressão do Código de Barras e/ou código PIX. (Convênio SINIEF 06/89 e Ajuste SINIEF 59/22) (Redação dada pelo Decreto nº 32.394, de 2023)
 
 **§ 1º** A emissão da GNRE On-Line obedecerá às seguintes tabelas: (Conv. SINIEF 06/89 Ajustes SINIEF 01/10 e 11/15)
 
-I - Especificações / Códigos de Receita: Especificações
+I - Especificações / Códigos de Receita:
 
-Códigos de Receita
-
-a) ICMS Comunicação
-
-b) ICMS Energia Elétrica
-
-c) ICMS Transporte
-
-d) ICMS Substituição Tributária por Apuração
-
-e) ICMS Importação
-
-Código 10001-3 Código 10002-1 Código 10003-0 Código 10004-8 Código 10005-6
-
-f) ICMS Autuação Fiscal
-
-g) ICMS Parcelamento
-
-h) ICMS Dívida Ativa
-
-i) Multa p/infração à obrigação acessória
-
-j) Taxa
-
-k) ICMS recolhimentos especiais
-
-l) ICMS Substituição Tributária por Operação
-
-m) ICMS Consumidor Final não contribuinte outra UF por Operação (Conv. SINIEF 06/89 e Ajuste SINIEF 11/15)
-
-n) ICMS Consumidor Final não contribuinte outra UF por Apuração (Conv. SINIEF 06/89 e Ajuste SINIEF 11/15)
-
-o) ICMS Fundo Estadual de combate à Pobreza por Operação (Conv. SINIEF 06/89 e Ajuste SINIEF 11/15)
-
-p) ICMS Fundo Estadual de combate à Pobreza por Apuração (Conv. SINIEF 06/89 e Ajuste SINIEF 11/15)
-
-q) ICMS DeSTDA (Conv. SINIEF 06/89 e Ajuste SINIEF 121/16)
-
-r) Imposto sobre Transmissão Causa Mortis e Doação de Quaisquer Bens ou Direitos
-
-s) Outras Receitas (Convênio SINIEF 06/89 e Ajuste SINIEF 59/22)
+| Especificações | Códigos de Receita |
+| --- | --- |
+| a) ICMS Comunicação | Código 10001-3 |
+| b) ICMS Energia Elétrica | Código 10002-1 |
+| c) ICMS Transporte | Código 10003-0 |
+| d) ICMS Substituição Tributária por Apuração | Código 10004-8 |
+| e) ICMS Importação | Código 10005-6 |
+| f) ICMS Autuação Fiscal | Código 10006-4 |
+| g) ICMS Parcelamento | Código 10007-2 |
+| h) ICMS Dívida Ativa | Código 15001-0 |
+| i) Multa p/infração à obrigação acessória | Código 50001-1 |
+| j) Taxa | Código 60001-6 |
+| k) ICMS recolhimentos especiais | Código 10008-0 |
+| l) ICMS Substituição Tributária por Operação | Código 10009-9 |
+| m) ICMS Consumidor Final não contribuinte outra UF por Operação (Conv. SINIEF 06/89 e Ajuste SINIEF 11/15) | Código 10010-2 |
+| n) ICMS Consumidor Final não contribuinte outra UF por Apuração (Conv. SINIEF 06/89 e Ajuste SINIEF 11/15) | Código 10011-0 |
+| o) ICMS Fundo Estadual de combate à Pobreza por Operação (Conv. SINIEF 06/89 e Ajuste SINIEF 11/15) | Código 10012-9 |
+| p) ICMS Fundo Estadual de combate à Pobreza por Apuração (Conv. SINIEF 06/89 e Ajuste SINIEF 11/15) | Código 10013-7 |
+| q) ICMS DeSTDA (Conv. SINIEF 06/89 e Ajuste SINIEF 121/16) | Código 10014-5 |
+| r) Imposto sobre Transmissão Causa Mortis e Doação de Quaisquer Bens ou Direitos | Código 20001-8 |
+| s) Outras Receitas (Convênio SINIEF 06/89 e Ajuste SINIEF 59/22) | Código 50002-0 |
 
 t) ICMS Monofásico por Operação (Conv. SINIEF 6/89 e Ajuste SINIEF 16/23) (Incluído pelo Decreto nº 32.903, de 2023)
 
+Código 10015-3
+
 u) ICMS Monofásico por Apuração (Conv. SINIEF 6/89 e Ajuste SINIEF 16/23) (Incluído pelo Decreto nº 32.903, de 2023)
 
-Código 10006-4 Código 10007-2 Código 15001-0 Código 50001-1 Código 60001-6 Código 10008-0 Código 10009-9 Código 10010-2 Código 10011-0 Código 10012-9 Código 10013-7 Código 10014-5 Código 20001-8 Código 50002-0 Código 10015-3 Código 10016-1
+Código 10016-1
 
-II - código de identificação da unidade da federação favorecida, que deve constar no código de barras: Código 290 291 292 293 294
+II - código de identificação da unidade da federação favorecida, que deve constar no código de barras:
 
-Unidade da Federação Sec. da Fazenda do Estado do Acre Sec. da Fazenda do Estado de Alagoas Sec. da Fazenda do Estado do Amapá Sec. da Fazenda do Estado do Amazonas Sec. da Fazenda do Estado da Bahia
-
-Sigla AC AL AP AM BA
-
-295 296 297 298 299 300 301 302 303 304 305 306 307 308 309 310 311 312 313 314 315 316
-
-Sec. da Fazenda do Estado do Ceará Sec. da Fazenda do Estado do Espírito Santo Sec. da Fazenda do Estado de Goiás Sec. da Fazenda do Distrito Federal Sec. da Fazenda do Estado do Maranhão Sec. da Fazenda do Estado do Mato Grosso Sec. da Fazenda do Estado do Mato Grosso do Sul Sec. da Fazenda do Estado de Minas Gerais Sec. da Fazenda do Estado do Pará Sec. da Fazenda do Estado da Paraíba Sec. da Fazenda do Estado do Paraná Sec. da Fazenda do Estado de Pernambuco Sec. da Fazenda do Estado do Piauí Sec. da Fazenda do Estado do Rio de Janeiro Sec. da Fazenda do Estado do Rio Grande do Norte Sec. da Fazenda do Estado do Rio Grande do Sul Sec. da Fazenda do Estado de Rondônia Sec. da Fazenda do Estado de Roraima Sec. da Fazenda do Estado de Santa Catarina Sec. da Fazenda do Estado de São Paulo Sec. da Fazenda do Estado de Sergipe Sec. da Fazenda do Estado de Tocantins
-
-CE ES GO DF MA MT MS MG PA PB PR PE PI RJ RN RS RO RR SC SP SE TO
+| Código | Unidade da Federação | Sigla |
+| --- | --- | --- |
+| 290 | Sec. da Fazenda do Estado do Acre | AC |
+| 291 | Sec. da Fazenda do Estado de Alagoas | AL |
+| 292 | Sec. da Fazenda do Estado do Amapá | AP |
+| 293 | Sec. da Fazenda do Estado do Amazonas | AM |
+| 294 | Sec. da Fazenda do Estado da Bahia | BA |
+| 295 | Sec. da Fazenda do Estado do Ceará | CE |
+| 296 | Sec. da Fazenda do Estado do Espírito Santo | ES |
+| 297 | Sec. da Fazenda do Estado de Goiás | GO |
+| 298 | Sec. da Fazenda do Distrito Federal | DF |
+| 299 | Sec. da Fazenda do Estado do Maranhão | MA |
+| 300 | Sec. da Fazenda do Estado do Mato Grosso | MT |
+| 301 | Sec. da Fazenda do Estado do Mato Grosso do Sul | MS |
+| 302 | Sec. da Fazenda do Estado de Minas Gerais | MG |
+| 303 | Sec. da Fazenda do Estado do Pará | PA |
+| 304 | Sec. da Fazenda do Estado da Paraíba | PB |
+| 305 | Sec. da Fazenda do Estado do Paraná | PR |
+| 306 | Sec. da Fazenda do Estado de Pernambuco | PE |
+| 307 | Sec. da Fazenda do Estado do Piauí | PI |
+| 308 | Sec. da Fazenda do Estado do Rio de Janeiro | RJ |
+| 309 | Sec. da Fazenda do Estado do Rio Grande do Norte | RN |
+| 310 | Sec. da Fazenda do Estado do Rio Grande do Sul | RS |
+| 311 | Sec. da Fazenda do Estado de Rondônia | RO |
+| 312 | Sec. da Fazenda do Estado de Roraima | RR |
+| 313 | Sec. da Fazenda do Estado de Santa Catarina | SC |
+| 314 | Sec. da Fazenda do Estado de São Paulo | SP |
+| 315 | Sec. da Fazenda do Estado de Sergipe | SE |
+| 316 | Sec. da Fazenda do Estado de Tocantins | TO |
 
 **§ 2º** A emissão da GNRE On-Line obedecerá ao seguinte:
 
-I - será emitida exclusivamente através do Portal GNRE no sitio www.gnre.pe.gov.br, com validação nos sistemas internos de cada Secretaria Estadual; (Revogado pelo Decreto nº 32.394, de 2023)
+~~I - será emitida exclusivamente através do Portal GNRE no sitio www.gnre.pe.gov.br, com validação nos sistemas internos de cada Secretaria Estadual;~~ (Revogado pelo Decreto nº 32.394, de 2023)
 
 II - será impressa em 2 (duas) e no máximo de 3 (três) vias, a critério de cada UF, exclusivamente em papel formato A4.
 
@@ -5968,13 +7128,17 @@ II - a segunda via ficará em poder do contribuinte;
 
 III - a terceira via, quando impressa, será retida pelo fisco federal, por ocasião do despacho aduaneiro ou da liberação da mercadoria na importação, ou pelo fisco estadual da unidade da federação destinatária, no caso da exigência do recolhimento imediato, hipótese em que acompanhará o trânsito da mercadoria.
 
-**§ 4º** Cada via conterá impressa a sua própria destinação na parte inferior direita do documento, observando, ainda, que as vias não se substituem nas suas respectivas destinações. (Revogado pelo Decreto nº 32.394, de 2023)
+~~**§ 4º** Cada via conterá impressa a sua própria destinação na parte inferior direita do documento, observando, ainda, que as vias não se substituem nas suas respectivas destinações.~~ (Revogado pelo Decreto nº 32.394, de 2023)
 
 **§ 5º** Na emissão da GNRE On-line, a respectiva unidade federada poderá também, exigir o código de classificação de receita estadual associado ao código de receita a que se refere o inc. I do § 1º, hipótese em que será obrigatória a sua informação.
 
 **§ 6º** A GNRE On-Line – Modelo 28 prevista no caput deste artigo passa a vigorar conforme modelo publicado no site do Conselho Nacional de Política Fazendária (CONFAZ) (www.confaz.fazenda.gov.br), no link: https://www.confaz.fazenda.gov.br/legislacao/outros/modelos/modeloseformularios. (Convênio SINIEF 06/89 e Ajuste SINIEF 59/22) (Incluído dada pelo Decreto nº 32.394, de 2023)
 
-* CAPÍTULO XI DO SISTEMA ESPECIAL DE SIMPLIFICAÇÃO DO PROCESSO DE EMISSÃO DE DOCUMENTOS FISCAIS ELETRÔNICOS (NFF) (AJUSTE SINIEF 37/19) (Acrescido pelo Decreto nº 32.053, de 05/10/2022, composto dos artigos 245 a 255, com vigência a partir de 07/11/2022) (Retificado no DOE nº 15.502, de 05/09/2023)
+\* CAPÍTULO XI
+
+DO SISTEMA ESPECIAL DE SIMPLIFICAÇÃO DO PROCESSO DE EMISSÃO DE DOCUMENTOS FISCAIS ELETRÔNICOS (NFF) (AJUSTE SINIEF 37/19) (Acrescido pelo Decreto nº 32.053, de 05/10/2022, composto dos artigos 245 a 255, com vigência a partir de 07/11/2022)
+
+(Retificado no DOE nº 15.502, de 05/09/2023)
 
 **Art. 245.** Fica instituído o Sistema Especial da Nota Fiscal Fácil (NFF), para a simplificação do processo de emissão, pelos contribuintes ICMS, dos seguintes documentos fiscais eletrônicos:
 
@@ -5988,7 +7152,7 @@ IV - Nota Fiscal Eletrônica – NF-e, modelo 55:
 
 a) para acobertar entrada em devolução de mercadorias;
 
-b) para acobertar saídas realizadas por Produtores Primários, inclusive interestaduais; e
+~~b) para acobertar saídas realizadas por Produtores Primários, inclusive interestaduais; e~~
 
 b) para acobertar saídas, inclusive interestaduais; e (Ajustes SINIEF 37/19 e 5/25) (Redação dada pelo Decreto nº 34.586, de 2025)
 
@@ -6008,9 +7172,9 @@ II - a assunção da responsabilidade pela veracidade dos dados informados a res
 
 **§ 1º** O Portal Nacional da NFF será colocado à disposição e mantido na internet pela Sefaz Virtual do Rio Grande do Sul (SVRS).
 
-**§ 2º** Nota Técnica publicada no Portal Nacional da NFF poderá esclarecer matérias contidas no MOC NFF. (Ajuste SINIEF 37/19) *Art. 247. A solicitação de autorização de uso dos documentos fiscais eletrônicos relacionados no art. 245 deste Anexo, pelo Sistema Especial da NFF, será disponibilizada quando os
+**§ 2º** Nota Técnica publicada no Portal Nacional da NFF poderá esclarecer matérias contidas no MOC NFF. (Ajuste SINIEF 37/19)
 
-dados necessários forem informados, conforme definições dispostas no MOC NFF e obedecido o disposto no art. 250 deste Anexo. (Retificado no DOE nº 15.283, de 12/10/2022)
+\*Art. 247. A solicitação de autorização de uso dos documentos fiscais eletrônicos relacionados no art. 245 deste Anexo, pelo Sistema Especial da NFF, será disponibilizada quando os dados necessários forem informados, conforme definições dispostas no MOC NFF e obedecido o disposto no art. 250 deste Anexo. (Retificado no DOE nº 15.283, de 12/10/2022)
 
 **§ 1º** As informações necessárias para a geração do documento fiscal a ser autorizado são prestadas pelo contribuinte em ferramenta emissora de NFF, por um dos seguintes meios:
 
@@ -6038,7 +7202,7 @@ a) R$ 15.000,00 (quinze mil reais) em operações de venda interna a consumidor 
 
 b) R$ 30.000,00 (trinta mil reais) em prestações de serviço de transporte rodoviário de cargas; ou
 
-c) R$ 50.000,00 (cinquenta mil reais) em operações de saída de mercadorias promovidas por produtores primários, excetuadas as operações relacionadas a animais reprodutores;
+~~c) R$ 50.000,00 (cinquenta mil reais) em operações de saída de mercadorias promovidas por produtores primários, excetuadas as operações relacionadas a animais reprodutores;~~
 
 c) R$ 300.000,00 (trezentos mil reais) em operações de saída de mercadorias promovidas por produtores primários, excetuadas as operações relacionadas a animais reprodutores; (Ajustes SINIEF 37/19 e 17/23) (Redação dada pelo Decreto nº 33.005, de 2023)
 
@@ -6046,7 +7210,7 @@ III - número de solicitações de emissão ainda não transmitidas superior a:
 
 a) 50 (cinquenta) em operações de venda interna a consumidor final;
 
-b) 10 (dez) em prestações de serviço de transporte rodoviário de cargas ou em operações de saída de mercadorias promovidas por produtores primários.
+~~b) 10 (dez) em prestações de serviço de transporte rodoviário de cargas ou em operações de saída de mercadorias promovidas por produtores primários.~~
 
 b) 30 (trinta) em prestações de serviço de transporte rodoviário de cargas ou em operações de saída de mercadorias promovidas por produtores primários. (Ajustes SINIEF 37/19 e 17/23) (Redação dada pelo Decreto nº 33.005, de 2023)
 
@@ -6112,7 +7276,7 @@ III - terá seu uso autorizado por meio de concessão de autorização de uso, n
 
 IV - será identificado univocamente por meio da chave de acesso ou do respectivo Protocolo de Autorização de Uso. (Ajuste SINIEF 37/19)
 
-**Art. 251.** A ferramenta emissora de NFF disponibiliza função para carga e recarga de créditos de ICMS pagos antecipadamente, por meio de Guia Nacional de Recolhimento de Tributos Estaduais – GNRE, conforme especificado no MOC NFF e no sistema da GNRE. (Ajuste SINIEF 37/19) (Revogado pelo Decreto nº 33.005, de 2023)
+**Art. 251.** ~~A ferramenta emissora de NFF disponibiliza função para carga e recarga de créditos de ICMS pagos antecipadamente, por meio de Guia Nacional de Recolhimento de Tributos Estaduais – GNRE, conforme especificado no MOC NFF e no sistema da GNRE. (Ajuste SINIEF 37/19)~~ (Revogado pelo Decreto nº 33.005, de 2023)
 
 **Art. 252.** A SVRS cientificará o emitente da geração do arquivo digital do documento fiscal eletrônico adequado e da concessão da correspondente autorização de uso por meio de comunicação automática entre a ferramenta emissora e o Portal Nacional da NFF.
 
@@ -6136,7 +7300,7 @@ IV - será identificado univocamente por meio da chave de acesso ou do respectiv
 
 I - não tenha ocorrido a saída da mercadoria ou o início da prestação de serviço de transporte; e
 
-II - não tenham decorrido 24h (vinte e quatro horas), contadas do momento da autorização de uso dos documentos fiscais eletrônicos relacionados no art. 245 deste Anexo.
+~~II - não tenham decorrido 24h (vinte e quatro horas), contadas do momento da autorização de uso dos documentos fiscais eletrônicos relacionados no art. 245 deste Anexo.~~
 
 II - não tenham decorrido 168 (cento e sessenta e oito) horas, contadas do momento da autorização de uso dos documentos fiscais eletrônicos relacionados no art. 245 deste Anexo. (Ajustes SINIEF 37/19 e 44/23) (Redação dada pelo Decreto nº 33.327, de 2024)
 
@@ -6144,4 +7308,66 @@ II - não tenham decorrido 168 (cento e sessenta e oito) horas, contadas do mome
 
 **Art. 255.** Aplicam-se aos documentos fiscais eletrônicos emitidos nos termos deste Capítulo, no que couber, as normas do Convênio SINIEF s/n, de 15 de dezembro de 1970, do Ajuste SINIEF 07/05, de 2005, do Ajuste SINIEF 09/07, de 25 de outubro de 2007, do Ajuste SINIEF 21/10, de 10 de dezembro de 2010, e do Ajuste SINIEF 19/16, de 9 de dezembro de 2016. (Ajuste SINIEF 37/19)
 
-DOE Nº 15.247 Data: 19/08/2022 Histórico das alterações: - Alterado pelo Decreto nº 32.053, de 05/10/2022, publicado no DOE nº 15.279, de 06/10/2022 * Retificado no DOE nº 15.283, de 12/10/2022 - Alterado pelo Decreto nº 32.137, de 31/10/2022, publicado no DOE nº 15.296 – edição extra, de 31/10/2022 - Alterado pelo Decreto nº 32.352, de 27/12/2022, publicado no DOE nº 15.334, de 28/12/2022 - Alterado pelo Decreto nº 32.394, de 16/01/2023, publicado no DOE nº 15.347, de 17/01/2023, retificado no DOE nº 15.350, de 20/01/2023 * Retificado no DOE nº 15.378, de 03/03/2023 - Alterado pelo Decreto nº 32.691, de 19/05/2023, publicado no DOE nº 15.430, de 20/05/2023 - Alterado pelo Decreto nº 32.903, de 16/08/2023, publicado no DOE nº 15.490, de 18/08/2023. * Retificado no DOE nº 15.502, de 05/09/2023 - Alterado pelo Decreto nº 33.005, de 29/09/2023, publicado no DOE nº 15.519, de 30/09/2023 - Alterado pelo Decreto nº 33.129, de 09/11/2023, publicado no DOE nº 15.543, de 10/11/2023 - Alterado pelo Decreto nº 33.151, de 17/11/2023, publicado no DOE nº 15.548, de 18/11/2023 - Alterado pelo Decreto nº 33.327, de 22/01/2024, publicado no DOE nº 15.591, de 23/01/2024 - Alterado pelo Decreto nº 33.349, de 07/02/2024, publicado no DOE nº 15.603, de 08/02/2024 - Alterado pelo Decreto nº 33.923, de 04/09/2024, publicado no DOE nº 15.746, de 05/09/2024 - Alterado pelo Decreto nº 33.966, de 18/09/2024, publicado no DOE nº 15.756, de 19/09/2024 - Alterado pelo Decreto nº 34.283, de 30/12/2024, publicado no DOE nº 15.822, de 31/12/2024 - Alterado pelo Decreto nº 34.586, de 22/05/2025, publicado no DOE nº 15.915, de 23/05/2025 - Alterado pelo Decreto nº 34.834, de 22/08/2025, publicado no DOE nº 15.979, de 23/08/2025 - Alterado pelo Decreto nº 34.868, de 03/09/2025, publicado no DOE nº 15.987, de 04/09/2025, com produção de efeitos a partir de 03/11/2025 - Alterado pelo Decreto nº 34.916, de 19/09/2025, publicado no DOE nº 16.000, de 20/09/2025 - Alterado pelo Decreto nº 35.160, de 09/12/2025, publicado no DOE nº 16.053, de 10/12/2025 - Alterado pelo Decreto nº 35.256, de 14/01/2026, publicado no DOE nº 16.073, de 15/01/2026, retificado no DOE nº 16.075, de 17/01/2026, no que se refere à numeração da última subseção, denominada “Das Demais Disposições”, da Seção IV do Capítulo IX deste Anexo - Alterado pelo Decreto nº 35.258, de 15/01/2026, publicado no DOE nº 16.074, de 16/01/2026 - Alterado pelo Decreto nº 35.463, de 22/04/2026, publicado no DOE nº 16.137, de 23/04/2026 - Alterado pelo Decreto nº 35.632, de 10/06/2026, publicado no DOE nº 16.169, de 11/06/2026, com produção de efeitos retroativos a 01/11/2025 apenas para o §6º do art. 224. - Alterado pelo Decreto nº 35.661, de 22/06/2026, publicado no DOE nº 16.177, de 23/06/2026 - Alterado pelo Decreto nº 35.865, de 02/09/2026, publicado no DOE nº 16.229, de 03/09/2026 - Alterado pelo Decreto nº 35.876, de 04/09/2026, publicado no DOE nº 16.231, de 05/09/2026
+DOE Nº 15.247 Data: 19/08/2022
+
+Histórico das alterações:
+
+- Alterado pelo Decreto nº 32.053, de 05/10/2022, publicado no DOE nº 15.279, de 06/10/2022
+
+\* Retificado no DOE nº 15.283, de 12/10/2022
+
+- Alterado pelo Decreto nº 32.137, de 31/10/2022, publicado no DOE nº 15.296 – edição extra, de 31/10/2022
+
+- Alterado pelo Decreto nº 32.352, de 27/12/2022, publicado no DOE nº 15.334, de 28/12/2022
+
+- Alterado pelo Decreto nº 32.394, de 16/01/2023, publicado no DOE nº 15.347, de 17/01/2023, retificado no DOE nº 15.350, de 20/01/2023
+
+\* Retificado no DOE nº 15.378, de 03/03/2023
+
+- Alterado pelo Decreto nº 32.691, de 19/05/2023, publicado no DOE nº 15.430, de 20/05/2023
+
+- Alterado pelo Decreto nº 32.903, de 16/08/2023, publicado no DOE nº 15.490, de 18/08/2023.
+
+\* Retificado no DOE nº 15.502, de 05/09/2023
+
+- Alterado pelo Decreto nº 33.005, de 29/09/2023, publicado no DOE nº 15.519, de 30/09/2023
+
+- Alterado pelo Decreto nº 33.129, de 09/11/2023, publicado no DOE nº 15.543, de 10/11/2023
+
+- Alterado pelo Decreto nº 33.151, de 17/11/2023, publicado no DOE nº 15.548, de 18/11/2023
+
+- Alterado pelo Decreto nº 33.327, de 22/01/2024, publicado no DOE nº 15.591, de 23/01/2024
+
+- Alterado pelo Decreto nº 33.349, de 07/02/2024, publicado no DOE nº 15.603, de 08/02/2024
+
+- Alterado pelo Decreto nº 33.923, de 04/09/2024, publicado no DOE nº 15.746, de 05/09/2024
+
+- Alterado pelo Decreto nº 33.966, de 18/09/2024, publicado no DOE nº 15.756, de 19/09/2024
+
+- Alterado pelo Decreto nº 34.283, de 30/12/2024, publicado no DOE nº 15.822, de 31/12/2024
+
+- Alterado pelo Decreto nº 34.586, de 22/05/2025, publicado no DOE nº 15.915, de 23/05/2025
+
+- Alterado pelo Decreto nº 34.834, de 22/08/2025, publicado no DOE nº 15.979, de 23/08/2025
+
+- Alterado pelo Decreto nº 34.868, de 03/09/2025, publicado no DOE nº 15.987, de 04/09/2025, com produção de efeitos a partir de 03/11/2025
+
+- Alterado pelo Decreto nº 34.916, de 19/09/2025, publicado no DOE nº 16.000, de 20/09/2025
+
+- Alterado pelo Decreto nº 35.160, de 09/12/2025, publicado no DOE nº 16.053, de 10/12/2025
+
+- Alterado pelo Decreto nº 35.256, de 14/01/2026, publicado no DOE nº 16.073, de 15/01/2026, retificado no DOE nº 16.075, de 17/01/2026, no que se refere à numeração da última subseção, denominada “Das Demais Disposições”, da Seção IV do Capítulo IX deste Anexo
+
+- Alterado pelo Decreto nº 35.258, de 15/01/2026, publicado no DOE nº 16.074, de 16/01/2026
+
+- Alterado pelo Decreto nº 35.463, de 22/04/2026, publicado no DOE nº 16.137, de 23/04/2026
+
+- Alterado pelo Decreto nº 35.632, de 10/06/2026, publicado no DOE nº 16.169, de 11/06/2026, com produção de efeitos retroativos a 01/11/2025 apenas para o §6º do art. 224.
+
+- Alterado pelo Decreto nº 35.661, de 22/06/2026, publicado no DOE nº 16.177, de 23/06/2026
+
+- Alterado pelo Decreto nº 35.865, de 02/09/2026, publicado no DOE nº 16.229, de 03/09/2026
+
+- Alterado pelo Decreto nº 35.876, de 04/09/2026, publicado no DOE nº 16.231, de 05/09/2026
+
+- Alterado pelo Decreto nº 36.041, de 18/11/2026, publicado no DOE nº 16.280, de 18/11/2026

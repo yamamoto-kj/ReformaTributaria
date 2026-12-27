@@ -7,17 +7,17 @@ ementa: "Consolida e regulamenta a legislação do ICMS e dá outras providênci
 fonte: "https://www.sefaz.rn.gov.br/wp-json/nextcloud/v1/download?filePath=SEFAZ-GOVRN%2FImpostos%2FLegisla%C3%A7%C3%A3o%2FICMS%2FRegulamentos%2FRegulamentos%20do%20ICMS%2FRegulamento%20do%20ICMS%20RN%20-%20Vigente%20-%20Decreto%2031.825-2022.doc"
 arquivos: 54
 nota_da_fonte:
-  - "corpo do RICMS; anexos em arquivos separados; data do arquivo na Sefaz-RN 03/11/2026 17h16"
-  - "anexo do RICMS vigente; data do arquivo na Sefaz-RN 15/06/2026 17h07"
+  - "corpo do RICMS; anexos em arquivos separados; baixado em 27/12/2026, atualizado até o Decreto nº 36.053, de 24/11/2026"
+  - "anexo do RICMS vigente; baixado em 27/12/2026, atualizado até o Decreto nº 36.041, de 18/11/2026"
   - "anexo do RICMS vigente; data do arquivo na Sefaz-RN 24/03/2026 15h06"
   - "anexo do RICMS vigente; data do arquivo na Sefaz-RN 15/06/2026 17h18"
   - "anexo do RICMS vigente; data do arquivo na Sefaz-RN 09/09/2026 16h52"
   - "anexo do RICMS vigente; data do arquivo na Sefaz-RN 03/02/2026 11h18"
   - "anexo do RICMS vigente; data do arquivo na Sefaz-RN 29/10/2024 10h52"
-  - "anexo do RICMS vigente; data do arquivo na Sefaz-RN 04/09/2026 17h34"
-  - "anexo do RICMS vigente; data do arquivo na Sefaz-RN 11/12/2025 17h01"
+  - "anexo do RICMS vigente; baixado em 27/12/2026, atualizado até o Decreto nº 36.041, de 18/11/2026"
+  - "anexo do RICMS vigente; baixado em 27/12/2026, atualizado até o Decreto nº 35.160, de 09/12/2025"
   - "anexo do RICMS vigente; data do arquivo na Sefaz-RN 17/03/2025 14h10"
-  - "anexo do RICMS vigente; data do arquivo na Sefaz-RN 15/09/2026 14h43"
+  - "anexo do RICMS vigente; baixado em 27/12/2026, atualizado até o Decreto nº 36.041, de 18/11/2026"
   - "anexo do RICMS vigente; data do arquivo na Sefaz-RN 27/05/2025 11h04"
   - "anexo do RICMS vigente; data do arquivo na Sefaz-RN 14/05/2026 11h09"
   - "anexo do RICMS vigente; data do arquivo na Sefaz-RN 04/11/2024 10h27"
@@ -29,7 +29,7 @@ aviso:
 
 Estado RN. 54 arquivos, na ordem do regulamento (o número no início do nome do arquivo é a ordem). Cada arquivo traz no cabeçalho a fonte oficial, a data da coleta e o método de extração.
 
-Nota da fonte: corpo do RICMS; anexos em arquivos separados; data do arquivo na Sefaz-RN 03/11/2026 17h16 anexo do RICMS vigente; data do arquivo na Sefaz-RN 15/06/2026 17h07 anexo do RICMS vigente; data do arquivo na Sefaz-RN 24/03/2026 15h06 anexo do RICMS vigente; data do arquivo na Sefaz-RN 15/06/2026 17h18 anexo do RICMS vigente; data do arquivo na Sefaz-RN 09/09/2026 16h52 anexo do RICMS vigente; data do arquivo na Sefaz-RN 03/02/2026 11h18 anexo do RICMS vigente; data do arquivo na Sefaz-RN 29/10/2024 10h52 anexo do RICMS vigente; data do arquivo na Sefaz-RN 04/09/2026 17h34 anexo do RICMS vigente; data do arquivo na Sefaz-RN 11/12/2025 17h01 anexo do RICMS vigente; data do arquivo na Sefaz-RN 17/03/2025 14h10 anexo do RICMS vigente; data do arquivo na Sefaz-RN 15/09/2026 14h43 anexo do RICMS vigente; data do arquivo na Sefaz-RN 27/05/2025 11h04 anexo do RICMS vigente; data do arquivo na Sefaz-RN 14/05/2026 11h09 anexo do RICMS vigente; data do arquivo na Sefaz-RN 04/11/2024 10h27
+Nota da fonte: corpo do RICMS; anexos em arquivos separados; baixado em 27/12/2026, atualizado até o Decreto nº 36.053, de 24/11/2026 anexo do RICMS vigente; baixado em 27/12/2026, atualizado até o Decreto nº 36.041, de 18/11/2026 anexo do RICMS vigente; data do arquivo na Sefaz-RN 24/03/2026 15h06 anexo do RICMS vigente; data do arquivo na Sefaz-RN 15/06/2026 17h18 anexo do RICMS vigente; data do arquivo na Sefaz-RN 09/09/2026 16h52 anexo do RICMS vigente; data do arquivo na Sefaz-RN 03/02/2026 11h18 anexo do RICMS vigente; data do arquivo na Sefaz-RN 29/10/2024 10h52 anexo do RICMS vigente; baixado em 27/12/2026, atualizado até o Decreto nº 36.041, de 18/11/2026 anexo do RICMS vigente; baixado em 27/12/2026, atualizado até o Decreto nº 35.160, de 09/12/2025 anexo do RICMS vigente; data do arquivo na Sefaz-RN 17/03/2025 14h10 anexo do RICMS vigente; baixado em 27/12/2026, atualizado até o Decreto nº 36.041, de 18/11/2026 anexo do RICMS vigente; data do arquivo na Sefaz-RN 27/05/2025 11h04 anexo do RICMS vigente; data do arquivo na Sefaz-RN 14/05/2026 11h09 anexo do RICMS vigente; data do arquivo na Sefaz-RN 04/11/2024 10h27
 
 1. `001-decreto-regulamento-do-icms-31-825-2022-08-18.md`: Decreto (Regulamento do ICMS) nº 31.825, de 2022-08-18 (RN)
 2. `002-anexo-do-regulamento-do-icms-d-31-825-anexo-01-2022-08-18.md`: Anexo do Regulamento do ICMS (Decreto 31.825/2022) nº 31.825 / Anexo 01, de 2022-08-18 (RN)

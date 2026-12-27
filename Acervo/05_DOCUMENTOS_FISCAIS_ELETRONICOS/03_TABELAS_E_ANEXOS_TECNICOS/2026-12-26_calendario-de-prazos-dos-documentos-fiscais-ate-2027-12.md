@@ -8,7 +8,7 @@ otimizado_para_ia: true
 ementa: "Uma linha por data, de 26/12/2026 a 31/12/2027: documento e página, regra ou rejeição, o que passa a ser exigido, modelos e se atinge o varejo que só revende; divergências entre os documentos e o que ainda não saiu"
 orgao: "Compilação própria, a partir dos portais da NF-e, do DF-e SVRS e da NFS-e, da RFB/CGIBS e do CONFAZ"
 fonte: "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY="
-versao_texto: "conferido em 26/12/2026"
+versao_texto: "conferido em 26/12/2026; recusa parcial na entrega, em 27/12/2026"
 situacao: "vigente"
 aviso: "Confira a nota técnica ou o ato antes de usar. A página é a do PDF original."
 palavras_chave:
@@ -127,7 +127,7 @@ palavras_chave:
 | **05/04/2027** | **obrigatório** | [Ajuste SINIEF 43/2026][aj43], cláusulas 1ª a 3ª | cláusulas 11ª, 13ª e 14ª do Ajuste 19/2016 | Acaba o EPEC da NFC-e. Na contingência com geração prévia, transmitir até o primeiro dia útil seguinte à emissão | NFC-e | **Sim** |
 | 05/04/2027 | produção | [NT 2026.011 v1.01][n11], p. 4 e 5 | eventos 112124, 112160, 211114, 211118, 211144, 211154, 211158, 211170, 211180, 211190 | Novos eventos, entre eles o pagamento antecipado (112160) e o estorno genérico de crédito (211190); muda campos dos eventos 110001, 112110, 112130, 112150, 211110, 211124, 211128, 211130, 211140, 211150 e 212120. É a data do serviço, não de obrigação | NF-e, NFC-e | Em parte: quem registra esses eventos |
 | **26/04/2027** | **obrigatório** | [NT 2025.002 v1.62][n25], p. 7, 82 e 90 | **RV VB01-05 (1137), W60-05 (1004), W60-10 (1094)** | Com o grupo de IBS e CBS: valor total em cada item (vItem), total da nota (vNFTot) e total igual à soma dos itens | NF-e, NFC-e | **Sim** |
-| 26/04/2027 | produção | [NT 2025.002 v1.62][n25], p. 7, 79, 84, 86 e 87 | RV UB116-40 (1317), UB118a-10 (1318), VC01-30 (1038), VC01-70 (1327), VC04-20 (1332), VC04-50 (1336), VC04-60 (1337) | Perda de estoque: data da perda, nota de compra referenciada e indicador do tributo | NF-e | **Sim** |
+| 26/04/2027 | produção | [NT 2025.002 v1.62][n25], p. 7, 79, 84, 86 e 87 | RV UB116-40 (1317), UB118a-10 (1318), VC01-30 (1038), VC01-70 (1327), VC04-20 (1332), VC04-50 (1336), VC04-60 (1337) | Perda de estoque: data da perda, nota de compra referenciada e indicador do tributo. Recusa parcial na entrega (débito 09): nota original referenciada no item | NF-e | **Sim** |
 | 26/04/2027 | produção | [NT 2025.002 v1.62][n25], p. 7, 84 a 86, 91 e 94 | RV VC02-02 (1328), VC02-03 (1329), VC02-72 (1330), 3VC02-10 (1343), 3VC02-20 (1344), 3BA02-20 (268), 3BA02-30 (686) | Nota referenciada tem de existir, ter chave válida e não estar cancelada; devolução não referencia devolução, nota de crédito nem de débito | NF-e | **Sim** |
 | 26/04/2027 | produção | [NT 2025.002 v1.62][n25], p. 7, 42, 44, 53, 56, 80 e 81 | RV BC01-10 (1290), I17c-10 (1306), UB18-20 (1313), UB37-20 (1314), UB122-20/30/40, UB122a-20 (1325) | Antecipação no cabeçalho, bem usado na NFC-e, alíquotas na venda a governo e crédito presumido | NF-e, NFC-e | Em parte: venda a governo |
 | 05/05/2027 | obrigatório | [Ajuste SINIEF 41/2026][aj41], cláusulas 1ª, II, 2ª e 3ª | cláusulas 12ª-A e 15ª-A do Ajuste 7/2005 | Cancelamento por substituição da NF-e com DANFE Simplificado Tipo 2: por evento, com a referência da nota em contingência, em até 168 horas (a UF pode reduzir) | NF-e | Em parte: quem usa NF-e no lugar da NFC-e |
@@ -273,6 +273,7 @@ Em 2027, 20/12 é segunda-feira.
 | UB01-30 | Na NT 2025.002 v1.62 (p. 48) ainda é "implementação futura"; na NT 2026.013 (p. 8) essa marca está riscada. A NT 2026.013 substitui a outra nesse tema (p. 3) | Vale em 15/03/2027 |
 | UB12-05 (rej. 1307) e 5E17-100 (rej. 1346) | O cronograma da NT 2025.002 (p. 7) traz 26/04/2027; o texto (p. 49 e 95) diz "implementação futura" em produção | Sem data |
 | 5E17-90 (rej. 1345), VC02-20 (1072), VC03-20 (1048) e 11VD03-20 | O cronograma (p. 7) traz 22/03/2027; o texto (p. 85, 86 e 95) diz "implementação futura" | Sem data |
+| Nota da recusa parcial na entrega (crédito 06 e débito 09): onde vai a chave da nota original | O [Ajuste SINIEF 49/2025][aj49] (cláusula 5ª, II, na redação do Ajuste 34/2026, desde 14/09/2026) manda informar a chave no cabeçalho (refNFe). A [NT 2025.002 v1.62][n25] (p. 84, VC01-30 e VC01-20) recusa a nota sem a referência no item (DFeReferenciado) e também a que traz as duas. Até 27/12/2026 o portal da NF-e não tinha versão da NT posterior à v1.62 | Referência no item, como na NT: já exigida no crédito 06; no débito 09, a partir de 26/04/2027 |
 | Evento 211122 | O título fala em vendas anteriores a janeiro/2027; a regra e a descrição (p. 26 e 27) falam em março/2027 | Março/2027 |
 | Inventário do estoque para o crédito da CBS | O [Decreto 12.955/2026][d12955] (arts. 605 a 608) manda inventariar só em 31/12/2026, para o estoque existente em 01/01/2027; o [acordo homologado pelo STF][stf] leva a cobrança da CBS para 01/03/2027 e mantém PIS/Cofins em janeiro e fevereiro. Nem o acordo nem o [comunicado de 24/12][com] citam o estoque, e até 26/12 não foi achado ato que mude a data | 31/12/2026 e 30/06/2027, como no decreto |
 

@@ -20,6 +20,8 @@ palavras_chave:
 
 # Decreto (Regulamento do Codigo Tributario Municipal) nº 13.716, de 2015-12-22 (fortaleza-ce)
 
+> **Texto riscado.** O que o PDF original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 27/12/2026 comparando com o PDF.
+
 DECRETO Nº 13.716, DE 22 DE DEZEMBRO DE 2015 Aprova o Regulamento do Código Tributário do Município de Fortaleza instituído pela Lei Complementar nº 159, de 23 de dezembro de 2013 e dá outras providências. O PREFEITO DO MUNICÍPIO DE FORTALEZA, no uso da atribuição que lhe confere o artigo 76, inciso VI, da Lei Orgânica do Município de Fortaleza, considerando o disposto no artigo 404 da Lei Complementar nº 159, de 23 de dezembro de 2013, DECRETA:
 
 I-
@@ -7084,7 +7086,7 @@ Regulamento do Código Tributário do Município de Fortaleza - Página
 
 **Parágrafo único.** Na impossibilidade de determinar a data prevista no caput deste artigo, será considerada a data em que for requerida a expedição do “habite-se”, a data que o imóvel ficou pronto para ser ocupado, a data da ocupação do imóvel ou a data da inclusão da construção ou da reforma no Cadastro Imobiliário do Município, a que ocorrer primeiro.
 
-**Art. 622.** A base de cálculo do ISSQN incidente sobre os serviços de construção civil tomados ou intermediados, a ser recolhido pelas pessoas previstas no caput do artigo 619 desta Subseção, será aferida indiretamente, mediante a aplicação do percentual de 50% (cinquenta por cento) sobre o Custo Global da Construção (CGC) da edificação ou da reforma com ampliação de área construída, realizada.
+~~**Art. 622.** A base de cálculo do ISSQN incidente sobre os serviços de construção civil tomados ou intermediados, a ser recolhido pelas pessoas previstas no caput do artigo 619 desta Subseção, será aferida indiretamente, mediante a aplicação do percentual de 50% (cinquenta por cento) sobre o Custo Global da Construção (CGC) da edificação ou da reforma com ampliação de área construída, realizada.~~
 
 **Art. 622.** A base de cálculo do ISSQN incidente sobre os serviços de construção civil tomados ou intermediados, a ser recolhido pelas pessoas previstas no caput do artigo 619 desta Subseção, será aferida indiretamente, mediante a aplicação dos seguintes percentuais sobre o Custo Global da Construção (CGC) da edificação ou da reforma com ampliação de área construída:
 
@@ -7118,17 +7120,17 @@ Regulamento do Código Tributário do Município de Fortaleza - Página
 
 **§ 10.** A alegação, pelo sujeito passivo, do emprego de método construtivo especial deverá ser comprovada pela especificação da técnica especial empregada e por planilha analítica de custos da obra, acompanhadas da documentação comprobatória idônea. [Acrescentado pelo art. 1º, I, do Decreto nº 15.854, de 22 de dezembro de 2023]
 
-**Art. 623.** O disposto no § 3º do artigo 622 deste Regulamento não se aplica às obras de empreendimentos imobiliários regularmente incorporados, nos termos da Lei nº 4.591, de 16 de dezembro de 1964, cujo valor do Custo Global da Construção (CGC) da edificação será determinado com base na fórmula definida pela NBR 12721:2006 para o cálculo de área equivalente.
+~~**Art. 623.** O disposto no § 3º do artigo 622 deste Regulamento não se aplica às obras de empreendimentos imobiliários regularmente incorporados, nos termos da Lei nº 4.591, de 16 de dezembro de 1964, cujo valor do Custo Global da Construção (CGC) da edificação será determinado com base na fórmula definida pela NBR 12721:2006 para o cálculo de área equivalente.~~
 
-**§ 1º** Para os fins dispostos nesta Subseção, na hipótese do caput deste artigo, o responsável pela incorporação do empreendimento imobiliário, por ocasião da requisição do “Habite-se”, deverá apresentar à Secretaria Municipal das Finanças as informações apresentadas para arquivo no registro de imóvel competente, constante do Quadro III da NBR 12721:2006, para fins de cálculo do Custo Global e Unitário da Construção.
+~~**§ 1º** Para os fins dispostos nesta Subseção, na hipótese do caput deste artigo, o responsável pela incorporação do empreendimento imobiliário, por ocasião da requisição do “Habite-se”, deverá apresentar à Secretaria Municipal das Finanças as informações apresentadas para arquivo no registro de imóvel competente, constante do Quadro III da NBR 12721:2006, para fins de cálculo do Custo Global e Unitário da Construção.~~
 
-**§ 2º** Os valores constantes nas informações apresentadas para arquivo no registro de imóvel serão atualizados pelo valor do Custo Unitário Básico de Construção (CUB) do mês imediatamente anterior à protocolização do pedido de cálculo pela metodologia prevista neste artigo.
+~~**§ 2º** Os valores constantes nas informações apresentadas para arquivo no registro de imóvel serão atualizados pelo valor do Custo Unitário Básico de Construção (CUB) do mês imediatamente anterior à protocolização do pedido de cálculo pela metodologia prevista neste artigo.~~
 
 **Art. 623.** O valor da base de cálculo do ISSQN determinado nos termos desta subseção, na edificação de empreendimento imobiliário regularmente incorporado, nos termos da Lei nº 4.591, de 16 de dezembro de 1964, será aferido considerando a área equivalente e o custo global da obra definidos pelos critérios e normas emanados da Associação Brasileira de Normas Técnicas (ABNT). [Redação dada pelo art. 1º, I, do Decreto nº 15.216, de 29 de dezembro de 2021]
 
 **§ 1º** Para o fim disposto no caput deste artigo, o responsável pela incorporação do empreendimento imobiliário informará à Secretaria Municipal das Finanças os dados constantes do Quadro III da NBR 12721:2006, da ABNT, arquivado no registro de imóvel competente, e entregará cópia deste, por meio da declaração prevista no artigo 632-A deste Regulamento. [Redação dada pelo art. 1º, I, do Decreto nº 15.216, de 29 de dezembro de 2021]
 
-**§ 2º** Na aferição da base de cálculo do ISSQN, serão deduzidos do CGC definido no Quadro III da NBR 12721:2006, além dos 50% (cinquenta por cento) relativos ao material empregado e a outros custos que não se refiram aos serviços tomados, os valores das remunerações do construtor e do incorporador. [Redação dada pelo art. 1º, I, do Decreto nº 15.216, de 29 de dezembro de 2021]
+~~**§ 2º** Na aferição da base de cálculo do ISSQN, serão deduzidos do CGC definido no Quadro III da NBR 12721:2006, além dos 50% (cinquenta por cento) relativos ao material empregado e a outros custos que não se refiram aos serviços tomados, os valores das remunerações do construtor e do incorporador.~~ [Redação dada pelo art. 1º, I, do Decreto nº 15.216, de 29 de dezembro de 2021]
 
 **§ 2º** Na aferição da base de cálculo do ISSQN, serão deduzidos do CGC definido no Quadro III da NBR 12721:2006, além dos 50% (cinquenta por cento) ou dos 60% (sessenta por cento), relativos ao material empregado e a outros custos que não se refiram aos serviços tomados, os valores das remunerações do construtor e do incorporador. [Redação dada pelo art. 1º, II, do Decreto nº 15.854, de 22 de dezembro de 2023]
 
@@ -7146,7 +7148,7 @@ II - para construção por administração, onde o proprietário da obra e o adm
 
 a) o valor dos serviços constantes das notas fiscais de serviços emitidas pelos prestadores de serviços em nome do proprietário da obra, que façam referência à mesma;
 
-b) o valor das folhas de salários dos empregados da obra, identificada pelo Cadastro Específico do INSS (CEI) correspondente à obra;
+~~b) o valor das folhas de salários dos empregados da obra, identificada pelo Cadastro Específico do INSS (CEI) correspondente à obra;~~
 
 b) os valores das folhas de salários dos empregados da obra, dos encargos sociais e das despesas com alimentação dos empregos, comprovados por cópia digital da documentação idônea, identificada pelo número do Cadastro Nacional de Obras (CNO) correspondente à edificação a que ser refiram; [Redação dada pelo art. 1º, III, do Decreto nº 15.854, de 22 de dezembro de 2023]
 
@@ -7168,7 +7170,7 @@ e) o valor dos recibos de pagamento a profissionais autônomos, que façam refer
 
 do arquivamento e o mês imediatamente anterior ao da data prevista no parágrafo único, do artigo 621 deste Regulamento. [Acrescentado pelo art. 1º, I, do Decreto nº 15.216, de 29 de dezembro de 2021]
 
-**§ 6º** Os documentos previstos neste artigo devem ser apresentados em cópias acompanhados dos originais para serem autenticados pelo servidor responsável pela análise.
+~~**§ 6º** Os documentos previstos neste artigo devem ser apresentados em cópias acompanhados dos originais para serem autenticados pelo servidor responsável pela análise.~~
 
 **§ 6º** Os documentos previstos neste artigo, quando não extraídos da escrituração fiscal das pessoas previstas no caput do artigo 619 deste Regulamento, devem ser apresentados em cópia impressa ou digital, e os originais devem ser exibidos, quando solicitado pelo agente fiscal designado para apreciação das deduções. [Redação dada pelo art. 1º, II, do Decreto nº 15.216, de 29 de dezembro de 2021]
 
@@ -7188,7 +7190,7 @@ III - documentos e notas fiscais de serviços que não integrem o CUB, ainda que
 
 a retenção do imposto na fonte.
 
-**Art. 627.** Quando, comprovadamente, o responsável tributário previsto nesta Subseção for o próprio construtor não será devido o ISSQN.
+~~**Art. 627.** Quando, comprovadamente, o responsável tributário previsto nesta Subseção for o próprio construtor não será devido o ISSQN.~~
 
 **Art. 627.** Não será devido ISSQN apurado na forma desta Subseção quando, comprovadamente, o proprietário da obra seja o próprio construtor e não tenha aplicado na obra nenhum serviço de terceiro passível de incidência do ISSQN. [Redação dada pelo art. 1º, IV, do Decreto nº 15.854, de 22 de dezembro de 2023]
 
@@ -7200,7 +7202,7 @@ I - descrição clara e precisa dos serviços prestados;
 
 II - a indicação da obra na qual foram prestados os serviços com o seu respectivo endereço.
 
-**Art. 629.** A constituição do crédito tributário do ISSQN devido na forma desta Subseção será precedido de notificação para que o sujeito passivo apresente:
+~~**Art. 629.** A constituição do crédito tributário do ISSQN devido na forma desta Subseção será precedido de notificação para que o sujeito passivo apresente:~~
 
 182 Regulamento do Código Tributário do Município de Fortaleza - Página
 
@@ -7212,15 +7214,15 @@ II - os documentos previstos no artigo 625 deste Regulamento, se existirem;
 
 III - a comprovação da confusão entre a pessoa do construtor e do proprietário da obra, nos termos do artigo 627 deste Regulamento.
 
-**Art. 630.** O crédito tributário do ISSQN devido na forma desta Subseção, quando o sujeito passivo declarar a obra ou a reforma, espontaneamente, ao órgão competente do Município, será constituído de ofício, por meio de Notificação de Lançamento, para pagamento no prazo de até 15 (quinze) dias, contado da ciência.
+~~**Art. 630.** O crédito tributário do ISSQN devido na forma desta Subseção, quando o sujeito passivo declarar a obra ou a reforma, espontaneamente, ao órgão competente do Município, será constituído de ofício, por meio de Notificação de Lançamento, para pagamento no prazo de até 15 (quinze) dias, contado da ciência.~~
 
 **Art. 630.** O crédito tributário do ISSQN devido na forma desta Subseção será constituído por homologação e na omissão ou inexatidão do sujeito passivo, ele será realizado de ofício, com prazo improrrogável de 30 (trinta) dias para pagamento. [Redação dada pelo art. 1º, VI, do Decreto nº 15.854, de 22 de dezembro de 2023]
 
 **Art. 631.** O ISSQN devido na forma desta Subseção será quantificado mediante a aplicação da alíquota para os serviços de construção ou de reforma, vigente na data do fato gerador, sobre base de cálculo determinada na forma dos artigos 622 e 623 deste Regulamento, e quando aplicável, deduzida do valor das despesas previstas no artigo 625 deste Regulamento.
 
-**Art. 632.** Para o fim disposto no artigo 620 deste Regulamento, o órgão municipal responsável pela emissão do “habite-se” deverá remetê-lo à Secretaria Municipal das Finanças após a sua expedição.
+~~**Art. 632.** Para o fim disposto no artigo 620 deste Regulamento, o órgão municipal responsável pela emissão do “habite-se” deverá remetê-lo à Secretaria Municipal das Finanças após a sua expedição.~~
 
-**Parágrafo único.** A entrega do "habite-se" fica condicionada à comprovação do cadastramento da obra ou reforma realizada e ao regular lançamento do ISSQN incidente sobre os serviços tomados na realização da obra e das taxas devidas a este Município ou à inexistência de débitos.
+~~**Parágrafo único.** A entrega do "habite-se" fica condicionada à comprovação do cadastramento da obra ou reforma realizada e ao regular lançamento do ISSQN incidente sobre os serviços tomados na realização da obra e das taxas devidas a este Município ou à inexistência de débitos.~~
 
 **Art. 632.** Para os fins dispostos nesta subseção, o órgão ou entidade municipal responsável pela emissão da licença para habitação ou ocupação de edificações (habite-se) deverá, obrigatoriamente:
 
@@ -7232,7 +7234,7 @@ b) os dados das edificações objeto do pedido de “habite-se”.
 
 II - exigir prova de regularidade quanto às obrigações tributárias municipais. [Redação dada pelo art. 1º, III, do Decreto nº 15.216, de 29 de dezembro de 2021]
 
-**Art. 632-A.** Para fins da tributação do ISSQN de responsabilidade dos tomadores de serviços de construção civil, na forma desta Seção, as pessoas previstas no caput do artigo 619 deste Regulamento são obrigados a entregar à Secretaria Municipal das Finanças, a Declaração de Obras de Construção Civil, na forma e prazos definidos em ato do(a) Secretário(a) Municipal das Finanças. [Acrescentado pelo art. 2º do Decreto nº 15.216, de 29 de dezembro de 2021]
+~~**Art. 632-A.** Para fins da tributação do ISSQN de responsabilidade dos tomadores de serviços de construção civil, na forma desta Seção, as pessoas previstas no caput do artigo 619 deste Regulamento são obrigados a entregar à Secretaria Municipal das Finanças, a Declaração de Obras de Construção Civil, na forma e prazos definidos em ato do(a) Secretário(a) Municipal das Finanças.~~ [Acrescentado pelo art. 2º do Decreto nº 15.216, de 29 de dezembro de 2021]
 
 **Art. 632-A.** Para fins da tributação do ISSQN de responsabilidade dos tomadores de serviços de construção civil, na forma desta Seção, as pessoas previstas no caput do artigo 619 deste
 
@@ -7418,13 +7420,13 @@ Subseção IV - Da Base de Cálculo dos Serviços de Sociedades Cooperativas
 
 Regulamento do Código Tributário do Município de Fortaleza - Página
 
-**Art. 645.** Da base de cálculo do ISSQN devido por sociedades cooperativas de prestação de serviços podem ser deduzidos os valores:
+~~**Art. 645.** Da base de cálculo do ISSQN devido por sociedades cooperativas de prestação de serviços podem ser deduzidos os valores:~~
 
-I - recebidos dos cooperados a título de remuneração dos serviços a eles prestados;
+~~I - recebidos dos cooperados a título de remuneração dos serviços a eles prestados;~~
 
-II - repassados aos cooperados e às cooperativas, quando associadas, pela remuneração dos serviços que estes prestaram à cooperativa.
+~~II - repassados aos cooperados e às cooperativas, quando associadas, pela remuneração dos serviços que estes prestaram à cooperativa.~~
 
-**Parágrafo único.** A dedução prevista neste artigo refere-se apenas às atividades caracterizadas como ato cooperativo praticado pelas sociedades cooperativas. [Revogado pelo art. 4º do Decreto nº 15.854, de 22 de dezembro de 2023] Subseção V - Da Base de Cálculo do Serviço de Intermediação realizado pelas Agências de Propaganda e Publicidade
+~~**Parágrafo único.** A dedução prevista neste artigo refere-se apenas às atividades caracterizadas como ato cooperativo praticado pelas sociedades cooperativas.~~ [Revogado pelo art. 4º do Decreto nº 15.854, de 22 de dezembro de 2023] Subseção V - Da Base de Cálculo do Serviço de Intermediação realizado pelas Agências de Propaganda e Publicidade
 
 **Art. 646.** Não integram a base de cálculo do ISSQN devido pelos serviços prestados pelas agências de propaganda e publicidade, quando elas forem expressamente contratadas para realizar a atividade de intermediação, os valores recebidos dos contratantes de seus serviços que sejam repassados a terceiros responsáveis pela prestação de serviços:
 
@@ -7488,7 +7490,7 @@ IV - o valor cobrado a título de cachê ou de qualquer outra forma de remunera�
 
 **Art. 652.** Na prestação dos serviços constantes do subitem 21.1 do Anexo I deste Regulamento, considera-se base de cálculo o valor dos emolumentos e demais receitas relacionadas aos serviços de registros e de atos notariais e a outras prestações de serviços, tais como cópias e plastificações de documento.
 
-**Parágrafo único.** Não compõem a base de cálculo prevista neste artigo os valores recebidos por conta de terceiros, que sejam a estes integralmente repassados, tais como os destinados ao Fundo Especial de Reaparelhamento e Modernização do Poder Judiciário do Estado do Ceará (FERMOJU) e congêneres.
+~~**Parágrafo único.** Não compõem a base de cálculo prevista neste artigo os valores recebidos por conta de terceiros, que sejam a estes integralmente repassados, tais como os destinados ao Fundo Especial de Reaparelhamento e Modernização do Poder Judiciário do Estado do Ceará (FERMOJU) e congêneres.~~
 
 **Parágrafo único.** A base de cálculo prevista no caput deste artigo não compreende:
 
@@ -7670,17 +7672,17 @@ O Município de Fortaleza não definiu estimativa para os contribuintes optantes
 
 **Art. 667.** O Imposto sobre Serviços de Qualquer Natureza será calculado por meio da aplicação das seguintes alíquotas sobre a base de cálculo, de acordo com a natureza dos serviços prestados:
 
-I - 2% (dois por cento) sobre os serviços constantes dos subitens 8.1, 11.2, 11.3, 16.1 e 16.2 da lista de serviços constante do Anexo I deste Regulamento;
+~~I - 2% (dois por cento) sobre os serviços constantes dos subitens 8.1, 11.2, 11.3, 16.1 e 16.2 da lista de serviços constante do Anexo I deste Regulamento;~~
 
 I - 2% (dois por cento) sobre os serviços constantes dos subitens 8.1, 11.2, 11.3, 13.4, 16.1, 16.2, 4.22 e 4.23 da lista de serviços do Anexo I deste Regulamento; [Redação dada pelo art. 1º, IX, do Decreto nº 15.854, de 22 de dezembro de 2023]
 
-II - 3% (três por cento) sobre os serviços constantes nos subitens dos itens 4 e 5 e dos subitens 7.2, 7,4, 7.5 e 13.4 da lista de serviços constante do Anexo I deste Regulamento;
+~~II - 3% (três por cento) sobre os serviços constantes nos subitens dos itens 4 e 5 e dos subitens 7.2, 7,4, 7.5 e 13.4 da lista de serviços constante do Anexo I deste Regulamento;~~
 
 II - 3% (três por cento) sobre os serviços constantes nos subitens do item 4, exceto os subitens 4.22 e 4.23, e sobre os subitens do item 5 e os subitens 7.2, 7.4 e 7.5 da lista de serviços constante do Anexo I deste Regulamento; [Redação dada pelo art. 1º, IX, do Decreto nº 15.854, de 22 de dezembro de 2023]
 
 III - 5% (cinco por cento) sobre os demais serviços constantes da lista de serviços constante do Anexo I deste Regulamento.
 
-**Parágrafo único.** A alíquota prevista no inciso I do caput deste artigo, para os serviços constantes do subitem 8.1 da lista de serviços do Anexo I deste Regulamento, fica mantida para cálculo do ISSQN a ser recolhido no Regime Especial Unificado de Arrecadação de Tributos e Contribuições (Simples Nacional) pelas microempresas e empresas de pequeno porte optantes pelo regime.
+~~**Parágrafo único.** A alíquota prevista no inciso I do caput deste artigo, para os serviços constantes do subitem 8.1 da lista de serviços do Anexo I deste Regulamento, fica mantida para cálculo do ISSQN a ser recolhido no Regime Especial Unificado de Arrecadação de Tributos e Contribuições (Simples Nacional) pelas microempresas e empresas de pequeno porte optantes pelo regime.~~
 
 **§ 1º** A alíquota prevista no inciso I do caput deste artigo, para os serviços constantes do subitem 8.1 da lista de serviços do Anexo I deste Código, fica mantida para cálculo do ISSQN a ser recolhido no Regime Especial Unificado de Arrecadação de Tributos e Contribuições (Simples Nacional) pelas microempresas e empresas de pequeno porte optantes pelo regime. [Redação dada pelo art. 1º, IX, do Decreto nº 15.854, de 22 de dezembro de 2023]
 
@@ -8656,13 +8658,13 @@ A procuração digital para a prática de atos ou acesso aos serviços disponibi
 
 **Art. 739-G.** As pessoas obrigadas a entregar a DDOC também são obrigadas a guardar da documentação utilizada para comprovar os dados informados, durante o prazo decadencial.
 
-**Art. 739-H.** A entrega da DDOC com valor de ISSQN a pagar caracteriza confissão de dívida e equivale à constituição do respectivo crédito tributário apto a ser exigido pela Administração Tributária.
+~~**Art. 739-H.** A entrega da DDOC com valor de ISSQN a pagar caracteriza confissão de dívida e equivale à constituição do respectivo crédito tributário apto a ser exigido pela Administração Tributária.~~
 
 **Art. 739-H.** O valor do ISSQN apurado na DDOC, não pago e nem contestado no prazo estabelecido neste Regulamento, constitui crédito tributário, hábil a ser exigido pela Administração Tributária. [Redação dada pelo art. 1º, X, do Decreto nº 15.854, de 22 de dezembro de 2023]
 
 **Art. 739-I.** A Secretaria Municipal das Finanças, por ocasião do processamento da DDOC, poderá notificar o declarante, preferencialmente por meio do Domicílio Eletrônico Tributário, a apresentar informações complementares à declaração, bem como de diferença de ISSQN a pagar ou a restituir.
 
-**Art. 739-J.** O ISSQN da construção de responsabilidade dos proprietários de construção civil, de demolição, de reparação, de conservação ou de reforma de prédios, oriundo da DDOC ou de lançamento efetuado ou revisto de ofício, deverá ser pago no prazo de 15 (quinze) dias, contado da data da entrega da declaração ou da ciência do lançamento.
+~~**Art. 739-J.** O ISSQN da construção de responsabilidade dos proprietários de construção civil, de demolição, de reparação, de conservação ou de reforma de prédios, oriundo da DDOC ou de lançamento efetuado ou revisto de ofício, deverá ser pago no prazo de 15 (quinze) dias, contado da data da entrega da declaração ou da ciência do lançamento.~~
 
 **Art. 739-J.** O ISSQN da construção de responsabilidade dos proprietários de obras de construção civil, de demolição, de reparação, de conservação ou de reforma de prédios, apurado na DDOC ou em lançamento efetuado ou revisto de ofício, deverá ser pago no prazo improrrogável de 30 (trinta) dias, contado da data da entrega da declaração ou da ciência do lançamento. [Redação dada pelo art. 1º, XI, do Decreto nº 15.854, de 22 de dezembro de 2023]
 
@@ -8740,7 +8742,7 @@ III – quando o declarante tenha sido intimado sobre o início de procedimento 
 
 **§ 1º** A declaração prevista no caput deste artigo será entregue mensalmente, até o dia 15 do mês anterior ao mês base, com as informações relativas aos eventos que serão realizados no mês de referência.
 
-**§ 2º** Na hipótese de haver cancelamento, mudança de período ou de data de evento, assim como o agendamento de novo evento para o período já declarado, deverá ser entregue declaração retificadora no prazo máximo de 5 (cinco) dias úteis antes da realização do evento.
+~~**§ 2º** Na hipótese de haver cancelamento, mudança de período ou de data de evento, assim como o agendamento de novo evento para o período já declarado, deverá ser entregue declaração retificadora no prazo máximo de 5 (cinco) dias úteis antes da realização do evento.~~
 
 **§ 2º** Na hipótese de haver cancelamento, mudança de período ou de data de evento, assim como o agendamento de novo evento para o período já declarado, a pessoa responsável pelo estabelecimento de diversão pública e o organizador do evento deverão entregar declaração retificadora. [Redação dada pelo art. 1º, VI, do Decreto nº 15.573, de 01 de março de 2023]
 
@@ -9564,33 +9566,33 @@ CAPÍTULO X - DO PAGAMENTO E DAS REDUÇÕES DO IPTU
 
 **§ 2°** O valor da parcela mínima do débito de ITPU será de R$ 50,00 (cinquenta reais).
 
-**Art. 826.** O sujeito passivo do IPTU poderá pagar o imposto lançado em cada exercício com os seguintes descontos:
+~~**Art. 826.** O sujeito passivo do IPTU poderá pagar o imposto lançado em cada exercício com os seguintes descontos:~~
 
-I - 10% (dez por cento) do valor do imposto devido, na hipótese de pagamento em cota única até o 5° (quinto) dia útil do mês de fevereiro do exercício de lançamento;
+~~I - 10% (dez por cento) do valor do imposto devido, na hipótese de pagamento em cota única até o 5° (quinto) dia útil do mês de fevereiro do exercício de lançamento;~~
 
-II - 7,5% (sete inteiros e cinco décimos por cento) do valor do imposto devido, na hipótese de quitação do débito até o 5° (quinto) dia útil do mês de março do exercício de lançamento;
+~~II - 7,5% (sete inteiros e cinco décimos por cento) do valor do imposto devido, na hipótese de quitação do débito até o 5° (quinto) dia útil do mês de março do exercício de lançamento;~~
 
-III - 5% (cinco por cento) do valor do imposto devido, na hipótese de quitação do débito até o 5° (quinto) dia útil do mês de abril do exercício de lançamento.
+~~III - 5% (cinco por cento) do valor do imposto devido, na hipótese de quitação do débito até o 5° (quinto) dia útil do mês de abril do exercício de lançamento.~~
 
 244
 
-**Art. 826.** O Imposto sobre a Propriedade Predial e Territorial Urbana (IPTU), lançado em cada exercício, poderá ser pago em cota única com os seguintes descontos:
+~~**Art. 826.** O Imposto sobre a Propriedade Predial e Territorial Urbana (IPTU), lançado em cada exercício, poderá ser pago em cota única com os seguintes descontos:~~
 
 Regulamento do Código Tributário do Município de Fortaleza - Página
 
-I - 8% (oito por cento) do valor do imposto devido, na hipótese de pagamento em cota única até o 5° (quinto) dia útil do mês de fevereiro do exercício de lançamento;
+~~I - 8% (oito por cento) do valor do imposto devido, na hipótese de pagamento em cota única até o 5° (quinto) dia útil do mês de fevereiro do exercício de lançamento;~~
 
-II - 6% (seis por cento) do valor do imposto devido, na hipótese de quitação do débito até o 5° (quinto) dia útil do mês de março do exercício de lançamento;
+~~II - 6% (seis por cento) do valor do imposto devido, na hipótese de quitação do débito até o 5° (quinto) dia útil do mês de março do exercício de lançamento;~~
 
-III - 4% (quatro por cento) do valor do imposto devido, na hipótese de quitação do débito até o 5° (quinto) dia útil do mês de abril do exercício de lançamento. 32 [Redação dada pelo art. 1º do Decreto nº 14.334, de 28 de dezembro de 2018]
+~~III - 4% (quatro por cento) do valor do imposto devido, na hipótese de quitação do débito até o 5° (quinto) dia útil do mês de abril do exercício de lançamento.~~ 32 [Redação dada pelo art. 1º do Decreto nº 14.334, de 28 de dezembro de 2018]
 
-**§ 1°** Os descontos previstos no caput deste artigo são condicionados:
+~~**§ 1°** Os descontos previstos no caput deste artigo são condicionados:~~
 
-I - à quitação, ao parcelamento regular ou à existência das demais modalidades de suspensão da exigibilidade dos créditos tributários dos exercícios anteriores do imóvel objeto do desconto;
+~~I - à quitação, ao parcelamento regular ou à existência das demais modalidades de suspensão da exigibilidade dos créditos tributários dos exercícios anteriores do imóvel objeto do desconto;~~
 
-II - à atualização dos dados cadastrais do imóvel objeto do desconto e do sujeito passivo junto ao Cadastro Imobiliário.
+~~II - à atualização dos dados cadastrais do imóvel objeto do desconto e do sujeito passivo junto ao Cadastro Imobiliário.~~
 
-**§ 2°** Os descontos previstos neste artigo não se aplicam na hipótese de revisão de ofício de lançamento do IPTU.
+~~**§ 2°** Os descontos previstos neste artigo não se aplicam na hipótese de revisão de ofício de lançamento do IPTU.~~
 
 **Art. 826.** O Imposto sobre a Propriedade Predial e Territorial Urbana (IPTU), lançado em cada exercício, poderá ser pago em cota única com os seguintes descontos:
 
@@ -9738,7 +9740,7 @@ Regulamento do Código Tributário do Município de Fortaleza - Página
 
 **§ 4º** Verificada a preponderância referida no § 1º deste artigo, o imposto será devido, nos termos da legislação tributária vigente à data da aquisição, calculado sobre o valor dos bens ou direitos, na data do pagamento do crédito tributário respectivo.
 
-**§ 5º** O disposto nos §§ 1º, 2º, 3º, 4º deste artigo não se aplica à transmissão de bens ou direitos, quando realizada em conjunto com a da totalidade do patrimônio da pessoa jurídica alienante. [Revogado pelo art. 4º do Decreto nº 15.854, de 22 de dezembro de 2023]
+**§ 5º** ~~O disposto nos §§ 1º, 2º, 3º, 4º deste artigo não se aplica à transmissão de bens ou direitos, quando realizada em conjunto com a da totalidade do patrimônio da pessoa jurídica alienante.~~ [Revogado pelo art. 4º do Decreto nº 15.854, de 22 de dezembro de 2023]
 
 **Art. 836.** Para os fins do disposto no artigo 835 deste Regulamento, o representante legal da pessoa jurídica adquirente ou o cessionário do bem ou direito transmitido ou seu mandatário deverá requerer o benefício, anexando, em cópia autenticada ou em cópia simples acompanhada dos originais, os seguintes documentos:
 
@@ -10324,59 +10326,61 @@ Seção II - Da Taxa de Licença para Localização e Funcionamento de Estabelec
 
 263
 
-**Art. 884.** Para localização e funcionamento de estabelecimentos industriais, comerciais agropecuários, de prestação de serviços ou similares e o desenvolvimento de atividades diversas, em qualquer local do território do Município, será cobrada a Taxa de Licença para Localização e Funcionamento de Estabelecimentos e de Atividades Diversas, de acordo com o Anexo II deste Regulamento.
+~~**Art. 884.** Para localização e funcionamento de estabelecimentos industriais, comerciais agropecuários, de prestação de serviços ou similares e o desenvolvimento de atividades diversas, em qualquer local do território do Município, será cobrada a Taxa de Licença para Localização e Funcionamento de Estabelecimentos e de Atividades Diversas, de acordo com o Anexo II deste Regulamento.~~
 
 Regulamento do Código Tributário do Município de Fortaleza - Página
 
-**Parágrafo único.** A taxa também será cobrada sobre o licenciamento para a instalação de circos, de parques de diversões, de vendedores ambulantes, de lanchonetes, de bancas de jornais e revistas, de quiosques e de outros estabelecimentos e atividades assemelhadas, localizados em logradouros públicos ou em imóveis privados. [Revogado pelo art. 14 do Decreto nº 14.231, de 14 de junho de 2018]
+~~**Parágrafo único.** A taxa também será cobrada sobre o licenciamento para a instalação de circos, de parques de diversões, de vendedores ambulantes, de lanchonetes, de bancas de jornais e revistas, de quiosques e de outros estabelecimentos e atividades assemelhadas, localizados em logradouros públicos ou em imóveis privados.~~ [Revogado pelo art. 14 do Decreto nº 14.231, de 14 de junho de 2018]
 
-**Art. 885.** A Taxa de Licença para Localização e Funcionamento tem como fato gerador o exercício do poder de polícia do Município no licenciamento obrigatório dos estabelecimentos e atividades mencionadas no artigo 884 deste Regulamento, atendidas as condições de localização segundo o Plano Diretor e as exigências da legislação municipal relativa ao uso e ocupação do solo, à higiene, à segurança, à ordem, à tranquilidade pública e aos costumes.
+~~**Art. 885.** A Taxa de Licença para Localização e Funcionamento tem como fato gerador o exercício do poder de polícia do Município no licenciamento obrigatório dos estabelecimentos e atividades mencionadas no artigo 884 deste Regulamento, atendidas as condições de localização segundo o Plano Diretor e as exigências da legislação municipal relativa ao uso e ocupação do solo, à higiene, à segurança, à ordem, à tranquilidade pública e aos costumes.~~
 
-**§ 1º** A taxa será cobrada no licenciamento inicial e sempre que houver mudança de endereço, alteração de área, de atividade ou de razão social que modifique a finalidade original da atividade econômica licenciada.
+~~**§ 1º** A taxa será cobrada no licenciamento inicial e sempre que houver mudança de endereço, alteração de área, de atividade ou de razão social que modifique a finalidade original da atividade econômica licenciada.~~
 
-**§ 2º** O disposto no § 1° deste artigo não se aplica aos estabelecimentos temporários e às atividades exercidas de modo temporário ou eventual, dos quais a taxa será cobrada antes da instalação do estabelecimento ou da realização da atividade. [Revogado pelo art. 14 do Decreto nº 14.231, de 14 de junho de 2018]
+~~**§ 2º** O disposto no § 1° deste artigo não se aplica aos estabelecimentos temporários e às atividades exercidas de modo temporário ou eventual, dos quais a taxa será cobrada antes da instalação do estabelecimento ou da realização da atividade.~~ [Revogado pelo art. 14 do Decreto nº 14.231, de 14 de junho de 2018]
 
-**Art. 886.** Os contribuintes da taxa são as pessoas físicas ou jurídicas titulares de estabelecimentos de qualquer natureza ou que realizem as atividades sujeitas ao licenciamento. [Revogado pelo art. 14 do Decreto nº 14.231, de 14 de junho de 2018]
+~~**Art. 886.** Os contribuintes da taxa são as pessoas físicas ou jurídicas titulares de estabelecimentos de qualquer natureza ou que realizem as atividades sujeitas ao licenciamento.~~ [Revogado pelo art. 14 do Decreto nº 14.231, de 14 de junho de 2018]
 
-**Art. 887.** O lançamento da taxa prevista nesta Seção será efetuado com base no Anexo II, considerando a área construída do imóvel destinado ao estabelecimento, a área utilizada na atividade ou com base nos elementos existentes nos cadastros municipais e declarados pelo contribuinte ou apurados pela Administração Tributária.
+~~**Art. 887.** O lançamento da taxa prevista nesta Seção será efetuado com base no Anexo II, considerando a área construída do imóvel destinado ao estabelecimento, a área utilizada na atividade ou com base nos elementos existentes nos cadastros municipais e declarados pelo contribuinte ou apurados pela Administração Tributária.~~
 
-**§ 1º** Cabe ao contribuinte calcular e recolher a taxa, previamente, à protocolização do pedido de licenciamento da atividade sujeita ao pagamento da taxa.
+~~**§ 1º** Cabe ao contribuinte calcular e recolher a taxa, previamente, à protocolização do pedido de licenciamento da atividade sujeita ao pagamento da taxa.~~
 
-**§ 2º** A taxa prevista nesta Seção poderá ser lançada de ofício, quando:
+~~**§ 2º** A taxa prevista nesta Seção poderá ser lançada de ofício, quando:~~
 
-I - o contribuinte deixar de efetuar o seu pagamento antes da instalação do estabelecimento ou do início de suas atividades;
+~~I - o contribuinte deixar de efetuar o seu pagamento antes da instalação do estabelecimento ou do início de suas atividades;~~
 
-II - o órgão competente do Município verificar que:
+~~II - o órgão competente do Município verificar que:~~
 
-a) a área construída ou utilizada do estabelecimento é superior à que serviu de base ao lançamento da taxa;
+~~a) a área construída ou utilizada do estabelecimento é superior à que serviu de base ao lançamento da taxa;~~
 
-b) houver mudança de endereço, alteração de área, de atividade ou de razão social que modifique a finalidade original da atividade econômica licenciada.
+~~b) houver mudança de endereço, alteração de área, de atividade ou de razão social que modifique a finalidade original da atividade econômica licenciada.~~
 
-III - a critério da Administração Tributária, for adotado sistema de lançamento de ofício.
+~~III - a critério da Administração Tributária, for adotado sistema de lançamento de ofício.~~
 
-**§ 3º** Na hipótese do disposto na alínea “a”, do inciso II, do § 2° deste artigo será cobrada a diferença devida. [Revogado pelo art. 14 do Decreto nº 14.231, de 14 de junho de 2018]
+~~**§ 3º** Na hipótese do disposto na alínea “a”, do inciso II, do § 2° deste artigo será cobrada a diferença devida.~~ [Revogado pelo art. 14 do Decreto nº 14.231, de 14 de junho de 2018]
 
-**Parágrafo único.** A interdição processar-se-á de acordo com a Lei de Uso e Ocupação do Solo e o Código de Obras e Posturas do Município. [Revogado pelo art. 14 do Decreto nº 14.231, de 14 de junho de 2018]
+~~**Art. 888.** O estabelecimento que exercer as suas atividades sem a prévia licença e o pagamento da taxa prevista nesta Seção será considerado clandestino e ficará sujeito à interdição, sem prejuízo de outras penalidades aplicáveis.~~
 
-**Art. 889.** São isentos do pagamento da Taxa de Licença para Localização e Funcionamento:
+~~**Parágrafo único.** A interdição processar-se-á de acordo com a Lei de Uso e Ocupação do Solo e o Código de Obras e Posturas do Município.~~ [Revogado pelo art. 14 do Decreto nº 14.231, de 14 de junho de 2018]
 
-I - os estabelecimentos pertencentes aos órgãos da União, estados e municípios, quando destinados ao uso destes;
+~~**Art. 889.** São isentos do pagamento da Taxa de Licença para Localização e Funcionamento:~~
 
-II - os estabelecimentos utilizados como templos religiosos de qualquer culto;
+~~I - os estabelecimentos pertencentes aos órgãos da União, estados e municípios, quando destinados ao uso destes;~~
 
-III - os estabelecimentos pertencentes a profissionais autônomos, quando destinados aos seus escritórios, consultórios e exclusivamente para o exercício de suas atividades profissionais;
+~~II - os estabelecimentos utilizados como templos religiosos de qualquer culto;~~
 
-IV - os estabelecimentos destinados ao desenvolvimento de atividades econômicas por Microempreendedor Individual (MEI), optante pelo Simples Nacional, na forma da Lei Complementar nº 123/2006;
+~~III - os estabelecimentos pertencentes a profissionais autônomos, quando destinados aos seus escritórios, consultórios e exclusivamente para o exercício de suas atividades profissionais;~~
 
-V - os circos itinerantes, nos termos da Lei nº 9.959, de 24 de dezembro de 2012, e do seu regulamento.
+~~IV - os estabelecimentos destinados ao desenvolvimento de atividades econômicas por Microempreendedor Individual (MEI), optante pelo Simples Nacional, na forma da Lei Complementar nº 123/2006;~~
 
-**Parágrafo único.** A isenção da taxa não dispensa o prévio requerimento para a concessão de licença para localização e funcionamento de estabelecimentos diversos. [Revogado pelo art. 14 do Decreto nº 14.231, de 14 de junho de 2018]
+~~V - os circos itinerantes, nos termos da Lei nº 9.959, de 24 de dezembro de 2012, e do seu regulamento.~~
 
-**Art. 890.** A licença para localização e funcionamento será formalizada mediante expedição de Alvará de Funcionamento após a verificação do atendimento dos requisitos legais.
+~~**Parágrafo único.** A isenção da taxa não dispensa o prévio requerimento para a concessão de licença para localização e funcionamento de estabelecimentos diversos.~~ [Revogado pelo art. 14 do Decreto nº 14.231, de 14 de junho de 2018]
 
-**§ 1º** Nas atividades itinerantes ou temporárias, em substituição ao alvará de funcionamento previsto no caput deste artigo, será expedida autorização precária pelo órgão competente.
+~~**Art. 890.** A licença para localização e funcionamento será formalizada mediante expedição de Alvará de Funcionamento após a verificação do atendimento dos requisitos legais.~~
 
-**§ 2º** É obrigatória a afixação do alvará previsto no caput deste artigo em local visível do estabelecimento, bem como a exibição do documento previsto no § 1º deste artigo. [Revogado pelo art. 14 do Decreto nº 14.231, de 14 de junho de 2018] Seção III - Da Taxa de Licença para Execução de Obras e Concessão de Habite-se
+~~**§ 1º** Nas atividades itinerantes ou temporárias, em substituição ao alvará de funcionamento previsto no caput deste artigo, será expedida autorização precária pelo órgão competente.~~
+
+**§ 2º** ~~É obrigatória a afixação do alvará previsto no caput deste artigo em local visível do estabelecimento, bem como a exibição do documento previsto no § 1º deste artigo.~~ [Revogado pelo art. 14 do Decreto nº 14.231, de 14 de junho de 2018] Seção III - Da Taxa de Licença para Execução de Obras e Concessão de Habite-se
 
 **Art. 891.** Para o licenciamento de execução de obras particulares e instalações de máquinas, motores e equipamentos em geral em imóveis localizados no território do Município será cobrada a Taxa de Licença para Execução de Obras, sem prejuízo da observância das normas do Plano Diretor, da Lei de Uso e Ocupação do Solo e do Código de Obras e Posturas do Município.
 
@@ -10389,8 +10393,6 @@ V - os circos itinerantes, nos termos da Lei nº 9.959, de 24 de dezembro de 201
 **Art. 893.** O contribuinte da taxa é o proprietário, o titular do domínio útil ou o possuidor a qualquer título do imóvel onde seja realizada a obra objeto da licença.
 
 264 Regulamento do Código Tributário do Município de Fortaleza - Página
-
-**Art. 888.** O estabelecimento que exercer as suas atividades sem a prévia licença e o pagamento da taxa prevista nesta Seção será considerado clandestino e ficará sujeito à interdição, sem prejuízo de outras penalidades aplicáveis.
 
 **Parágrafo único.** O responsável pela execução da obra responde solidariamente pelo pagamento da taxa.
 
@@ -10462,43 +10464,43 @@ licenciada é superior à que serviu de base ao lançamento da taxa.
 
 **§ 3º** Na hipótese do disposto no inciso II, do § 2°, deste artigo será cobrada a diferença devida. Seção V - Da Taxa de Licença Sanitária
 
-**Art. 901.** Para o licenciamento sanitário de estabelecimentos localizados no território do Município, visando à manutenção dos padrões de asseio, higiene e salubridade para a segurança da população fortalezense, será cobrada a Taxa de Licença Sanitária (TLS). [Revogado pelo art. 14 do Decreto nº 14.231, de 14 de junho de 2018]
+~~**Art. 901.** Para o licenciamento sanitário de estabelecimentos localizados no território do Município, visando à manutenção dos padrões de asseio, higiene e salubridade para a segurança da população fortalezense, será cobrada a Taxa de Licença Sanitária (TLS).~~ [Revogado pelo art. 14 do Decreto nº 14.231, de 14 de junho de 2018]
 
-**Art. 902.** São sujeitos ao licenciamento sanitário: as indústrias, os hospitais, as clínicas, as farmácias, as drogarias, as óticas, as escolas, os depósitos de alimentos e de bebidas, as oficinas, os estacionamentos, as instituições financeiras, as lojas diversas, os laboratórios, as casas de massagem, os salões de beleza, as academias, as casas de diversões, os clubes recreativos e desportivos, os postos de combustíveis, os abatedouros, os frigoríficos, os supermercados, as mercearias, os restaurantes, os bares, as panificadoras, as sorveterias, os cafés, as lanchonetes, os hotéis, os motéis e congêneres, os prestadores de serviços em geral e demais estabelecimentos similares.
+~~**Art. 902.** São sujeitos ao licenciamento sanitário: as indústrias, os hospitais, as clínicas, as farmácias, as drogarias, as óticas, as escolas, os depósitos de alimentos e de bebidas, as oficinas, os estacionamentos, as instituições financeiras, as lojas diversas, os laboratórios, as casas de massagem, os salões de beleza, as academias, as casas de diversões, os clubes recreativos e desportivos, os postos de combustíveis, os abatedouros, os frigoríficos, os supermercados, as mercearias, os restaurantes, os bares, as panificadoras, as sorveterias, os cafés, as lanchonetes, os hotéis, os motéis e congêneres, os prestadores de serviços em geral e demais estabelecimentos similares.~~
 
-**Parágrafo único.** A taxa prevista nesta Seção também será cobrada pelo licenciamento da atividade de abate de animais. [Revogado pelo art. 14 do Decreto nº 14.231, de 14 de junho de 2018]
+~~**Parágrafo único.** A taxa prevista nesta Seção também será cobrada pelo licenciamento da atividade de abate de animais.~~ [Revogado pelo art. 14 do Decreto nº 14.231, de 14 de junho de 2018]
 
-**Art. 903.** O licenciamento sanitário será realizado previamente ao início da atividade e renovado anualmente, a contar da data da expedição da primeira licença sanitária.
+~~**Art. 903.** O licenciamento sanitário será realizado previamente ao início da atividade e renovado anualmente, a contar da data da expedição da primeira licença sanitária.~~
 
-**Art. 904.** O contribuinte da Taxa de Licença Sanitária é a pessoa física ou jurídica que realize a atividade sujeita ao licenciamento sanitário. [Revogado pelo art. 14 do Decreto nº 14.231, de 14 de junho de 2018]
+~~**Art. 904.** O contribuinte da Taxa de Licença Sanitária é a pessoa física ou jurídica que realize a atividade sujeita ao licenciamento sanitário.~~ [Revogado pelo art. 14 do Decreto nº 14.231, de 14 de junho de 2018]
 
-**Art. 905.** A Taxa de Licença Sanitária será calculada com base na área construída do estabelecimento a ser licenciado, conforme as faixas de área dispostas na tabela do Anexo III, ressalvado o licenciamento do abate de animais, que será cobrada com base no Anexo II, ambos deste Regulamento.
+~~**Art. 905.** A Taxa de Licença Sanitária será calculada com base na área construída do estabelecimento a ser licenciado, conforme as faixas de área dispostas na tabela do Anexo III, ressalvado o licenciamento do abate de animais, que será cobrada com base no Anexo II, ambos deste Regulamento.~~
 
-**§ 1º** A taxa prevista nesta Seção será devida prévia e anualmente, a cada renovação da licença.
+~~**§ 1º** A taxa prevista nesta Seção será devida prévia e anualmente, a cada renovação da licença.~~
 
-**§ 2º** Cabe ao contribuinte calcular e recolher a TLS, previamente, à protocolização do pedido do licenciamento inicial ou da renovação da licença sujeita ao pagamento da taxa.
+~~**§ 2º** Cabe ao contribuinte calcular e recolher a TLS, previamente, à protocolização do pedido do licenciamento inicial ou da renovação da licença sujeita ao pagamento da taxa.~~
 
-**§ 3º** A TLS será lançada de ofício, quando:
+~~**§ 3º** A TLS será lançada de ofício, quando:~~
 
-I - o contribuinte deixar de efetuar o seu pagamento antes do início da atividade sujeita a licença ou deixar de realizar o pedido de renovação da licença;
+~~I - o contribuinte deixar de efetuar o seu pagamento antes do início da atividade sujeita a licença ou deixar de realizar o pedido de renovação da licença;~~
 
 267
 
-II - o órgão competente do Município verificar que:
+~~II - o órgão competente do Município verificar que:~~
 
 Regulamento do Código Tributário do Município de Fortaleza - Página
 
-a) o valor antecipadamente pago pelo contribuinte foi menor que o devido;
+~~a) o valor antecipadamente pago pelo contribuinte foi menor que o devido;~~
 
-b) houver mudança da atividade e das instalações licenciadas.
+~~b) houver mudança da atividade e das instalações licenciadas.~~
 
-III - a Administração Tributária adotar procedimento de lançamento anual em massa da taxa relativa à renovação da licença.
+~~III - a Administração Tributária adotar procedimento de lançamento anual em massa da taxa relativa à renovação da licença.~~
 
-**§ 4º** Na hipótese do disposto na alínea “a”, do inciso II, do § 3° deste artigo será cobrada a diferença devida. [Revogado pelo art. 14 do Decreto nº 14.231, de 14 de junho de 2018]
+~~**§ 4º** Na hipótese do disposto na alínea “a”, do inciso II, do § 3° deste artigo será cobrada a diferença devida.~~ [Revogado pelo art. 14 do Decreto nº 14.231, de 14 de junho de 2018]
 
-**Art. 906.** O Microempreendedor Individual (MEI) optante pelo Simples Nacional, na forma da Lei Complementar nº 123/2006, é isento do pagamento da TLS referente ao licenciamento inicial do estabelecimento destinado ao desenvolvimento de suas atividades econômicas.
+~~**Art. 906.** O Microempreendedor Individual (MEI) optante pelo Simples Nacional, na forma da Lei Complementar nº 123/2006, é isento do pagamento da TLS referente ao licenciamento inicial do estabelecimento destinado ao desenvolvimento de suas atividades econômicas.~~
 
-**Parágrafo único.** A isenção da taxa não dispensa o prévio requerimento para a concessão de licença. [Revogado pelo art. 14 do Decreto nº 14.231, de 14 de junho de 2018] Seção VI - Da Taxa de Licença Ambiental
+~~**Parágrafo único.** A isenção da taxa não dispensa o prévio requerimento para a concessão de licença.~~ [Revogado pelo art. 14 do Decreto nº 14.231, de 14 de junho de 2018] Seção VI - Da Taxa de Licença Ambiental
 
 **Art. 907.** A Taxa de Licença Ambiental (TLA) tem como fato gerador o exercício do Poder de Polícia do Município na fiscalização e autorização da realização de empreendimentos e atividades que possam causar degradação ao meio ambiente, em conformidade com as normas estabelecidas pelo Conselho Nacional de Meio Ambiente (CONAMA) ou órgão que venha a substituí-lo.
 

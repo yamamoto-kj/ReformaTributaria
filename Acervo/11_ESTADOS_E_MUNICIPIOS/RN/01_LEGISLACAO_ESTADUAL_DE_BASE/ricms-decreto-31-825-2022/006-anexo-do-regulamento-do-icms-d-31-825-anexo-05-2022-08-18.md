@@ -24,6 +24,8 @@ palavras_chave:
 
 # Anexo do Regulamento do ICMS (Decreto 31.825/2022) nº 31.825 / Anexo 05, de 2022-08-18 (RN)
 
+> **Texto riscado.** O que o arquivo original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 27/12/2026 comparando com o arquivo original.
+
 ANEXO 005 DO DECRETO Nº 31.825, DE 18 DE AGOSTO DE 2022
 
 ANTECIPAÇÃO TRIBUTÁRIA
@@ -44,7 +46,7 @@ DOS BENS E MERCADORIAS SUJEITOS À ANTECIPAÇÃO DO ICMS
 
 DOS BENS E MERCADORIAS SUJEITOS À ANTECIPAÇÃO DO ICMS
 
-CAPÍTULO IIDA ANTECIPAÇÃO DO ICMS NAS OPERAÇÕES COM PRODUTOS DA CESTA BÁSICA  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 32.563, de 2023, com vigência a partir de 01/04/2023)
+CAPÍTULO II~~DA ANTECIPAÇÃO DO ICMS NAS OPERAÇÕES COM PRODUTOS DA CESTA BÁSICA~~  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 32.563, de 2023, com vigência a partir de 01/04/2023)
 
 2º HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" Revogado pelo Decreto nº 32.563, de 2023, com vigência a partir de 01/04/2023
 
@@ -180,9 +182,9 @@ Produtos comestíveis de origem animal, não especificados nem compreendidos em 
 
 Tripas, bexigas e estômagos, de animais, inteiros ou em pedaços, exceto de peixes, frescos, refrigerados, congelados, salgados ou em salmoura, secos ou defumados.
 
-0703.20
+~~0703.20~~
 
-Alhos
+~~Alhos~~
 
 0703.20 e   0712.90.20
 
@@ -456,9 +458,9 @@ Complementos/suplementos alimentares, incluídos os vitamínicos, proteicos, hip
 
 Outras bebidas não alcoólicas, exceto sucos de frutas ou de produtos hortícolas, da posição 20.09. Antecipação não se aplica aos itens do art. 5º do Anexo 007 deste Decreto.
 
-2309
+~~2309~~
 
-Produtos alimentícios e suplementos alimentares para animais domésticos, classificadas na posição 2309 da NCM/SH, exceto os na forma de rações/bolachas/biscoitos tipo “pet” sujeitos ao regime de substituição tributária do art.18 do Anexo 007 deste Decreto. (Excluído pelo Decreto 33.028, de 2023, com vigência a partir de 1º/11/2023)
+~~Produtos alimentícios e suplementos alimentares para animais domésticos, classificadas na posição 2309 da NCM/SH, exceto os na forma de rações/bolachas/biscoitos tipo “pet” sujeitos ao regime de substituição tributária do art.18 do Anexo 007 deste Decreto.~~ (Excluído pelo Decreto 33.028, de 2023, com vigência a partir de 1º/11/2023)
 
 II - 30% (trinta por cento):
 
@@ -568,19 +570,19 @@ Tintas de impressão, tintas de escrever ou de desenhar e outras tintas, mesmo c
 
 3303.00
 
-Perfumes e águas-de-colônia. (Excluído pelo Decreto 35.079, de 2025, com vigência a partir de 01/02/2026 conforme alteração promovida pelo Decreto 35.208, de 2025)
+~~Perfumes e águas-de-colônia.~~ (Excluído pelo Decreto 35.079, de 2025, com vigência a partir de 01/02/2026 conforme alteração promovida pelo Decreto 35.208, de 2025)
 
 3304
 
-Produtos de beleza ou de maquilagem preparados e preparações para conservação ou cuidados da pele (exceto medicamentos), incluídas as preparações anti-solares e os bronzeadores; preparações para manicuros e pedicuros. (Excluído pelo Decreto 35.079, de 2025, com vigência a partir de 01/02/2026 conforme alteração promovida pelo Decreto 35.208, de 2025)
+~~Produtos de beleza ou de maquilagem preparados e preparações para conservação ou cuidados da pele (exceto medicamentos), incluídas as preparações anti-solares e os bronzeadores; preparações para manicuros e pedicuros.~~ (Excluído pelo Decreto 35.079, de 2025, com vigência a partir de 01/02/2026 conforme alteração promovida pelo Decreto 35.208, de 2025)
 
 3305
 
-Preparações capilares. (Excluído pelo Decreto 35.079, de 2025, com vigência a partir de 01/02/2026 conforme alteração promovida pelo Decreto 35.208, de 2025)
+~~Preparações capilares.~~ (Excluído pelo Decreto 35.079, de 2025, com vigência a partir de 01/02/2026 conforme alteração promovida pelo Decreto 35.208, de 2025)
 
 3307
 
-Preparações para barbear (antes, durante ou após), desodorantes corporais, preparações para banhos, depilatórios, outros produtos de perfumaria ou de toucador preparados e outras preparações cosméticas, não especificados nem compreendidos em outras posições; desodorantes de ambiente, preparados, mesmo não perfumados, com ou sem propriedades desinfetantes. (Excluído pelo Decreto 35.079, de 2025, com vigência a partir de 01/02/2026 conforme alteração promovida pelo Decreto 35.208, de 2025)
+~~Preparações para barbear (antes, durante ou após), desodorantes corporais, preparações para banhos, depilatórios, outros produtos de perfumaria ou de toucador preparados e outras preparações cosméticas, não especificados nem compreendidos em outras posições; desodorantes de ambiente, preparados, mesmo não perfumados, com ou sem propriedades desinfetantes.~~ (Excluído pelo Decreto 35.079, de 2025, com vigência a partir de 01/02/2026 conforme alteração promovida pelo Decreto 35.208, de 2025)
 
 3307.4
 
@@ -640,7 +642,7 @@ Preparações concebidas para solver, diluir ou remover tintas, vernizes e outro
 
 3808
 
-Produtos impermeabilizantes, imunizantes para madeira, alvenaria e cerâmica, colas e adesivos.
+~~Produtos impermeabilizantes, imunizantes para madeira, alvenaria e cerâmica, colas e adesivos.~~
 
 Produtos impermeabilizantes, imunizantes para madeira, alvenaria e cerâmica, colas e adesivos; água sanitária, branqueador e outros alvejantes (Redação dada pelo Decreto 32654, de 2023)
 
@@ -3114,9 +3116,9 @@ Assentos e partes de assentos
 
 Isqueiros
 
-9613.80.00
+~~9613.80.00~~
 
-Acendedores (Excluído pelo Decreto 34857, de 2025, com vigência a partir de 01/09/2025)
+~~Acendedores~~ (Excluído pelo Decreto 34857, de 2025, com vigência a partir de 01/09/2025)
 
 9614.00.00
 
@@ -3132,7 +3134,7 @@ I - mercadorias isentas em operações internas ou que integrem operações n�
 
 II - retorno de aves que tenham sido destinadas a beneficiamento, desde que o contribuinte tenha deferida a sua opção pela sistemática prevista no art. 7º do Anexo 003 deste Decreto.
 
-III - carne destinada a contribuintes beneficiários do PROEDI, quando se tratar de peças não desossadas.  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Incluído pelo Decreto nº 33.535, de 2024, com produção de efeitos a partir de 1º/05/2024)  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 33.725, de 2024)
+~~III - carne destinada a contribuintes beneficiários do PROEDI, quando se tratar de peças não desossadas.~~  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Incluído pelo Decreto nº 33.535, de 2024, com produção de efeitos a partir de 1º/05/2024)  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 33.725, de 2024)
 
 § 2º  Na hipótese de mercadorias sujeitas a substituição tributária sem retenção pelo emitente, deverão ser observadas as margens de valor agregado previstas no Anexo 007 deste Decreto.
 
@@ -3144,35 +3146,35 @@ III - carne destinada a contribuintes beneficiários do PROEDI, quando se trat
 
 § 6º  Na hipótese de a descrição do item não reproduzir a correspondente descrição do código ou posição utilizada na NCM/SH, o regime de antecipação tributária será aplicável somente aos bens e mercadorias identificados nos termos da descrição contida neste Anexo.  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada pelo Decreto nº 32.720, de 2023)
 
-CAPÍTULO II
+~~CAPÍTULO II~~
 
-DA ANTECIPAÇÃO DO ICMS NAS OPERAÇÕES COM PRODUTOS DA CESTA BÁSICA
+~~DA ANTECIPAÇÃO DO ICMS NAS OPERAÇÕES COM PRODUTOS DA CESTA BÁSICA~~
 
 HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 32.563, de 2023, com vigência a partir de 01/04/2023)
 
-Art. 2º  Nas operações interestaduais com os produtos que compõem a cesta básica para determinação do valor do ICMS devido por antecipação previsto no art. 59 deste Decreto, observa-se o seguinte:  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 32.563, de 2023, com vigência a partir de 01/04/2023)
+~~Art. 2º  Nas operações interestaduais com os produtos que compõem a cesta básica para determinação do valor do ICMS devido por antecipação previsto no art. 59 deste Decreto, observa-se o seguinte:~~  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 32.563, de 2023, com vigência a partir de 01/04/2023)
 
-I - será considerada a alíquota interestadual de 12% (doze por cento), independente da origem da mercadoria;
+~~I - será considerada a alíquota interestadual de 12% (doze por cento), independente da origem da mercadoria;~~
 
-II - aplicar-se-á sobre o valor integral da operação o percentual equivalente à diferença entre a alíquota interna para o produto e a interestadual referida no inciso I do caput deste artigo.
+~~II - aplicar-se-á sobre o valor integral da operação o percentual equivalente à diferença entre a alíquota interna para o produto e a interestadual referida no inciso I do caput deste artigo.~~
 
-§ 1º  Para fins do disposto neste artigo considera-se como produtos que compõem a cesta básica os seguintes:
+~~§ 1º  Para fins do disposto neste artigo considera-se como produtos que compõem a cesta básica os seguintes:~~
 
-I - arroz;
+~~I - arroz;~~
 
-II - feijão e fava;
+~~II - feijão e fava;~~
 
-III - café torrado e moído, observado o disposto § 2º deste artigo;
+~~III - café torrado e moído, observado o disposto § 2º deste artigo;~~
 
-IV - flocos e fubá de milho; e
+~~IV - flocos e fubá de milho; e~~
 
-V - óleo de soja e de algodão.
+~~V - óleo de soja e de algodão.~~
 
-§ 2º  O disposto no inciso III do § 1º, não se aplica aos cafés acondicionados em cápsulas, sachês e outros tipos de embalagens, prontos para consumo.
+~~§ 2º  O disposto no inciso III do § 1º, não se aplica aos cafés acondicionados em cápsulas, sachês e outros tipos de embalagens, prontos para consumo.~~
 
-CAPÍTULO III
+~~CAPÍTULO III~~
 
-DA ANTECIPAÇÃO DO ICMS NAS OPERAÇÕES COM CARNES
+~~DA ANTECIPAÇÃO DO ICMS NAS OPERAÇÕES COM CARNES~~
 
 CAPÍTULO III
 
@@ -3180,15 +3182,15 @@ DA ANTECIPAÇÃO DO ICMS NAS DEMAIS HIPÓTESES
 
 HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada à denominação do Capítulo III pelo Decreto nº 33.535, de 2024)
 
-Art. 3º  Para efeito do cálculo do ICMS a que se refere o art. 59, I, “d”, deste Decreto, nas operações com carne de gado bovino, suíno, bufalino e demais produtos comestíveis resultantes do seu abate, toma-se como referência o valor da operação, acrescido da despesa de frete, quaisquer outros impostos, taxas, contribuições ou despesas acessórias, se for o caso, aplicando-se a carga tributária equivalente ao percentual de 10% (dez por cento).  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 33.535, de 2024, a partir de 1º/04/2024)
+~~Art. 3º  Para efeito do cálculo do ICMS a que se refere o art. 59, I, “d”, deste Decreto, nas operações com carne de gado bovino, suíno, bufalino e demais produtos comestíveis resultantes do seu abate, toma-se como referência o valor da operação, acrescido da despesa de frete, quaisquer outros impostos, taxas, contribuições ou despesas acessórias, se for o caso, aplicando-se a carga tributária equivalente ao percentual de 10% (dez por cento).~~  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 33.535, de 2024, a partir de 1º/04/2024)
 
-§ 1º  Na fixação do percentual previsto no caput deste artigo, está considerada a redução de base de cálculo estabelecida no art. 2º, II do Anexo 004 deste Decreto e o crédito fiscal referente à aquisição do produto.
+~~§ 1º  Na fixação do percentual previsto no caput deste artigo, está considerada a redução de base de cálculo estabelecida no art. 2º, II do Anexo 004 deste Decreto e o crédito fiscal referente à aquisição do produto.~~
 
-§ 2º  A base de cálculo para fins de cobrança da forma prevista no caput deste artigo, não poderá ser inferior ao valor fixado em ato do Secretário de Estado da Tributação.
+~~§ 2º  A base de cálculo para fins de cobrança da forma prevista no caput deste artigo, não poderá ser inferior ao valor fixado em ato do Secretário de Estado da Tributação.~~
 
-§ 3º  O pagamento do ICMS calculado na forma deste artigo e recolhido no prazo previsto na legislação, constitui crédito fiscal a ser compensado no regime normal de apuração do ICMS.
+~~§ 3º  O pagamento do ICMS calculado na forma deste artigo e recolhido no prazo previsto na legislação, constitui crédito fiscal a ser compensado no regime normal de apuração do ICMS.~~
 
-§ 4º  O disposto neste artigo não se aplica aos contribuintes beneficiários do PROEDI, ressalvada a hipótese de aquisição de carne salgada, carne de charque, carne em conserva e mortadela.
+~~§ 4º  O disposto neste artigo não se aplica aos contribuintes beneficiários do PROEDI, ressalvada a hipótese de aquisição de carne salgada, carne de charque, carne em conserva e mortadela.~~
 
 Art. 4º  Para efeito do cálculo do ICMS antecipado nas operações internas ou interestaduais destinadas a contribuintes nas condições a seguir enumeradas, toma-se como referência o valor da operação, acrescido da despesa de frete, quaisquer outros impostos, taxas, contribuições ou despesas acessórias, se for o caso, e do percentual de 30% (trinta por cento):
 

@@ -20,6 +20,8 @@ palavras_chave:
 
 # Decreto (Regulamento do ISS) nº 53.151, de 2012-05-17 (sao-paulo-sp)
 
+> **Texto riscado.** O que a página original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 27/12/2026 comparando com a página.
+
 Aguarde...
 
 Acesso à informação
@@ -894,15 +896,15 @@ III - quando as informações a que se refere o inciso I deste parágrafo forem 
 
 IV - caso as informações a que se refere o inciso I deste parágrafo não sejam fornecidas pelo prestador de serviços, o Imposto incidirá sobre o preço do serviço.
 
-**§ 6º.** A partir de 1º de janeiro de 2009, no caso dos serviços prestados pelas Microempresas - ME e Empresas de Pequeno Porte - EPP optantes pelo Regime Especial Unificado de Arrecadação de Tributos e Contribuições - Simples Nacional, de que trata a Lei Complementar Federal nº 123, de 14 de dezembro de 2006, será considerada, para cálculo do Imposto a ser retido, a alíquota prevista nos Anexos III, IV ou V da Lei Complementar nº 123/2006 para a faixa de receita bruta a que a ME ou EPP estiver sujeita no mês anterior ao da prestação dos serviços, observado o seguinte:
+~~**§ 6º.** A partir de 1º de janeiro de 2009, no caso dos serviços prestados pelas Microempresas - ME e Empresas de Pequeno Porte - EPP optantes pelo Regime Especial Unificado de Arrecadação de Tributos e Contribuições - Simples Nacional, de que trata a Lei Complementar Federal nº 123, de 14 de dezembro de 2006, será considerada, para cálculo do Imposto a ser retido, a alíquota prevista nos Anexos III, IV ou V da Lei Complementar nº 123/2006 para a faixa de receita bruta a que a ME ou EPP estiver sujeita no mês anterior ao da prestação dos serviços, observado o seguinte:~~
 
-I - na hipótese de o serviço sujeito à retenção ser prestado no mês de início de atividades da ME ou EPP optante pelo Simples Nacional, deverá ser considerada, para cálculo do Imposto a ser retido, a alíquota correspondente ao percentual de ISS referente à menor alíquota prevista nos Anexos III, IV ou V da Lei Complementar nº 123/2006;
+~~I - na hipótese de o serviço sujeito à retenção ser prestado no mês de início de atividades da ME ou EPP optante pelo Simples Nacional, deverá ser considerada, para cálculo do Imposto a ser retido, a alíquota correspondente ao percentual de ISS referente à menor alíquota prevista nos Anexos III, IV ou V da Lei Complementar nº 123/2006;~~
 
-II - nas hipóteses previstas no "caput" e no inciso I deste parágrafo, a ME ou EPP optante pelo Simples Nacional deverá informar ao tomador, no campo "Alíquota" da NFS-e, a alíquota aplicável;
+~~II - nas hipóteses previstas no "caput" e no inciso I deste parágrafo, a ME ou EPP optante pelo Simples Nacional deverá informar ao tomador, no campo "Alíquota" da NFS-e, a alíquota aplicável;~~
 
-III - na hipótese do inciso I deste parágrafo, constatando-se que houve diferença entre a alíquota utilizada e a efetivamente apurada, caberá a ME ou EPP optante pelo Simples Nacional efetuar o recolhimento dessa diferença no mês subsequente ao do início de atividade em guia própria do município;
+~~III - na hipótese do inciso I deste parágrafo, constatando-se que houve diferença entre a alíquota utilizada e a efetivamente apurada, caberá a ME ou EPP optante pelo Simples Nacional efetuar o recolhimento dessa diferença no mês subsequente ao do início de atividade em guia própria do município;~~
 
-IV - quando a informação a que se refere o inciso II deste parágrafo não for prestada, aplicar-se-á a alíquota correspondente ao percentual de ISS referente à maior alíquota prevista nos Anexos III, IV ou V da Lei Complementar nº 123/2006;
+~~IV - quando a informação a que se refere o inciso II deste parágrafo não for prestada, aplicar-se-á a alíquota correspondente ao percentual de ISS referente à maior alíquota prevista nos Anexos III, IV ou V da Lei Complementar nº 123/2006;~~
 
 **§ 6º** No caso dos serviços prestados pelas Microempresas – ME e Empresas de Pequeno Porte – EPP optantes pelo Regime Especial Unificado de Arrecadação de Tributos e Contribuições – Simples Nacional, serão consideradas, para o cálculo do imposto a ser retido, a alíquota efetiva e a sistemática de apuração e recolhimento definidas pela Lei Complementar Federal nº 123, de 14 de dezembro de 2006, observado o seguinte:(Redação dada pelo Decreto nº 58.303/2018)
 
@@ -1104,7 +1106,7 @@ VIII - sejam filiais, sucursais, agências, escritório de representação ou co
 
 **§ 9º.** Observado o disposto no artigo 172 deste regulamento, a importância prevista neste artigo será atualizada na forma do disposto no artigo 2º e seu parágrafo único, da Lei n.º 13.105, de 29 de dezembro de 2000.
 
-**§ 10.** Aplicam-se aos prestadores de serviços de que trata este artigo, no que couber, as demais normas da legislação municipal do Imposto.
+~~**§ 10.** Aplicam-se aos prestadores de serviços de que trata este artigo, no que couber, as demais normas da legislação municipal do Imposto.~~
 
 **§ 10.** As pessoas jurídicas que deixarem de apresentar a declaração a que se refere o artigo 130-A deste decreto, ter-se-ão por não optantes pelo referido regime, sendo desenquadradas no primeiro dia do exercício seguinte ao término do prazo de apresentação da declaração, na forma e condições estabelecidas em ato do Secretário Municipal de Finanças e Desenvolvimento Econômico.(Redação dada pelo Decreto nº 56.378/2015)
 
@@ -1194,7 +1196,7 @@ II - de administração, relativamente a honorários, fornecimento de mão-de-ob
 
 **§ 1º.** As deduções previstas neste artigo não abrangem os serviços descritos no subitem 7.03 da lista do "caput" do artigo 1º deste regulamento e serão feitas e comprovadas de acordo com as normas fixadas pela Secretaria Municipal de Finanças.
 
-**§ 2º.** Para fins do disposto no inciso I deste artigo, o prestador de serviços deverá informar o valor das deduções no campo "Valor Total das Deduções" da NFS-e.
+~~**§ 2º.** Para fins do disposto no inciso I deste artigo, o prestador de serviços deverá informar o valor das deduções no campo "Valor Total das Deduções" da NFS-e.~~
 
 **§ 2º** Para fins do disposto no inciso I do “caput” deste artigo, o prestador de serviços deverá: (Redação dada pelo Decreto nº 57.429/2016)
 
@@ -1274,7 +1276,7 @@ Disposições Gerais
 
 **Art. 36.** Os empresários, proprietários, arrendatários, cessionários ou quem quer que seja responsável, individual ou coletivamente, por qualquer estabelecimento de diversões públicas acessível mediante pagamento, são obrigados a emitir aos usuários bilhetes de ingresso, individual ou coletivo.
 
-**Parágrafo único.** Os ingressos poderão ser emitidos na forma de bilhetes, cartelas, cartões com leitura ótica ou magnética.(Revogado pelo Decreto nº 58.045/2017)
+**Parágrafo único.** ~~Os ingressos poderão ser emitidos na forma de bilhetes, cartelas, cartões com leitura ótica ou magnética.~~(Revogado pelo Decreto nº 58.045/2017)
 
 **Art. 36-A.** Os bilhetes de ingresso de que trata o artigo 36 poderão ser emitidos em papel ou eletronicamente, em formato QR-Code, dispositivo com chip ou similares.(Incluído pelo Decreto nº 62.601/2023)
 
@@ -1286,31 +1288,31 @@ Disposições Gerais
 
 **Art. 38.** O contribuinte deverá solicitar autorização para utilização de ingressos, na forma, prazo e demais condições estabelecidos pela Secretaria Municipal de Finanças.
 
-**Art. 39.** Sem prejuízo de outras indicações julgadas indispensáveis pelo contribuinte, devem constar do ingresso os seguintes dados:
+~~**Art. 39.** Sem prejuízo de outras indicações julgadas indispensáveis pelo contribuinte, devem constar do ingresso os seguintes dados:~~
 
-I - denominação "Ingresso de Diversão Pública";
+~~I - denominação "Ingresso de Diversão Pública";~~
 
-II - número de ordem do ingresso;
+~~II - número de ordem do ingresso;~~
 
-III - evento a que se destina e indicação da localidade a ser ocupada;
+~~III - evento a que se destina e indicação da localidade a ser ocupada;~~
 
-IV - preço;
+~~IV - preço;~~
 
-V - nome ou razão social do promovente e respectivo endereço, números de inscrição no Cadastro de Contribuintes Mobiliários - CCM e no Cadastro de Pessoa Física - CPF ou no Cadastro Nacional da Pessoa Jurídica - CNPJ;
+~~V - nome ou razão social do promovente e respectivo endereço, números de inscrição no Cadastro de Contribuintes Mobiliários - CCM e no Cadastro de Pessoa Física - CPF ou no Cadastro Nacional da Pessoa Jurídica - CNPJ;~~
 
-VI - a (s) data (s) a que se refere (m);
+~~VI - a (s) data (s) a que se refere (m);~~
 
-VII - nome, endereço e inscrição no CCM e CPF ou CNPJ do estabelecimento impressor, quantidade, data, número do primeiro e do último documento impresso.
+~~VII - nome, endereço e inscrição no CCM e CPF ou CNPJ do estabelecimento impressor, quantidade, data, número do primeiro e do último documento impresso.~~
 
-**§ 1º.** Exceto as indicações do preço e da data do evento, que podem ser apostas por carimbo, as demais serão impressas tipograficamente.
+~~**§ 1º.** Exceto as indicações do preço e da data do evento, que podem ser apostas por carimbo, as demais serão impressas tipograficamente.~~
 
-**§ 2º.** Havendo mais de um promovente, o ingresso pode indicar apenas um deles, desde que, no formulário de autorização, sejam discriminados os dados de todos os demais.
+~~**§ 2º.** Havendo mais de um promovente, o ingresso pode indicar apenas um deles, desde que, no formulário de autorização, sejam discriminados os dados de todos os demais.~~
 
-**§ 3º.** A numeração dos ingressos será em ordem crescente, de 1 até 999.999.
+~~**§ 3º.** A numeração dos ingressos será em ordem crescente, de 1 até 999.999.~~
 
 **Art. 39.** Sem prejuízo de outras indicações julgadas indispensáveis pelo contribuinte, devem constar do ingresso os seguintes dados:(Redação dada pelo Decreto nº 58.045/2017)
 
-I - número do ingresso e classe tarifária do bilhete, se houver;(Redação dada pelo Decreto nº 58.045/2017)
+~~I - número do ingresso e classe tarifária do bilhete, se houver;(Redação dada pelo Decreto nº 58.045/2017)~~
 
 I - número ou código do ingresso e classe tarifária do bilhete, se houver;(Redação dada pelo Decreto nº 62.601/2023)
 
@@ -1324,7 +1326,7 @@ V - a (s) data (s) a que se refere (m).(Redação dada pelo Decreto nº 58.045/2
 
 **§ 1º** Havendo mais de um promovente, o ingresso pode indicar apenas um deles, desde que, no formulário de autorização, sejam discriminados os dados de todos os demais.(Redação dada pelo Decreto nº 58.045/2017)
 
-**§ 2º** A numeração dos ingressos será em ordem crescente, de 1 até 999.999.(Redação dada pelo Decreto nº 58.045/2017)
+~~**§ 2º** A numeração dos ingressos será em ordem crescente, de 1 até 999.999.(Redação dada pelo Decreto nº 58.045/2017)~~
 
 **§ 2º** O número ou código deve ser único para cada ingresso emitido.(Redação dada pelo Decreto nº 62.601/2023)
 
@@ -1332,15 +1334,15 @@ V - a (s) data (s) a que se refere (m).(Redação dada pelo Decreto nº 58.045/2
 
 **§ 4º** Para os ingressos eletrônicos, fica dispensada a exigência de que trata o "caput" deste artigo, desde que contenham informações distintivas do evento e possibilitem a verificação e identificação dos dados indicados nos seus incisos I a V.(Incluído pelo Decreto nº 62.601/2023)
 
-**Art. 40.** A Administração Tributária poderá exigir a adoção de urna especial para o depósito dos ingressos, lacrada pela unidade competente, e que somente será aberta por pessoa autorizada.
+~~**Art. 40.** A Administração Tributária poderá exigir a adoção de urna especial para o depósito dos ingressos, lacrada pela unidade competente, e que somente será aberta por pessoa autorizada.~~
 
-**Parágrafo único.** Os ingressos relativos aos eventos deverão ficar, obrigatoriamente, à disposição da Administração Tributária.
+~~**Parágrafo único.** Os ingressos relativos aos eventos deverão ficar, obrigatoriamente, à disposição da Administração Tributária.~~
 
 **Art. 40.** Os ingressos relativos aos eventos deverão ficar, obrigatoriamente, à disposição da Administração Tributária, até que tenha transcorrido o prazo decadencial ou prescricional, na forma da lei.(Redação dada pelo Decreto nº 62.601/2023)
 
 **Parágrafo único.** No caso dos ingressos eletrônicos, deverão ser conservados, à disposição da Administração Tributária, os borderôs contendo, no mínimo, a identificação e data do evento, data e hora da emissão do relatório, discriminação do número de inscrição no Cadastro de Pessoas Físicas – CPF ou no Cadastro Nacional da Pessoa Jurídica – CNPJ do adquirente do ingresso, número ou código do ingresso, classe e subclasse, respectivo valor e forma de pagamento, bem como o número de inscrição no CNPJ da empresa responsável pela comercialização dos ingressos.(Redação dada pelo Decreto nº 62.601/2023)
 
-**Art. 41.** Os contribuintes não estabelecidos no Município de São Paulo deverão efetuar o recolhimento antecipado do Imposto correspondente aos ingressos a serem emitidos, apresentando o respectivo comprovante no ato da solicitação de autorização de que trata o artigo 38 deste regulamento.(Revogado pelo Decreto nº 62.601/2023)
+**Art. 41.** ~~Os contribuintes não estabelecidos no Município de São Paulo deverão efetuar o recolhimento antecipado do Imposto correspondente aos ingressos a serem emitidos, apresentando o respectivo comprovante no ato da solicitação de autorização de que trata o artigo 38 deste regulamento.~~(Revogado pelo Decreto nº 62.601/2023)
 
 **Art. 42.** O Imposto correspondente aos serviços de diversões como bilhares, bochas, tiro ao alvo, autorama, vitrolas automáticas, jogos eletrônicos, brinquedos e congêneres, em que não haja cobrança de preço pelo ingresso, mas pela participação do usuário, poderá ser calculado, com base em pauta mínima de preços ou estimativa, fixadas pela Secretaria Municipal de Finanças.
 
@@ -1352,13 +1354,13 @@ Parte II
 
 Regime Especial
 
-**Art. 44.** A Secretaria Municipal de Finanças, no interesse da Administração Tributária ou dos promotores de eventos artísticos, culturais, desportivos ou congêneres, acessíveis mediante ingresso sujeito à autorização prévia pode estabelecer, de ofício ou a requerimento do interessado, regime especial, tanto para o recolhimento do Imposto, como para a emissão de documentos fiscais.
+~~**Art. 44.** A Secretaria Municipal de Finanças, no interesse da Administração Tributária ou dos promotores de eventos artísticos, culturais, desportivos ou congêneres, acessíveis mediante ingresso sujeito à autorização prévia pode estabelecer, de ofício ou a requerimento do interessado, regime especial, tanto para o recolhimento do Imposto, como para a emissão de documentos fiscais.~~
 
 **Art. 44.** A Secretaria Municipal da Fazenda, no interesse da Administração Tributária ou dos promotores de eventos artísticos, culturais, desportivos ou congêneres, pode estabelecer, de ofício ou a requerimento do interessado, regime especial para a emissão de documentos fiscais.(Redação dada pelo Decreto nº 62.601/2023)
 
 **Parágrafo único.** O despacho que conceder regime especial esclarecerá quais as normas especiais a serem observadas pelo sujeito passivo, advertindo ainda, que o regime poderá ser alterado ou suspenso a qualquer tempo a critério da Administração Tributária.
 
-**Art. 45.** O regime especial deve ser requerido pelo interessado, na unidade competente da Secretaria Municipal de Finanças, até 15 (quinze) dias antes da ocorrência do evento instruído com todos os elementos necessários.(Revogado pelo Decreto nº 62.601/2023)
+**Art. 45.** ~~O regime especial deve ser requerido pelo interessado, na unidade competente da Secretaria Municipal de Finanças, até 15 (quinze) dias antes da ocorrência do evento instruído com todos os elementos necessários.~~(Revogado pelo Decreto nº 62.601/2023)
 
 **§ 1º.** Tratando-se de solicitação de regime especial para recolhimento do Imposto, o pedido deverá ser instruído com todos os elementos necessários à fixação do seu montante, a ser depositado antecipadamente, observado o § 2º deste artigo, e em especial, com a indicação do preço, quantidade e localização dos ingressos colocados à venda e dos cedidos a título de cortesia.
 
@@ -1376,15 +1378,15 @@ SUBSEÇÃO III
 
 Agências de Publicidade
 
-**Art. 47.** Constitui receita bruta das agências de publicidade:(Revogado pelo Decreto nº 58.045/2017)
+**Art. 47.** ~~Constitui receita bruta das agências de publicidade:~~(Revogado pelo Decreto nº 58.045/2017)
 
-I - o valor das comissões, inclusive das bonificações a qualquer título, auferidas em razão da divulgação de propaganda;
+~~I - o valor das comissões, inclusive das bonificações a qualquer título, auferidas em razão da divulgação de propaganda;~~
 
-II - o valor dos honorários, "fees", criação, redação e veiculação;
+~~II - o valor dos honorários, "fees", criação, redação e veiculação;~~
 
-III - o preço da produção em geral.
+~~III - o preço da produção em geral.~~
 
-**Parágrafo único.** Quando o serviço a que se refere o inciso III deste artigo for executado por terceiros que emitam notas fiscais, faturas ou recibos em nome do cliente e aos cuidados da agência, o preço do serviço desta será a diferença entre o valor de sua fatura ao cliente e o valor dos documentos do(s) executor(es) à agência.
+~~**Parágrafo único.** Quando o serviço a que se refere o inciso III deste artigo for executado por terceiros que emitam notas fiscais, faturas ou recibos em nome do cliente e aos cuidados da agência, o preço do serviço desta será a diferença entre o valor de sua fatura ao cliente e o valor dos documentos do(s) executor(es) à agência.~~
 
 **Art. 47-A.** Quando a agência de publicidade:(Incluído pelo Decreto n° 58.175/2018)
 
@@ -1400,11 +1402,11 @@ SUBSEÇÃO IV
 
 Armazéns Gerais
 
-**Art. 48.** O Imposto incidente na movimentação de mercadorias nos armazéns-gerais, quando em regime de empreitada de serviços, é calculado sobre o valor resultante da diferença entre a remuneração do empreiteiro e a receita bruta gerada por tais serviços.(Revogado pelo Decreto nº 58.045/2017)
+**Art. 48.** ~~O Imposto incidente na movimentação de mercadorias nos armazéns-gerais, quando em regime de empreitada de serviços, é calculado sobre o valor resultante da diferença entre a remuneração do empreiteiro e a receita bruta gerada por tais serviços.~~(Revogado pelo Decreto nº 58.045/2017)
 
-**Parágrafo único.** Não prevalece o disposto neste artigo se o empreiteiro não for inscrito no Cadastro de Contribuintes Mobiliários, nem emitir a respectiva nota fiscal.
+~~**Parágrafo único.** Não prevalece o disposto neste artigo se o empreiteiro não for inscrito no Cadastro de Contribuintes Mobiliários, nem emitir a respectiva nota fiscal.~~
 
-**Art. 49.** Todo estabelecimento de armazéns gerais manterá à disposição da repartição competente cópia de suas tarifas em vigor e o número e data do "Diário Oficial" que as publicou.(Revogado pelo Decreto nº 58.045/2017)
+**Art. 49.** ~~Todo estabelecimento de armazéns gerais manterá à disposição da repartição competente cópia de suas tarifas em vigor e o número e data do "Diário Oficial" que as publicou.~~(Revogado pelo Decreto nº 58.045/2017)
 
 SUBSEÇÃO V
 
@@ -1422,11 +1424,11 @@ SUBSEÇÃO VI
 
 Transporte de Carga
 
-**Art. 51.** Considera-se receita bruta das transportadoras, quando utilizarem veículos de terceiros para realizar o transporte, a diferença entre o preço recebido e o preço pago ao transportador efetivo, desde que este último:(Revogado pelo Decreto nº 58.045/2017)
+**Art. 51.** ~~Considera-se receita bruta das transportadoras, quando utilizarem veículos de terceiros para realizar o transporte, a diferença entre o preço recebido e o preço pago ao transportador efetivo, desde que este último:~~(Revogado pelo Decreto nº 58.045/2017)
 
-I - seja inscrito no Cadastro de Contribuintes Mobiliários;
+~~I - seja inscrito no Cadastro de Contribuintes Mobiliários;~~
 
-II - emita nota fiscal ou outro documento exigido pela Administração.
+~~II - emita nota fiscal ou outro documento exigido pela Administração.~~
 
 SUBSEÇÃO VII
 
@@ -1482,7 +1484,7 @@ SUBSEÇÃO XII
 
 Planos de Saúde
 
-**Art. 57.** Quando forem prestados os serviços a que se referem os subitens 4.22 e 4.23 da lista do "caput" do artigo 1º deste regulamento, o imposto será calculado sobre a diferença entre os valores cobrados e os repasses em decorrência desses planos, a hospitais, clínicas, laboratórios de análises, de patologia, de eletricidade médica, ambulatórios, prontos-socorros, casas de saúde e de recuperação, bancos de sangue, de pele, de olhos, de sêmen e congêneres, bem como a profissionais autônomos que prestem serviços descritos nos demais subitens do item 4 da lista do "caput" do artigo 1º.
+~~**Art. 57.** Quando forem prestados os serviços a que se referem os subitens 4.22 e 4.23 da lista do "caput" do artigo 1º deste regulamento, o imposto será calculado sobre a diferença entre os valores cobrados e os repasses em decorrência desses planos, a hospitais, clínicas, laboratórios de análises, de patologia, de eletricidade médica, ambulatórios, prontos-socorros, casas de saúde e de recuperação, bancos de sangue, de pele, de olhos, de sêmen e congêneres, bem como a profissionais autônomos que prestem serviços descritos nos demais subitens do item 4 da lista do "caput" do artigo 1º.~~
 
 **Art. 57.** Quando forem prestados os serviços descritos nos subitens 4.22 e 4.23 da lista a que se refere o “caput” do artigo 1º deste regulamento, o imposto será calculado sobre a diferença entre os valores cobrados e os repasses, em decorrência desses planos, aos prestadores dos serviços descritos no item 4 da mencionada lista.(Redação dada pelo Decreto nº 63.341/2024)
 
@@ -1784,11 +1786,11 @@ Emissão
 
 **§ 5º.** Os prestadores de serviços que optarem pela NFS-e iniciarão sua emissão no dia seguinte ao do deferimento da autorização, devendo substituir todas as notas fiscais convencionais emitidas no respectivo mês, na conformidade do que dispõe este regulamento.
 
-**§ 6º.** Faculta-se a emissão eventual de NFS-e, às instituições financeiras e demais entidades obrigadas à entrega da Declaração de Instituições Financeiras - DIF, vedada a geração do crédito a que se refere o artigo 101 deste regulamento.
+~~**§ 6º.** Faculta-se a emissão eventual de NFS-e, às instituições financeiras e demais entidades obrigadas à entrega da Declaração de Instituições Financeiras - DIF, vedada a geração do crédito a que se refere o artigo 101 deste regulamento.~~
 
 **§ 6º** Faculta-se a emissão eventual de NFS-e, aos contribuintes obrigados à entrega da Declaração de Instituições Financeiras e Assemelhadas, vedada a geração do crédito a que se refere o artigo 101 deste regulamento. (Redação dada pelo Decreto nº 57.430/2016)
 
-**Art. 87.** A NFS-e deve ser emitida "on-line", por meio da Internet, no endereço eletrônico "http://www.prefeitura.sp.gov.br", somente pelos prestadores de serviços estabelecidos no Município de São Paulo, mediante a utilização da Senha Web ou certificado digital, conforme o caso.
+~~**Art. 87.** A NFS-e deve ser emitida "on-line", por meio da Internet, no endereço eletrônico "http://www.prefeitura.sp.gov.br", somente pelos prestadores de serviços estabelecidos no Município de São Paulo, mediante a utilização da Senha Web ou certificado digital, conforme o caso.~~
 
 **Art. 87.** A NFS-e poderá ser emitida:(Redação dada pelo Decreto nº 53.628/2012)
 
@@ -1796,7 +1798,7 @@ I - por meio da Internet, no endereço eletrônico http://www.prefeitura.sp.go
 
 II - por meio do equipamento autenticador e transmissor de documentos fiscais eletrônicos de que tratam os artigos 115 e 116 deste regulamento.(Redação dada pelo Decreto nº 53.628/2012)
 
-**§ 1º.** O contribuinte que emitir NFS-e deverá fazê-lo para todos os serviços prestados, exceto para os serviços de diversões públicas em que haja a obrigatoriedade de emissão de ingresso, nos termos do artigo 37 deste regulamento e para os serviços de guarda e estacionamento de veículos terrestres automotores, do tipo "valet service , obrigados a emissão do Cupom de Estacionamento, nos termos do artigo 113 deste regulamento.
+~~**§ 1º.** O contribuinte que emitir NFS-e deverá fazê-lo para todos os serviços prestados, exceto para os serviços de diversões públicas em que haja a obrigatoriedade de emissão de ingresso, nos termos do artigo 37 deste regulamento e para os serviços de guarda e estacionamento de veículos terrestres automotores, do tipo "valet service , obrigados a emissão do Cupom de Estacionamento, nos termos do artigo 113 deste regulamento.~~
 
 **§ 1º** O contribuinte que emitir NFS-e deverá fazê-lo para todos os serviços prestados, observado o disposto na legislação específica. (Redação dada pelo Decreto nº 65.628/2026)
 
@@ -1804,21 +1806,21 @@ II - por meio do equipamento autenticador e transmissor de documentos fiscais el
 
 **§ 3º.** A utilização do certificado digital poderá ser obrigatória, na forma, prazo e condições estabelecidas pela Secretaria Municipal de Finanças.
 
-**Art. 88.** No caso de eventual impedimento da emissão "on-line" da NFS-e, o prestador de serviços emitirá RPS, que deverá ser substituído por NFS-e na forma deste regulamento.
+~~**Art. 88.** No caso de eventual impedimento da emissão "on-line" da NFS-e, o prestador de serviços emitirá RPS, que deverá ser substituído por NFS-e na forma deste regulamento.~~
 
 Art. 88. Observado o disposto no § 3º do artigo 115, no caso de eventual impedimento da emissão da NFS-e por meio da internet, o prestador de serviços emitirá RPS, que deverá ser substituído por NFS-e na forma deste regulamento.(Redação dada pelo Decreto nº 53.628/2012)
 
-**Art. 89.** Alternativamente ao disposto no artigo 87 deste regulamento, o prestador de serviços poderá emitir RPS a cada prestação de serviços, podendo, nesse caso, efetuar a sua substituição por NFS-e, mediante a transmissão em lote dos RPS emitidos.
+~~**Art. 89.** Alternativamente ao disposto no artigo 87 deste regulamento, o prestador de serviços poderá emitir RPS a cada prestação de serviços, podendo, nesse caso, efetuar a sua substituição por NFS-e, mediante a transmissão em lote dos RPS emitidos.~~
 
 **Art. 89.** Alternativamente à emissão de NFS-e por meio da Internet, o prestador de serviços poderá emitir RPS a cada prestação de serviços, podendo, nesse caso, efetuar a sua substituição por NFS-e, mediante a transmissão em lote dos RPS emitidos.(Redação dada pelo Decreto nº 53.628/2012)
 
-**Art. 90.** O RPS poderá ser confeccionado ou impresso em sistema próprio do contribuinte, sem a necessidade de solicitação da Autorização para Impressão de Documentos Fiscais - AIDF, ou emitido eletronicamente por meio do equipamento autenticador e transmissor de documentos eletrônicos de que tratam os artigos 115 e 116 deste regulamento, devendo conter todos os dados que permitam a sua substituição por NFS-e.
+~~**Art. 90.** O RPS poderá ser confeccionado ou impresso em sistema próprio do contribuinte, sem a necessidade de solicitação da Autorização para Impressão de Documentos Fiscais - AIDF, ou emitido eletronicamente por meio do equipamento autenticador e transmissor de documentos eletrônicos de que tratam os artigos 115 e 116 deste regulamento, devendo conter todos os dados que permitam a sua substituição por NFS-e.~~
 
-**§ 1º.** O RPS deve ser emitido em 2 (duas) vias, sendo a 1ª (primeira) entregue ao tomador de serviços, ficando a 2ª (segunda) em poder do emitente, exceto se emitido eletronicamente por meio do equipamento autenticador e transmissor de documentos eletrônicos de que tratam os artigos 115 e 116 deste regulamento, quando fica dispensada a emissão da 2ª (segunda) via.
+~~**§ 1º.** O RPS deve ser emitido em 2 (duas) vias, sendo a 1ª (primeira) entregue ao tomador de serviços, ficando a 2ª (segunda) em poder do emitente, exceto se emitido eletronicamente por meio do equipamento autenticador e transmissor de documentos eletrônicos de que tratam os artigos 115 e 116 deste regulamento, quando fica dispensada a emissão da 2ª (segunda) via.~~
 
-**§ 2º.** Havendo indício, suspeita ou prova fundada de que a emissão do RPS esteja impossibilitando a perfeita apuração dos serviços prestados, da receita auferida e do Imposto devido, a Secretaria Municipal de Finanças poderá obrigar o contribuinte a emitir o RPS mediante Autorização para Impressão de Documentos Fiscais - AIDF ou eletronicamente por meio do equipamento autenticador e transmissor de documentos eletrônicos de que tratam os artigos 115 e 116 deste regulamento.
+~~**§ 2º.** Havendo indício, suspeita ou prova fundada de que a emissão do RPS esteja impossibilitando a perfeita apuração dos serviços prestados, da receita auferida e do Imposto devido, a Secretaria Municipal de Finanças poderá obrigar o contribuinte a emitir o RPS mediante Autorização para Impressão de Documentos Fiscais - AIDF ou eletronicamente por meio do equipamento autenticador e transmissor de documentos eletrônicos de que tratam os artigos 115 e 116 deste regulamento.~~
 
-**§ 3º.** O RPS deve ser emitido com a data da efetiva prestação dos serviços.
+~~**§ 3º.** O RPS deve ser emitido com a data da efetiva prestação dos serviços.~~
 
 **Art. 90.** O RPS poderá ser confeccionado ou impresso em sistema próprio do contribuinte, devendo conter todos os dados que permitam a sua substituição por NFS-e.(Redação dada pelo Decreto nº 53.628/2012)
 
@@ -1828,7 +1830,7 @@ II - por meio do equipamento autenticador e transmissor de documentos fiscais el
 
 **Art. 91.** O RPS será numerado obrigatoriamente em ordem crescente sequencial a partir do número 1 (um), por série de RPS.
 
-**§ 1º.** Para quem já é emitente de nota fiscal convencional, o RPS deverá manter a sequência numérica do último documento fiscal emitido, exceto se o emitente for obrigado à emissão eletronica por meio do equipamento autenticador e transmissor de documentos eletrônicos de que tratam os artigos 115 e 116 deste regulamento.
+~~**§ 1º.** Para quem já é emitente de nota fiscal convencional, o RPS deverá manter a sequência numérica do último documento fiscal emitido, exceto se o emitente for obrigado à emissão eletronica por meio do equipamento autenticador e transmissor de documentos eletrônicos de que tratam os artigos 115 e 116 deste regulamento.~~
 
 **§ 1º.** Para quem já é emitente de nota fiscal convencional, o RPS deverá manter a sequência numérica do último documento fiscal emitido.(Redação dada pelo Decreto nº 53.628/2012)
 
@@ -1860,7 +1862,7 @@ Documento de Arrecadação
 
 **Art. 93.** O recolhimento do Imposto, referente às NFS-e, deverá ser feito exclusivamente por meio de documento de arrecadação emitido pelo sistema.
 
-**Parágrafo único.** Não se aplica o disposto no "caput" deste artigo:
+~~**Parágrafo único.** Não se aplica o disposto no "caput" deste artigo:~~
 
 **Parágrafo único.** O disposto no “caput” deste artigo não se aplica:(Redação dada pelo Decreto nº 62.601/2023)
 
@@ -1868,11 +1870,11 @@ I - aos responsáveis tributários, tratados no artigo 6º deste regulamento, qu
 
 II - aos órgãos da administração pública direta da União, dos Estados e do Município de São Paulo, bem como suas autarquias, fundações, empresas públicas, sociedades de economia mista e demais entidades controladas direta ou indiretamente pela União, pelos Estados ou pelo Município, que recolherem o Imposto retido na fonte por meio dos sistemas orçamentário e financeiro dos governos federal, estadual e municipal;
 
-III - às ME, EPP ou MEI optante pelo Simples Nacional, relativamente aos serviços prestados;
+~~III - às ME, EPP ou MEI optante pelo Simples Nacional, relativamente aos serviços prestados;~~
 
 III - às ME e EPP optantes pelo Simples Nacional, desde que recolham o ISS com base nesse regime, e ao MEI, relativamente aos serviços prestados;(Redação dada pelo Decreto nº 58.303/2018)
 
-IV - às instituições financeiras e demais entidades obrigadas à entrega da DIF, que deverão utilizar o documento de arrecadação disponível no endereço eletrônico: http://www.prefeitura.sp.gov.br;
+~~IV - às instituições financeiras e demais entidades obrigadas à entrega da DIF, que deverão utilizar o documento de arrecadação disponível no endereço eletrônico: http://www.prefeitura.sp.gov.br;~~
 
 IV – aos contribuintes obrigados à entrega da Declaração de Instituições Financeiras e Assemelhadas, que deverão utilizar o documento de arrecadação conforme dispuser a Secretaria Municipal de Finanças e Desenvolvimento Econômico; (Redação dada pelo Decreto nº 57.430/2016)
 
@@ -1886,7 +1888,7 @@ Cancelamento e Substituição de NFS-e
 
 **Art. 94.** A NFS-e poderá ser cancelada pelo emitente, por meio do sistema da NFS-e, antes do pagamento do Imposto.
 
-**Parágrafo único.** Após o pagamento do Imposto, a NFS-e poderá ser cancelada por meio de processo administrativo ou por meio do sistema da NFS-e, na forma e demais condições estabelecidas pela Secretaria Municipal de Finanças.
+~~**Parágrafo único.** Após o pagamento do Imposto, a NFS-e poderá ser cancelada por meio de processo administrativo ou por meio do sistema da NFS-e, na forma e demais condições estabelecidas pela Secretaria Municipal de Finanças.~~
 
 **§ 1º** Após o pagamento do Imposto, a NFS-e poderá ser cancelada por meio de processo administrativo ou do sistema da NFS-e, na forma e condições estabelecidas pela Secretaria Municipal de Finanças e Desenvolvimento Econômico, observado o disposto no § 2º deste artigo.(Redação dada pelo Decreto nº 56.224/2015)
 
@@ -1948,15 +1950,15 @@ Geração de Crédito
 
 **Art. 101.** O tomador de serviços fará jus a crédito proveniente de parcela do Imposto, incidente sobre os serviços definidos pela Secretaria Municipal de Finanças, nos seguintes percentuais aplicados sobre o valor do ISS constante da NFS-e:
 
-I - 30% (trinta por cento) 0% (zero por cento)(Redação dada pelo Decreto nº 57.610/2016) para pessoas físicas, observado o disposto nos §§ 1º e 2º deste artigo;
+I - ~~30% (trinta por cento)~~ 0% (zero por cento)(Redação dada pelo Decreto nº 57.610/2016) para pessoas físicas, observado o disposto nos §§ 1º e 2º deste artigo;
 
-II - 10% (dez por cento) para ME ou EPP optante pelo Simples Nacional, observado o disposto no inciso IV e nos §§ 1º e 2º deste artigo e no inciso II do artigo 103 deste regulamento; (Revogado pelo Decreto nº 65.628/2026)
+II - ~~10% (dez por cento) para ME ou EPP optante pelo Simples Nacional, observado o disposto no inciso IV e nos §§ 1º e 2º deste artigo e no inciso II do artigo 103 deste regulamento;~~ (Revogado pelo Decreto nº 65.628/2026)
 
 III - 10% (dez por cento) para condomínios edilícios residenciais ou comerciais localizados no Município de São Paulo, observado o disposto nos §§ 1º e 2º deste artigo.
 
 IV - 5% (cinco por cento) para as pessoas jurídicas responsáveis pelo pagamento do ISS, nos termos do artigo 9º da Lei nº 13.701, de 24 de dezembro de 2003, observado o disposto nos §§ 1º e 2º deste artigo e no artigo 103 deste regulamento.
 
-**§ 1º.** Nas hipóteses de o prestador de serviços ser profissional liberal e autônomo, Microempreendedor Individual - MEI optante pelo Sistema de Recolhimento em Valores Fixos Mensais dos Tributos abrangidos pelo Simples Nacional - SIMEI, sociedade constituída na forma do artigo 19 deste regulamento, ou sociedade que explore serviços de planos de medicina de grupo ou individual e convênios ou de outros planos de saúde, a que se referem os subitens 4.22 e 4.23 da lista do "caput" do artigo 1º deste regulamento, não haverá geração de crédito.
+~~**§ 1º.** Nas hipóteses de o prestador de serviços ser profissional liberal e autônomo, Microempreendedor Individual - MEI optante pelo Sistema de Recolhimento em Valores Fixos Mensais dos Tributos abrangidos pelo Simples Nacional - SIMEI, sociedade constituída na forma do artigo 19 deste regulamento, ou sociedade que explore serviços de planos de medicina de grupo ou individual e convênios ou de outros planos de saúde, a que se referem os subitens 4.22 e 4.23 da lista do "caput" do artigo 1º deste regulamento, não haverá geração de crédito.~~
 
 **§ 1º** Não haverá geração de crédito na hipótese de o prestador ser: (Redação dada pelo Decreto nº 65.628/2026)
 
@@ -1966,9 +1968,9 @@ II - sociedade que explore os serviços a que se referem os subitens 4.22 e 4.23
 
 III - obrigado a emitir Nota Fiscal de Serviços Eletrônica de padrão nacional – NFS-e Nacional. (Incluído pelo Decreto nº 65.628/2026)
 
-**§ 2º.** No caso de o prestador de serviços ser ME ou EPP optante pelo Simples Nacional, será considerada, para cálculo do crédito a que se refere o "caput" deste artigo, a alíquota de 3% (três por cento) incidente sobre a base de cálculo do ISS, vedada a geração do crédito quando a ME ou EPP utilizar a receita bruta total recebida no mês - regime de caixa - para a determinação da base de cálculo ou quando tratar-se de Microempreendedor Individual - MEI optante pelo Sistema de Recolhimento em Valores Fixos Mensais dos Tributos abrangidos pelo Simples Nacional - SIMEI.
+~~**§ 2º.** No caso de o prestador de serviços ser ME ou EPP optante pelo Simples Nacional, será considerada, para cálculo do crédito a que se refere o "caput" deste artigo, a alíquota de 3% (três por cento) incidente sobre a base de cálculo do ISS, vedada a geração do crédito quando a ME ou EPP utilizar a receita bruta total recebida no mês - regime de caixa - para a determinação da base de cálculo ou quando tratar-se de Microempreendedor Individual - MEI optante pelo Sistema de Recolhimento em Valores Fixos Mensais dos Tributos abrangidos pelo Simples Nacional - SIMEI.~~
 
-**§ 2º** No caso de o prestador de serviços ser ME ou EPP optante pelo Simples Nacional e recolher o ISS com base nesse regime, será considerada, para o cálculo do crédito a que se refere o "caput" deste artigo, a alíquota de 3% (três por cento) incidente sobre a base de cálculo do ISS, vedada a geração do crédito quando a ME ou EPP utilizar a receita bruta total recebida no mês, considerado o regime de caixa, para a determinação da base de cálculo ou quando tratar-se de MEI optante pelo Sistema de Recolhimento em Valores Fixos Mensais dos Tributos abrangidos pelo Simples Nacional - SIMEI.(Redação dada pelo Decreto nº 58.303/2018) (Revogado pelo Decreto nº 65.628/2026)
+**§ 2º** ~~No caso de o prestador de serviços ser ME ou EPP optante pelo Simples Nacional e recolher o ISS com base nesse regime, será considerada, para o cálculo do crédito a que se refere o "caput" deste artigo, a alíquota de 3% (três por cento) incidente sobre a base de cálculo do ISS, vedada a geração do crédito quando a ME ou EPP utilizar a receita bruta total recebida no mês, considerado o regime de caixa, para a determinação da base de cálculo ou quando tratar-se de MEI optante pelo Sistema de Recolhimento em Valores Fixos Mensais dos Tributos abrangidos pelo Simples Nacional - SIMEI.(Redação dada pelo Decreto nº 58.303/2018)~~ (Revogado pelo Decreto nº 65.628/2026)
 
 **§ 3º.** O tomador de serviços a que se refere o "caput" deste artigo poderá consultar, no endereço eletrônico indicado no artigo 87 deste regulamento, mediante a utilização de senha, o valor dos créditos a que faz jus.
 
@@ -1992,9 +1994,9 @@ Utilização do Crédito
 
 I - abatimento do valor do Imposto sobre a Propriedade Predial e Territorial Urbana - IPTU a pagar de exercícios subsequentes, referente a imóvel localizado no território do Município de São Paulo, indicado pelo tomador;
 
-II - solicitar o depósito dos créditos em conta corrente ou poupança mantida em instituição do Sistema Financeiro Nacional.
+~~II - solicitar o depósito dos créditos em conta corrente ou poupança mantida em instituição do Sistema Financeiro Nacional.~~
 
-**§ 1º.** No período de 1 a 30 de novembro de cada exercício, o tomador de serviços deverá indicar, no sistema, os imóveis que aproveitarão os créditos gerados.
+~~**§ 1º.** No período de 1 a 30 de novembro de cada exercício, o tomador de serviços deverá indicar, no sistema, os imóveis que aproveitarão os créditos gerados.~~
 
 II - depósito em conta corrente ou poupança mantida em instituição do Sistema Financeiro Nacional, desde que gerado a partir de 1º de agosto de 2011. (Redação dada pelo Decreto nº 57.402/2016)
 
@@ -2008,13 +2010,13 @@ II - depósito em conta corrente ou poupança mantida em instituição do Sistem
 
 **§ 5º.** O depósito dos créditos a que se refere o inciso II do "caput" deste artigo somente poderá ser efetuado se o valor a ser creditado corresponder a, no mínimo, R$ 25,00 (vinte e cinco reais), desde que o beneficiário não conste do Cadastro Informativo Municipal - CADIN MUNICIPAL.
 
-**§ 6º.** A validade dos créditos será de 15 (quinze) meses contados da data de disponibilização do crédito para utilização.
+~~**§ 6º.** A validade dos créditos será de 15 (quinze) meses contados da data de disponibilização do crédito para utilização.~~
 
-**§ 7º.** A utilização dos créditos ocorrerá conforme cronograma a ser estabelecido pela Secretaria Municipal de Finanças.
+~~**§ 7º.** A utilização dos créditos ocorrerá conforme cronograma a ser estabelecido pela Secretaria Municipal de Finanças.~~
 
-**§ 8º.** O disposto neste artigo aplica-se somente aos créditos gerados a partir de 1º de agosto de 2011.
+~~**§ 8º.** O disposto neste artigo aplica-se somente aos créditos gerados a partir de 1º de agosto de 2011.~~
 
-**§ 9º.** A utilização dos créditos gerados até 31 de julho de 2011 deverá observar as regras previstas no artigo 98 do Decreto nº 50.896, de 1º de outubro de 2009.
+~~**§ 9º.** A utilização dos créditos gerados até 31 de julho de 2011 deverá observar as regras previstas no artigo 98 do Decreto nº 50.896, de 1º de outubro de 2009.~~
 
 **§ 6º** A validade dos créditos será de 6 (seis) meses contados da data de disponibilização do crédito para utilização. (Redação dada pelo Decreto nº 57.402/2016)
 
@@ -2062,11 +2064,11 @@ Disposições Gerais
 
 **Art. 111.** O Imposto não pago ou pago a menor pelo responsável tributário, relativo às NFS-e por ele recebidas, será enviado para inscrição em Dívida Ativa do Município com os acréscimos legais devidos, na forma, prazo e condições estabelecidos pela Secretaria Municipal de Finanças.
 
-**§ 1º.** Quando da emissão da NFS-e, o tomador responsável tributário será notificado pela Administração Tributária da obrigatoriedade do aceite na forma do § 2º.
+~~**§ 1º.** Quando da emissão da NFS-e, o tomador responsável tributário será notificado pela Administração Tributária da obrigatoriedade do aceite na forma do § 2º.~~
 
-**§ 2º.** O tomador do serviço quando responsável tributário deverá manifestar o aceite expresso da NFS-e e, na falta deste, a Administração Tributária considerará o aceite tácito .
+~~**§ 2º.** O tomador do serviço quando responsável tributário deverá manifestar o aceite expresso da NFS-e e, na falta deste, a Administração Tributária considerará o aceite tácito~~ .
 
-**§ 3º.** O disposto nos §§ 1º e 2º deste artigo será disciplinado por ato da Secretaria Municipal de Finanças.
+~~**§ 3º.** O disposto nos §§ 1º e 2º deste artigo será disciplinado por ato da Secretaria Municipal de Finanças.~~
 
 **§ 1º** Quando da emissão da NFS-e, o tomador ou intermediário responsável tributário será notificado pela Administração Tributária da obrigatoriedade do aceite, na forma do § 2º deste artigo.(Redação dada pelo Decreto nº 55.554/2014)
 
@@ -2092,17 +2094,17 @@ Cupom de Estacionamento
 
 **Art. 114.** A utilização do Cupom de Estacionamento será implementada na forma, prazos e demais condições estabelecidos pela Secretaria Municipal de Finanças.
 
-SEÇÃO III
+~~SEÇÃO III~~
 
-Equipamento Autenticador e Transmissor de Documentos Eletrônicos
+~~Equipamento Autenticador e Transmissor de Documentos Eletrônicos~~
 
 SEÇÃO III(Redação dada pelo Decreto nº 53.628/2012)
 
 Equipamento Autenticador e Transmissor de Documentos Fiscais Eletrônicos(Redação dada pelo Decreto nº 53.628/2012)
 
-**Art. 115.** Os contribuintes definidos pela Secretaria Municipal de Finanças deverão utilizar equipamento autenticador e transmissor de documentos eletrônicos.
+~~**Art. 115.** Os contribuintes definidos pela Secretaria Municipal de Finanças deverão utilizar equipamento autenticador e transmissor de documentos eletrônicos.~~
 
-**Parágrafo único.** O equipamento autenticador e transmissor de documentos eletrônicos destina-se à emissão e transmissão de RPS eletrônico e à realização de controles de natureza fiscal, referentes a prestações de serviços sujeitas ao Imposto.
+~~**Parágrafo único.** O equipamento autenticador e transmissor de documentos eletrônicos destina-se à emissão e transmissão de RPS eletrônico e à realização de controles de natureza fiscal, referentes a prestações de serviços sujeitas ao Imposto.~~
 
 **Art. 115.** Os contribuintes definidos pela Secretaria Municipal de Finanças deverão utilizar equipamento autenticador e transmissor de documentos fiscais eletrônicos.(Redação dada pelo Decreto nº 53.628/2012)
 
@@ -2112,17 +2114,17 @@ Equipamento Autenticador e Transmissor de Documentos Fiscais Eletrônicos(Redaç
 
 **§ 3º.** Aos contribuintes obrigados à utilização de equipamento autenticador e transmissor de documentos fiscais eletrônicos fica vedada a emissão de RPS de que tratam os artigos 88 a 92 deste regulamento.(Redação dada pelo Decreto nº 53.628/2012)
 
-**Art. 116.** A utilização de equipamento autenticador e transmissor de documentos eletrônicos será implementada na forma, prazos e demais condições estabelecidos pela Secretaria Municipal de Finanças.
+~~**Art. 116.** A utilização de equipamento autenticador e transmissor de documentos eletrônicos será implementada na forma, prazos e demais condições estabelecidos pela Secretaria Municipal de Finanças.~~
 
 **Art. 116.** A utilização de equipamento autenticador e transmissor de documentos fiscais eletrônicos será implementada na forma, prazos e demais condições estabelecidos pela Secretaria Municipal de Finanças.(Redação dada pelo Decreto nº 53.628/2012)
 
 SEÇÃO III-A (Incluído pelo Decreto nº 63.021/2023)
 
-Nota Fiscal de Serviços Eletrônica de Padrão Nacional – NFS-e MEI(Incluído pelo Decreto nº 63.021/2023)
+~~Nota Fiscal de Serviços Eletrônica de Padrão Nacional – NFS-e MEI(Incluído pelo Decreto nº 63.021/2023)~~
 
-**Art. 116-A.** Considera-se Nota Fiscal de Serviços Eletrônica de Padrão Nacional – NFS-e MEI o documento emitido pelo Microempreendedor Individual – MEI, optante pelo Sistema de Recolhimento em Valores Fixos Mensais dos Tributos abrangidos pelo Simples Nacional – SIMEI, por sistema informatizado disponível no Portal do Simples Nacional.(Incluído pelo Decreto nº 63.021/2023)
+~~**Art. 116-A.** Considera-se Nota Fiscal de Serviços Eletrônica de Padrão Nacional – NFS-e MEI o documento emitido pelo Microempreendedor Individual – MEI, optante pelo Sistema de Recolhimento em Valores Fixos Mensais dos Tributos abrangidos pelo Simples Nacional – SIMEI, por sistema informatizado disponível no Portal do Simples Nacional.(Incluído pelo Decreto nº 63.021/2023)~~
 
-**Art. 116-B.** O MEI deverá emitir a NFS-e MEI na forma, prazo e condições estabelecidas por resolução do Comitê Gestor do Simples Nacional – CGSN de que trata a Lei Complementar Federal nº 123, de 14 de dezembro de 2006.(Incluído pelo Decreto nº 63.021/2023)
+~~**Art. 116-B.** O MEI deverá emitir a NFS-e MEI na forma, prazo e condições estabelecidas por resolução do Comitê Gestor do Simples Nacional – CGSN de que trata a Lei Complementar Federal nº 123, de 14 de dezembro de 2006.(Incluído pelo Decreto nº 63.021/2023)~~
 
 Nota Fiscal de Serviços Eletrônica de Padrão Nacional – NFS-e Nacional (Redação dada pelo Decreto nº 65.628/2026)
 
@@ -2138,9 +2140,9 @@ Nota Fiscal Eletrônica do Tomador/Intermediário de Serviços
 
 I - quando os serviços tiverem sido tomados de prestador estabelecido fora do Município de São Paulo, ainda que não haja obrigatoriedade de retenção, na fonte, do Imposto Sobre Serviços de Qualquer Natureza - ISS;
 
-II - quando os serviços tiverem sido tomados de prestador estabelecido no Município de São Paulo que, obrigado à emissão de NFS-e, não o fizer;
+~~II - quando os serviços tiverem sido tomados de prestador estabelecido no Município de São Paulo que, obrigado à emissão de NFS-e, não o fizer;~~
 
-II - quando os serviços tiverem sido tomados de prestador estabelecido no Município de São Paulo que, obrigado à emissão de NFS-e ou NFS-e MEI, não o fizer;(Redação dada pelo Decreto nº 63.021/2023)
+~~II - quando os serviços tiverem sido tomados de prestador estabelecido no Município de São Paulo que, obrigado à emissão de NFS-e ou NFS-e MEI, não o fizer;(Redação dada pelo Decreto nº 63.021/2023)~~
 
 II - quando os serviços tiverem sido tomados de prestador estabelecido no Município de São Paulo que, obrigado à emissão de NFS-e ou NFS-e Nacional, não o fizer; (Redação dada pelo Decreto nº 65.628/2026)
 
@@ -2156,7 +2158,7 @@ IV - quando o responsável tributário, tomador ou intermediário do serviço re
 
 **Art. 118.** A NFTS deverá ser emitida pelo intermediário do serviço:
 
-I - nos casos de sociedades que explorem serviços de planos de medicina de grupo ou individual e convênios ou de outros planos de saúde, a que se referem os subitens 4.22 e 4.23 do "caput" deste inciso, quando intermediarem serviços descritos nos demais subitens do item 4 da lista do "caput" do artigo 1º da Lei nº 13.701, de de 24 de dezembro de 2003, prestados por profissionais autônomos, por sociedades uniprofissionais, constituídas na forma do artigo 15 da Lei nº 13.701, de 24 de dezembro de 2003, desde que não tenham emitido a NFS-e, ou por pessoa jurídica estabelecida fora do município de São Paulo, ficando, neste caso, o tomador dispensado da emissão de que trata o inciso I do artigo 117 deste regulamento, exceto nas hipóteses previstas no artigo 10 deste regulamento;
+~~I - nos casos de sociedades que explorem serviços de planos de medicina de grupo ou individual e convênios ou de outros planos de saúde, a que se referem os subitens 4.22 e 4.23 do "caput" deste inciso, quando intermediarem serviços descritos nos demais subitens do item 4 da lista do "caput" do artigo 1º da Lei nº 13.701, de de 24 de dezembro de 2003, prestados por profissionais autônomos, por sociedades uniprofissionais, constituídas na forma do artigo 15 da Lei nº 13.701, de 24 de dezembro de 2003, desde que não tenham emitido a NFS-e, ou por pessoa jurídica estabelecida fora do município de São Paulo, ficando, neste caso, o tomador dispensado da emissão de que trata o inciso I do artigo 117 deste regulamento, exceto nas hipóteses previstas no artigo 10 deste regulamento;~~
 
 I - nos casos de sociedades que explorem serviços de planos de medicina de grupo ou individual e convênios ou de outros planos de saúde, a que se referem os subitens 4.22 e 4.23 da lista a que se refere o "caput" do artigo 1º deste regulamento, quando intermediarem os serviços descritos nos subitens do item 4 da lista a que se refere o "caput" do artigo 1º da Lei nº 13.701, de 24 de dezembro de 2003, prestados por profissionais autônomos, desde que não tenham emitido a NFS-e, ou por pessoa jurídica estabelecida fora do Município de São Paulo, ficando, neste caso, o tomador dispensado da emissão de que trata o inciso I do artigo 117, exceto nas hipóteses previstas no artigo 10, ambos deste regulamento;(Redação dada pelo Decreto nº 63.341/2024)
 
@@ -2188,7 +2190,7 @@ Normas Comuns aos Documentos Fiscais
 
 **Parágrafo único.** O disposto no caput também se aplica à emissão da NFTS pelo tomador ou intermediário de serviços.
 
-**Art. 124.** Na prestação de serviço previsto em um dos incisos I a XX do artigo 3º deste regulamento, deverá ser informado no campo "Discriminação do Serviço" da NFS-e o local a que se refere o inciso correspondente.
+~~**Art. 124.** Na prestação de serviço previsto em um dos incisos I a XX do artigo 3º deste regulamento, deverá ser informado no campo "Discriminação do Serviço" da NFS-e o local a que se refere o inciso correspondente.~~
 
 **Art. 124.** Na prestação de serviço previsto em um dos incisos I a XX do artigo 3º deste regulamento, deverá ser informado, no campo apropriado da NFS-e, o local a que se refere o inciso correspondente.(Redação dada pelo Decreto nº 55.554/2014)
 
@@ -2208,21 +2210,21 @@ Declarações Fiscais
 
 Seção I
 
-Declaração de Instituições Financeiras - DIF
+~~Declaração de Instituições Financeiras - DIF~~
 
 Declaração de Instituições Financeiras e Assemelhadas. (Redação dada pelo Decreto nº 57.430/2016)
 
-**Art. 128.** As instituições financeiras e demais entidades obrigadas pelo Banco Central do Brasil à adoção do Plano Contábil das Instituições Financeiras do Sistema Financeiro Nacional - COSIF ficam obrigadas a apresentar Declaração de Instituições Financeiras - DIF na forma, prazo e demais condições estabelecidos pela Secretaria Municipal de Finanças.
+~~**Art. 128.** As instituições financeiras e demais entidades obrigadas pelo Banco Central do Brasil à adoção do Plano Contábil das Instituições Financeiras do Sistema Financeiro Nacional - COSIF ficam obrigadas a apresentar Declaração de Instituições Financeiras - DIF na forma, prazo e demais condições estabelecidos pela Secretaria Municipal de Finanças.~~
 
-**§ 1º.** A Secretaria Municipal de Finanças poderá dispensar da apresentação da DIF as pessoas jurídicas a que se refere o "caput" deste artigo, individualmente, por atividade ou grupo de atividades, segundo critérios que busquem a melhoria da coleta e análise de dados.
+~~**§ 1º.** A Secretaria Municipal de Finanças poderá dispensar da apresentação da DIF as pessoas jurídicas a que se refere o "caput" deste artigo, individualmente, por atividade ou grupo de atividades, segundo critérios que busquem a melhoria da coleta e análise de dados.~~
 
-**§ 2º.** As pessoas jurídicas a que se refere o "caput" deste artigo, obrigadas à apresentação da DIF, devem:
+~~**§ 2º.** As pessoas jurídicas a que se refere o "caput" deste artigo, obrigadas à apresentação da DIF, devem:~~
 
-I - apresentar uma DIF agregando todos os estabelecimentos situados no Município de São Paulo;
+~~I - apresentar uma DIF agregando todos os estabelecimentos situados no Município de São Paulo;~~
 
-II - conservar os recibos de entrega até que tenha transcorrido o prazo decadencial ou prescricional, na forma da lei.
+~~II - conservar os recibos de entrega até que tenha transcorrido o prazo decadencial ou prescricional, na forma da lei.~~
 
-**§ 3º.** A Secretaria Municipal de Finanças poderá determinar a centralização do recolhimento do Imposto.
+~~**§ 3º.** A Secretaria Municipal de Finanças poderá determinar a centralização do recolhimento do Imposto.~~
 
 **Art. 128.** As instituições financeiras e demais entidades obrigadas pelo Banco Central do Brasil à adoção do Plano Contábil das Instituições Financeiras do Sistema Financeiro Nacional – COSIF, relacionadas pela Secretaria Municipal de Finanças e Desenvolvimento Econômico, ficam obrigadas a apresentar todos os módulos da Declaração de Instituições Financeiras e Assemelhadas na forma, prazo e demais condições estabelecidos por essa Secretaria. (Redação dada pelo Decreto nº 57.430/2016)
 
@@ -2230,9 +2232,9 @@ II - conservar os recibos de entrega até que tenha transcorrido o prazo decaden
 
 **§ 2º** A Secretaria Municipal de Finanças e Desenvolvimento Econômico poderá determinar a centralização do recolhimento do Imposto. (Redação dada pelo Decreto nº 57.430/2016)
 
-**Art. 129.** As instituições financeiras e assemelhadas, obrigadas à entrega da DIF, poderão efetuar a compensação do Imposto quando o saldo acumulado em conta de receita tributável for, no mês de apuração, inferior ao saldo acumulado no mês anterior ao mês da apuração.
+~~**Art. 129.** As instituições financeiras e assemelhadas, obrigadas à entrega da DIF, poderão efetuar a compensação do Imposto quando o saldo acumulado em conta de receita tributável for, no mês de apuração, inferior ao saldo acumulado no mês anterior ao mês da apuração.~~
 
-**Parágrafo único.** A compensação a que se refere o "caput" deverá ser efetuada dentro do semestre civil relativo ao mês da apuração, restringindo-se às receitas enquadradas em um mesmo código de tributação definido pela Secretaria Municipal de Finanças.
+~~**Parágrafo único.** A compensação a que se refere o "caput" deverá ser efetuada dentro do semestre civil relativo ao mês da apuração, restringindo-se às receitas enquadradas em um mesmo código de tributação definido pela Secretaria Municipal de Finanças.~~
 
 **Art. 129.** Os contribuintes obrigados à entrega da Declaração de Instituições Financeiras e Assemelhadas poderão efetuar a compensação do Imposto, desde que: (Redação dada pelo Decreto nº 57.430/2016)
 
@@ -2244,13 +2246,13 @@ Seção II
 
 Declaração de Operações de Cartões de Crédito ou Débito - DOC
 
-**Art. 130.** As administradoras de cartões de crédito ou débito ficam obrigadas a apresentar Declaração de Operações de Cartões de Crédito ou Débito - DOC, na forma, prazo e demais condições estabelecidas pela Secretaria Municipal de Finanças.
+~~**Art. 130.** As administradoras de cartões de crédito ou débito ficam obrigadas a apresentar Declaração de Operações de Cartões de Crédito ou Débito - DOC, na forma, prazo e demais condições estabelecidas pela Secretaria Municipal de Finanças.~~
 
-**§ 1º.** As administradoras de cartões de crédito ou débito prestarão informações sobre as operações efetuadas com cartões de crédito ou débito em estabelecimentos credenciados, prestadores de serviços, localizados no Município de São Paulo, compreendendo os montantes globais por estabelecimento prestador credenciado, ficando proibida a identificação do tomador de serviço, salvo por decisão judicial, quando se tratar de pessoas físicas.
+~~**§ 1º.** As administradoras de cartões de crédito ou débito prestarão informações sobre as operações efetuadas com cartões de crédito ou débito em estabelecimentos credenciados, prestadores de serviços, localizados no Município de São Paulo, compreendendo os montantes globais por estabelecimento prestador credenciado, ficando proibida a identificação do tomador de serviço, salvo por decisão judicial, quando se tratar de pessoas físicas.~~
 
-**§ 2º.** Para os efeitos desta lei, considera-se administradora de cartões de crédito ou débito, em relação aos estabelecimentos prestadores credenciados, a pessoa jurídica responsável pela administração da rede de estabelecimentos, bem assim pela captura e transmissão das transações dos cartões de crédito ou débito.
+~~**§ 2º.** Para os efeitos desta lei, considera-se administradora de cartões de crédito ou débito, em relação aos estabelecimentos prestadores credenciados, a pessoa jurídica responsável pela administração da rede de estabelecimentos, bem assim pela captura e transmissão das transações dos cartões de crédito ou débito.~~
 
-**§ 3º.** Fica facultada à Secretaria Municipal de Finanças a obtenção dos dados relativos às operações de cartões de crédito ou débito, por meio de convênio firmado com a Secretaria da Fazenda do Estado de São Paulo.
+~~**§ 3º.** Fica facultada à Secretaria Municipal de Finanças a obtenção dos dados relativos às operações de cartões de crédito ou débito, por meio de convênio firmado com a Secretaria da Fazenda do Estado de São Paulo.~~
 
 **Art. 130.** As instituições responsáveis por transações efetuadas com cartão de crédito, cartão de débito, cartão pré-pago, cartão pós-pago e similares, bem como por transferência de recursos, transações eletrônicas do Sistema de Pagamento Instantâneo e demais instrumentos de pagamento eletrônicos, ficam obrigadas a apresentar Declaração de Informações de Meios de Pagamentos – DIMP, na forma, prazo e demais condições estabelecidas pela Secretaria Municipal da Fazenda.(Redação dada pelo Decreto nº 62.383/2023)
 
@@ -2260,9 +2262,9 @@ Declaração de Operações de Cartões de Crédito ou Débito - DOC
 
 **§ 3º** Fica facultada à Secretaria Municipal da Fazenda, mediante convênio com a Secretaria da Fazenda do Estado de São Paulo, a obtenção dos dados relativos às transações de que trata o “caput”, referentes aos estabelecimentos credenciados delineados no § 1º, ambos deste artigo.(Redação dada pelo Decreto nº 62.383/2023)
 
-Seção III
+~~Seção III~~
 
-Normas Comuns às Declarações Fiscais
+~~Normas Comuns às Declarações Fiscais~~
 
 Seção III(Redação dada pelo Decreto nº 56.378/2015)
 
@@ -2716,9 +2718,9 @@ Anexos
 
 Voltar ao Topo
 
-Modelo 3 do Decreto 53151_2012.pdf (92.94 KB)
+~~Modelo 3 do Decreto 53151_2012.pdf (92.94 KB)~~
 
-Modelo 2 do Decreto 53151_2012.pdf (121.6 KB)
+~~Modelo 2 do Decreto 53151_2012.pdf (121.6 KB)~~
 
 Modelo 1 do Decreto 53151_2012.pdf (42.45 KB)
 

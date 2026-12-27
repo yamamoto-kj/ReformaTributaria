@@ -24,6 +24,8 @@ palavras_chave:
 
 # instrucao_normativa nº SF/SUREM 3/2026, de 2026-03-27
 
+> **Texto riscado.** O que a página original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 27/12/2026 comparando com a página.
+
 Aguarde...
 
 Acesso à informação
@@ -90,7 +92,7 @@ Tabela do art. 1º da Instrução Normativa SF/SUREM nº 3, de 27/03/2026 (doc. 
 
 **Art. 5º** Esta instrução normativa entrará em vigor na data de sua publicação.
 
-**Parágrafo único.** Os arts. 1º e 2º produzem efeitos a partir de 1º de janeiro de 2026, e o art. 3º, a partir da data estabelecida no art. 3º do Ato Conjunto RFB/CGIBS nº 1, de 22 de dezembro de 2025.
+~~**Parágrafo único.** Os arts. 1º e 2º produzem efeitos a partir de 1º de janeiro de 2026, e o art. 3º, a partir da data estabelecida no art. 3º do Ato Conjunto RFB/CGIBS nº 1, de 22 de dezembro de 2025.~~
 
 **Parágrafo único.** Os arts. 1º e 2º produzem efeitos a partir de 1º de janeiro de 2026, e o art. 3º, a partir da data estabelecida no art. 617, IV, do Regulamento do Imposto sobre Bens e Serviços (IBS).(Redação dada pela Instrução Normativa SF/SUREM n° 7/2026)
 

@@ -24,6 +24,8 @@ palavras_chave:
 
 # Anexo do Regulamento do ICMS (Decreto 31.825/2022) nº 31.825 / Anexo 03, de 2022-08-18 (RN)
 
+> **Texto riscado.** O que o arquivo original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 27/12/2026 comparando com o arquivo original.
+
 ANEXO 003 DO DECRETO Nº 31.825, DE 18 DE AGOSTO DE 2022
 
 CRÉDITOS PRESUMIDOS
@@ -146,9 +148,9 @@ Art. 1º  Fica concedido crédito presumido aos estabelecimentos produtores o
 
 I - tratando-se de saída interna com:
 
-a) peixe – 60% (sessenta por cento) do ICMS incidente na operação; (Até 31/12/2023, observar o percentual transitório indicado no art. 1º, I, do Decreto 32.563, de 29 de março de 2023)
+~~a) peixe – 60% (sessenta por cento) do ICMS incidente na operação; (Até 31/12/2023, observar o percentual transitório indicado no art. 1º, I, do Decreto 32.563, de 29 de março de 2023)~~
 
-b) molusco ou crustáceo, exceto camarão e lagosta - 30% (trinta por cento) do ICMS incidente na operação; (Até 31/12/2023, observar o percentual transitório indicado no art. 1º, II, do Decreto 32.563, de 29 de março de 2023)
+~~b) molusco ou crustáceo, exceto camarão e lagosta - 30% (trinta por cento) do ICMS incidente na operação; (Até 31/12/2023, observar o percentual transitório indicado no art. 1º, II, do Decreto 32.563, de 29 de março de 2023)~~
 
 a) peixe - 64% (sessenta e quatro por cento) do ICMS incidente na operação; (Redação dada pelo Decreto nº 34.390, de 2025, com vigência a partir de 20/03/2025)
 
@@ -168,7 +170,7 @@ II - às saídas efetuadas pela cooperativa, nas operações com os produtos a
 
 Art. 2º   Fica concedido crédito presumido aos estabelecimentos produtores de camarão, capturados ou criados em viveiros neste Estado, bem como às cooperativas de produtores ou pescadores, de forma que resulte em uma carga tributária efetiva de 1,5% (um inteiro e cinco décimos por cento) correspondente ao percentual de:
 
-I - 16,5% (dezesseis inteiros e cinco décimos por cento) sobre o valor da base de cálculo do ICMS incidente nas operações de saídas internas; (Até 31/12/2023, observar o percentual transitório indicado no art. 1º, III, do Decreto 32.563, de 29 de março de 2023)
+~~I - 16,5% (dezesseis inteiros e cinco décimos por cento) sobre o valor da base de cálculo do ICMS incidente nas operações de saídas internas; (Até 31/12/2023, observar o percentual transitório indicado no art. 1º, III, do Decreto 32.563, de 29 de março de 2023)~~
 
 I - 18,5% (dezoito inteiros e cinco décimos por cento) sobre o valor da base de cálculo do ICMS incidente nas operações de saídas internas; (Redação dada pelo Decreto nº 34.390, de 2025 com vigência a partir de 20/03/2025)
 
@@ -182,7 +184,7 @@ II - armazéns gerais.
 
 Art. 3º  Fica concedido crédito presumido nas operações realizadas por estabelecimento industrial com lagosta, de forma que resulte em uma carga tributária efetiva de 1,8% (um inteiro e oito décimos por cento) correspondente ao percentual de:
 
-I - 16,2% (dezesseis inteiros e dois décimos por cento) sobre o valor da base de cálculo do ICMS incidente nas operações de saídas internas; (Até 31/12/2023, observar o percentual transitório indicado no art. 1º, IV, do Decreto 32.563, de 29 de março de 2023)
+~~I - 16,2% (dezesseis inteiros e dois décimos por cento) sobre o valor da base de cálculo do ICMS incidente nas operações de saídas internas; (Até 31/12/2023, observar o percentual transitório indicado no art. 1º, IV, do Decreto 32.563, de 29 de março de 2023)~~
 
 I - 18,2% (dezoito inteiros e dois décimos por cento) sobre o valor da base de cálculo do ICMS incidente nas operações de saídas internas; (Redação dada pelo Decreto nº 34.390, de 2025, com vigência a partir de 20/03/2025)
 
@@ -190,7 +192,7 @@ II - 10,2% (dez inteiros e dois décimos por cento) sobre o valor da base de c
 
 Art. 4º  Fica concedido crédito presumido, mediante regime especial, aos estabelecimentos beneficiadores de camarão, capturados ou criados em viveiros neste Estado, de forma que resulte em uma carga tributária efetiva de 1,0% (um por cento), correspondente ao percentual de:
 
-I - 17% (dezessete por cento) sobre o valor da base de cálculo do ICMS incidente nas operações de saídas internas; (Até 31/12/2023, observar o percentual transitório indicado no art. 1º, V, do Decreto 32.563, de 29 de março de 2023)
+~~I - 17% (dezessete por cento) sobre o valor da base de cálculo do ICMS incidente nas operações de saídas internas; (Até 31/12/2023, observar o percentual transitório indicado no art. 1º, V, do Decreto 32.563, de 29 de março de 2023)~~
 
 I - 19% (dezenove por cento) sobre o valor da base de cálculo do ICMS incidente nas operações de saídas internas; (Redação dada pelo Decreto nº 34.390, de 2025, com vigência a partir de 20/03/2025)
 
@@ -216,7 +218,7 @@ c) procuração, se for o caso;
 
 II - análise e emissão de parecer e, se for o caso, elaboração de termo de acordo, pela Coordenadoria de Tributação e Assessoria Técnica (CAT);
 
-III - submissão do parecer ao Secretário de Estado da Tributação.
+~~III - submissão do parecer ao Secretário de Estado da Tributação.~~
 
 III - submissão do parecer ao Secretário de Estado da Fazenda. (Redação dada pelo Decreto nº 34.390, de 2025, com vigência a partir de 20/03/2025)
 
@@ -230,7 +232,7 @@ Art. 5º  O crédito presumido a que se refere esta Seção será lançado 
 
 Parágrafo único.  Para fins de crédito do adquirente, a Nota Fiscal deverá ser emitida com destaque do ICMS.
 
-Art. 6º  A utilização do benefício previsto nos artigos 1º, 2º e 3º deste Anexo é opcional, devendo ser requerida através da lavratura de termo, declarando a opção, conforme modelo do Anexo 034 deste Decreto e desde que adotadas as demais providências disciplinadas em ato do Secretário de Estado da Tributação.
+~~Art. 6º  A utilização do benefício previsto nos artigos 1º, 2º e 3º deste Anexo é opcional, devendo ser requerida através da lavratura de termo, declarando a opção, conforme modelo do Anexo 034 deste Decreto e desde que adotadas as demais providências disciplinadas em ato do Secretário de Estado da Tributação.~~
 
 **Art. 6º** A utilização do benefício previsto nos artigos 1º, 2º e 3º deste Anexo é opcional, devendo ser requerida através da lavratura de termo, declarando a opção, conforme modelo do Anexo 034 deste Decreto e desde que adotadas as demais providências disciplinadas em ato do Secretário de Estado da Fazenda. (Redação dada pelo Decreto nº 34.390, de 2025, com vigência a partir de 20/03/2025)
 
@@ -250,17 +252,17 @@ Seção II
 
 Do Credito Presumido nas Operações com Aves
 
-Art. 7º  Fica concedido crédito presumido nas seguintes operações, efetuadas por produtor inscrito no Cadastro de Contribuintes do Estado (CCE), equivalente ao valor do ICMS incidente na operação:
+~~Art. 7º  Fica concedido crédito presumido nas seguintes operações, efetuadas por produtor inscrito no Cadastro de Contribuintes do Estado (CCE), equivalente ao valor do ICMS incidente na operação:~~
 
-I - até 31 de março de 2023, nas remessas interestaduais para beneficiamento de aves produzidas neste Estado, observado a redução de base de cálculo prevista no art. 2º, I caput, do Anexo 004 deste Decreto, observado os §§ 1º, 2º e 3º deste artigo; (Conv. ICMS 190/17)
+~~I - até 31 de março de 2023, nas remessas interestaduais para beneficiamento de aves produzidas neste Estado, observado a redução de base de cálculo prevista no art. 2º, I caput, do Anexo 004 deste Decreto, observado os §§ 1º, 2º e 3º deste artigo; (Conv. ICMS 190/17)~~
 
-II - nas operações internas com aves produzidas neste Estado e demais produtos resultantes de seu abate, observado a redução de base de cálculo prevista no art. 2º, II caput, do Anexo 004 deste Decreto.
+~~II - nas operações internas com aves produzidas neste Estado e demais produtos resultantes de seu abate, observado a redução de base de cálculo prevista no art. 2º, II caput, do Anexo 004 deste Decreto.~~
 
 Art. 7º  Fica concedido crédito presumido equivalente ao valor do ICMS incidente na própria operação, nas seguintes operações efetuadas por produtor inscrito no Cadastro de Contribuintes do Estado (CCE):  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada pelo Decreto nº 32.497, de 2023, com produção de efeitos a partir de 01/04/2023)
 
-I - até 31 de março de 2025, nas remessas interestaduais para beneficiamento de aves produzidas neste Estado, observada a redução de base de cálculo prevista no art. 2º, I, do Anexo 004 deste Decreto, e observados os §§ 1º, 2º e 3º deste artigo; (Conv. ICMS 190/17)  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada pelo Decreto nº 32.497, de 2023, com produção de efeitos a partir de 01/04/2023)
+~~I - até 31 de março de 2025, nas remessas interestaduais para beneficiamento de aves produzidas neste Estado, observada a redução de base de cálculo prevista no art. 2º, I, do Anexo 004 deste Decreto, e observados os §§ 1º, 2º e 3º deste artigo; (Conv. ICMS 190/17)~~  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada pelo Decreto nº 32.497, de 2023, com produção de efeitos a partir de 01/04/2023)
 
-I - até 31 de março de 2026, nas remessas interestaduais para beneficiamento de aves produzidas neste Estado, observada a redução de base de cálculo prevista no art. 2º, inciso I, do Anexo 004 deste Decreto, e observados os §§ 1º, 2º e 3º deste artigo; (Conv. ICMS 190/17)  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada pelo Decreto nº 34.447, de 2025, com produção de efeitos a partir de 01/04/2025)
+~~I - até 31 de março de 2026, nas remessas interestaduais para beneficiamento de aves produzidas neste Estado, observada a redução de base de cálculo prevista no art. 2º, inciso I, do Anexo 004 deste Decreto, e observados os §§ 1º, 2º e 3º deste artigo; (Conv. ICMS 190/17)~~  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada pelo Decreto nº 34.447, de 2025, com produção de efeitos a partir de 01/04/2025)
 
 I - até 30 de abril de 2027, nas remessas interestaduais para beneficiamento de aves produzidas neste Estado, observada a redução de base de cálculo prevista no art. 2º-A, inciso I, do Anexo 004 deste Decreto, e observados os § 1º, § 2º e § 3º deste artigo; (Conv. ICMS 190/17)  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada pelo Decreto nº 35.463, de 2026, com produção de efeitos a partir de 01/04/2026)
 
@@ -270,9 +272,9 @@ III - nas operações interestaduais com ovos, promovidas por estabelecimento 
 
 § 1º  O benefício previsto neste artigo é opcional, em substituição ao regime normal de tributação, vedado o aproveitamento de quaisquer outros créditos pelo avicultor.
 
-§ 2º  Para optar pelo benefício previsto no inciso I do caput deste artigo, o produtor deverá observa a forma prevista em ato do Secretário de Estado da Tributação.
+~~§ 2º  Para optar pelo benefício previsto no inciso I do caput deste artigo, o produtor deverá observa a forma prevista em ato do Secretário de Estado da Tributação.~~
 
-§ 2º  Para optar pelo benefício previsto no inciso I do caput deste artigo, o produtor deverá observar a forma prevista em ato do Secretário de Estado da Tributação.  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada pelo Decreto nº 32.497, de 2023, com produção de efeitos a partir de 01/04/2023)
+~~§ 2º  Para optar pelo benefício previsto no inciso I do caput deste artigo, o produtor deverá observar a forma prevista em ato do Secretário de Estado da Tributação.  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada pelo Decreto nº 32.497, de 2023, com produção de efeitos a partir de 01/04/2023)~~
 
 **§ 2º** Para optar pelo benefício previsto no inciso I do caput deste artigo, o produtor deverá observar a forma prevista em ato do Secretário de Estado da Fazenda. (Redação dada pelo Decreto nº 34.390, de 2025, com vigência a partir de 20/03/2025)
 
@@ -282,7 +284,7 @@ I - deferimento da opção pela Unidade Regional da Tributação;
 
 II - emissão de nota fiscal relativa à remessa do produto para o estabelecimento beneficiador, com destaque do imposto, contendo, além dos requisitos exigidos pela legislação, no campo informações complementares:
 
-a) a expressão “Remessa para industrialização nos termos do art. 2º, I do Anexo 003 do Decreto-RN que disciplina o ICMS;
+~~a) a expressão “Remessa para industrialização nos termos do art. 2º, I do Anexo 003 do Decreto-RN que disciplina o ICMS;~~
 
 a) a expressão “Remessa para industrialização nos termos do art. 7º, I, do Anexo 003 do Decreto nº 31.825/2022, que disciplina o ICMS”;  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada pelo Decreto nº 32.497, de 2023, com produção de efeitos a partir de 01/04/2023)
 
@@ -296,7 +298,7 @@ b) o valor das mercadorias remetidas para industrialização.
 
 IV - escrituração da nota fiscal mencionada no inciso III deste parágrafo no Livro Registro de Entradas, sob o título “ICMS - Valores Fiscais” e “Operações ou Prestações sem Crédito do Imposto”, na coluna “Outras”;
 
-V - tratando-se de exportação a operação subsequente ao retorno, real ou simbólico, de aves enviadas para beneficiamento, conste, no campo 13 do formulário Registro de Exportação, o Estado do Rio Grande do Norte como unidade federada de origem do produto beneficiado;
+~~V - tratando-se de exportação a operação subsequente ao retorno, real ou simbólico, de aves enviadas para beneficiamento, conste, no campo 13 do formulário Registro de Exportação, o Estado do Rio Grande do Norte como unidade federada de origem do produto beneficiado;~~
 
 V - que conste, no campo 13 do formulário Registro de Exportação, o Estado do Rio Grande do Norte como unidade federada de origem do produto beneficiado, na hipótese de exportação subsequente ao retorno, real ou simbólico, de aves enviadas para beneficiamento;  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada pelo Decreto nº 32.497, de 2023, com produção de efeitos a partir de 01/04/2023)
 
@@ -314,7 +316,7 @@ e) cópia do Comprovante de Exportação (CE);
 
 VII - posse, pelo estabelecimento beneficiador destinatário, de registro no Serviço de Inspeção Federal (SIF), do Ministério da Agricultura, Pecuária e Abastecimento.  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Incluído pelo Decreto nº 32.497, de 2023, com produção de efeitos a partir de 01/04/2023)
 
-VIII - posse, pelo estabelecimento beneficiador destinatário de registro no Serviço de Inspeção Federal (SIF), do Ministério da Agricultura, Pecuária e Abastecimento.  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 32.497, de 2023, com produção de efeitos a partir de 01/04/2023)
+~~VIII - posse, pelo estabelecimento beneficiador destinatário de registro no Serviço de Inspeção Federal (SIF), do Ministério da Agricultura, Pecuária e Abastecimento.~~  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 32.497, de 2023, com produção de efeitos a partir de 01/04/2023)
 
 § 4º  Perderá o direito à utilização da sistemática prevista neste artigo o contribuinte que:
 
@@ -342,7 +344,7 @@ Do Credito Presumido nas Operações com Algas Marinha
 
 Art. 10.  Fica concedido crédito presumido nas seguintes operações, com algas marinhas, em substituição à sistemática normal de apuração, vedado o aproveitamento de quaisquer créditos fiscais, inclusive os decorrentes de operações de exportação, nos percentuais a seguir indicados:
 
-I - 60% (sessenta por cento) do ICMS incidente na saída interna; (Até 31/12/2023, observar o percentual transitório indicado no art. 1º, VI, do Decreto 32.563, de 29 de março de 2023)
+~~I - 60% (sessenta por cento) do ICMS incidente na saída interna; (Até 31/12/2023, observar o percentual transitório indicado no art. 1º, VI, do Decreto 32.563, de 29 de março de 2023)~~
 
 I - 64% (sessenta e quatro por cento) do ICMS incidente na saída interna; (Redação dada pelo Decreto nº 34.390, de 2025, com vigência a partir de 20/03/2025)
 
@@ -350,7 +352,7 @@ II - 83% (oitenta e três por cento) do ICMS incidente na saída interestadual
 
 Parágrafo único.  Para fins de utilização do benefício estabelecido no caput deste artigo, o contribuinte deverá observar os seguintes procedimentos:
 
-I - formalizar sua opção pelo benefício à Unidade Regional de Tributação do seu domicílio fiscal, conforme procedimentos disciplinados em ato do Secretário de Estado da Tributação;
+~~I - formalizar sua opção pelo benefício à Unidade Regional de Tributação do seu domicílio fiscal, conforme procedimentos disciplinados em ato do Secretário de Estado da Tributação;~~
 
 I - formalizar sua opção pelo benefício à Unidade Regional de Tributação do seu domicílio fiscal, conforme procedimentos disciplinados em ato do Secretário de Estado da Fazenda; (Redação dada pelo Decreto nº 34.390, de 2025, com vigência a partir de 20/03/2025)
 
@@ -368,7 +370,7 @@ II - 8% (oito por cento) do valor da base de cálculo do ICMS incidente nas op
 
 § 1º  Os benefícios previstos neste artigo serão adotados opcionalmente pelo contribuinte, em substituição à sistemática normal de apuração do imposto, exclusivamente para os produtos produzidos pelo estabelecimento beneficiário.
 
-§ 2º  Para fins de fruição dos benefícios a que se refere este artigo, o contribuinte deverá formalizar sua opção à Unidade Regional de Tributação de seu domicílio fiscal, conforme procedimentos disciplinados em ato do Secretário de Estado da Tributação.
+~~§ 2º  Para fins de fruição dos benefícios a que se refere este artigo, o contribuinte deverá formalizar sua opção à Unidade Regional de Tributação de seu domicílio fiscal, conforme procedimentos disciplinados em ato do Secretário de Estado da Tributação.~~
 
 **§ 2º** Para fins de fruição dos benefícios a que se refere este artigo, o contribuinte deverá formalizar sua opção à Unidade Regional de Tributação de seu domicílio fiscal, conforme procedimentos disciplinados em ato do Secretário de Estado da Fazenda. (Redação dada pelo Decreto nº 34.390, de 2025, com vigência a partir de 20/03/2025)
 
@@ -412,7 +414,7 @@ CAPÍTULO II
 
 DO CRÉDITO PRESUMIDO NAS OPERAÇÕES REALIZADAS POR EMPRESAS FORNECEDORAS DE ALIMENTOS
 
-Art. 12.  Fica concedido crédito presumido aos estabelecimentos com atividade de fornecimento de refeições, bebidas e outras mercadorias, realizado em bares, hotéis, lanchonetes, restaurantes e estabelecimentos similares, no percentual de 14% (catorze por cento) do seu faturamento bruto, a ser compensado com o débito resultante da aplicação da alíquota de 18% (dezoito por cento) sobre o referido faturamento. (Até 31/12/2023, observar o percentual transitório indicado no art. 1º, VII, do Decreto 32.563, de 29 de março de 2023)
+~~Art. 12.  Fica concedido crédito presumido aos estabelecimentos com atividade de fornecimento de refeições, bebidas e outras mercadorias, realizado em bares, hotéis, lanchonetes, restaurantes e estabelecimentos similares, no percentual de 14% (catorze por cento) do seu faturamento bruto, a ser compensado com o débito resultante da aplicação da alíquota de 18% (dezoito por cento) sobre o referido faturamento. (Até 31/12/2023, observar o percentual transitório indicado no art. 1º, VII, do Decreto 32.563, de 29 de março de 2023)~~
 
 **Art. 12.** Fica concedido crédito presumido aos estabelecimentos com atividade de fornecimento de refeições, bebidas e outras mercadorias, realizado em bares, hotéis, lanchonetes, restaurantes e estabelecimentos similares, de forma a resultar numa carga tributária equivalente a 4% (quatro por cento) do seu faturamento bruto. (Redação dada pelo Decreto nº 34.390, de 2025, com vigência a partir de 20/03/2025)
 
@@ -438,9 +440,9 @@ III - escriturar os documentos fiscais na forma prevista neste Decreto;
 
 IV - concluídos os registros dos documentos fiscais, proceder ao estorno de todos os créditos e débitos, conforme tabela de ajustes para apuração do ICMS;
 
-V - escriturar o crédito presumido de 14% (catorze por cento) sobre o faturamento bruto, nos termos do caput deste artigo, conforme tabela de ajustes para apuração do ICMS;
+~~V - escriturar o crédito presumido de 14% (catorze por cento) sobre o faturamento bruto, nos termos do caput deste artigo, conforme tabela de ajustes para apuração do ICMS;~~
 
-VI - escriturar a débito o valor resultante da aplicação da alíquota de 18% (dezoito por cento) sobre o faturamento bruto, conforme tabela de ajustes para apuração do ICMS.
+~~VI - escriturar a débito o valor resultante da aplicação da alíquota de 18% (dezoito por cento) sobre o faturamento bruto, conforme tabela de ajustes para apuração do ICMS.~~
 
 V - escriturar a débito o valor resultante da aplicação da alíquota prevista para a operação sobre o faturamento bruto, conforme Orientação Técnica de EFD pertinente; (Redação dada pelo Decreto nº 34.390, de 2025, com vigência a partir de 20/03/2025)
 
@@ -450,7 +452,7 @@ VI - escriturar o crédito presumido correspondente à diferença entre o valor 
 
 § 5º  O contribuinte poderá ser excluído do benefício quando se constatar que praticou irregularidades fiscais que justifiquem o seu cancelamento, hipótese em que o benefício será desconsiderado para fins de levantamento fiscal.
 
-Art. 13.  Fica concedido crédito presumido nas operações realizadas por empresas exclusivamente preparadoras de refeições coletivas, decorrentes de contrato que envolva repetidos fornecimentos, no percentual de 14% (catorze por cento) do seu faturamento bruto, a ser compensado com o débito resultante da aplicação da alíquota de 18% (dezoito por cento) sobre o referido faturamento. (Até 31/12/2023, observar o percentual transitório indicado no art. 1º, VIII, do Decreto 32.563, de 29 de março de 2023)
+~~Art. 13.  Fica concedido crédito presumido nas operações realizadas por empresas exclusivamente preparadoras de refeições coletivas, decorrentes de contrato que envolva repetidos fornecimentos, no percentual de 14% (catorze por cento) do seu faturamento bruto, a ser compensado com o débito resultante da aplicação da alíquota de 18% (dezoito por cento) sobre o referido faturamento. (Até 31/12/2023, observar o percentual transitório indicado no art. 1º, VIII, do Decreto 32.563, de 29 de março de 2023)~~
 
 **Art. 13.** Fica concedido crédito presumido nas operações realizadas por empresas exclusivamente preparadoras de refeições coletivas, decorrentes de contrato que envolva repetidos fornecimentos, de forma a resultar numa carga tributária equivalente a 4% (quatro por cento) do seu faturamento bruto. (Redação dada pelo Decreto nº 34.390, de 2025, com vigência a partir de 20/03/2025)
 
@@ -474,9 +476,9 @@ III - escriturar os documentos fiscais na forma prevista neste Decreto;
 
 IV - concluídos os registros dos documentos fiscais, proceder ao estorno de todos os créditos e débitos, conforme tabela de ajustes para apuração do ICMS;
 
-V - escriturar o crédito presumido de 14% (catorze por cento) sobre o faturamento bruto, nos termos do caput deste artigo, conforme tabela de ajustes para apuração do ICMS;
+~~V - escriturar o crédito presumido de 14% (catorze por cento) sobre o faturamento bruto, nos termos do caput deste artigo, conforme tabela de ajustes para apuração do ICMS;~~
 
-VI - escriturar a débito o valor resultante da aplicação da alíquota de 18% (dezoito por cento) sobre o faturamento bruto, conforme tabela de ajustes para apuração do ICMS.
+~~VI - escriturar a débito o valor resultante da aplicação da alíquota de 18% (dezoito por cento) sobre o faturamento bruto, conforme tabela de ajustes para apuração do ICMS.~~
 
 V - escriturar a débito o valor resultante da aplicação da alíquota prevista para a operação sobre o faturamento bruto, conforme Orientação Técnica de EFD pertinente; (Redação dada pelo Decreto nº 34.390, de 2025 com vigência a partir de 20/03/2025)
 
@@ -498,7 +500,7 @@ CAPÍTULO IV
 
 DO CRÉDITO PRESUMIDO NAS OPERAÇÕES COM MERCADORIAS  ADQUIRIDAS DE CONTRIBUINTE OPTANTE PELO SIMPLES NACIONAL
 
-Art. 15.  Fica concedido crédito presumido aos contribuintes sujeitos ao regime normal de apuração do imposto, nas aquisições de serviços de industrialização por encomenda ou de mercadorias, sujeitas à incidência do ICMS, provenientes de empresa industrial enquadrada no Simples Nacional, localizada neste Estado, equivalente a 12% (doze por cento), calculado sobre o valor da aquisição, opcionalmente, em substituição ao crédito previsto no art. 557 deste Decreto, observado o seguinte: (Até 31/12/2023, observar o percentual transitório indicado no art. 1º, IX, do Decreto 32.563, de 29 de março de 2023)
+~~Art. 15.  Fica concedido crédito presumido aos contribuintes sujeitos ao regime normal de apuração do imposto, nas aquisições de serviços de industrialização por encomenda ou de mercadorias, sujeitas à incidência do ICMS, provenientes de empresa industrial enquadrada no Simples Nacional, localizada neste Estado, equivalente a 12% (doze por cento), calculado sobre o valor da aquisição, opcionalmente, em substituição ao crédito previsto no art. 557 deste Decreto, observado o seguinte: (Até 31/12/2023, observar o percentual transitório indicado no art. 1º, IX, do Decreto 32.563, de 29 de março de 2023)~~
 
 **Art. 15.** Fica concedido crédito presumido aos contribuintes sujeitos ao regime normal de apuração do imposto, nas aquisições de serviços de industrialização por encomenda ou de mercadorias, sujeitas à incidência do ICMS, provenientes de empresa industrial enquadrada no Simples Nacional, localizada neste Estado, equivalente a 14% (catorze por cento), calculado sobre o valor da aquisição, opcionalmente, em substituição ao crédito previsto no art. 557 deste Decreto, observado o seguinte: (Redação dada pelo Decreto nº 34.390, de 2025, com vigência a partir de 20/03/2025)
 
@@ -510,7 +512,7 @@ b)  sujeitas à incidência do ICMS;
 
 II - não se aplica na hipótese de o imposto ter sido retido por substituição tributária.
 
-§ 1º  A utilização do crédito a que se refere o caput deste artigo fica condicionada à existência da indicação no campo "Informações Complementares" da Nota Fiscal que acobertar a operação ou, em sua falta, no corpo do documento, da informação “Esta operação concede ao adquirente um crédito presumido de 12% sobre o valor da operação - benefício previsto no art. 15 do Anexo 003 do Decreto-RN que disciplina o ICMS”.
+~~§ 1º  A utilização do crédito a que se refere o caput deste artigo fica condicionada à existência da indicação no campo "Informações Complementares" da Nota Fiscal que acobertar a operação ou, em sua falta, no corpo do documento, da informação “Esta operação concede ao adquirente um crédito presumido de 12% sobre o valor da operação - benefício previsto no art. 15 do Anexo 003 do Decreto-RN que disciplina o ICMS”.~~
 
 § 1º  A utilização do crédito a que se refere o caput deste artigo se aplica nas seguintes operações e prestações realizadas pelo optante do Simples Nacional, inclusive o Microempreendedor Individual (MEI):  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada pelo Decreto nº 32.137, de 2022, com vigência a partir de 07/11/2022)
 
@@ -526,13 +528,13 @@ I - nas aquisições de mercadorias cuja saída subsequente seja isenta ou nã
 
 II - na hipótese de o imposto ter sido retido por substituição tributária.
 
-Art. 16.  Fica concedido crédito presumido aos contribuintes sujeitos ao regime normal de apuração do imposto, equivalente a 12% (doze por cento) do valor da aquisição de peixe, molusco ou crustáceo, capturados ou criados em viveiros neste Estado, em substituição ao crédito previsto no art. 557 deste Decreto, desde que: (Até 31/12/2023, observar o percentual transitório indicado no art. 1º, X, do Decreto 32.563, de 29 de março de 2023)
+~~Art. 16.  Fica concedido crédito presumido aos contribuintes sujeitos ao regime normal de apuração do imposto, equivalente a 12% (doze por cento) do valor da aquisição de peixe, molusco ou crustáceo, capturados ou criados em viveiros neste Estado, em substituição ao crédito previsto no art. 557 deste Decreto, desde que: (Até 31/12/2023, observar o percentual transitório indicado no art. 1º, X, do Decreto 32.563, de 29 de março de 2023)~~
 
 **Art. 16.** Fica concedido crédito presumido aos contribuintes sujeitos ao regime normal de apuração do imposto, equivalente a 14% (catorze por cento) do valor da aquisição de peixe, molusco ou crustáceo, capturados ou criados em viveiros neste Estado, em substituição ao crédito previsto no art. 557 deste Decreto, desde que: (Redação dada pelo Decreto nº 34.390, de 2025, com vigência a partir de 20/03/2025)
 
 I - o produto seja adquirido de estabelecimentos de produtores, beneficiadores ou cooperativas de produtores ou pescadores, optantes pelo Simples Nacional, inscritos no Cadastro de Contribuintes deste Estado; e
 
-II - conste, no campo "Informações Complementares" da nota fiscal que acobertar a operação ou, em sua falta, no corpo do documento, a informação “Esta operação concede ao adquirente um crédito presumido de 12% (doze por cento) sobre o valor da operação - benefício previsto no art. 16 do Anexo 003 do Decreto-RN que disciplina o ICMS”.
+~~II - conste, no campo "Informações Complementares" da nota fiscal que acobertar a operação ou, em sua falta, no corpo do documento, a informação “Esta operação concede ao adquirente um crédito presumido de 12% (doze por cento) sobre o valor da operação - benefício previsto no art. 16 do Anexo 003 do Decreto-RN que disciplina o ICMS”.~~
 
 II - conste, no campo "Informações Complementares" da nota fiscal que acobertar a operação ou, em sua falta, no corpo do documento, a informação “Esta operação concede ao adquirente um crédito presumido de 14% (catorze por cento) sobre o valor da operação - benefício previsto no art. 16 do Anexo 003 do Decreto-RN que disciplina o ICMS”. (Redação dada pelo Decreto nº 34.390, de 2025, com vigência a partir de 20/03/2025)
 
@@ -544,9 +546,9 @@ Art. 17.  Fica concedido crédito presumido aos prestadores de serviços de 
 
 § 1º  O contribuinte que optar pela utilização do benefício previsto neste artigo não poderá utilizar quaisquer outros créditos fiscais, salvo exceções expressas.
 
-§ 2º  Para fins de fruição dos benefícios a que se refere o caput deste artigo, o contribuinte deverá formalizar sua opção à Unidade Regional de Tributação de seu domicílio fiscal, conforme procedimentos disciplinados em ato do Secretário de Estado da Tributação.
+~~§ 2º  Para fins de fruição dos benefícios a que se refere o caput deste artigo, o contribuinte deverá formalizar sua opção à Unidade Regional de Tributação de seu domicílio fiscal, conforme procedimentos disciplinados em ato do Secretário de Estado da Tributação.~~
 
-**§ 2º** A partir de 1º de setembro de 2024, para fins de fruição do benefício de que trata o caput, o contribuinte deverá formalizar sua opção à Unidade Regional de Tributação de seu domicílio fiscal, conforme procedimentos disciplinados em ato do Secretário de Estado da	Fazenda, observado	o § 5º.  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada pelo Decreto nº 33.745, de 2024)  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 33.966, de 2024)
+~~**§ 2º** A partir de 1º de setembro de 2024, para fins de fruição do benefício de que trata o caput, o contribuinte deverá formalizar sua opção à Unidade Regional de Tributação de seu domicílio fiscal, conforme procedimentos disciplinados em ato do Secretário de Estado da	Fazenda, observado	o § 5º.  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada pelo Decreto nº 33.745, de 2024)~~  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 33.966, de 2024)
 
 **§ 3º** O benefício previsto no caput deste artigo não se aplica:
 
@@ -562,13 +564,13 @@ CAPÍTULO VI
 
 DO CRÉDITO PRESUMIDO NAS PRESTAÇÕES DE SERVIÇO DE COMUNICAÇÃO
 
-Art. 18.  Até 30 de abril de 2024, fica concedido crédito presumido aos contribuintes prestadores de serviços de telecomunicação equivalente a 1% (um por cento) do valor dos débitos de ICMS, cujo documento fiscal seja emitido em via única nos termos do Convênio ICMS nº 115, de 12 de dezembro de 2003. (Convs. ICMS 56/12 e 178/21)
+~~Art. 18.  Até 30 de abril de 2024, fica concedido crédito presumido aos contribuintes prestadores de serviços de telecomunicação equivalente a 1% (um por cento) do valor dos débitos de ICMS, cujo documento fiscal seja emitido em via única nos termos do Convênio ICMS nº 115, de 12 de dezembro de 2003. (Convs. ICMS 56/12 e 178/21)~~
 
-Art. 18.  Até 30 de abril de 2026, fica concedido crédito presumido aos contribuintes prestadores de serviços de telecomunicação equivalente a 1% (um por cento) do valor dos débitos de ICMS, cujo documento fiscal seja emitido em via única nos termos do Convênio ICMS nº 115, de 12 de dezembro de 2003. (Convs. ICMS 56/12 e 226/23)  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Prorrogado pelo Decreto nº 32.328, de 2024)
+~~Art. 18.  Até 30 de abril de 2026, fica concedido crédito presumido aos contribuintes prestadores de serviços de telecomunicação equivalente a 1% (um por cento) do valor dos débitos de ICMS, cujo documento fiscal seja emitido em via única nos termos do Convênio ICMS nº 115, de 12 de dezembro de 2003. (Convs. ICMS 56/12 e 226/23)  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Prorrogado pelo Decreto nº 32.328, de 2024)~~
 
-Parágrafo único.  Para fins de fruição do benefício previsto no caput deste artigo, o contribuinte deverá formalizar sua opção à Unidade Regional de Tributação de seu domicílio fiscal, conforme procedimentos disciplinados em ato do Secretário de Estado da Tributação. (Convs. ICMS 56/12 e 49/17)
+~~Parágrafo único.  Para fins de fruição do benefício previsto no caput deste artigo, o contribuinte deverá formalizar sua opção à Unidade Regional de Tributação de seu domicílio fiscal, conforme procedimentos disciplinados em ato do Secretário de Estado da Tributação. (Convs. ICMS 56/12 e 49/17)~~
 
-**Art. 18.** Até 30 de abril de 2026, fica concedido crédito fiscal presumido aos contribuintes prestadores de serviços de telecomunicação no percentual de até 1% (um por cento) do valor dos débitos de ICMS, em substituição ao procedimento de estorno de débitos previsto nos §§  3º a 9º da cláusula terceira do Convênio ICMS nº 126, de 11 de dezembro de 1998, ou ao procedimento previsto nos incisos I a III do art. 241 do Anexo 011, ou a qualquer outra sistemática de repetição de indébito de mesma natureza vigente, cujo documento fiscal seja emitido em via única, nos termos do Convênio ICMS nº 115, de 12 de dezembro de 2003, ou em formato eletrônico, nos termos do Ajuste SINIEF Nº 7/22. (Convs. ICMS 56/12, 226/23 e 160/24)  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada pelo Decreto nº 34.283, de 2024)
+~~**Art. 18.** Até 30 de abril de 2026, fica concedido crédito fiscal presumido aos contribuintes prestadores de serviços de telecomunicação no percentual de até 1% (um por cento) do valor dos débitos de ICMS, em substituição ao procedimento de estorno de débitos previsto nos §§  3º a 9º da cláusula terceira do Convênio ICMS nº 126, de 11 de dezembro de 1998, ou ao procedimento previsto nos incisos I a III do art. 241 do Anexo 011, ou a qualquer outra sistemática de repetição de indébito de mesma natureza vigente, cujo documento fiscal seja emitido em via única, nos termos do Convênio ICMS nº 115, de 12 de dezembro de 2003, ou em formato eletrônico, nos termos do Ajuste SINIEF Nº 7/22. (Convs. ICMS 56/12, 226/23 e 160/24)  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada pelo Decreto nº 34.283, de 2024)~~
 
 Art. 18.  Até 31 de dezembro de 2026, fica concedido crédito fiscal presumido aos contribuintes prestadores de serviços de telecomunicação no percentual de até 1% (um por cento) do valor dos débitos de ICMS, em substituição ao procedimento de estorno de débitos previsto nos § 3º a § 9º da cláusula terceira do Convênio ICMS nº 126, de 11 de dezembro de 1998, ou ao procedimento previsto no art. 241, incisos I a III, do Anexo 011, ou a qualquer outra sistemática de repetição de indébito de mesma natureza vigente, cujo documento fiscal seja emitido em via única, nos termos do Convênio ICMS nº 115, de 12 de dezembro de 2003, ou em formato eletrônico, nos termos do Ajuste SINIEF Nº 7/22. (Convs. ICMS 56/12 e 21/26)  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Prorrogado pelo Decreto nº 35.408, de 2026)
 
@@ -580,7 +582,7 @@ DO CRÉDITO PRESUMIDO EM OUTRAS OPERAÇÕES
 
 Art. 19.  Fica concedido crédito presumido às industriais ceramistas, equivalente a 50% (cinquenta por cento) sobre o imposto incidente nas respectivas saídas internas e interestaduais de telhas, tijolos, blocos, lajotas e manilhas, opcionalmente, em substituição ao regime normal de tributação, desde que o contribuinte: (Convs. ICMS 73/89 e 26/94)
 
-I - formalize sua opção à Unidade Regional de Tributação de seu domicílio fiscal, conforme procedimentos disciplinados em ato do Secretário de Estado da Tributação;
+~~I - formalize sua opção à Unidade Regional de Tributação de seu domicílio fiscal, conforme procedimentos disciplinados em ato do Secretário de Estado da Tributação;~~
 
 I - formalize sua opção à Unidade Regional de Tributação de seu domicílio fiscal, conforme procedimentos disciplinados em ato do Secretário de Estado da Fazenda; (Redação dada pelo Decreto nº 34.390, de 2025, com vigência a partir de 20/03/2025)
 
@@ -590,13 +592,13 @@ Parágrafo único.  É vedado o aproveitamento de quaisquer outros créditos 
 
 Art. 20.  Fica concedido crédito presumido nas transferências interestaduais entre estabelecimentos da mesma empresa, de bens integrados ao ativo imobilizado ou de material de uso ou consumo, se do confronto entre os créditos e os débitos resultar crédito inferior, no valor correspondente à diferença apurada. (Conv. ICMS 19/91)
 
-Art. 21.  Fica concedido crédito presumido aos distribuidores de cervejas ou refrigerantes, de 1,5% (um inteiro e cinco décimos por cento), a cada operação, do valor total do ICMS retido por substituição tributária, nas aquisições efetuadas diretamente do fabricante, para ressarcimento das perdas, inclusive as decorrentes da quebra de estoques dos produtos, devendo ser adotado o seguinte procedimento:  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 32.404, de 2023)
+~~Art. 21.  Fica concedido crédito presumido aos distribuidores de cervejas ou refrigerantes, de 1,5% (um inteiro e cinco décimos por cento), a cada operação, do valor total do ICMS retido por substituição tributária, nas aquisições efetuadas diretamente do fabricante, para ressarcimento das perdas, inclusive as decorrentes da quebra de estoques dos produtos, devendo ser adotado o seguinte procedimento:~~  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 32.404, de 2023)
 
-I - o contribuinte substituto que promover a retenção do ICMS devido por substituição tributária, reduzirá de 1,5% (um inteiro e cinco décimos por cento) o valor do ICMS substituto, destacando, no campo próprio da nota fiscal, o valor resultante equivalente a 98,5% (noventa e oito inteiros e cinco décimos por cento), que efetivamente será debitada ao distribuidor substituído;  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 32.404, de 2023)
+~~I - o contribuinte substituto que promover a retenção do ICMS devido por substituição tributária, reduzirá de 1,5% (um inteiro e cinco décimos por cento) o valor do ICMS substituto, destacando, no campo próprio da nota fiscal, o valor resultante equivalente a 98,5% (noventa e oito inteiros e cinco décimos por cento), que efetivamente será debitada ao distribuidor substituído;~~  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 32.404, de 2023)
 
-II - o contribuinte substituto deverá destacar no campo “Informações Complementares” da nota fiscal a expressão “ICMS retido por substituição tributária – deduzido o crédito presumido de 1,5% nos termos do art. 21 do Anexo 003 do Decreto-RN que disciplina o ICMS”.  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 32.404, de 2023)
+~~II - o contribuinte substituto deverá destacar no campo “Informações Complementares” da nota fiscal a expressão “ICMS retido por substituição tributária – deduzido o crédito presumido de 1,5% nos termos do art. 21 do Anexo 003 do Decreto-RN que disciplina o ICMS”.~~  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 32.404, de 2023)
 
-Parágrafo único.  Os procedimentos indicados neste artigo, não impedem o fisco de, mediante verificação fiscal, constituir o crédito tributário porventura deduzido indevidamente, com os acréscimos legais cabíveis.  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 32.404, de 2023)
+~~Parágrafo único.  Os procedimentos indicados neste artigo, não impedem o fisco de, mediante verificação fiscal, constituir o crédito tributário porventura deduzido indevidamente, com os acréscimos legais cabíveis.~~  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 32.404, de 2023)
 
 Art. 22.  Fica concedido crédito presumido nas aquisições de farinha de trigo, por estabelecimentos beneficiários do PROEDI, exceto moageiro, a ser utilizada no seu processo produtivo, adquiridas de moinhos estabelecidos em Estados signatários do Protocolo ICMS 46/00, cujo ICMS tenha sido recebido ou repassado a este Estado, no mesmo valor do imposto recebido.
 
@@ -610,7 +612,7 @@ I - indústria de rede, pano de prato, jogo americano, jogo de cozinha, manta,
 
 II - indústria de chapéu de pano e boné, inscrita sob a CNAE 1414-2/00 ou 1821-0/00.
 
-§ 1º  Para fins de fruição do benefício previsto no caput deste artigo, o contribuinte deverá formalizar sua opção à Unidade Regional de Tributação de seu domicílio fiscal, conforme procedimentos disciplinados em ato do Secretário de Estado da Tributação.
+~~§ 1º  Para fins de fruição do benefício previsto no caput deste artigo, o contribuinte deverá formalizar sua opção à Unidade Regional de Tributação de seu domicílio fiscal, conforme procedimentos disciplinados em ato do Secretário de Estado da Tributação.~~
 
 **§ 1º** Para fins de fruição do benefício previsto no caput, o contribuinte deverá formalizar sua opção à Unidade Regional de Tributação de seu domicílio fiscal, conforme procedimentos disciplinados em ato do Secretário de Estado da Fazenda. (Redação dada pelo Decreto nº 34.390, de 2025, com vigência a partir de 20/03/2025)
 
@@ -638,45 +640,45 @@ VI - a partir da adoção do benefício, escrituração do crédito presumido 
 
 VII - regularidade do contribuinte, quanto as suas obrigações tributárias principal e acessórias e não inscrição na Dívida Ativa do Estado.
 
-Art. 24.  Fica concedido crédito presumido nas operações com gasolina de aviação (GAV) destinada a abastecer aeronaves nos aeroportos localizados nos Municípios de Caicó e Mossoró, equivalente a 18% (dezoito por cento) sobre o valor correspondente à base de cálculo do ICMS devido por substituição tributária retido pelo fornecedor. (Até 31/12/2023, observar o percentual transitório indicado no art. 1º, XI, do Decreto 32.563, de 29 de março de 2023)
+~~Art. 24.  Fica concedido crédito presumido nas operações com gasolina de aviação (GAV) destinada a abastecer aeronaves nos aeroportos localizados nos Municípios de Caicó e Mossoró, equivalente a 18% (dezoito por cento) sobre o valor correspondente à base de cálculo do ICMS devido por substituição tributária retido pelo fornecedor. (Até 31/12/2023, observar o percentual transitório indicado no art. 1º, XI, do Decreto 32.563, de 29 de março de 2023)~~
 
-**Art. 24.** Fica concedido crédito presumido nas operações com gasolina de aviação (GAV) destinada a abastecer aeronaves nos aeroportos localizados nos Municípios de Caicó e Mossoró, equivalente a 20% (vinte por cento) sobre o valor correspondente à base de cálculo do ICMS devido por substituição tributária retido pelo fornecedor. (Redação dada pelo Decreto nº 34.390, de 2025 com vigência a partir de 20/03/2025)  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
+~~**Art. 24.** Fica concedido crédito presumido nas operações com gasolina de aviação (GAV) destinada a abastecer aeronaves nos aeroportos localizados nos Municípios de Caicó e Mossoró, equivalente a 20% (vinte por cento) sobre o valor correspondente à base de cálculo do ICMS devido por substituição tributária retido pelo fornecedor.~~ (Redação dada pelo Decreto nº 34.390, de 2025 com vigência a partir de 20/03/2025)  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
 
-§ 1º  Para fins de fruição do crédito presumido previsto no caput deste artigo, o contribuinte deverá observar os seguintes procedimentos:  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
+~~§ 1º  Para fins de fruição do crédito presumido previsto no caput deste artigo, o contribuinte deverá observar os seguintes procedimentos:~~  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
 
-I - formalizar sua opção pelo benefício na Unidade Regional de Tributação do seu domicílio fiscal, conforme procedimentos disciplinados em ato do Secretário de Estado da Tributação;
+~~I - formalizar sua opção pelo benefício na Unidade Regional de Tributação do seu domicílio fiscal, conforme procedimentos disciplinados em ato do Secretário de Estado da Tributação;~~
 
-**§ 1º** Para fins de fruição do crédito presumido previsto no caput, o contribuinte deverá observar os seguintes procedimentos: (Redação dada pelo Decreto nº 34.390, de 2025 com vigência a partir de 20/03/2025)
+~~**§ 1º** Para fins de fruição do crédito presumido previsto no caput, o contribuinte deverá observar os seguintes procedimentos:~~ (Redação dada pelo Decreto nº 34.390, de 2025 com vigência a partir de 20/03/2025)
 
-I - formalizar sua opção pelo benefício na Unidade Regional de Tributação do seu domicílio fiscal, conforme procedimentos disciplinados em ato do Secretário de Estado da Fazenda; (Redação dada pelo Decreto nº 34.390, de 2025 com vigência a partir de 20/03/2025)
+~~I - formalizar sua opção pelo benefício na Unidade Regional de Tributação do seu domicílio fiscal, conforme procedimentos disciplinados em ato do Secretário de Estado da Fazenda;~~ (Redação dada pelo Decreto nº 34.390, de 2025 com vigência a partir de 20/03/2025)
 
-II - emitir NF-e, para transferir o referido crédito, após autorizado pelo Fisco.
+~~II - emitir NF-e, para transferir o referido crédito, após autorizado pelo Fisco.~~
 
-§ 2º Para emitir a NF-e referida no § 1º, II deste artigo, o detentor do benefício deverá apresentar, na URT de seu domicilio fiscal:  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
+~~§ 2º Para emitir a NF-e referida no § 1º, II deste artigo, o detentor do benefício deverá apresentar, na URT de seu domicilio fiscal:~~  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
 
-I - um demonstrativo das operações relativas ao abastecimento das aeronaves, que originaram o crédito, indicando o número dos documentos fiscais emitidos, a base de cálculo do ICMS substituto e o valor do crédito presumido;
+~~I - um demonstrativo das operações relativas ao abastecimento das aeronaves, que originaram o crédito, indicando o número dos documentos fiscais emitidos, a base de cálculo do ICMS substituto e o valor do crédito presumido;~~
 
-II - cópias dos DANFEs utilizados para acobertar as operações referidas no inciso I deste parágrafo.
+~~II - cópias dos DANFEs utilizados para acobertar as operações referidas no inciso I deste parágrafo.~~
 
-§ 3º  O demonstrativo previsto no § 2º, I, deste artigo, deverá ser protocolado, e, estando de acordo com as regras para obtenção do benefício previsto no caput deste artigo, deverá ser visado por auditor lotado na URT do domicílio tributário do contribuinte.  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
+~~§ 3º  O demonstrativo previsto no § 2º, I, deste artigo, deverá ser protocolado, e, estando de acordo com as regras para obtenção do benefício previsto no caput deste artigo, deverá ser visado por auditor lotado na URT do domicílio tributário do contribuinte.~~  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
 
-§ 4º  A empresa que realizar o abastecimento das aeronaves deverá emitir NF-e para o fornecedor do combustível, conforme previsto no §1º, II, deste artigo, com o valor do crédito presumido autorizado, que poderá ser utilizado como parte de pagamento de novas aquisições.  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
+~~§ 4º  A empresa que realizar o abastecimento das aeronaves deverá emitir NF-e para o fornecedor do combustível, conforme previsto no §1º, II, deste artigo, com o valor do crédito presumido autorizado, que poderá ser utilizado como parte de pagamento de novas aquisições.~~  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
 
-§ 5º  A empresa destinatária da NF-e referida no §4º deste artigo, poderá apropriar-se do crédito, na apuração do período em que a NF-e for emitida, para dedução do ICMS a ser recolhido, inclusive por substituição tributária.  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
+~~§ 5º  A empresa destinatária da NF-e referida no §4º deste artigo, poderá apropriar-se do crédito, na apuração do período em que a NF-e for emitida, para dedução do ICMS a ser recolhido, inclusive por substituição tributária.~~  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
 
-§ 6º  O benefício previsto no caput deste artigo só se aplica às empresas localizadas nos Municípios relacionados neste artigo.  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
+~~§ 6º  O benefício previsto no caput deste artigo só se aplica às empresas localizadas nos Municípios relacionados neste artigo.~~  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
 
-§ 7º  O descumprimento das condições e exigências para fruição do benefício referido no caput deste artigo, implicará no cancelamento do benefício, bem como na cobrança do valor do crédito presumido utilizado indevidamente, com os acréscimos cabíveis.  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
+~~§ 7º  O descumprimento das condições e exigências para fruição do benefício referido no caput deste artigo, implicará no cancelamento do benefício, bem como na cobrança do valor do crédito presumido utilizado indevidamente, com os acréscimos cabíveis.~~  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Revogado pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
 
-Art. 25.  Fica concedido crédito presumido ao contribuinte inscrito no Cadastro de Contribuintes do Estado, sujeito ao regime normal de apuração do imposto, equivalente a 61,11% (sessenta e um inteiros e onze centésimos por cento) do valor do ICMS incidente nas respectivas saídas internas dos produtos de informLática relacionados no § 5º do art. 17 do Anexo 007 deste Decreto. (Até 31/12/2023, observar o percentual transitório indicado no art. 1º, XII, do Decreto 32.563, de 29 de março de 2023)
+~~Art. 25.  Fica concedido crédito presumido ao contribuinte inscrito no Cadastro de Contribuintes do Estado, sujeito ao regime normal de apuração do imposto, equivalente a 61,11% (sessenta e um inteiros e onze centésimos por cento) do valor do ICMS incidente nas respectivas saídas internas dos produtos de informLática relacionados no § 5º do art. 17 do Anexo 007 deste Decreto. (Até 31/12/2023, observar o percentual transitório indicado no art. 1º, XII, do Decreto 32.563, de 29 de março de 2023)~~
 
 **Art. 25.** Fica concedido crédito presumido ao contribuinte inscrito no Cadastro de Contribuintes do Estado, sujeito ao regime normal de apuração do imposto, equivalente a 65% (sessenta e cinco por cento) do valor do ICMS incidente nas respectivas saídas internas dos produtos de informática relacionados no § 5º do art. 17 do Anexo 007 deste Decreto. (Redação dada pelo Decreto nº 34.390, de 2025, com vigência a partir de 20/03/2025)
 
 Parágrafo único.  O disposto no caput aplica-se inclusive às empresas optantes pelo regime do Simples Nacional, instituído pela Lei Complementar Federal nº 123, de 14 de dezembro de 2006, para fins de cobrança do ICMS incidente na entrada no país de bens ou mercadorias importados do exterior, observado o disposto no art. 446, § 3º, deste Decreto. (Incluído pelo Decreto nº 35.079, de 2025)
 
-Art. 26.  Fica concedido crédito presumido ao contribuinte inscrito no Cadastro de Contribuintes do Estado, sujeito ao regime normal de apuração do imposto, equivalente a 28,00% (vinte e oito por cento) do valor do ICMS incidente nas respectivas saídas internas de câmaras fotográficas e filmadoras classificadas no código 8525.80.2 da Nomenclatura Comum do Mercosul (NCM). (Observar o percentual transitório indicado no art. 1º, XIII, do Decreto 32.563, de 29 de março de 2023)
+~~Art. 26.  Fica concedido crédito presumido ao contribuinte inscrito no Cadastro de Contribuintes do Estado, sujeito ao regime normal de apuração do imposto, equivalente a 28,00% (vinte e oito por cento) do valor do ICMS incidente nas respectivas saídas internas de câmaras fotográficas e filmadoras classificadas no código 8525.80.2 da Nomenclatura Comum do Mercosul (NCM). (Observar o percentual transitório indicado no art. 1º, XIII, do Decreto 32.563, de 29 de março de 2023)~~
 
-Art. 26.  Fica concedido crédito presumido ao contribuinte estabelecido no Rio Grande do Norte e inscrito no Cadastro de Contribuintes do Estado, equivalente a 28,00% (vinte e oito por cento) do valor do ICMS incidente nas respectivas saídas internas de câmeras fotográficas e filmadoras classificadas no código 8525.80.2 da Nomenclatura Comum do Mercosul (NCM).  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada pelo Decreto nº 32.720, de 2023) (Até 31/12/2023, observar o percentual transitório indicado no art. 1º, XIII, do Decreto 32.563, de 29 de março de 2023)
+~~Art. 26.  Fica concedido crédito presumido ao contribuinte estabelecido no Rio Grande do Norte e inscrito no Cadastro de Contribuintes do Estado, equivalente a 28,00% (vinte e oito por cento) do valor do ICMS incidente nas respectivas saídas internas de câmeras fotográficas e filmadoras classificadas no código 8525.80.2 da Nomenclatura Comum do Mercosul (NCM).  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada pelo Decreto nº 32.720, de 2023) (Até 31/12/2023, observar o percentual transitório indicado no art. 1º, XIII, do Decreto 32.563, de 29 de março de 2023)~~
 
 **Art. 26.** Fica concedido crédito presumido ao contribuinte estabelecido no Rio Grande do Norte e inscrito no Cadastro de Contribuintes do Estado, equivalente a 20% (vinte por cento) do valor do ICMS incidente nas respectivas saídas internas de câmeras fotográficas e filmadoras classificadas no código 8525.80.2 da Nomenclatura Comum do Mercosul (NCM). (Redação dada pelo Decreto nº 34.390, de 2025, com vigência a partir de 20/03/2025)
 
@@ -704,27 +706,27 @@ b) os adquirentes que terão seus débitos liquidados com o crédito.
 
 § 7º  Relativamente a períodos anteriores a janeiro de 2019, a liquidação das faturas de fornecimento de energia elétrica e a consequente apropriação do crédito presumido para fins da respectiva quitação poderão ser realizadas parceladamente, desde que previamente autorizadas pela Secretaria de Estado do Planejamento e das Finanças (SEPLAN).
 
-**Art. 28.**  Fica concedido, até 31 de dezembro de 2023, crédito presumido equivalente aos seguintes percentuais do valor da alíquota ad rem do ICMS, de que trata o inciso I da cláusula sétima do Convênio ICMS nº 199, de 22 de dezembro de 2022, para as operações com óleo diesel e biodiesel, desde que destinados às empresas concessionárias ou permissionárias de transporte coletivo de passageiros:  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Incluído pelo Decreto nº 32.635, de 2023, produzindo efeitos a partir de 1º de maio de 2023)
+~~**Art. 28.**  Fica concedido, até 31 de dezembro de 2023, crédito presumido equivalente aos seguintes percentuais do valor da alíquota ad rem do ICMS, de que trata o inciso I da cláusula sétima do Convênio ICMS nº 199, de 22 de dezembro de 2022, para as operações com óleo diesel e biodiesel, desde que destinados às empresas concessionárias ou permissionárias de transporte coletivo de passageiros:  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Incluído pelo Decreto nº 32.635, de 2023, produzindo efeitos a partir de 1º de maio de 2023)~~
 
-Art. 28.  Fica concedido, até 31 de dezembro de 2023, crédito presumido equivalente aos seguintes percentuais do valor da alíquota ad rem do ICMS, de que trata o inciso I da cláusula sétima do Convênio ICMS nº 199, de 22 de dezembro de 2022, para as operações com óleo diesel e biodiesel, desde que destinados às empresas concessionárias ou permissionárias de transporte coletivo de passageiros: (Convs. ICMS 199/22 e 21/23)  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada pelo Decreto nº 32.785, de 2023)
+~~Art. 28.  Fica concedido, até 31 de dezembro de 2023, crédito presumido equivalente aos seguintes percentuais do valor da alíquota ad rem do ICMS, de que trata o inciso I da cláusula sétima do Convênio ICMS nº 199, de 22 de dezembro de 2022, para as operações com óleo diesel e biodiesel, desde que destinados às empresas concessionárias ou permissionárias de transporte coletivo de passageiros: (Convs. ICMS 199/22 e 21/23)  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada pelo Decreto nº 32.785, de 2023)~~
 
-Art. 28.  Fica concedido, até 30 de abril de 2024, crédito presumido equivalente aos seguintes percentuais do valor da alíquota ad rem do ICMS, de que trata o inciso I da cláusula sétima do Convênio ICMS nº 199, de 22 de dezembro de 2022, para as operações com óleo diesel e biodiesel, desde que destinados às empresas concessionárias ou permissionárias de transporte coletivo de passageiros: (Convs. ICMS 199/22 e 21/23)  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada pelo Decreto nº 33.293, de 2023)
+~~Art. 28.  Fica concedido, até 30 de abril de 2024, crédito presumido equivalente aos seguintes percentuais do valor da alíquota ad rem do ICMS, de que trata o inciso I da cláusula sétima do Convênio ICMS nº 199, de 22 de dezembro de 2022, para as operações com óleo diesel e biodiesel, desde que destinados às empresas concessionárias ou permissionárias de transporte coletivo de passageiros: (Convs. ICMS 199/22 e 21/23)  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada pelo Decreto nº 33.293, de 2023)~~
 
-Art. 28.  Fica concedido, até 31 de dezembro de 2024, crédito presumido equivalente aos seguintes percentuais do valor da alíquota ad rem do ICMS, de que trata o inciso I da cláusula sétima do Convênio ICMS nº 199, de 22 de dezembro de 2022, para as operações com óleo diesel e biodiesel, desde que destinados às empresas concessionárias ou permissionárias de transporte coletivo de passageiros: (Convs. ICMS 199/22, 21/23 e 226/23)  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada pelo Decreto nº 33.535, de 2024)
+~~Art. 28.  Fica concedido, até 31 de dezembro de 2024, crédito presumido equivalente aos seguintes percentuais do valor da alíquota ad rem do ICMS, de que trata o inciso I da cláusula sétima do Convênio ICMS nº 199, de 22 de dezembro de 2022, para as operações com óleo diesel e biodiesel, desde que destinados às empresas concessionárias ou permissionárias de transporte coletivo de passageiros: (Convs. ICMS 199/22, 21/23 e 226/23)  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada pelo Decreto nº 33.535, de 2024)~~
 
-Art. 28.  Fica concedido, até 31 de março de 2025, crédito presumido equivalente aos seguintes percentuais do valor da alíquota ad rem do ICMS, de que trata o inciso I da cláusula sétima do Convênio ICMS nº 199, de 22 de dezembro de 2022, para as operações com óleo diesel e biodiesel, desde que destinados às empresas concessionárias ou permissionárias de transporte coletivo de passageiros: (Convs. ICMS 199/22, 21/23 e 226/23)  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada pelo Decreto nº 34.281, de 2024)
+~~Art. 28.  Fica concedido, até 31 de março de 2025, crédito presumido equivalente aos seguintes percentuais do valor da alíquota ad rem do ICMS, de que trata o inciso I da cláusula sétima do Convênio ICMS nº 199, de 22 de dezembro de 2022, para as operações com óleo diesel e biodiesel, desde que destinados às empresas concessionárias ou permissionárias de transporte coletivo de passageiros: (Convs. ICMS 199/22, 21/23 e 226/23)  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada pelo Decreto nº 34.281, de 2024)~~
 
-Art. 28.  Fica concedido, até 30 de abril de 2025, crédito presumido equivalente aos seguintes percentuais do valor da alíquota ad rem do ICMS, de que trata o inciso I da cláusula sétima do Convênio ICMS nº 199, de 22 de dezembro de 2022, para as operações com óleo diesel e biodiesel, desde que destinados às empresas concessionárias ou permissionárias de transporte coletivo de passageiros: (Convs. ICMS 199/22, 21/23 e 226/23)  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada pelo Decreto nº 34.447, de 2025, com produção de efeitos a partir de 01/04/2025)
+~~Art. 28.  Fica concedido, até 30 de abril de 2025, crédito presumido equivalente aos seguintes percentuais do valor da alíquota ad rem do ICMS, de que trata o inciso I da cláusula sétima do Convênio ICMS nº 199, de 22 de dezembro de 2022, para as operações com óleo diesel e biodiesel, desde que destinados às empresas concessionárias ou permissionárias de transporte coletivo de passageiros: (Convs. ICMS 199/22, 21/23 e 226/23)  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada pelo Decreto nº 34.447, de 2025, com produção de efeitos a partir de 01/04/2025)~~
 
-Art. 28.  Fica concedido, até 31 de maio de 2025, crédito presumido equivalente aos seguintes percentuais do valor da alíquota ad rem do ICMS, de que trata o inciso I da cláusula sétima do Convênio ICMS nº 199, de 22 de dezembro de 2022, para as operações com óleo diesel e biodiesel, desde que destinados às empresas concessionárias ou permissionárias de transporte coletivo de passageiros: (Convs. ICMS 199/22, 21/23 e 226/23)  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada ao caput pelo Decreto nº 34.525, de 2025)
+~~Art. 28.  Fica concedido, até 31 de maio de 2025, crédito presumido equivalente aos seguintes percentuais do valor da alíquota ad rem do ICMS, de que trata o inciso I da cláusula sétima do Convênio ICMS nº 199, de 22 de dezembro de 2022, para as operações com óleo diesel e biodiesel, desde que destinados às empresas concessionárias ou permissionárias de transporte coletivo de passageiros: (Convs. ICMS 199/22, 21/23 e 226/23)~~  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada ao caput pelo Decreto nº 34.525, de 2025)
 
-Art. 28.  Fica concedido, até 30 de junho de 2025, crédito presumido equivalente aos seguintes percentuais do valor da alíquota ad rem do ICMS, de que trata o inciso I da cláusula sétima do Convênio ICMS nº 199, de 22 de dezembro de 2022, para as operações com óleo diesel e biodiesel, desde que destinados às empresas concessionárias ou permissionárias de transporte coletivo de passageiros: (Convs. ICMS 199/22, 21/23 e 226/23)  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada ao caput pelo Decreto nº 34.606, de 2025)
+~~Art. 28.  Fica concedido, até 30 de junho de 2025, crédito presumido equivalente aos seguintes percentuais do valor da alíquota ad rem do ICMS, de que trata o inciso I da cláusula sétima do Convênio ICMS nº 199, de 22 de dezembro de 2022, para as operações com óleo diesel e biodiesel, desde que destinados às empresas concessionárias ou permissionárias de transporte coletivo de passageiros: (Convs. ICMS 199/22, 21/23 e 226/23)~~  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada ao caput pelo Decreto nº 34.606, de 2025)
 
-Art. 28.  Fica concedido, até 31 de julho de 2025, crédito presumido equivalente aos seguintes percentuais do valor da alíquota ad rem do ICMS, de que trata o inciso I da cláusula sétima do Convênio ICMS nº 199, de 22 de dezembro de 2022, para as operações com óleo diesel e biodiesel, desde que destinados às empresas concessionárias ou permissionárias de transporte coletivo de passageiros: (Convs. ICMS 199/22, 21/23 e 226/23)  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada ao caput pelo Decreto nº 34.675, de 2025)
+~~Art. 28.  Fica concedido, até 31 de julho de 2025, crédito presumido equivalente aos seguintes percentuais do valor da alíquota ad rem do ICMS, de que trata o inciso I da cláusula sétima do Convênio ICMS nº 199, de 22 de dezembro de 2022, para as operações com óleo diesel e biodiesel, desde que destinados às empresas concessionárias ou permissionárias de transporte coletivo de passageiros: (Convs. ICMS 199/22, 21/23 e 226/23)~~  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada ao caput pelo Decreto nº 34.675, de 2025)
 
-**Art. 28.** Fica concedido, até 31 de dezembro de 2025, crédito presumido equivalente aos seguintes percentuais do valor da alíquota ad rem do ICMS, de que trata o inciso I da cláusula sétima do Convênio ICMS nº 199, de 22 de dezembro de 2022, para as operações com óleo diesel e biodiesel, desde que destinados às empresas concessionárias ou permissionárias de transporte coletivo de passageiros: (Convs. ICMS 199/22, 21/23 e 226/23)  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada ao caput pelo Decreto nº 34.768, de 2025)
+~~**Art. 28.** Fica concedido, até 31 de dezembro de 2025, crédito presumido equivalente aos seguintes percentuais do valor da alíquota ad rem do ICMS, de que trata o inciso I da cláusula sétima do Convênio ICMS nº 199, de 22 de dezembro de 2022, para as operações com óleo diesel e biodiesel, desde que destinados às empresas concessionárias ou permissionárias de transporte coletivo de passageiros: (Convs. ICMS 199/22, 21/23 e 226/23)  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada ao caput pelo Decreto nº 34.768, de 2025)~~
 
-Art. 28.  Fica concedido, até 30 de abril de 2026, crédito presumido equivalente aos seguintes percentuais do valor da alíquota ad rem do ICMS, de que trata o inciso I da cláusula sétima do Convênio ICMS 199, de 22 de dezembro de 2022, para as operações com óleo diesel e biodiesel, desde que destinados às empresas concessionárias ou permissionárias de transporte coletivo de passageiros: (Convs. ICMS 199/22, 21/23 e 226/23)  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada ao caput pelo Decreto nº 35.208, de 2025)
+~~Art. 28.  Fica concedido, até 30 de abril de 2026, crédito presumido equivalente aos seguintes percentuais do valor da alíquota ad rem do ICMS, de que trata o inciso I da cláusula sétima do Convênio ICMS 199, de 22 de dezembro de 2022, para as operações com óleo diesel e biodiesel, desde que destinados às empresas concessionárias ou permissionárias de transporte coletivo de passageiros: (Convs. ICMS 199/22, 21/23 e 226/23)  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Redação dada ao caput pelo Decreto nº 35.208, de 2025)~~
 
 Art. 28.  Fica concedido, até 31 de dezembro de 2026, crédito presumido equivalente aos seguintes percentuais do valor da alíquota ad rem do ICMS, de que trata o inciso I da cláusula sétima do Convênio ICMS 199/22, de 22 de dezembro de 2022, para as operações com óleo diesel e biodiesel, desde que destinados às empresas concessionárias ou permissionárias de transporte coletivo de passageiros: (Convs. ICMS 199/22, 21/23 e 21/26)  HYPERLINK "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc90.htm" (Prorrogado pelo Decreto nº 35.408, de 2026)
 

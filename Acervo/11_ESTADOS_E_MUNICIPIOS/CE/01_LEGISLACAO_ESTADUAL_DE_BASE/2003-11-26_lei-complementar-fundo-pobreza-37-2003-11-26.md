@@ -23,6 +23,8 @@ palavras_chave:
 
 # Lei Complementar (Fundo de Combate à Pobreza) nº 37, de 2003-11-26 (CE)
 
+> **Texto riscado.** O que a página original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 27/12/2026 comparando com a página.
+
 LEI COMPLEMENTAR Nº 37, DE 26.11.03 (DO. 27.11.03).
 
 Institui o Fundo Estadual de Combate à Pobreza – FECOP, nos
@@ -47,87 +49,87 @@ Assembléia
 
 Legislativa decretou e eu sanciono a seguinte Lei:
 
-Art. 1.º
+~~Art. 1.º~~
 
-É instituído,
+~~É instituído,~~
 
-para vigorar de 1.º de janeiro de 2004 até 31 de dezembro de 2010, no âmbito do
+~~para vigorar de 1.º de janeiro de 2004 até 31 de dezembro de 2010, no âmbito do~~
 
-Poder Executivo Estadual, o Fundo Estadual de Combate à Pobreza - FECOP, com o
+~~Poder Executivo Estadual, o Fundo Estadual de Combate à Pobreza - FECOP, com o~~
 
-objetivo de viabilizar para toda a população do Ceará
+~~objetivo de viabilizar para toda a população do Ceará~~
 
-acesso
+~~acesso~~
 
-a níveis dignos de subsistência, cujos recursos serão aplicados exclusivamente
+~~a níveis dignos de subsistência, cujos recursos serão aplicados exclusivamente~~
 
-em ações suplementares de nutrição, habitação, educação, saúde, saneamento
+~~em ações suplementares de nutrição, habitação, educação, saúde, saneamento~~
 
-básico, reforço de renda familiar e outros programas de relevante interesse
+~~básico, reforço de renda familiar e outros programas de relevante interesse~~
 
-social, voltados para a melhoria da qualidade de vida, conforme disposto no
+~~social, voltados para a melhoria da qualidade de vida, conforme disposto no~~
 
-art. 82 do Ato das Disposições Constitucionais Transitórias - ADCT da
+~~art. 82 do Ato das Disposições Constitucionais Transitórias - ADCT da~~
 
-Constituição Federal.
+~~Constituição Federal.~~
 
-Art. 1.º
+~~Art. 1.º~~
 
-É instituído,
+~~É instituído,~~
 
-para vigorar de 1º de janeiro de 2004 até 31 de dezembro de 2010, no âmbito do
+~~para vigorar de 1º de janeiro de 2004 até 31 de dezembro de 2010, no âmbito do~~
 
-Poder Executivo Estadual, o Fundo Estadual de Combate à Pobreza – FECOP, de
+~~Poder Executivo Estadual, o Fundo Estadual de Combate à Pobreza – FECOP, de~~
 
-natureza contábil, com o objetivo de viabilizar a toda a população do Ceará
+~~natureza contábil, com o objetivo de viabilizar a toda a população do Ceará~~
 
-acesso a níveis dignos de subsistência, cujos recursos serão aplicados
+~~acesso a níveis dignos de subsistência, cujos recursos serão aplicados~~
 
-exclusivamente em ações suplementares de nutrição, habitação, educação, saúde,
+~~exclusivamente em ações suplementares de nutrição, habitação, educação, saúde,~~
 
-saneamento básico, reforço de renda familiar e outros programas de relevante
+~~saneamento básico, reforço de renda familiar e outros programas de relevante~~
 
-interesse social, voltados para a melhoria da qualidade de vida, conforme
+~~interesse social, voltados para a melhoria da qualidade de vida, conforme~~
 
-disposto no art. 82 do Ato das Disposições Constitucionais Transitórias – ADCT,
+~~disposto no art. 82 do Ato das Disposições Constitucionais Transitórias – ADCT,~~
 
-da Constituição Federal. (
+~~da Constituição Federal.~~ (
 
-Nova redação dada pela Lei
+~~Nova redação dada pela Lei~~
 
-Complementar n.º 76, de 21 de maio de 2009
+~~Complementar n.º 76, de 21 de maio de 2009~~
 
 )
 
-Art. 1.º
+~~Art. 1.º~~
 
-É instituído, no âmbito do Poder Executivo Estadual, o Fundo Estadual de
+~~É instituído, no âmbito do Poder Executivo Estadual, o Fundo Estadual de~~
 
-Combate à Pobreza – FECOP, de natureza contábil, com o objetivo de viabilizar a
+~~Combate à Pobreza – FECOP, de natureza contábil, com o objetivo de viabilizar a~~
 
-toda a população do Ceará acesso a níveis dignos de subsistência, cujos
+~~toda a população do Ceará acesso a níveis dignos de subsistência, cujos~~
 
-recursos serão aplicados exclusivamente em ações suplementares de nutrição,
+~~recursos serão aplicados exclusivamente em ações suplementares de nutrição,~~
 
-habitação, educação, saúde, saneamento básico, reforço de renda familiar e
+~~habitação, educação, saúde, saneamento básico, reforço de renda familiar e~~
 
-outros programas de relevante interesse social, voltados para a melhoria da qualidade
+~~outros programas de relevante interesse social, voltados para a melhoria da qualidade~~
 
-de vida, conforme disposto no art. 82 do Ato das Disposições Constitucionais
+~~de vida, conforme disposto no art. 82 do Ato das Disposições Constitucionais~~
 
-Transitórias – ADCT, da Constituição Federal.
+~~Transitórias – ADCT, da Constituição Federal.~~
 
 (
 
-Nova
+~~Nova~~
 
-redação dada pela Lei Complementar n.º 89, de 26 de outubro de 2010
+~~redação dada pela Lei Complementar n.º 89, de 26 de outubro de 2010~~
 
 ) (
 
-Nova redação dada pela Lei Complementar n.º 152, de 27 de
+~~Nova redação dada pela Lei Complementar n.º 152, de 27 de~~
 
-julho de 2015
+~~julho de 2015~~
 
 )
 
@@ -179,25 +181,25 @@ O Fundo será
 
 gerido financeiramente pela Secretaria da Fazenda, segundo
 
-programação
+~~programação~~
 
-estabelecida pelo Conselho Consultivo de Políticas de Inclusão Social.
+~~estabelecida pelo Conselho Consultivo de Políticas de Inclusão Social.~~
 
-§ 2.º
+~~§ 2.º~~
 
-Os recursos que compõem
+~~Os recursos que compõem~~
 
-o Fundo Estadual de Combate à Pobreza - FECOP
+~~o Fundo Estadual de Combate à Pobreza - FECOP~~
 
-, serão
+, ~~serão~~
 
-utilizados na aquisição de sementes agrícolas a serem distribuídas com a
+~~utilizados na aquisição de sementes agrícolas a serem distribuídas com a~~
 
-população de baixa renda no âmbito do Estado do Ceará, na forma do
+~~população de baixa renda no âmbito do Estado do Ceará, na forma do~~
 
-caput
+~~caput~~
 
-deste artigo.
+~~deste artigo.~~
 
 § 2.º
 
@@ -261,25 +263,25 @@ de 21 de maio de 2009
 
 )
 
-§ 5.º
+~~§ 5.º~~
 
-Os recursos que compõem o Fundo Estadual de Combate à Pobreza – FECOP,
+~~Os recursos que compõem o Fundo Estadual de Combate à Pobreza – FECOP,~~
 
-também poderão ser utilizados em ações voltadas à Educação Profissional e
+~~também poderão ser utilizados em ações voltadas à Educação Profissional e~~
 
-outras modalidades de preparação para
+~~outras modalidades de preparação para~~
 
-o trabalho integrados
+~~o trabalho integrados~~
 
-ao Ensino Médio, inclusive por meio de Organizações Sociais, devidamente
+~~ao Ensino Médio, inclusive por meio de Organizações Sociais, devidamente~~
 
-qualificadas pelo Poder Executivo Estadual, na forma prevista no art. 7.º da
+~~qualificadas pelo Poder Executivo Estadual, na forma prevista no art. 7.º da~~
 
-Lei n.º 12.781, de 30 de dezembro de 1997. (
+~~Lei n.º 12.781, de 30 de dezembro de 1997.~~ (
 
-Acrescido pela
+~~Acrescido pela~~
 
-Lei Complementar n.º 126, de 18 de outubro de 2013
+~~Lei Complementar n.º 126, de 18 de outubro de 2013~~
 
 )
 
@@ -293,9 +295,9 @@ utilizados:
 
 (
 
-Nova redação dada pela Lei Complementar n.º
+~~Nova redação dada pela Lei Complementar n.º~~
 
-148, de 24 de dezembro de 2014
+~~148, de 24 de dezembro de 2014~~
 
 ) (
 
@@ -469,131 +471,131 @@ Compõem o Fundo
 
 Estadual de Combate à Pobreza - FECOP:
 
-I -
+~~I~~ -
 
-a parcela do
+~~a parcela do~~
 
-produto da arrecadação correspondente ao adicional de dois pontos percentuais
+~~produto da arrecadação correspondente ao adicional de dois pontos percentuais~~
 
-na alíquota do Imposto sobre Operações Relativas à Circulação de Mercadorias e
+~~na alíquota do Imposto sobre Operações Relativas à Circulação de Mercadorias e~~
 
-sobre Prestações de Serviços de Transportes Interestadual e Intermunicipal e de
+~~sobre Prestações de Serviços de Transportes Interestadual e Intermunicipal e de~~
 
-Comunicação - ICMS, ou do imposto que vier a substituí-lo, incidente sobre os
+~~Comunicação - ICMS, ou do imposto que vier a substituí-lo, incidente sobre os~~
 
-produtos e serviços abaixo especificados, com as novas alíquotas respectivas:
+~~produtos e serviços abaixo especificados, com as novas alíquotas respectivas:~~
 
-a)
+~~a~~)
 
-bebidas
+~~bebidas~~
 
-alcoólicas - 27%;
+~~alcoólicas - 27%;~~
 
-b)
+~~b~~)
 
-armas e munições
+~~armas e munições~~
 
-- 27%;
+- ~~27%;~~
 
-c)
+~~c~~)
 
-embarcações
+~~embarcações~~
 
-esportivas - 19%;
+~~esportivas - 19%;~~
 
-d)
+~~d~~)
 
-fumo, cigarros e
+~~fumo, cigarros e~~
 
-demais artigos de tabacaria - 27
+~~demais artigos de tabacaria - 27~~
 
 %
 
-e)
+~~e~~)
 
-aviões
+~~aviões~~
 
-ultraleves e
+~~ultraleves e~~
 
-asas-delta
+~~asas-delta~~
 
--27%;
+-~~27%;~~
 
-f)
+~~f~~)
 
-energia
+~~energia~~
 
-elétrica- 27%;
+~~elétrica- 27%;~~
 
-g)
+~~g~~)
 
-gasolina -27%;
+~~gasolina -27%;~~
 
-h)
+~~h~~)
 
-serviços de
+~~serviços de~~
 
-comunicação -27%, exceto cartões telefónicos de telefonia fixa;
+~~comunicação -27%, exceto cartões telefónicos de telefonia fixa;~~
 
-i)
+~~i~~)
 
-joias – 27% (vinte e sete por cento); (
+~~joias – 27% (vinte e sete por cento);~~ (
 
-Acrescido
+~~Acrescido~~
 
-pela Lei Complementar n.º 152, de 27 de julho de 2015)
+~~pela Lei Complementar n.º 152, de 27 de julho de 2015~~)
 
-j)
+~~j~~)
 
-isotônicos, bebidas
+~~isotônicos, bebidas~~
 
-gaseificadas não
+~~gaseificadas não~~
 
-alcoólicas e refrigerantes – 19% (dezenove por cento); (
+~~alcoólicas e refrigerantes – 19% (dezenove por cento);~~ (
 
-Acrescido
+~~Acrescido~~
 
-pela Lei Complementar n.º 152, de 27 de julho de 2015)
+~~pela Lei Complementar n.º 152, de 27 de julho de 2015~~)
 
-k)
+~~k~~)
 
-perfumes, extratos, águas-de-colônia e produtos de beleza ou de
+~~perfumes, extratos, águas-de-colônia e produtos de beleza ou de~~
 
-maquiagem, desde que o valor unitário da mercadoria seja superior a 50 (cinquenta)
+~~maquiagem, desde que o valor unitário da mercadoria seja superior a 50 (cinquenta)~~
 
-UFIRCEs
+~~UFIRCEs~~
 
-– 19% (dezenove por cento); (
+– ~~19% (dezenove por cento);~~ (
 
-Acrescido pela Lei Complementar n.º 152, de 27 de julho de
+~~Acrescido pela Lei Complementar n.º 152, de 27 de julho de~~
 
-2015)
+~~2015~~)
 
-l)
+~~l~~)
 
-artigos e alimentos para animais de estimação, exceto
+~~artigos e alimentos para animais de estimação, exceto~~
 
-medicamentos e vacinas – 19% (dezenove por cento); (
+~~medicamentos e vacinas – 19% (dezenove por cento);~~ (
 
-Acrescido
+~~Acrescido~~
 
-pela Lei Complementar n.º 152, de 27 de julho de 2015)
+~~pela Lei Complementar n.º 152, de 27 de julho de 2015~~)
 
-m)
+~~m~~)
 
-inseticidas, fungicidas, formicidas, herbicidas, parasiticidas,
+~~inseticidas, fungicidas, formicidas, herbicidas, parasiticidas,~~
 
-germicidas, acaricidas, nematicidas, raticidas, desfolhantes, dessecantes,
+~~germicidas, acaricidas, nematicidas, raticidas, desfolhantes, dessecantes,~~
 
-espalhantes
+~~espalhantes~~
 
-adesivos, estimuladores e inibidores de
+~~adesivos, estimuladores e inibidores de~~
 
-crescimento (reguladores) – 19% (dezenove por cento). (
+~~crescimento (reguladores) – 19% (dezenove por cento).~~ (
 
-Acrescido
+~~Acrescido~~
 
-pela Lei Complementar n.º 152, de 27 de julho de 2015)
+~~pela Lei Complementar n.º 152, de 27 de julho de 2015~~)
 
 I –
 
@@ -643,9 +645,9 @@ e
 
 aviões ultraleves e asas-deltas;
 
-f)
+~~f~~)
 
-energia elétrica;
+~~energia elétrica;~~
 
 (
 
@@ -655,9 +657,9 @@ de julho de 2022
 
 )
 
-g)
+~~g~~)
 
-gasolina;
+~~gasolina;~~
 
 (
 
@@ -665,11 +667,11 @@ Revogada pela Lei Complementar n.º 287, de 12 de julho de 2022
 
 )
 
-h)
+~~h~~)
 
-serviços de comunicação, exceto cartões telefônicos de telefonia
+~~serviços de comunicação, exceto cartões telefônicos de telefonia~~
 
-fixa;
+~~fixa;~~
 
 (
 
@@ -797,19 +799,19 @@ I deste artigo será efetuado por meio de documento de arrecadação específico
 
 será calculado com base nos procedimentos definidos em regulamento.
 
-§ 5.º
+~~§ 5.º~~
 
-Ficam excluídas
+~~Ficam excluídas~~
 
-da incidência do adicional, a que se refere o
+~~da incidência do adicional, a que se refere o~~
 
-caput
+~~caput~~
 
-deste artigo, as prestações de serviços de telefonia fixa residencial e não
+~~deste artigo, as prestações de serviços de telefonia fixa residencial e não~~
 
-residencial com faturamento igual ou inferior ao valor da tarifa ou preço da
+~~residencial com faturamento igual ou inferior ao valor da tarifa ou preço da~~
 
-assinatura.
+~~assinatura.~~
 
 (
 
@@ -843,95 +845,95 @@ FECOP não poderão ser objeto de remanejamento, transposição ou transferênci
 
 finalidade diversa daquela prevista nesta Lei Complementar.
 
-Parágrafo
+~~Parágrafo~~
 
-único.
+~~único.~~
 
-É vedada a utilização dos recursos do Fundo para
+~~É vedada a utilização dos recursos do Fundo para~~
 
-remuneração de pessoal e encargos sociais.
+~~remuneração de pessoal e encargos sociais.~~
 
-Parágrafo
+~~Parágrafo~~
 
-único.
+~~único.~~
 
-É vedada a utilização dos recursos do Fundo para
+~~É vedada a utilização dos recursos do Fundo para~~
 
-remuneração de pessoal e encargos sociais, exceto na forma de concessão de
+~~remuneração de pessoal e encargos sociais, exceto na forma de concessão de~~
 
-bolsa para servidores públicos ocupantes de cargos do Grupo Magistério 1º e 2º
+~~bolsa para servidores públicos ocupantes de cargos do Grupo Magistério 1º e 2º~~
 
-Grau - MAG, da Secretaria da Educação e professores do Grupo Magistério
+~~Grau - MAG, da Secretaria da Educação e professores do Grupo Magistério~~
 
-Superior – MAS, da Secretaria da Ciência, Tecnologia e Ensino Superior, quando
+~~Superior – MAS, da Secretaria da Ciência, Tecnologia e Ensino Superior, quando~~
 
-na atuação em programa de formação e qualificação educacional de professores
+~~na atuação em programa de formação e qualificação educacional de professores~~
 
-leigos. (
+~~leigos.~~ (
 
-Nova redação dada pela Lei Complementar n.º 63, de
+~~Nova redação dada pela Lei Complementar n.º 63, de~~
 
-4
+~~4~~
 
-de setembro de 2007
+~~de setembro de 2007~~
 
 )
 
-Parágrafo
+~~Parágrafo~~
 
-único.
+~~único.~~
 
-É vedada a utilização dos recursos do Fundo para
+~~É vedada a utilização dos recursos do Fundo para~~
 
-remuneração de Servidores Públicos Municipais, Estaduais e Federais
+~~remuneração de Servidores Públicos Municipais, Estaduais e Federais~~
 
 ,
 
-exceto na forma de concessão de bolsa para servidores públicos estaduais
+~~exceto na forma de concessão de bolsa para servidores públicos estaduais~~
 
-ocupantes de cargos do Grupo Magistério 1º e 2º Grau – MAG, da Secretaria da
+~~ocupantes de cargos do Grupo Magistério 1º e 2º Grau – MAG, da Secretaria da~~
 
-Educação e professores do Grupo Magistério Superior – MAS, da Secretaria da
+~~Educação e professores do Grupo Magistério Superior – MAS, da Secretaria da~~
 
-Ciência, Tecnologia e Ensino Superior, quando da atuação em programa de
+~~Ciência, Tecnologia e Ensino Superior, quando da atuação em programa de~~
 
-formação e qualificação educacional de professores leigos. (
+~~formação e qualificação educacional de professores leigos.~~ (
 
-Nova
+~~Nova~~
 
-redação dada pela Lei Complementar n.º 76, de 21 de maio de 2009
+~~redação dada pela Lei Complementar n.º 76, de 21 de maio de 2009~~
 
 )
 
 §
 
-1.
+~~1.~~
 
 °
 
-É vedada a utilização dos recursos do FECOP para a remuneração de
+~~É vedada a utilização dos recursos do FECOP para a remuneração de~~
 
-pessoal e encargos sociais, exceto na forma de concessão de bolsa para
+~~pessoal e encargos sociais, exceto na forma de concessão de bolsa para~~
 
-servidores públicos ocupantes de cargos do Grupo Magistério 1º e 2º Graus –
+~~servidores públicos ocupantes de cargos do Grupo Magistério 1º e 2º Graus~~ –
 
-MAG, da Secretaria da Educação e professores do Grupo Magistério Superior –
+~~MAG, da Secretaria da Educação e professores do Grupo Magistério Superior~~ –
 
-MAS, da Secretaria da Ciência, Tecnologia e Ensino Superior, quando na atuação
+~~MAS, da Secretaria da Ciência, Tecnologia e Ensino Superior, quando na atuação~~
 
-em programa de formação e qualificação educacional de professores leigos, não
+~~em programa de formação e qualificação educacional de professores leigos, não~~
 
-podendo ser superior a
+~~podendo ser superior a~~
 
-3
+~~3~~
 
-(três)
+~~(três)~~
 
-anos de concessão. (
+~~anos de concessão.~~ (
 
-Nova redação dada pela Lei Complementar
+~~Nova redação dada pela Lei Complementar~~
 
-n.º 161, de 23 de março de 2016
+~~n.º 161, de 23 de março de 2016~~
 
 )
 
@@ -991,23 +993,23 @@ Acrescido pela Lei Complementar n.º 161, de 23 de março de
 
 §
 
-3.º
+~~3.º~~
 
-Fica autorizada a utilização dos recursos do
+~~Fica autorizada a utilização dos recursos do~~
 
-FECOP para o pagamento de bolsas do Programa Ceará Atleta, nos termos da
+~~FECOP para o pagamento de bolsas do Programa Ceará Atleta, nos termos da~~
 
-legislação aplicável
+~~legislação aplicável~~
 
 . (
 
-Acrescido pela Lei Complementar n.º 195,
+~~Acrescido pela Lei Complementar n.º 195,~~
 
-de
+~~de~~
 
-6
+~~6~~
 
-de maio de 2019
+~~de maio de 2019~~
 
 )
 
@@ -1095,13 +1097,13 @@ Complementar n.º 204, de 30 de agosto de 2019
 
 )
 
-Art. 5.º
+~~Art. 5.º~~
 
-Fica criado o
+~~Fica criado o~~
 
-Conselho Consultivo de Políticas de Inclusão Social, presidido pelo Secretário
+~~Conselho Consultivo de Políticas de Inclusão Social, presidido pelo Secretário~~
 
-do Planejamento e Coordenação do Estado, com a finalidade de:
+~~do Planejamento e Coordenação do Estado, com a finalidade de:~~
 
 Art. 5.º
 
@@ -1135,83 +1137,83 @@ programas, a programação a ser financiada com recursos provenientes do Fundo
 
 Estadual de Combate à Pobreza - FECOP.
 
-§ 1.º
+~~§ 1.º~~
 
-O Conselho
+~~O Conselho~~
 
-Consultivo de Políticas de Inclusão Social terá a seguinte composição:
+~~Consultivo de Políticas de Inclusão Social terá a seguinte composição:~~
 
-I -
+~~I~~ -
 
-Secretário do
+~~Secretário do~~
 
-Planejamento e Coordenação;
+~~Planejamento e Coordenação;~~
 
-II -
+~~II~~ -
 
-Secretário da
+~~Secretário da~~
 
-Fazenda;
+~~Fazenda;~~
 
-III -
+~~III~~ -
 
-Secretário da
+~~Secretário da~~
 
-Ação Social;
+~~Ação Social;~~
 
-IV -
+~~IV~~ -
 
-Secretário de
+~~Secretário de~~
 
-Governo;
+~~Governo;~~
 
-V -
+~~V~~ -
 
-Secretário do
+~~Secretário do~~
 
-Trabalho e Empreendedorismo;
+~~Trabalho e Empreendedorismo;~~
 
-VI -
+~~VI~~ -
 
-Secretário da
+~~Secretário da~~
 
-Saúde;
+~~Saúde;~~
 
-VII -
+~~VII~~ -
 
-Secretário da
+~~Secretário da~~
 
-Educação Básica;
+~~Educação Básica;~~
 
-VIII -
+~~VIII~~ -
 
-Secretário da
+~~Secretário da~~
 
-Agricultura e Pecuária;
+~~Agricultura e Pecuária;~~
 
-IX -
+~~IX~~ -
 
-Secretário do
+~~Secretário do~~
 
-Desenvolvimento Local e Regional;
+~~Desenvolvimento Local e Regional;~~
 
-X -
+~~X~~ -
 
-Secretário
+~~Secretário~~
 
-Extraordinário de Inclusão e Mobilização Social;
+~~Extraordinário de Inclusão e Mobilização Social;~~
 
-XI -
+~~XI~~ -
 
-quatro
+~~quatro~~
 
-representantes da sociedade civil;
+~~representantes da sociedade civil;~~
 
-XII -
+~~XII~~ -
 
-um representante
+~~um representante~~
 
-da Associação dos Prefeitos do Ceará - APRECE.
+~~da Associação dos Prefeitos do Ceará - APRECE.~~
 
 § 1.º
 
@@ -1239,11 +1241,11 @@ II
 
 Secretário da Fazenda;
 
-III
+~~III~~
 
 -
 
-Secretário do Trabalho e Desenvolvimento Social;
+~~Secretário do Trabalho e Desenvolvimento Social;~~
 
 III -
 
@@ -1253,9 +1255,9 @@ Justiça, Cidadania, Mulheres e Direitos Humanos;
 
 (
 
-Nova
+~~Nova~~
 
-redação dada pela Lei Complementar n.º 204, de 30 de agosto de 2019
+~~redação dada pela Lei Complementar n.º 204, de 30 de agosto de 2019~~
 
 )
 
@@ -1293,11 +1295,11 @@ VII
 
 Secretário da Ciência, Tecnologia e Ensino Superior;
 
-VIII
+~~VIII~~
 
 -
 
-Secretário do Esporte;
+~~Secretário do Esporte;~~
 
 VIII
 
@@ -1309,9 +1311,9 @@ Juventude
 
 (
 
-Nova redação dada pela Lei Complementar
+~~Nova redação dada pela Lei Complementar~~
 
-n.º 204, de 30 de agosto de 2019
+~~n.º 204, de 30 de agosto de 2019~~
 
 )
 
@@ -1365,19 +1367,19 @@ Os membros do
 
 Conselho e seus suplentes serão nomeados pelo Governador.
 
-§ 3.º
+~~§ 3.º~~
 
-Os representantes
+~~Os representantes~~
 
-da sociedade civil, e respectivos suplentes, serão escolhidos entre os
+~~da sociedade civil, e respectivos suplentes, serão escolhidos entre os~~
 
-representantes da sociedade civil junto
+~~representantes da sociedade civil junto~~
 
-aos Conselho
+~~aos Conselho~~
 
-Estadual dos Direitos da Criança e do Adolescente, Conselho Estadual da
+~~Estadual dos Direitos da Criança e do Adolescente, Conselho Estadual da~~
 
-Assistência Social, Conselho Estadual da Saúde e Conselho Estadual da Educação.
+~~Assistência Social, Conselho Estadual da Saúde e Conselho Estadual da Educação.~~
 
 § 3.º
 
@@ -1489,11 +1491,11 @@ coordenar a formulação
 
 das políticas e diretrizes gerais que orientarão as aplicações do FECOP;
 
-II -
+~~II~~ -
 
-selecionar
+~~selecionar~~
 
-programas e ações a serem financiadas com recursos do FECOP;
+~~programas e ações a serem financiadas com recursos do FECOP;~~
 
 II
 
@@ -1509,15 +1511,15 @@ Complementar n.º 76, de 21 de maio de 2009
 
 )
 
-III -
+~~III~~ -
 
-coordenar, em
+~~coordenar, em~~
 
-articulação com os órgãos responsáveis pela execução dos programas e das ações
+~~articulação com os órgãos responsáveis pela execução dos programas e das ações~~
 
-financiadas pelo FECOP, a elaboração das propostas orçamentárias a serem
+~~financiadas pelo FECOP, a elaboração das propostas orçamentárias a serem~~
 
-encaminhadas à Secretaria do Planejamento e Coordenação;
+~~encaminhadas à Secretaria do Planejamento e Coordenação;~~
 
 III
 
@@ -1559,11 +1561,11 @@ Legislativa do Estado do
 
 Ceará, prestação de contas.
 
-Art. 7.º
+~~Art. 7.º~~
 
-O Plano Estadual
+~~O Plano Estadual~~
 
-de Combate à Pobreza observará, dentre outras as seguintes diretrizes:
+~~de Combate à Pobreza observará, dentre outras as seguintes diretrizes:~~
 
 Art. 7.º
 
@@ -1605,19 +1607,19 @@ combate aos
 
 mecanismos de geração da pobreza e de desigualdades sociais.
 
-Art. 8.º
+~~Art. 8.º~~
 
-O Plano Estadual
+~~O Plano Estadual~~
 
-de Combate à Pobreza será financiado pelo Fundo Estadual de Combate à Pobreza e
+~~de Combate à Pobreza será financiado pelo Fundo Estadual de Combate à Pobreza e~~
 
-os programas, envolvendo ações desenvolvidas de forma
+~~os programas, envolvendo ações desenvolvidas de forma~~
 
-intersetorial
+~~intersetorial~~
 
 ,
 
-serão alocados nas diversas Secretarias de Estado.
+~~serão alocados nas diversas Secretarias de Estado.~~
 
 Art. 8.º
 
@@ -1837,15 +1839,15 @@ aderido a programas anteriores, caso os mesmos se encontrem em situação regula
 
 com os respectivos parcelamentos.
 
-Art. 20.
+~~Art. 20.~~
 
-O Poder
+~~O Poder~~
 
-Executivo regulamentará as matérias de que trata esta Lei Complementar, cabendo
+~~Executivo regulamentará as matérias de que trata esta Lei Complementar, cabendo~~
 
-à Secretaria da Fazenda - SEFAZ, baixar as normas necessárias ao fiel
+~~à Secretaria da Fazenda - SEFAZ, baixar as normas necessárias ao fiel~~
 
-cumprimento da matéria regulamentada.
+~~cumprimento da matéria regulamentada.~~
 
 Art. 20.
 

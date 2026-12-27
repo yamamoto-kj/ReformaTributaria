@@ -22,6 +22,8 @@ palavras_chave:
 
 # Decreto (regulamento do ITCD) nº 3601 (AP)
 
+> **Texto riscado.** O que o PDF original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 27/12/2026 comparando com o PDF.
+
 DECRETO Nº 3601 DE 29 DE DEZEMBRO DE 2000 (Publicado no DOE n.º 2451 de 29.12.2000) (Alterado pelo Decreto n.º 7871 de 19.12.03) (Alterado pelo Decreto n.º 3056 de 17.06.05)
 
 APROVA O REGULAMENTO DO IMPOSTO SOBRE TRANSMISSÃO CAUSA MORTIS E DOAÇÃO DE QUAISQUER BENS E DIREITOS – ITCD. O GOVERNADOR DO ESTADO DO AMAPÁ, no uso das atribuições que lhe confere o art.119, inciso VIII, da Constituição do Estado do Amapá, c/c o disposto no art.2º, inciso I, alínea “b”, da Lei n.º 0400, de 22 de dezembro de l997, tendo em vista o contido no Ofício n.º 892/00 – GAB/SEFAZ, DECRETA:
@@ -118,11 +120,11 @@ Art. 5.º - Ficam isentas do imposto:
 
 I - REVOGADO;
 
-II – as transmissões hereditárias de prédio de residência que constitua o único bem de espólio, cujo valor não ultrapasse 20.000 UPF/AP (vinte mil Unidades de Padrão Fiscal do Estado do Amapá), desde que à sucessão concorra apenas o cônjuge ou filhos do “de cujus”; (NR) Redação anterior:
+II – as transmissões hereditárias de prédio de residência que constitua o único bem de espólio, cujo valor não ultrapasse 20.000 UPF/AP (vinte mil Unidades de Padrão Fiscal do Estado do Amapá), desde que à sucessão concorra apenas o cônjuge ou filhos do “de cujus”; (NR) ~~Redação anterior:~~
 
-I – as transmissões, por sucessão, de prédio de residência a cônjuge e filhos do servidor público estadual falecido, quando esta seja a única propriedade do espólio, desde que comprovem não possuírem, individualmente, em sua totalidade outro imóvel.
+~~I – as transmissões, por sucessão, de prédio de residência a cônjuge e filhos do servidor público estadual falecido, quando esta seja a única propriedade do espólio, desde que comprovem não possuírem, individualmente, em sua totalidade outro imóvel.~~
 
-II - as transmissões hereditárias de prédio de residência que constitua o único bem de espólio, até o limite de R$56.087,84 (cinqüenta e seis mil, oitenta e sete reais, oitenta e quatro centavos), desde que à sucessão concorra apenas o cônjuge ou filhos do “de cujus” e que fique comprovado não possuírem outro imóvel; (NR) Redação anterior: IIas transmissões hereditárias de prédio de residência que constitua o único bem de espólio, até o limite de R$-59.683,07 (cinqüenta e nove mil, seiscentos e oitenta e três reais e sete centavos), desde que a sucessão concorram apenas o cônjuge ou filhos do de cujus e que fique comprovado não possuírem outro imóvel.
+~~II - as transmissões hereditárias de prédio de residência que constitua o único bem de espólio, até o limite de R$56.087,84 (cinqüenta e seis mil, oitenta e sete reais, oitenta e quatro centavos), desde que à sucessão concorra apenas o cônjuge ou filhos do “de cujus” e que fique comprovado não possuírem outro imóvel; (NR) Redação anterior: IIas transmissões hereditárias de prédio de residência que constitua o único bem de espólio, até o limite de R$-59.683,07 (cinqüenta e nove mil, seiscentos e oitenta e três reais e sete centavos), desde que a sucessão concorram apenas o cônjuge ou filhos do de cujus e que fique comprovado não possuírem outro imóvel.~~
 
 IIIas transmissões, por sucessão de propriedade ou domínio útil de bem imóvel e de direitos reais sobre imóveis como originário dos quilombos, assim definidos por resolução do Conselho de Cultura Estadual, desde que a sucessão concorram apenas o cônjuge ou filhos do de cujus.
 
@@ -166,7 +168,7 @@ Art. 8.º - As alíquotas do imposto são as seguintes:
 
 I – nas transmissões causa mortis , 4% (quatro por cento) sobre o valor tributável;
 
-II - nas doações de quaisquer bens e direitos, 3% (três por cento) sobre o valor tributável.(NR) Redação anterior: IInas doações de quaisquer bens e direitos, 2% (dois por cento) sobre o valor tributável.
+II - nas doações de quaisquer bens e direitos, 3% (três por cento) sobre o valor tributável.(NR) ~~Redação anterior: IInas doações de quaisquer bens e direitos, 2% (dois por cento) sobre o valor tributável.~~
 
 **Art. 8º** - A Os contribuintes do ITCD com débitos anteriores terão seus valores atualizados monetariamente, conforme segue: (AC)
 
@@ -252,7 +254,7 @@ CAPÍTULO IX DA FISCALIZAÇÃO
 
 **Art. 18.** A fiscalização do imposto compete à Secretaria de Estado da Fazenda, e será exercida por Auditor Fiscal e Fiscal de Tributos Auxiliar que, para esse efeito, procederá ao levantamento de informações junto a: (NR)
 
-**Art. 18** - A fiscalização do imposto compete à Secretaria da Fazenda, e será exercida por Fiscal de Tributos e Auxiliar de Fiscal que, para esse efeito, procederá ao levantamento de informações junto a:
+~~**Art. 18** - A fiscalização do imposto compete à Secretaria da Fazenda, e será exercida por Fiscal de Tributos e Auxiliar de Fiscal que, para esse efeito, procederá ao levantamento de informações junto a:~~
 
 I – Cartórios de Notas, Registro de Imóveis, Registro Civil e de Títulos e Documentos;
 
