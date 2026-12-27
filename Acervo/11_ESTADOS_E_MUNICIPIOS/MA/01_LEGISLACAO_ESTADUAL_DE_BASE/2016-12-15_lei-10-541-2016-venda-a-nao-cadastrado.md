@@ -12,7 +12,7 @@ versao_texto: "publicação original"
 situacao: "alterado"
 data_coleta: "2026-12-27"
 aviso:
-  - "O Regulamento do ICMS desta pasta (Decreto 19.714/2003) já traz estes artigos com a redação da Lei 10.554/2016, posterior, que ainda não está no acervo. Para aplicar, use o Regulamento"
+  - "O Regulamento do ICMS desta pasta (Decreto 19.714/2003) já traz estes artigos com a redação da Lei 10.554/2016, posterior, também nesta pasta. Para aplicar, use o Regulamento"
   - "A Lei 11.387/2020 pôs na Lei 7.799/2002 outra margem para o mesmo caso, de 30% (art. 13, XVIII)"
 palavras_chave:
   - icms
