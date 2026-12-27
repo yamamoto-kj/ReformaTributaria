@@ -323,7 +323,7 @@ Leis complementares do ICMS e do ISS, Decreto-Lei 406/1968 e resoluções do Sen
 | normas.leg.br | 12 | [link](https://normas.leg.br/?urn=urn:lex:br:federal:lei.complementar:1990-01-11;63) |
 | www2.camara.leg.br | 5 | [link](https://www2.camara.leg.br/legin/fed/ressen/1996/resolucao-95-13-dezembro-1996-394989-publicacaooriginal-1-pl.html) |
 
-### 11_ESTADOS_E_MUNICIPIOS (1546 arquivos)
+### 11_ESTADOS_E_MUNICIPIOS (1553 arquivos)
 
 Por UF: em 01_LEGISLACAO_ESTADUAL_DE_BASE, a legislação tributária estadual de base (lei do ICMS, RICMS e anexos, ITCMD, IPVA, processo administrativo); em 02_NORMAS_ESTADUAIS_DA_REFORMA, as normas estaduais da reforma; em 03_CAPITAL_<NOME>, a legislação municipal de base (código tributário, ISS, IPTU, ITBI) e as normas da reforma da capital. Regulamento em muitos arquivos fica em subpasta própria, na ordem do regulamento, com 00_INDICE.md
 
@@ -390,7 +390,7 @@ Por UF: em 01_LEGISLACAO_ESTADUAL_DE_BASE, a legislação tributária estadual d
 | diariooficial.saoluis.ma.gov.br | 1 | [link](https://diariooficial.saoluis.ma.gov.br/uploads/Digitalizados/diario_oficial/13448/-Fbmxs-bX-PrYK3A5hLOEPbA8ftkvW6Z.pdf) |
 | dflegis.df.gov.br | 6 | [link](https://dflegis.df.gov.br/ato.php?p=decreto-18955-de-22-de-dezembro-de-1997) |
 | www.sinj.df.gov.br | 7 | [link](https://www.sinj.df.gov.br/sinj/Diario/f9e8f12c-41e2-3963-943a-1618b28b8d80/DODF%20221%2024-11-2025%20INTEGRA.pdf) |
-| diario.imprensaoficial.al.gov.br | 28 | [link](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/52030) |
+| diario.imprensaoficial.al.gov.br | 30 | [link](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/52030) |
 | dool.egba.ba.gov.br | 1 | [link](https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/1376178) |
 | doe.sp.gov.br | 1 | [link](https://doe.sp.gov.br/executivo/decretos/decreto-n-71117-de-18-de-dezembro-de-2026-202612181182022373412) |
 | diof.ro.gov.br | 2 | [link](https://diof.ro.gov.br/data/uploads/2026/11/DOE-25-11-2026.pdf) |
@@ -425,6 +425,7 @@ Por UF: em 01_LEGISLACAO_ESTADUAL_DE_BASE, a legislação tributária estadual d
 | portaldalegislacao.sefaz.pi.gov.br | 12 | [link](https://portaldalegislacao.sefaz.pi.gov.br/Arquivos/ARQUIVOS_CHRONUS/ARQUIVO_PRINCIPAL_LEGISLACAO/2081/Lei_n_4.257_1989.pdf) |
 | www.diariooficial.ma.gov.br | 5 | [link](https://www.diariooficial.ma.gov.br/download.php?arq=EX20250313) |
 | portal-sgc.sefaz.ma.gov.br | 25 | [link](https://portal-sgc.sefaz.ma.gov.br/portal/legislacao) |
+| gcs2.sefaz.al.gov.br | 5 | [link](https://gcs2.sefaz.al.gov.br/visualizarDocumento.action?key=RpE0GBZ%2B1y8%3D) |
 | portal.fazenda.rj.gov.br | 1 | [link](https://portal.fazenda.rj.gov.br/dfe/wp-content/uploads/sites/17/2023/01/DF-e_NF-e.pdf) |
 | www.ioerj.com.br | 1 | [link](https://www.ioerj.com.br/portal/modules/conteudoonline/do_seleciona_edicao.php?data=MjAxNDAyMDc=) |
 | www.sefin.ro.gov.br | 2 | [link](https://www.sefin.ro.gov.br/portalsefin/anexos/IN25-9---Estabelece-prazos-para-opcao-de-adesao-ou-renuncia-ao-ROT-ST.pdf) |
@@ -562,9 +563,9 @@ Em 27/12/2026 as 194 leis e decretos do acervo que têm página no Planalto fora
 
 ## Pendências conhecidas
 
-- 2465 de 2982 `.md` com URL têm original; faltam 517 (ver `status` no índice).
+- 2472 de 2989 `.md` com URL têm original; faltam 517 (ver `status` no índice).
 - Os `.md` ainda não foram comparados com o texto dos originais, e nem todas as páginas HTML baixadas foram conferidas.
-- Fora do acervo: anexos em PDF das INs RFB 1.234, 1.500, 1.585, 1.700, 2.161 e 2.345 e da Portaria MF 3.709; as regras do Ceará (Decreto 36.368/2024) sobre transferência entre lojas da mesma empresa, porque em 27/12/2026 o Diário Oficial do Ceará recusou o acesso; Portaria CGIBS 15/2026, que só nomeia a Comissão de Ética; LC 240/2026; Portarias RFB 555/2025 e 715/2026; Portaria CGSN 59/2026; Lei 5.900/1996 e RICMS de Alagoas (o site da SEFAZ-AL recusou a conexão em 26/12/2026); Resolução GSEFAZ 9/2025 do Amazonas (o site não respondeu em 26/12/2026); 133 dos 141 anexos do RICMS do Maranhão; o texto do RICMS da Bahia até 31/12/2020, com as notas das alterações mais antigas ([PDF oficial](http://mbusca.sefaz.ba.gov.br/DITRI/normas_complementares/decretos/decreto_2012_13780_ricms_texto.pdf)); a Resolução SEFAZ-RJ 720/2014 consolidada, em página com captcha; Guia Prático da EFD 3.2.5.
+- Fora do acervo: anexos em PDF das INs RFB 1.234, 1.500, 1.585, 1.700, 2.161 e 2.345 e da Portaria MF 3.709; as regras do Ceará (Decreto 36.368/2024) sobre transferência entre lojas da mesma empresa, porque em 27/12/2026 o Diário Oficial do Ceará recusou o acesso; Portaria CGIBS 15/2026, que só nomeia a Comissão de Ética; LC 240/2026; Portarias RFB 555/2025 e 715/2026; Portaria CGSN 59/2026; RICMS de Alagoas (o portal da SEFAZ-AL só abre pelo navegador; entra em outro lote); Resolução GSEFAZ 9/2025 do Amazonas (o site não respondeu em 26/12/2026); 133 dos 141 anexos do RICMS do Maranhão; o texto do RICMS da Bahia até 31/12/2020, com as notas das alterações mais antigas ([PDF oficial](http://mbusca.sefaz.ba.gov.br/DITRI/normas_complementares/decretos/decreto_2012_13780_ricms_texto.pdf)); a Resolução SEFAZ-RJ 720/2014 consolidada, em página com captcha; Guia Prático da EFD 3.2.5.
 - O site de normas da Receita abre por programa em `https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/<número interno>/visao/original` (ou `/vigente`), e os anexos em `.../ato/<número interno>/anexo/<idArquivoBinario>`, número que vem na resposta da visão. O número interno não é o do ato. O DOU (in.gov.br) redireciona o acesso automático.
 - Imagens e anexos ainda sem texto: 12 modelos do Espírito Santo, que o site não entrega mais; os 323 documentos do site de Mato Grosso, que não abre por programa; os pacotes de 2006 a 2008 e o manual da SVAN, que só têm o original. As ementas do CARF vêm de planilha, sem as figuras do acórdão.
 - Em seis documentos de Diário Oficial em duas colunas, o texto ficou o da conversão antiga, porque refeito ele saía fora de ordem. Nos dois códigos de Teresina, as tabelas refeitas estão no fim do documento. Em cerca de 40 páginas, de 21 documentos (normas do CFC, apresentações da SEFAZ do Ceará e o manual da DCTFWeb, entre outros), a tabela continua em linhas soltas.
