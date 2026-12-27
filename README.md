@@ -122,6 +122,7 @@ Prazos dos documentos fiscais, com página, rejeição e se atingem o varejo: [c
 | 04/01 | cClassTrib v1.80 em teste e em produção até esta data | IT 2025.002 v1.80 |
 | 18/01 | NF-e do emitente sem IE: regras da v1.12 em produção (teste até 11/01) | NT 2026.007 v1.12 |
 | 20/01 | Simples: informar no PGDAS-D a receita de dez/2026 | CGSN 190 |
+| **25/01 e 25/02** | **Sergipe: ICMS antecipado e complementação de alíquota das compras de outro estado que entraram em dezembro de 2026 e em janeiro de 2027. Depois, todo dia 25 do mês seguinte** | Portaria SEFAZ/SE 600/2023, itens 13 e 14 |
 | 29/01 | MEI: último dia útil para optar pelo Simei | CGSN 190 |
 | 31/01 | Regulamento eleitoral do CGIBS (CNM/FNP) | LC227 |
 | Último dia útil de cada mês | Recolhimento do saldo estimado de CBS/IBS (débitos menos créditos) do mês anterior, de jan a out/2027 | AC 15 |
@@ -322,7 +323,7 @@ Leis complementares do ICMS e do ISS, Decreto-Lei 406/1968 e resoluções do Sen
 | normas.leg.br | 12 | [link](https://normas.leg.br/?urn=urn:lex:br:federal:lei.complementar:1990-01-11;63) |
 | www2.camara.leg.br | 5 | [link](https://www2.camara.leg.br/legin/fed/ressen/1996/resolucao-95-13-dezembro-1996-394989-publicacaooriginal-1-pl.html) |
 
-### 11_ESTADOS_E_MUNICIPIOS (1483 arquivos)
+### 11_ESTADOS_E_MUNICIPIOS (1496 arquivos)
 
 Por UF: em 01_LEGISLACAO_ESTADUAL_DE_BASE, a legislação tributária estadual de base (lei do ICMS, RICMS e anexos, ITCMD, IPVA, processo administrativo); em 02_NORMAS_ESTADUAIS_DA_REFORMA, as normas estaduais da reforma; em 03_CAPITAL_<NOME>, a legislação municipal de base (código tributário, ISS, IPTU, ITBI) e as normas da reforma da capital. Regulamento em muitos arquivos fica em subpasta própria, na ordem do regulamento, com 00_INDICE.md
 
@@ -346,7 +347,7 @@ Por UF: em 01_LEGISLACAO_ESTADUAL_DE_BASE, a legislação tributária estadual d
 | sefaz.ac.gov.br | 10 | [link](https://sefaz.ac.gov.br/2021/?p=12089) |
 | legislacao.sefaz.rs.gov.br | 9 | [link](https://legislacao.sefaz.rs.gov.br/Site/DocumentView.aspx?inpCodDispositive=0&inpDsKeywords=&inpKey=109360) |
 | www2.sefaz.salvador.ba.gov.br | 9 | [link](https://www2.sefaz.salvador.ba.gov.br/storage/9596/IN-08.2025-EMISS%C3%83O-NFS-e.pdf) |
-| legislacaoonline.sefaz.se.gov.br | 7 | [link](https://legislacaoonline.sefaz.se.gov.br/ICMS/Leis/1996/lei3796-96.pdf) |
+| legislacaoonline.sefaz.se.gov.br | 20 | [link](https://legislacaoonline.sefaz.se.gov.br/ICMS/Leis/1996/lei3796-96.pdf) |
 | legislacao.prefeitura.sp.gov.br | 7 | [link](https://legislacao.prefeitura.sp.gov.br/instrucao-normativa-secretaria-municipal-da-fazenda-sf-surem-7-de-30-de-julho-de-2026) |
 | fazenda.pbh.gov.br | 7 | [link](https://fazenda.pbh.gov.br/legislacao/formkey.asp?key=542) |
 | sistemas.sefaz.am.gov.br | 9 | [link](https://sistemas.sefaz.am.gov.br/get/Normas.do?metodo=viewDoc&uuidDoc=ac5497ab-4fbd-4bc8-a51b-32405f61dc30) |
@@ -558,7 +559,7 @@ Em 27/12/2026 as 194 leis e decretos do acervo que têm página no Planalto fora
 
 ## Pendências conhecidas
 
-- 2396 de 2917 `.md` com URL têm original; faltam 521 (ver `status` no índice).
+- 2409 de 2930 `.md` com URL têm original; faltam 521 (ver `status` no índice).
 - Os `.md` ainda não foram comparados com o texto dos originais, e nem todas as páginas HTML baixadas foram conferidas.
 - Fora do acervo: anexos em PDF das INs RFB 1.234, 1.500, 1.585, 1.700, 2.161 e 2.345 e da Portaria MF 3.709; as regras do Ceará (Decreto 36.368/2024) e do Maranhão (RICMS, Anexo 50) sobre transferência entre lojas da mesma empresa, porque em 27/12/2026 o Diário Oficial do Ceará recusou o acesso e o portal da SEFAZ-MA não mostrou o texto; Portaria CGIBS 15/2026, que só nomeia a Comissão de Ética; LC 240/2026; Portarias RFB 555/2025 e 715/2026; Portaria CGSN 59/2026; Lei 5.900/1996 e RICMS de Alagoas (o site da SEFAZ-AL recusou a conexão em 26/12/2026); Resolução GSEFAZ 9/2025 do Amazonas (o site não respondeu em 26/12/2026); os 141 anexos do RICMS do Maranhão; o texto do RICMS da Bahia até 31/12/2020, com as notas das alterações mais antigas ([PDF oficial](http://mbusca.sefaz.ba.gov.br/DITRI/normas_complementares/decretos/decreto_2012_13780_ricms_texto.pdf)); a Resolução SEFAZ-RJ 720/2014 consolidada, em página com captcha; Guia Prático da EFD 3.2.5.
 - O site de normas da Receita abre por programa em `https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/<número interno>/visao/original` (ou `/vigente`), e os anexos em `.../ato/<número interno>/anexo/<idArquivoBinario>`, número que vem na resposta da visão. O número interno não é o do ato. O DOU (in.gov.br) redireciona o acesso automático.

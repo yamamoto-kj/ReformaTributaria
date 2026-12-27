@@ -34,7 +34,7 @@ palavras_chave:
 **Última conferência nos portais: 26/12/2026.** Atualizar a cada ronda dos portais.
 
 - **Entram:** notas técnicas e informes vigentes de NF-e (55), NFC-e (65), NFS-e, CT-e (57 e 67) e MDF-e (58); atos conjuntos RFB/CGIBS, ajustes SINIEF e convênios ICMS que mudam a emissão ou o conteúdo da nota.
-- **Ficam de fora:** normas estaduais e municipais (salvo o prazo do [desconhecimento da operação](#desconhecimento-da-operação-prazo-por-estado)), DeRE, escriturações, recolhimento e o que já estava em produção em 26/12/2026. Exceção: o inventário do estoque para o crédito presumido da CBS, porque a data é única.
+- **Ficam de fora:** normas estaduais e municipais (salvo o prazo do [desconhecimento da operação](#desconhecimento-da-operação-prazo-por-estado) e a [antecipação do ICMS em Sergipe](#antecipação-do-icms-na-entrada-sergipe)), DeRE, escriturações, recolhimento e o que já estava em produção em 26/12/2026. Exceção: o inventário do estoque para o crédito presumido da CBS, porque a data é única.
 - **Pessoal** (folha, eSocial, FGTS e jornada) tem seção própria: [Prazos de pessoal](#prazos-de-pessoal).
 - **"Varejo"** é a loja que só revende: não fabrica, não importa e não vende combustível. "Em parte" quer dizer só na situação descrita.
 - **"Teste"** é o ambiente de homologação; "até" quer dizer que a SEFAZ pode ligar antes. **"RV"** é regra de validação e **"rej."** é o código da rejeição.
@@ -183,6 +183,18 @@ Os estados abaixo têm prazo, lista ou multa próprios. Prazo contado da autoriz
 - **AP:** o RICMS publicado hoje pela SEFAZ-AP ainda é o de 13/07/2021. Nos decretos de 2021 a 2026 da mesma página, nenhum muda este prazo.
 - **Demais estados:** a busca nos textos do acervo não achou prazo próprio. Não é prova de que não exista.
 
+## Antecipação do ICMS na entrada: Sergipe
+
+Imposto que a loja de Sergipe paga sobre a mercadoria comprada de outro estado. Vence no **dia 25 do mês seguinte** ao da entrada ([Portaria SEFAZ 600/2023][se600], Anexo Único, itens 13 e 14). Conferido em 27/12/2026.
+
+| Dia | Entradas de | O que vence |
+|---|---|---|
+| **25/01/2027** | dezembro de 2026 | Antecipação tributária, com ou sem encerramento de fase (item 13); complementação de alíquota, da loja do Simples (item 14) |
+| **25/02/2027** | janeiro de 2027 | Os mesmos |
+
+- Segue assim todo mês. Sem expediente bancário no dia, passa para o dia útil seguinte, desde que no mesmo mês; se não couber no mês, paga-se até o último dia útil dele (art. 1º, §§ 1º e 2º). Em 2027, o dia 25 cai em fim de semana em abril, julho, setembro e dezembro.
+- Só Sergipe está nesta seção. Os outros estados têm prazos próprios, que ainda não entraram aqui.
+
 ## Prazos de pessoal
 
 Documentos na [pasta 16](../../16_PESSOAL_TRABALHO_E_PREVIDENCIA/00_INDICE.md). Convenção ou acordo coletivo pode trazer prazo menor. A tabela do imposto de renda de 2027 não tinha sido publicada em 26/12/2026.
@@ -288,6 +300,7 @@ Em 2027, 20/12 é segunda-feira.
 2. Prazo que passou fica na tabela até o fim de 2027; prazo alterado é trocado, com a versão nova do documento.
 3. Atualize a data da última conferência, mesmo quando nada mudar.
 
+[se600]: ../../11_ESTADOS_E_MUNICIPIOS/SE/01_LEGISLACAO_ESTADUAL_DE_BASE/2023-12-06_portaria-600-2023-prazos-de-pagamento-do-icms.md
 [ac4]: ../../03_COMITE_GESTOR_DO_IBS/03_ATOS_CONJUNTOS_E_ATOS_TECNICOS_CONJUNTOS_RFB_CGIBS/2026-07-30_ato-conjunto-rfb-cgibs-no-4-de-30-de-julho-de-2026.md
 [ac5]: ../../03_COMITE_GESTOR_DO_IBS/03_ATOS_CONJUNTOS_E_ATOS_TECNICOS_CONJUNTOS_RFB_CGIBS/2026-08-12_ato-conjunto-rfb-cgibs-no-5-de-12-de-agosto-de-2026.md
 [ac7]: ../../03_COMITE_GESTOR_DO_IBS/03_ATOS_CONJUNTOS_E_ATOS_TECNICOS_CONJUNTOS_RFB_CGIBS/2026-11-11_ato-conjunto-7-2026-11-11.md
