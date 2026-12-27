@@ -316,7 +316,7 @@ Leis complementares do ICMS e do ISS, Decreto-Lei 406/1968 e resoluções do Sen
 | normas.leg.br | 12 | [link](https://normas.leg.br/?urn=urn:lex:br:federal:lei.complementar:1990-01-11;63) |
 | www2.camara.leg.br | 5 | [link](https://www2.camara.leg.br/legin/fed/ressen/1996/resolucao-95-13-dezembro-1996-394989-publicacaooriginal-1-pl.html) |
 
-### 11_ESTADOS_E_MUNICIPIOS (1455 arquivos)
+### 11_ESTADOS_E_MUNICIPIOS (1460 arquivos)
 
 Por UF: em 01_LEGISLACAO_ESTADUAL_DE_BASE, a legislação tributária estadual de base (lei do ICMS, RICMS e anexos, ITCMD, IPVA, processo administrativo); em 02_NORMAS_ESTADUAIS_DA_REFORMA, as normas estaduais da reforma; em 03_CAPITAL_<NOME>, a legislação municipal de base (código tributário, ISS, IPTU, ITBI) e as normas da reforma da capital. Regulamento em muitos arquivos fica em subpasta própria, na ordem do regulamento, com 00_INDICE.md
 
@@ -332,7 +332,7 @@ Por UF: em 01_LEGISLACAO_ESTADUAL_DE_BASE, a legislação tributária estadual d
 | sapl.joaopessoa.pb.leg.br | 24 | [link](https://sapl.joaopessoa.pb.leg.br/media/sapl/public/normajuridica/2026/22731/lc_179_-_23.04.26_-_altera__lc_53_codigo_tributario_-_disponto_sobre_transacoes.pdf) |
 | legislacao.sefin.ro.gov.br | 23 | [link](https://legislacao.sefin.ro.gov.br/documentos/2893) |
 | sistemas.vitoria.es.gov.br | 21 | [link](https://sistemas.vitoria.es.gov.br/atosnormativos/arquivos/agrupadas/1/D13314.PDF) |
-| legislacao.fazenda.sp.gov.br | 15 | [link](https://legislacao.fazenda.sp.gov.br/Paginas/textoricms.aspx) |
+| legislacao.fazenda.sp.gov.br | 18 | [link](https://legislacao.fazenda.sp.gov.br/Paginas/textoricms.aspx) |
 | legisladocexterno.curitiba.pr.gov.br | 14 | [link](https://legisladocexterno.curitiba.pr.gov.br/DownloadAnexo.ashx?id=67766&tipo=pdf) |
 | mbusca.sefaz.ba.gov.br | 12 | [link](http://mbusca.sefaz.ba.gov.br/DITRI/leis/leis_estaduais/legest_1996_7014_icmscomnotas.pdf) |
 | www.sefaz.pe.gov.br | 12 | [link](https://www.sefaz.pe.gov.br/Legislacao/Tributaria/Documents/Legislacao/44650/Para%20Download/Lei10849_92.pdf) |
@@ -381,7 +381,7 @@ Por UF: em 01_LEGISLACAO_ESTADUAL_DE_BASE, a legislação tributária estadual d
 | diariooficial.saoluis.ma.gov.br | 1 | [link](https://diariooficial.saoluis.ma.gov.br/uploads/Digitalizados/diario_oficial/13448/-Fbmxs-bX-PrYK3A5hLOEPbA8ftkvW6Z.pdf) |
 | dflegis.df.gov.br | 6 | [link](https://dflegis.df.gov.br/ato.php?p=decreto-18955-de-22-de-dezembro-de-1997) |
 | www.sinj.df.gov.br | 7 | [link](https://www.sinj.df.gov.br/sinj/Diario/f9e8f12c-41e2-3963-943a-1618b28b8d80/DODF%20221%2024-11-2025%20INTEGRA.pdf) |
-| diario.imprensaoficial.al.gov.br | 5 | [link](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/52030) |
+| diario.imprensaoficial.al.gov.br | 7 | [link](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/52030) |
 | diof.ro.gov.br | 2 | [link](https://diof.ro.gov.br/data/uploads/2026/11/DOE-25-11-2026.pdf) |
 | www.sefanet.pr.gov.br | 2 | [link](https://www.sefanet.pr.gov.br/dados/SEFADOCUMENTOS/116202602026.pdf) |
 | www.legislacao.pr.gov.br | 2 | [link](https://www.legislacao.pr.gov.br/legislacao/pesquisarAto.do?action=exibirImpressao&codAto=372761) |
@@ -535,10 +535,10 @@ As duas verificações cobrem só as pastas 05 e 16, e só enxergam o `.md` com 
 
 ## Pendências conhecidas
 
-- 2345 de 2866 `.md` com URL têm original; faltam 521 (ver `status` no índice).
+- 2350 de 2871 `.md` com URL têm original; faltam 521 (ver `status` no índice).
 - Os `.md` ainda não foram comparados com o texto dos originais, e nem todas as páginas HTML baixadas foram conferidas.
-- Fora do acervo: anexos em PDF da IN RFB 2.356 (inclusive o Anexo X, a tabela de alíquotas de retenção) e da Portaria MF 3.709; Portaria CGIBS 15/2026, que só nomeia a Comissão de Ética; LC 240/2026; Portarias RFB 555/2025 e 715/2026; Portaria CGSN 59/2026; Lei 5.900/1996 e RICMS de Alagoas (o site da SEFAZ-AL recusou a conexão em 26/12/2026); Resolução GSEFAZ 9/2025 do Amazonas (o site não respondeu em 26/12/2026); os 141 anexos do RICMS do Maranhão; o texto do RICMS da Bahia até 31/12/2020, com as notas das alterações mais antigas ([PDF oficial](http://mbusca.sefaz.ba.gov.br/DITRI/normas_complementares/decretos/decreto_2012_13780_ricms_texto.pdf)); a Resolução SEFAZ-RJ 720/2014 consolidada, em página com captcha; Guia Prático da EFD 3.2.5.
-- O site de normas da Receita abre por programa em `https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/<número interno>/visao/original` (ou `/vigente`). O número interno não é o do ato. O DOU (in.gov.br) redireciona o acesso automático.
-- Imagens e anexos ainda sem texto: 12 modelos do Espírito Santo e o anexo da IN RFB 2.345, que os sites não entregam mais; os 323 documentos do site de Mato Grosso, que não abre por programa; os pacotes de 2006 a 2008 e o manual da SVAN, que só têm o original. As ementas do CARF vêm de planilha, sem as figuras do acórdão.
+- Fora do acervo: anexos em PDF das INs RFB 1.234, 1.500, 1.585, 1.700, 2.161 e 2.345 e da Portaria MF 3.709; as regras do Ceará (Decreto 36.368/2024) e do Maranhão (RICMS, Anexo 50) sobre transferência entre lojas da mesma empresa, porque em 27/12/2026 o Diário Oficial do Ceará recusou o acesso e o portal da SEFAZ-MA não mostrou o texto; Portaria CGIBS 15/2026, que só nomeia a Comissão de Ética; LC 240/2026; Portarias RFB 555/2025 e 715/2026; Portaria CGSN 59/2026; Lei 5.900/1996 e RICMS de Alagoas (o site da SEFAZ-AL recusou a conexão em 26/12/2026); Resolução GSEFAZ 9/2025 do Amazonas (o site não respondeu em 26/12/2026); os 141 anexos do RICMS do Maranhão; o texto do RICMS da Bahia até 31/12/2020, com as notas das alterações mais antigas ([PDF oficial](http://mbusca.sefaz.ba.gov.br/DITRI/normas_complementares/decretos/decreto_2012_13780_ricms_texto.pdf)); a Resolução SEFAZ-RJ 720/2014 consolidada, em página com captcha; Guia Prático da EFD 3.2.5.
+- O site de normas da Receita abre por programa em `https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/<número interno>/visao/original` (ou `/vigente`), e os anexos em `.../ato/<número interno>/anexo/<idArquivoBinario>`, número que vem na resposta da visão. O número interno não é o do ato. O DOU (in.gov.br) redireciona o acesso automático.
+- Imagens e anexos ainda sem texto: 12 modelos do Espírito Santo, que o site não entrega mais; os 323 documentos do site de Mato Grosso, que não abre por programa; os pacotes de 2006 a 2008 e o manual da SVAN, que só têm o original. As ementas do CARF vêm de planilha, sem as figuras do acórdão.
 - Em seis documentos de Diário Oficial em duas colunas, o texto ficou o da conversão antiga, porque refeito ele saía fora de ordem. Nos dois códigos de Teresina, as tabelas refeitas estão no fim do documento. Em cerca de 40 páginas, de 21 documentos (normas do CFC, apresentações da SEFAZ do Ceará e o manual da DCTFWeb, entre outros), a tabela continua em linhas soltas.
 - Atos publicados só no DOU (Gecex, Secex, STN) não foram varridos em 22 e 24/12/2026, salvo a CGSN 199.

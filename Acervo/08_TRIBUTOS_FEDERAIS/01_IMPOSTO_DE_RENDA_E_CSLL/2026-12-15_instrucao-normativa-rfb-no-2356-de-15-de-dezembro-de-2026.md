@@ -2270,70 +2270,369 @@ ANEXO I
 
  DECLARAÇÃO A QUE SE REFERE O ART. 23, CAPUT, INCISO I - DF, ESTADOS E MUNICÍPIOS
 
-Anexo I
+À [pessoa jurídica pagadora]
+
+[Nome da empresa], com sede [endereço completo], inscrita no Cadastro Nacional da Pessoa Jurídica – CNPJ sob o nº [nº CNPJ], DECLARA à [nome da pessoa jurídica pagadora] que é regularmente inscrita no Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte – Simples Nacional, de que trata a Lei Complementar nº 123, de 14 de dezembro de 2006, para fins de não incidência na fonte dos seguintes tributos:
+
+I - imposto sobre a renda, a que se refere o art. 64 da Lei nº 9.430, de 27 de dezembro de 1996; e
+
+II - Contribuição Social sobre o Lucro Líquido – CSLL a que se refere o art. 33 da Lei nº 10.833, de 29 de dezembro de 2003.
+
+Para esse fim, a declarante informa que:
+
+I - preenche os seguintes requisitos:
+
+a) conserva em boa ordem, pelo prazo de cinco anos, contado da data de sua emissão, os documentos que comprovam a origem de suas receitas e a efetivação de suas despesas, bem como a realização de quaisquer outros atos ou operações que venham a modificar sua situação patrimonial; e
+
+b) cumpre as obrigações acessórias a que está sujeita, em conformidade com a legislação pertinente; e
+
+II - o signatário é representante legal desta empresa e assume o compromisso de informar à Secretaria Especial da Receita Federal do Brasil e à pessoa jurídica pagadora, imediatamente, eventual desenquadramento da presente situação e está ciente de que a falsidade na prestação dessas informações o sujeitará, com as demais pessoas que para ela concorrerem, às penalidades previstas na legislação criminal e tributária, relativas à falsidade ideológica (art. 299 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal) e ao crime contra a ordem tributária (art. 1º da Lei nº 8.137, de 27 de dezembro de 1990).
+
+[Local e data]
+
+[Assinatura do Responsável]
 
 ANEXO II 
 
  DECLARAÇÃO A QUE SE REFERE NO ART. 23, CAPUT, INCISO I - DF, ESTADOS E MUNICÍPIOS
 
-Anexo II
+Sr(a). [autoridade a quem se dirige],
+
+[Nome da entidade], com sede [endereço completo], inscrita no Cadastro Nacional da Pessoa Jurídica – CNPJ sob o nº [nº CNPJ], DECLARA à [nome da entidade pagadora], para fins de não incidência na fonte da Contribuição Social sobre o Lucro Líquido – CSLL, a que se refere o art. 33 da Lei nº 10.833, de 29 de dezembro de 2003, que se enquadra em:
+
+I - INSTITUIÇÃO DE EDUCAÇÃO:
+
+( ) entidade de ensino superior, em gozo regular da isenção prevista no art. 8º da Lei nº 11.096, de 13 de janeiro de 2005, conforme cópia anexa do Termo de Adesão vigente no período da prestação do serviço ou do fornecimento do bem; ou
+
+II - ENTIDADE BENEFICENTE DE ASSISTÊNCIA SOCIAL:
+
+a) ( ) instituição educacional em gozo regular da imunidade prevista no art. 195, § 7º, da Constituição, por ter sido certificada como beneficente de assistência social pelo Ministério da Educação e por cumprir os requisitos previstos no art. 3º da Lei Complementar nº 187, de 16 de dezembro de 2021; ou
+
+b) ( ) entidade em gozo regular da imunidade prevista no art. 195, § 7º, da Constituição, por ter sido certificada como beneficente de assistência social pelo Ministério de sua área de atuação e por cumprir os requisitos previstos no art. 3º da Lei Complementar nº 187, de 16 de dezembro de 2021.
+
+O signatário DECLARA, sob as penas previstas no art. 299 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, e no art. 1º da Lei nº 8.137, de 27 de dezembro de 1990, e para fins do disposto no art. 32 da Lei nº 9.430, de 27 de dezembro de 1996, que:
+
+I - é representante legal da entidade e assume o compromisso de informar, imediatamente, à Secretaria Especial da Receita Federal do Brasil e ao órgão ou entidade contratante, qualquer alteração na situação declarada; e
+
+II - os valores recebidos referem-se a receitas relacionadas às finalidades para as quais a entidade foi instituída.
+
+[Local e data]
+
+[Assinatura do Responsável]
 
 ANEXO III 
 
  DECLARAÇÃO A QUE SE REFERE O ART. 23, CAPUT, INCISO I - DF, ESTADOS E MUNICÍPIOS
 
-Anexo III
+Sr(a). [autoridade a quem se dirige],
+
+[Nome da entidade], com sede [endereço completo], inscrita no Cadastro Nacional da Pessoa Jurídica – CNPJ sob o nº [nº CNPJ], DECLARA à [nome da fonte pagadora], para fins de não incidência na fonte da Contribuição Social sobre o Lucro Líquido – CSLL a que se refere o art. 33 da Lei nº 10.833, de 29 de dezembro de 2003, que se enquadra como [instituição de caráter filantrópico, recreativo, cultural ou científico / associação civil que presta serviços para os quais foi instituída e os coloca à disposição do grupo de pessoas a que se destinam, sem fins lucrativos], nos termos do art. 15 da Lei nº 9.532, de 10 de dezembro de 1997.
+
+Para esse fim, a declarante informa que:
+
+I - preenche os seguintes requisitos, cumulativamente:
+
+a) é entidade sem fins lucrativos;
+
+b) presta serviços para os quais foi instituída e os coloca à disposição do grupo de pessoas a que se destinam;
+
+c) não remunera, por qualquer forma, seus dirigentes pelos serviços prestados, exceto no caso de associações, fundações ou organizações da sociedade civil, sem fins lucrativos, cujos dirigentes poderão ser remunerados, desde que atuem efetivamente na gestão executiva e desde que cumpridos os requisitos previstos nos arts. 3º e 16 da Lei nº 9.790, de 23 de março de 1999, respeitados como limites máximos os valores praticados pelo mercado na região correspondente à sua área de atuação, devendo seu valor ser fixado pelo órgão de deliberação superior da entidade, registrado em ata, com comunicação ao Ministério Público, no caso das fundações;
+
+d) aplica integralmente seus recursos na manutenção e desenvolvimento de seus objetivos sociais;
+
+e) mantém escrituração completa de suas receitas e despesas em livros revestidos das formalidades que assegurem a respectiva exatidão;
+
+f) conserva em boa ordem, pelo prazo de cinco anos, contado da data de sua emissão, os documentos que comprovam a origem de suas receitas e a efetivação de suas despesas, bem como a realização de quaisquer outros atos ou operações que venham a modificar sua situação patrimonial;
+
+g) apresenta anualmente a Escrituração Contábil Fiscal – ECF, caso exigível, em conformidade com o disposto em ato da Secretaria Especial da Receita Federal do Brasil; e
+
+h) os valores recebidos referem-se a receitas relacionadas às finalidades para as quais a entidade foi instituída; e
+
+II - o signatário é representante legal desta entidade, assume o compromisso de informar à Secretaria Especial da Receita Federal do Brasil e à unidade pagadora, imediatamente, eventual desenquadramento da presente situação e está ciente de que a falsidade na prestação dessas informações o sujeitará, sem prejuízo do disposto no art. 32 da Lei nº 9.430, de 27 de dezembro de 1996, com as demais pessoas que para ela concorrerem, às penalidades previstas na legislação criminal e tributária, relativas à falsidade ideológica (art. 299 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal), e ao crime contra a ordem tributária (art. 1º da Lei nº 8.137, de 27 de dezembro de 1990).
+
+[Local e data]
+
+[Assinatura do Responsável]
 
 ANEXO IV 
 
  DECLARAÇÃO A QUE SE REFERE O ART. 23, CAPUT, INCISO II - ÓRGÃOS E ENTIDADES DA ADMINISTRAÇÃO PÚBLICA FEDERAL
 
-Anexo IV
+Sr(a). [pessoa jurídica pagadora],
+
+[Nome da empresa], com sede [endereço completo], inscrita no Cadastro Nacional da Pessoa Jurídica – CNPJ sob o nº [nº CNPJ], DECLARA à [nome da pessoa jurídica pagadora], para fins de não incidência na fonte do imposto sobre a renda e da Contribuição Social sobre o Lucro Líquido – CSLL, a que se refere o art. 64 da Lei nº 9.430, de 27 de dezembro de 1996, que é regularmente inscrita no Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte – Simples Nacional, de que trata a Lei Complementar nº 123, de 14 de dezembro de 2006.
+
+Para esse fim, a declarante informa que:
+
+I - preenche os seguintes requisitos:
+
+a) conserva em boa ordem, pelo prazo de cinco anos, contado da data de sua emissão, os documentos que comprovam a origem de suas receitas e a efetivação de suas despesas, bem como a realização de quaisquer outros atos ou operações que venham a modificar sua situação patrimonial; e
+
+b) cumpre as obrigações acessórias a que está sujeita, em conformidade com a legislação pertinente; e
+
+II - o signatário é representante legal desta empresa e assume o compromisso de informar à Secretaria Especial da Receita Federal do Brasil e à pessoa jurídica pagadora, imediatamente, eventual desenquadramento da presente situação e está ciente de que a falsidade na prestação dessas informações o sujeitará, com as demais pessoas que para ela concorrerem, às penalidades previstas na legislação criminal e tributária, relativas à falsidade ideológica (art. 299 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal) e ao crime contra a ordem tributária (art. 1º da Lei nº 8.137, de 27 de dezembro de 1990).
+
+[Local e data]
+
+[Assinatura do Responsável]
 
 ANEXO V 
 
  DECLARAÇÃO A QUE SE REFERE O ART. 23, CAPUT, INCISO II - ÓRGÃOS E ENTIDADES DA ADMINISTRAÇÃO PÚBLICA FEDERAL
 
-Anexo V
+Sr(a). [autoridade a quem se dirige],
+
+[Nome da entidade], com sede [endereço completo], inscrita no Cadastro Nacional da Pessoa Jurídica – CNPJ sob o nº [nº CNPJ], DECLARA à [nome da entidade pagadora], que não está sujeita à retenção na fonte do imposto sobre a renda e da Contribuição Social sobre o Lucro Líquido – CSLL, a que se refere o art. 64 da Lei nº 9.430, de 27 de dezembro de 1996, por se enquadrar em:
+
+I - INSTITUIÇÃO DE EDUCAÇÃO:
+
+a) ( ) entidade em gozo regular da imunidade prevista no art. 150, caput, inciso VI, alínea "c", da Constituição, por cumprir os requisitos previstos no art. 12 da Lei nº 9.532, de 10 de dezembro de 1997; ou
+
+b) ( ) entidade de ensino superior em gozo regular da isenção prevista no art. 8º da Lei nº 11.096, de 13 de janeiro de 2005, que institui Programa Universidade para Todos – Prouni, conforme cópia anexa do Termo de Adesão vigente no período da prestação do serviço ou do fornecimento do bem; ou
+
+II - ENTIDADE BENEFICENTE DE ASSISTÊNCIA SOCIAL:
+
+a) ( ) instituição educacional em gozo regular da imunidade prevista no art. 195, § 7º, da Constituição, por ter sido certificada como beneficente de assistência social pelo Ministério da Educação e por cumprir os requisitos previstos no art. 3º da Lei Complementar nº 187, de 16 de dezembro de 2021; ou
+
+b) ( ) entidade em gozo regular da imunidade prevista no art. 195, § 7º, da Constituição, por ter sido certificada como beneficente de assistência social pelo Ministério de sua área de atuação e por cumprir os requisitos previstos no art. 3º da Lei Complementar nº 187, de 16 de dezembro de 2021.
+
+O signatário DECLARA, sob as penas previstas no art. 299 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, e no art. 1º da Lei nº 8.137, de 27 de dezembro de 1990, e para fins do disposto no art. 32 da Lei nº 9.430, de 27 de dezembro de 1996, que:
+
+I - é representante legal da entidade e assume o compromisso de informar, imediatamente, à Secretaria Especial da Receita Federal do Brasil e ao órgão ou à entidade contratante, qualquer alteração na situação declarada; e
+
+II - os valores recebidos referem-se a receitas relacionadas às finalidades para as quais a entidade foi instituída.
+
+[Local e data]
+
+[Assinatura do Responsável]
 
 ANEXO VI 
 
  DECLARAÇÃO A QUE SE REFERE O ART. 23, CAPUT, INCISO II - ÓRGÃOS E ENTIDADES DA ADMINISTRAÇÃO PÚBLICA FEDERAL
 
-Anexo VI
+Sr(a). [autoridade a quem se dirige],
+
+[Nome da entidade], com sede [endereço completo], inscrita no Cadastro Nacional da Pessoa Jurídica – CNPJ sob o nº [nº CNPJ], DECLARA à [nome da entidade pagadora], para fins de não incidência na fonte do imposto sobre a renda e da Contribuição Social sobre o Lucro Líquido – CSLL, a que se refere o art. 64 da Lei nº 9.430, de 27 de dezembro de 1996, que se enquadra como [instituição de caráter filantrópico, recreativo, cultural ou científico / associação civil que presta serviços para os quais foi instituída e os coloca à disposição do grupo de pessoas a que se destinam, sem fins lucrativos], nos termos do art. 15 da Lei nº 9.532, de 10 de dezembro de 1997.
+
+Para esse fim, a declarante informa que:
+
+I - preenche os seguintes requisitos, cumulativamente:
+
+a) é entidade sem fins lucrativos;
+
+b) presta serviços para os quais foi instituída e os coloca à disposição do grupo de pessoas a que se destinam;
+
+c) não remunera, por qualquer forma, seus dirigentes pelos serviços prestados, exceto no caso de associações, fundações ou organizações da sociedade civil, sem fins lucrativos, cujos dirigentes poderão ser remunerados, desde que atuem efetivamente na gestão executiva e desde que cumpridos os requisitos previstos nos arts. 3º e 16 da Lei nº 9.790, de 23 de março de 1999, respeitados como limites máximos os valores praticados pelo mercado na região correspondente à sua área de atuação, devendo seu valor ser fixado pelo órgão de deliberação superior da entidade, registrado em ata, com comunicação ao Ministério Público, no caso das fundações;
+
+d) aplica integralmente seus recursos na manutenção e desenvolvimento de seus objetivos sociais;
+
+e) mantém escrituração completa de suas receitas e despesas em livros revestidos das formalidades que assegurem a respectiva exatidão;
+
+f) conserva em boa ordem, pelo prazo de cinco anos, contado da data de sua emissão, os documentos que comprovam a origem de suas receitas e a efetivação de suas despesas, bem como a realização de quaisquer outros atos ou operações que venham a modificar sua situação patrimonial;
+
+g) apresenta anualmente a Escrituração Contábil Fiscal – ECF, caso exigível, em conformidade com o disposto em ato da Secretaria Especial da Receita Federal do Brasil; e
+
+h) os valores recebidos referem-se a receitas relacionadas às finalidades para as quais a entidade foi instituída; e
+
+II - o signatário é representante legal desta entidade, assume o compromisso de informar à Secretaria Especial da Receita Federal do Brasil e à unidade pagadora, imediatamente, eventual desenquadramento da presente situação e está ciente de que a falsidade na prestação dessas informações o sujeitará, sem prejuízo do disposto no art. 32 da Lei nº 9.430, de 27 de dezembro de 1996, com as demais pessoas que para ela concorrerem, às penalidades previstas na legislação criminal e tributária, relativas à falsidade ideológica (art. 299 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal) e ao crime contra a ordem tributária (art. 1º da Lei nº 8.137, de 27 de dezembro de 1990).
+
+[Local e data]
+
+[Assinatura do Responsável]
 
 ANEXO VII 
 
  DECLARAÇÃO A QUE SE REFERE O ART. 23, § 1º - PESSOAS JURÍDICAS DE DIREITO PRIVADO
 
-Anexo VII
+Sr(a). [pessoa jurídica pagadora],
+
+[Nome da empresa], com sede [endereço completo], inscrita no Cadastro Nacional da Pessoa Jurídica – CNPJ sob o nº [nº CNPJ], DECLARA à [nome da pessoa jurídica pagadora], que é regularmente inscrita no Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte – Simples Nacional, de que trata a Lei Complementar nº 123, de 14 de dezembro de 2006, para fins de não incidência na fonte dos seguintes tributos:
+
+I - imposto sobre a renda, a que se referem o art. 2º do Decreto-Lei nº 2.030, de 9 de junho de 1983, os arts. 52 e 53 da Lei nº 7.450, de 23 de dezembro de 1985, o art. 3º do Decreto-Lei nº 2.462, de 30 de agosto de 1988, o art. 55 da Lei nº 7.713, de 22 de dezembro de 1988, e o art. 6º da Lei nº 9.064, de 20 de junho de 1995; e
+
+II - Contribuição Social sobre o Lucro Líquido – CSLL, a que se refere o art. 30 da Lei nº 10.833, de 29 de dezembro de 2003.
+
+Para esse fim, a declarante informa que:
+
+I - preenche os seguintes requisitos:
+
+a) conserva em boa ordem, pelo prazo de cinco anos, contado da data de sua emissão, os documentos que comprovam a origem de suas receitas e a efetivação de suas despesas, bem como a realização de quaisquer outros atos ou operações que venham a modificar sua situação patrimonial; e
+
+b) cumpre as obrigações acessórias a que está sujeita, em conformidade com a legislação pertinente; e
+
+II - o signatário é representante legal desta empresa e assume o compromisso de informar à Secretaria Especial da Receita Federal do Brasil e à pessoa jurídica pagadora, imediatamente, eventual desenquadramento da presente situação e está ciente de que a falsidade na prestação dessas informações o sujeitará, com as demais pessoas que para ela concorrerem, às penalidades previstas na legislação criminal e tributária, relativas à falsidade ideológica (art. 299 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal) e ao crime contra a ordem tributária (art. 1º da Lei nº 8.137, de 27 de dezembro de 1990).
+
+[Local e data]
+
+[Assinatura do Responsável]
 
 ANEXO VIII 
 
  DECLARAÇÃO A QUE SE REFERE O ART. 138 - ÓRGÃOS E ENTIDADES DA ADMINISTRAÇÃO PÚBLICA FEDERAL Inserir (INRFB2356 - figura 1)
 
-Anexo VIII
+Modelo de formulário, com o brasão da República, "MINISTÉRIO DA FAZENDA" e "Secretaria Especial da Receita Federal do Brasil".
+
+**COMPROVANTE ANUAL DE RETENÇÃO DE IR E CSLL**
+
+(Lei nº 9.430, de 27 de dezembro de 1996, art. 64)
+
+Ano Calendário: ____
+
+**1. FONTE PAGADORA**
+
+| NOME | CNPJ |
+| --- | --- |
+|  |  |
+
+**2. PESSOA JURÍDICA FORNECEDORA DO BEM OU PRESTADORA DO SERVIÇO**
+
+| NOME | CNPJ |
+| --- | --- |
+|  |  |
+
+**3. RELAÇÃO DE PAGAMENTOS E RETENÇÕES**
+
+| MÊS DO PAGAMENTO | CÓDIGO DA RETENÇÃO | VALOR PAGO | VALOR RETIDO |
+| --- | --- | --- | --- |
+|  |  |  |  |
+
+**4. INFORMAÇÕES COMPLEMENTARES**
+
+(campo livre)
+
+**5. RESPONSÁVEL PELAS INFORMAÇÕES**
+
+| NOME | DATA | ASSINATURA |
+| --- | --- | --- |
+|  |  |  |
 
 ANEXO IX 
 
  DECLARAÇÃO A QUE SE REFERE O ART. 139 - ÓRGÃOS, AUTARQUIAS E FUNDAÇÕES DO DISTRITO FEDERAL, DOS ESTADOS E DOS MUNICÍPIOS
 
-Anexo IX
+Modelo de formulário, com o brasão da República, "MINISTÉRIO DA FAZENDA" e "Secretaria Especial da Receita Federal do Brasil".
+
+**COMPROVANTE ANUAL DE RETENÇÃO DE CSLL**
+
+(Lei nº 10.833, de 29 de dezembro de 2003, art. 33)
+
+Ano Calendário: ____
+
+**1. FONTE PAGADORA**
+
+| NOME | CNPJ |
+| --- | --- |
+|  |  |
+
+**2. PESSOA JURÍDICA FORNECEDORA DO BEM OU PRESTADORA DO SERVIÇO**
+
+| NOME | CNPJ |
+| --- | --- |
+|  |  |
+
+**3. RELAÇÃO DE PAGAMENTOS E RETENÇÕES**
+
+| MÊS DO PAGAMENTO | CÓDIGO DA RETENÇÃO | VALOR PAGO | VALOR RETIDO |
+| --- | --- | --- | --- |
+|  |  |  |  |
+
+**4. INFORMAÇÕES COMPLEMENTARES**
+
+(campo livre)
+
+**5. RESPONSÁVEL PELAS INFORMAÇÕES**
+
+| NOME | DATA | ASSINATURA |
+| --- | --- | --- |
+|  |  |  |
 
 ANEXO X 
 
  TABELA DE ALÍQUOTAS PARA RETENÇÃO EFETUADA POR ÓRGÃOS E ENTIDADES DA ADMINISTRAÇÃO PÚBLICA FEDERAL
 
-Anexo X
+| Natureza do bem fornecido ou do serviço prestado (1) | Alíquota IR (2) | Alíquota CSLL (3) | Percentual a ser aplicado (4) | Código de receita (5) |
+| --- | --- | --- | --- | --- |
+| Alimentação;<br>Construção civil por empreitada com emprego de materiais;<br>Energia elétrica;<br>Estaleiros navais brasileiros nas atividades de construção, conservação, modernização, conversão e reparo de embarcações pré-registradas ou registradas no Registro Especial Brasileiro – REB, instituído pelo art. 11 da Lei nº 9.432, de 8 de janeiro de 1997;<br>Imóveis de que trata o art. 124, caput, inciso I, alínea “a”, e inciso II, alínea “a”;<br>Mercadorias e bens em geral;<br>Produtos farmacêuticos, de perfumaria, de toucador ou de higiene pessoal, de que trata o art. 123, caput;<br>Serviços de auxílio diagnóstico e terapia, patologia clínica, imagenologia, anatomia patológica e citopatologia, medicina nuclear e análises e patologias clínicas de que trata o art. 107;<br>Serviços hospitalares de que trata o art. 106;<br>Serviços prestados com emprego de materiais;<br>Transporte nacional de cargas;<br>Transporte internacional de cargas efetuado por empresas nacionais. | 1,2 | 1,0 | 2,2 | 6147 |
+| Petróleo, combustíveis derivados de petróleo, demais derivados de petróleo, gás natural, derivados de gás natural, álcool hidratado e biodiesel de que tratam os arts. 116 a 122. | 0,24 | 1,0 | 1,24 | 8739 |
+| Passagens aéreas, rodoviárias e demais serviços de transporte de passageiros, inclusive tarifa de embarque e transporte internacional de passageiros efetuado por empresas nacionais. | 2,4 | 1,0 | 3,4 | 8850 |
+| Serviços prestados por bancos comerciais, bancos de investimento, bancos de desenvolvimento, caixas econômicas, sociedades de crédito, financiamento e investimento, sociedades de crédito imobiliário, e câmbio, distribuidoras de títulos e valores mobiliários, empresas de arrendamento mercantil, cooperativas de crédito, empresas de seguros privados e de capitalização e entidades abertas de previdência complementar;<br>Seguro saúde. | 2,4 | 1,0 | 3,4 | 6188 |
+| Serviços prestados por associações profissionais ou assemelhadas e cooperativas | 0,0 | 1,0 | 1,0 | 8863 |
+| Administração, locação ou cessão de bens imóveis, móveis e direitos de qualquer natureza;<br>Correio e telégrafos;<br>Factoring;<br>Intermediação de negócios;<br>Limpeza;<br>Locação de mão de obra;<br>Plano de saúde humano, veterinário ou odontológico com valores fixos por servidor, por empregado ou por animal;<br>Serviços de abastecimento de água;<br>Telefone;<br>Vigilância;<br>Demais serviços. | 4,8 | 1,0 | 5,8 | 6190 |
 
 ANEXO XI 
 
  DECLARAÇÃO A QUE SE REFEREM OS ARTS. 83, 85 E 136 - PESSOAS JURÍDICAS DE DIREITO PRIVADO
 
-Anexo XI
+Modelo de formulário, com o brasão da República, "MINISTÉRIO DA FAZENDA" e "Secretaria Especial da Receita Federal do Brasil".
+
+**COMPROVANTE ANUAL DE RETENÇÃO DE IR E CSLL**
+
+Ano Calendário: ____
+
+**1. FONTE PAGADORA**
+
+| NOME | CNPJ |
+| --- | --- |
+|  |  |
+
+**2. PESSOA JURÍDICA PRESTADORA DO SERVIÇO**
+
+| NOME | CNPJ |
+| --- | --- |
+|  |  |
+
+**3. RELAÇÃO DE PAGAMENTOS E RETENÇÕES**
+
+| MÊS DO PAGAMENTO | CÓDIGO DA RETENÇÃO | VALOR PAGO | VALOR RETIDO |
+| --- | --- | --- | --- |
+|  |  |  |  |
+
+**4. INFORMAÇÕES COMPLEMENTARES**
+
+(campo livre)
+
+**5. RESPONSÁVEL PELAS INFORMAÇÕES**
+
+| NOME | DATA | ASSINATURA |
+| --- | --- | --- |
+|  |  |  |
 
 ANEXO XII 
 
  DECLARAÇÃO A QUE SE REFERE O ART. 140 - ÓRGÃOS E ENTIDADES DO DISTRITO FEDERAL, DOS ESTADOS E DOS MUNICÍPIO
 
-Anexo XII
+Modelo de formulário, com o brasão da República, "MINISTÉRIO DA FAZENDA" e "Secretaria Especial da Receita Federal do Brasil".
+
+**COMPROVANTE ANUAL DE RETENÇÃO DE IR**
+
+(Lei nº 9.430, de 27 de dezembro de 1996, art. 64)
+
+Ano Calendário: ____
+
+**1. FONTE PAGADORA**
+
+| NOME | CNPJ |
+| --- | --- |
+|  |  |
+
+**2. PESSOA JURÍDICA FORNECEDORA DO BEM OU PRESTADORA DO SERVIÇO**
+
+| NOME | CNPJ |
+| --- | --- |
+|  |  |
+
+**3. RELAÇÃO DE PAGAMENTOS E RETENÇÕES**
+
+| MÊS DO PAGAMENTO | CÓDIGO DA RETENÇÃO | VALOR PAGO | VALOR RETIDO |
+| --- | --- | --- | --- |
+|  |  |  |  |
+
+**4. INFORMAÇÕES COMPLEMENTARES**
+
+(campo livre)
+
+**5. RESPONSÁVEL PELAS INFORMAÇÕES**
+
+| NOME | DATA | ASSINATURA |
+| --- | --- | --- |
+|  |  |  |
