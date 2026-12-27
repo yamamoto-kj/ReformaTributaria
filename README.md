@@ -323,7 +323,7 @@ Leis complementares do ICMS e do ISS, Decreto-Lei 406/1968 e resoluções do Sen
 | normas.leg.br | 12 | [link](https://normas.leg.br/?urn=urn:lex:br:federal:lei.complementar:1990-01-11;63) |
 | www2.camara.leg.br | 5 | [link](https://www2.camara.leg.br/legin/fed/ressen/1996/resolucao-95-13-dezembro-1996-394989-publicacaooriginal-1-pl.html) |
 
-### 11_ESTADOS_E_MUNICIPIOS (1496 arquivos)
+### 11_ESTADOS_E_MUNICIPIOS (1499 arquivos)
 
 Por UF: em 01_LEGISLACAO_ESTADUAL_DE_BASE, a legislação tributária estadual de base (lei do ICMS, RICMS e anexos, ITCMD, IPVA, processo administrativo); em 02_NORMAS_ESTADUAIS_DA_REFORMA, as normas estaduais da reforma; em 03_CAPITAL_<NOME>, a legislação municipal de base (código tributário, ISS, IPTU, ITBI) e as normas da reforma da capital. Regulamento em muitos arquivos fica em subpasta própria, na ordem do regulamento, com 00_INDICE.md
 
@@ -350,7 +350,7 @@ Por UF: em 01_LEGISLACAO_ESTADUAL_DE_BASE, a legislação tributária estadual d
 | legislacaoonline.sefaz.se.gov.br | 20 | [link](https://legislacaoonline.sefaz.se.gov.br/ICMS/Leis/1996/lei3796-96.pdf) |
 | legislacao.prefeitura.sp.gov.br | 7 | [link](https://legislacao.prefeitura.sp.gov.br/instrucao-normativa-secretaria-municipal-da-fazenda-sf-surem-7-de-30-de-julho-de-2026) |
 | fazenda.pbh.gov.br | 7 | [link](https://fazenda.pbh.gov.br/legislacao/formkey.asp?key=542) |
-| sistemas.sefaz.am.gov.br | 9 | [link](https://sistemas.sefaz.am.gov.br/get/Normas.do?metodo=viewDoc&uuidDoc=ac5497ab-4fbd-4bc8-a51b-32405f61dc30) |
+| sistemas.sefaz.am.gov.br | 13 | [link](https://sistemas.sefaz.am.gov.br/get/Normas.do?metodo=viewDoc&uuidDoc=ac5497ab-4fbd-4bc8-a51b-32405f61dc30) |
 | sapl.cmm.am.gov.br | 6 | [link](https://sapl.cmm.am.gov.br/media/sapl/public/normajuridica/2021/3137/lei_n_2833_de_20_dez_2021.pdf) |
 | sapl.boavista.rr.leg.br | 6 | [link](https://sapl.boavista.rr.leg.br/media/sapl/public/normajuridica/2021/3571/lei_complementar_no019-2021-exe-_dom_5539.pdf) |
 | antigo.sefa.pa.gov.br | 6 | [link](https://antigo.sefa.pa.gov.br/legislacao/interna/lei/lp1996_06017.pdf) |
@@ -417,7 +417,6 @@ Por UF: em 01_LEGISLACAO_ESTADUAL_DE_BASE, a legislação tributária estadual d
 | al.to.leg.br | 1 | [link](https://al.to.leg.br/arquivo/56502) |
 | belt.al.ce.gov.br | 1 | [link](https://belt.al.ce.gov.br/index.php/component/k2/item/download/8359_15b75377d39c8bc32dc0a3cabd2fb0f7) |
 | www.al.rs.gov.br | 1 | [link](https://www.al.rs.gov.br/filerepository/replegiscomp/Lei%20n%C2%BA%2014.742.pdf) |
-| sapl.al.am.leg.br | 1 | [link](https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2017/9755/9755_texto_integral.pdf) |
 | bancodeleis.alepa.pa.gov.br | 1 | [link](https://bancodeleis.alepa.pa.gov.br/arquivos/lei8315_2015_34348.pdf) |
 | (sem URL) | 1 |  |
 | legis.alepe.pe.gov.br | 1 | [link](https://legis.alepe.pe.gov.br/texto.aspx?tiponorma=1&numero=19362&complemento=0&ano=2026&tipo=) |
@@ -559,7 +558,7 @@ Em 27/12/2026 as 194 leis e decretos do acervo que têm página no Planalto fora
 
 ## Pendências conhecidas
 
-- 2409 de 2930 `.md` com URL têm original; faltam 521 (ver `status` no índice).
+- 2412 de 2933 `.md` com URL têm original; faltam 521 (ver `status` no índice).
 - Os `.md` ainda não foram comparados com o texto dos originais, e nem todas as páginas HTML baixadas foram conferidas.
 - Fora do acervo: anexos em PDF das INs RFB 1.234, 1.500, 1.585, 1.700, 2.161 e 2.345 e da Portaria MF 3.709; as regras do Ceará (Decreto 36.368/2024) e do Maranhão (RICMS, Anexo 50) sobre transferência entre lojas da mesma empresa, porque em 27/12/2026 o Diário Oficial do Ceará recusou o acesso e o portal da SEFAZ-MA não mostrou o texto; Portaria CGIBS 15/2026, que só nomeia a Comissão de Ética; LC 240/2026; Portarias RFB 555/2025 e 715/2026; Portaria CGSN 59/2026; Lei 5.900/1996 e RICMS de Alagoas (o site da SEFAZ-AL recusou a conexão em 26/12/2026); Resolução GSEFAZ 9/2025 do Amazonas (o site não respondeu em 26/12/2026); os 141 anexos do RICMS do Maranhão; o texto do RICMS da Bahia até 31/12/2020, com as notas das alterações mais antigas ([PDF oficial](http://mbusca.sefaz.ba.gov.br/DITRI/normas_complementares/decretos/decreto_2012_13780_ricms_texto.pdf)); a Resolução SEFAZ-RJ 720/2014 consolidada, em página com captcha; Guia Prático da EFD 3.2.5.
 - O site de normas da Receita abre por programa em `https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/<número interno>/visao/original` (ou `/vigente`), e os anexos em `.../ato/<número interno>/anexo/<idArquivoBinario>`, número que vem na resposta da visão. O número interno não é o do ato. O DOU (in.gov.br) redireciona o acesso automático.

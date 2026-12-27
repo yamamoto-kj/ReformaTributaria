@@ -4,7 +4,7 @@ norma: "Decreto nº 1.600, de 2026-11-18 (SE): Refis do ICMS de 2026"
 area: "ICMS: Estado SE"
 aplicacao_pratica: "Advocacia tributária (contencioso e consultivo), contabilidade e departamento fiscal, planejamento tributário, fisco, procuradoria e julgadores administrativos"
 otimizado_para_ia: true
-ementa: "Programa de recuperação fiscal do ICMS (Lei 10.069/2026): débitos de fatos geradores até 30/04/2026, com desconto de 95% em multas e juros à vista e de 85% a 65% em 2 a 84 parcelas. Adesão até 29/12/2026, pelo Decreto 1.629/2026."
+ementa: "Programa de recuperação fiscal do ICMS (Lei 10.069/2026): débitos de fatos geradores até 30/04/2026, com desconto de 95% em multas e juros à vista e de 85% a 65% em 2 a 84 parcelas. Dívida só de multa por obrigação acessória tem outros descontos: 80% à vista e de 70% a 50% em parcelas (art. 4º). Adesão até 29/12/2026, pelo Decreto 1.629/2026."
 orgao: "Governo do Estado de Sergipe (texto Sefaz-SE, Legislação Online)"
 ente: "Estado SE"
 fonte: "https://legislacaoonline.sefaz.se.gov.br/ICMS/Decretos/2026/dec01600-26.pdf"
