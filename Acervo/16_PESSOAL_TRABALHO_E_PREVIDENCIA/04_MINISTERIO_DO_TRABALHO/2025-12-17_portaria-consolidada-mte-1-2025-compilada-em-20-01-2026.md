@@ -9,6 +9,8 @@ fonte: "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/legislacao/portaria
 baixado_em: "2026-12-26"
 versao_texto: "compilada pelo MTE em 20/01/2026"
 situacao: "vigente"
+aviso:
+  - "**Falta uma mudança.** Desde 01/01/2027, a Portaria MTE nº 2.246, de 23/12/2026, inclui a licença-paternidade nos Anexos I (item 16), II (item 11) e III (item 10). Este texto, compilado em 20/01/2026, ainda não a traz (2026-12-23_portaria-mte-2246-2026-afastamentos-licenca-paternidade.md)."
 palavras_chave:
   - ctps digital
   - registro de empregados

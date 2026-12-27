@@ -122,6 +122,7 @@ Prazos dos documentos fiscais, com página, rejeição e se atingem o varejo: [c
 | 29/01 | MEI: último dia útil para optar pelo Simei | CGSN 190 |
 | 31/01 | Regulamento eleitoral do CGIBS (CNM/FNP) | LC227 |
 | Último dia útil de cada mês | Recolhimento do saldo estimado de CBS/IBS (débitos menos créditos) do mês anterior, de jan a out/2027 | AC 15 |
+| **01/02** | **ICMS-ST: São Paulo deixa ou reduz os acordos de materiais de construção, alimentos, eletrônicos e eletrodomésticos com vários estados** | Protocolos ICMS 129 a 153 e 156/2026 (Despacho 57) |
 | 01/02 | Novos valores do ICMS monofásico de combustíveis | Conv. ICMS 127 e 128/2026 |
 | **02/02 (01/03 pela decisão do STF)** | **Imposto Seletivo passa a produzir efeitos (NF-e e NFC-e: campos em teste desde 25/01)** | Lei 15.588 art. 40, III; NT 2026.013 |
 | 15/02 | DeRE: 1ª entrega dos eventos D-1121 e D-2102 | AC 7 |
@@ -145,6 +146,7 @@ Prazos dos documentos fiscais, com página, rejeição e se atingem o varejo: [c
 | 31/05 | Executivo envia o projeto das alíquotas do IS de 2028 | Lei 15.588 art. 31 |
 | 30/06 | Fim da dispensa de habilitação à suspensão de CBS/IBS no drawback | AC 17 |
 | 30/06 | Limite para apurar o crédito presumido de CBS sobre o estoque (uso em 12 parcelas) | LC art. 381; RCBS art. 607 |
+| 01/07 | ICMS-ST: Rio Grande do Sul deixa os acordos de perfumaria, higiene e cosméticos e de aparelho de barbear e isqueiro | Despachos CONFAZ 37 e 62/2026 |
 | 31/07 | Alíquota de referência de 2028: RFB envia a proposta ao TCU (ciclo anual) | LC art. 349 |
 | 01/09 | NF-e: GTIN do Grupo V conferido no cadastro, só na venda de produção própria | NT 2021.003 v1.50 |
 | Setembro | Simples: opção anual e opção semestral do regime regular (janeiro) | LC arts. 517; LC 123 arts. 13 e 16 |
@@ -261,14 +263,14 @@ Notas técnicas, informes técnicos, tabelas (cClassTrib, alíquotas, crédito p
 | normasinternet2.receita.fazenda.gov.br | 1 | [link](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/145343/visao/original) |
 | compilação própria | 3 | [calendário de prazos até 31/12/2027](Acervo/05_DOCUMENTOS_FISCAIS_ELETRONICOS/03_TABELAS_E_ANEXOS_TECNICOS/2026-12-26_calendario-de-prazos-dos-documentos-fiscais-ate-2027-12.md); [prazo de cancelamento da NFC-e por UF](Acervo/05_DOCUMENTOS_FISCAIS_ELETRONICOS/03_TABELAS_E_ANEXOS_TECNICOS/2026-12-26_tabela-prazo-de-cancelamento-da-nfc-e-por-uf.md); [regras de validação facultativas por UF](Acervo/05_DOCUMENTOS_FISCAIS_ELETRONICOS/03_TABELAS_E_ANEXOS_TECNICOS/2026-12-26_tabela-regras-de-validacao-facultativas-por-uf.md), com as listas de cada estado em [regras-facultativas-por-uf](Acervo/05_DOCUMENTOS_FISCAIS_ELETRONICOS/03_TABELAS_E_ANEXOS_TECNICOS/regras-facultativas-por-uf/) |
 
-### 06_CONFAZ (91 arquivos)
+### 06_CONFAZ (95 arquivos)
 
-Ajustes Sinief, atos Cotepe, atos normativos e convênios do CONFAZ ligados à reforma
+Ajustes Sinief, atos Cotepe, atos normativos e convênios do CONFAZ ligados à reforma. Os protocolos de substituição tributária não estão no acervo, salvo os que mudam em 2027 publicados pelos Despachos 57 e 60/2026
 
 | Origem | Arquivos | Exemplo |
 |---|---:|---|
-| www.confaz.fazenda.gov.br | 88 | [link](https://www.confaz.fazenda.gov.br/legislacao/atos/2023-1/ato-cotepe-icms-184-23) |
-| www.in.gov.br | 3 | [link](https://www.in.gov.br/web/dou/-/ato-cotepe/icms-n-9-de-24-de-janeiro-de-2024-539623927) |
+| www.confaz.fazenda.gov.br | 89 | [link](https://www.confaz.fazenda.gov.br/legislacao/atos/2023-1/ato-cotepe-icms-184-23) |
+| www.in.gov.br | 6 | [link](https://www.in.gov.br/web/dou/-/ato-cotepe/icms-n-9-de-24-de-janeiro-de-2024-539623927) |
 
 ### 07_SIMPLES_NACIONAL (64 arquivos)
 
@@ -495,7 +497,7 @@ Leis federais alteradas ou revogadas pela reforma que não estão nas pastas 08 
 | www2.camara.leg.br | 1 | [link](https://www2.camara.leg.br/legin/fed/medpro/2001/medidaprovisoria-2158-35-24-agosto-2001-390566-normaatualizada-pe.html) |
 | www.planalto.gov.br | 2 | [link](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp224.htm) |
 
-### 16_PESSOAL_TRABALHO_E_PREVIDENCIA (116 arquivos)
+### 16_PESSOAL_TRABALHO_E_PREVIDENCIA (117 arquivos)
 
 Obrigações de pessoal: manuais, leiautes e schemas do eSocial, da DCTFWeb e da EFD-Reinf, imposto de renda na folha, FGTS Digital, consignado em folha, acesso digital à Receita, DET, transparência salarial, seguro-desemprego, Portaria 671 (registro de ponto) e demais atos do Ministério do Trabalho, 11 normas regulamentadoras de segurança e saúde, CLT e leis de base, e a Emenda Constitucional 141/2026 (jornada de 42 e 40 horas). Comece pelo [índice](Acervo/16_PESSOAL_TRABALHO_E_PREVIDENCIA/00_INDICE.md), que traz versão, vigência, fonte, o que muda em 2027 e o que ainda falta. Os prazos estão no [calendário](Acervo/05_DOCUMENTOS_FISCAIS_ELETRONICOS/03_TABELAS_E_ANEXOS_TECNICOS/2026-12-26_calendario-de-prazos-dos-documentos-fiscais-ate-2027-12.md#prazos-de-pessoal).
 
@@ -504,7 +506,7 @@ Obrigações de pessoal: manuais, leiautes e schemas do eSocial, da DCTFWeb e da
 | www.gov.br | 63 | [link](https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/mos-s-1-3-consolidada-ate-a-no-s-1-3-13-2026.pdf) |
 | www.planalto.gov.br | 23 | [link](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm) |
 | sped.rfb.gov.br | 11 | [link](http://sped.rfb.gov.br/arquivo/download/7894) |
-| www.in.gov.br | 11 | [link](https://www.in.gov.br/en/web/dou/-/portaria-mte-n-240-de-29-de-fevereiro-de-2024-546047596) |
+| www.in.gov.br | 12 | [link](https://www.in.gov.br/en/web/dou/-/portaria-mte-n-240-de-29-de-fevereiro-de-2024-546047596) |
 | noticias.stf.jus.br | 2 | [link](https://noticias.stf.jus.br/postsnoticias/stf-mantem-regra-de-transicao-para-implementacao-da-jornada-5x2/) |
 | normasinternet2.receita.fazenda.gov.br | 2 | [link](https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/122177/visao/multivigente) |
 | det.sit.trabalho.gov.br | 1 | [link](https://det.sit.trabalho.gov.br/manual/) |
@@ -551,7 +553,7 @@ Em 27/12/2026 as 194 leis e decretos do acervo que têm página no Planalto fora
 
 ## Pendências conhecidas
 
-- 2368 de 2889 `.md` com URL têm original; faltam 521 (ver `status` no índice).
+- 2368 de 2894 `.md` com URL têm original; faltam 526 (ver `status` no índice).
 - Os `.md` ainda não foram comparados com o texto dos originais, e nem todas as páginas HTML baixadas foram conferidas.
 - Fora do acervo: anexos em PDF das INs RFB 1.234, 1.500, 1.585, 1.700, 2.161 e 2.345 e da Portaria MF 3.709; as regras do Ceará (Decreto 36.368/2024) e do Maranhão (RICMS, Anexo 50) sobre transferência entre lojas da mesma empresa, porque em 27/12/2026 o Diário Oficial do Ceará recusou o acesso e o portal da SEFAZ-MA não mostrou o texto; Portaria CGIBS 15/2026, que só nomeia a Comissão de Ética; LC 240/2026; Portarias RFB 555/2025 e 715/2026; Portaria CGSN 59/2026; Lei 5.900/1996 e RICMS de Alagoas (o site da SEFAZ-AL recusou a conexão em 26/12/2026); Resolução GSEFAZ 9/2025 do Amazonas (o site não respondeu em 26/12/2026); os 141 anexos do RICMS do Maranhão; o texto do RICMS da Bahia até 31/12/2020, com as notas das alterações mais antigas ([PDF oficial](http://mbusca.sefaz.ba.gov.br/DITRI/normas_complementares/decretos/decreto_2012_13780_ricms_texto.pdf)); a Resolução SEFAZ-RJ 720/2014 consolidada, em página com captcha; Guia Prático da EFD 3.2.5.
 - O site de normas da Receita abre por programa em `https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/<número interno>/visao/original` (ou `/vigente`), e os anexos em `.../ato/<número interno>/anexo/<idArquivoBinario>`, número que vem na resposta da visão. O número interno não é o do ato. O DOU (in.gov.br) redireciona o acesso automático.
