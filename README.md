@@ -527,7 +527,7 @@ O que nos originais é imagem (fluxo, fórmula, tabela colada, modelo de impress
 
 As tabelas que a conversão antiga tinha desmanchado em linhas soltas foram refeitas a partir do PDF.
 
-Em 26/12/2026, a comparação de cada tabela com o PDF achou outro defeito em 154 documentos, 147 da pasta 05 e 7 da 16: a linha com o código traz só o começo da regra, e a exceção, a condição ou o valor fica nas linhas de baixo. Nenhuma palavra se perdeu. Cada um tem no alto o aviso **"Tabelas: leia no PDF"**, com as páginas; o aviso sai quando as tabelas forem refeitas. Nos CT-e e MDF-e a verificação não enxerga todas as tabelas: leia sempre no PDF; por isso, outros 5 levam o aviso sem defeito achado. A pasta `Nao vigentes/` não foi verificada.
+Em 26/12/2026, a comparação de cada tabela com o PDF achou outro defeito em 154 documentos, 147 da pasta 05 e 7 da 16 (três já refeitos: NT 2025.002, NT 2026.011 e NT 2018.004): a linha com o código traz só o começo da regra, e a exceção, a condição ou o valor fica nas linhas de baixo. Nenhuma palavra se perdeu. Cada um dos que faltam tem no alto o aviso **"Tabelas: leia no PDF"**, com as páginas; o aviso sai quando as tabelas forem refeitas. Nos refeitos, "(continuação)" depois do código marca a regra que vem da página anterior, e "Tabela dentro de" diz de qual regra é a tabela; essas palavras não estão no original. Nos CT-e e MDF-e a verificação não enxerga todas as tabelas: leia sempre no PDF; por isso, outros 5 levam o aviso sem defeito achado. A pasta `Nao vigentes/` não foi verificada.
 
 ## Pendências conhecidas
 
