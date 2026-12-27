@@ -20,6 +20,8 @@ palavras_chave:
 
 # Lei Complementar (Codigo Tributario Municipal) nº 285, de 2013-10-31 (palmas-to)
 
+> **Texto riscado.** O que o PDF original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 27/12/2026 comparando com o PDF.
+
 PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS LEI COMPLEMENTAR No 285, DE 31 DE OUTUBRO DE 2013. Institui o novo Código Tributário do Município de Palmas – TO e adota outras providências. A CÂMARA MUNICIPAL DE PALMAS aprova:
 
 **Art. 1o** Esta Lei Complementar institui o Código Tributário do Município de Palmas – TO.
@@ -152,7 +154,7 @@ Seção IV Do Lançamento
 
 **§ 1o** Os contribuintes farão jus aos seguintes descontos, cumulativos:
 
-I – 20% (vinte por cento) do valor do imposto, quando houver o pagamento de uma só vez, até a data do vencimento;
+~~I – 20% (vinte por cento) do valor do imposto, quando houver o pagamento de uma só vez, até a data do vencimento;~~
 
 I - 10% (dez por cento) do valor do imposto, quando houver o pagamento de uma só vez, até a data do vencimento; (Redação dada pela Lei Complementar nº 380, de 7 de julho de 2017.)
 
@@ -294,15 +296,15 @@ PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS
 
 **Art. 29.** Contribuinte do imposto é:
 
-I – o adquirente ou cessionário do bem ou direito, quando o adquirente ou cessionário não for imune ao imposto;
+~~I – o adquirente ou cessionário do bem ou direito, quando o adquirente ou cessionário não for imune ao imposto;~~
 
 I - o adquirente ou cessionário do bem ou direito, ressalvadas as garantias previstas no art.150 da Constituição Federal. (Redação dada pela Lei Complementar nº 366, de 7 de fevereiro de 2017.)
 
-II – o alienante ou cedente do bem ou direito, quando o adquirente ou cessionário for imune ao imposto; (Revogado pela Lei Complementar nº 366, de 7 de fevereiro de 2017.)
+~~II – o alienante ou cedente do bem ou direito, quando o adquirente ou cessionário for imune ao imposto;~~ (Revogado pela Lei Complementar nº 366, de 7 de fevereiro de 2017.)
 
 III – cada um dos permutantes, no caso de permuta.
 
-**Parágrafo único.** Quando um dos permutantes for imune ao imposto, o outro permutante responderá pelo tributo devido em toda a operação. (Revogado pela Lei Complementar nº 366, de 7 de fevereiro de 2017.)
+~~**Parágrafo único.** Quando um dos permutantes for imune ao imposto, o outro permutante responderá pelo tributo devido em toda a operação.~~ (Revogado pela Lei Complementar nº 366, de 7 de fevereiro de 2017.)
 
 **Art. 30.** Respondem solidariamente pelo imposto:
 
@@ -412,11 +414,11 @@ III – apresentar relatório mensal de escrituras públicas ou de transcriçõe
 
 I – pela prática de qualquer ato de transmissão sem o pagamento do imposto, apurada em ação fiscal ou denunciada após seu início, 100% (cem por cento) do valor do imposto devido;
 
-II – pela omissão, erro ou falsidade na declaração acerca dos bens ou direitos transmitidos, assim como pela apresentação de documentos falsos, no todo ou em parte, apurada em ação fiscal ou denunciada após seu início,20% (duzentos por cento) do valor do imposto devido;
+~~II – pela omissão, erro ou falsidade na declaração acerca dos bens ou direitos transmitidos, assim como pela apresentação de documentos falsos, no todo ou em parte, apurada em ação fiscal ou denunciada após seu início,20% (duzentos por cento) do valor do imposto devido;~~
 
 II - pela omissão, erro ou falsidade na declaração acerca dos bens ou direitos transmitidos, assim como pela apresentação de documentos falsos, no todo ou em parte, apurada em ação fiscal ou denunciada após seu início, 200% (duzentos por cento) do valor do imposto devido; (Redação dada pela Lei Complementar nº 319, de 6 de julho de 2015.)
 
-III – pelo falta da transcrição do inteiro teor do pagamento do imposto no instrumento específico, apurada em ação fiscal ou denunciada após seu início,5% (cinquenta por cento) do valor do imposto devido;
+~~III – pelo falta da transcrição do inteiro teor do pagamento do imposto no instrumento específico, apurada em ação fiscal ou denunciada após seu início,5% (cinquenta por cento) do valor do imposto devido;~~
 
 III - pela falta da transcrição do inteiro teor do pagamento do imposto no instrumento específico, apurada em ação fiscal ou denunciada após seu início, 50% (cinquenta por cento) do valor do imposto devido. (Redação dada pela Lei Complementar nº 319, de 6 de julho de 2015.)
 
@@ -462,7 +464,7 @@ III – o valor intermediado no mercado de títulos e valores mobiliários, o va
 
 **Parágrafo único.** Não se enquadram no dispositivo do inciso I deste artigo os serviços desenvolvidos no Brasil, cujo resultado aqui se verifique, ainda que o pagamento seja feito por residente no exterior.
 
-**Art. 44.** O serviço considera-se prestado e o imposto devido no local do estabelecimento prestador ou, na falta do estabelecimento, no local do domicílio do prestador, exceto nas hipóteses previstas nos incisos I a XX deste artigo, quando o imposto será devido no local:
+~~**Art. 44.** O serviço considera-se prestado e o imposto devido no local do estabelecimento prestador ou, na falta do estabelecimento, no local do domicílio do prestador, exceto nas hipóteses previstas nos incisos I a XX deste artigo, quando o imposto será devido no local:~~
 
 **Art. 44.** O serviço considera-se prestado, e o imposto, devido, no local do estabelecimento prestador ou, na falta do estabelecimento, no local do domicílio do prestador, exceto nas hipóteses previstas a seguir, quando o imposto será devido no local: (Redação dada pela Lei Complementar nº 385, de 19 de julho de 2017.)
 
@@ -488,7 +490,7 @@ VIII – da execução da decoração e jardinagem, do corte e poda de árvores,
 
 IX – do controle e tratamento do efluente de qualquer natureza e de agentes físicos, químicos e biológicos, no caso dos serviços descritos no subitem 7.12 da lista de serviços da lista do Anexo II desta Lei Complementar;
 
-X – do florestamento, reflorestamento, semeadura, adubação e congêneres, no caso dos serviços descritos no subitem 7.16 da lista de serviços da lista do Anexo II desta Lei Complementar;
+~~X – do florestamento, reflorestamento, semeadura, adubação e congêneres, no caso dos serviços descritos no subitem 7.16 da lista de serviços da lista do Anexo II desta Lei Complementar;~~
 
 X - do florestamento, reflorestamento, semeadura, adubação, reparação de solo, plantio, silagem, colheita, corte, descascamento de árvores, silvicultura, exploração florestal e serviços congêneres indissociáveis da formação, manutenção e colheita de florestas para quaisquer fins e por quaisquer meios; (Redação dada pela Lei Complementar nº 385, de 19 de julho de 2017.)
 
@@ -498,7 +500,7 @@ XII – da limpeza e dragagem, no caso dos serviços descritos no subitem 7.18 d
 
 XIII – onde o bem estiver guardado ou estacionado, no caso dos serviços descritos no subitem 11.01 da lista de serviços da lista do Anexo II desta Lei Complementar;
 
-XIV – dos bens ou do domicílio das pessoas vigiados, segurados ou monitorados, no caso dos serviços descritos no subitem 11.02 da lista de serviços da lista do Anexo II desta Lei Complementar;
+~~XIV – dos bens ou do domicílio das pessoas vigiados, segurados ou monitorados, no caso dos serviços descritos no subitem 11.02 da lista de serviços da lista do Anexo II desta Lei Complementar;~~
 
 XIV - dos bens, dos semoventes ou do domicílio das pessoas, vigiados, segurados ou monitorados, no caso dos serviços descritos no subitem 11.02 da lista de serviços do Anexo II desta Lei Complementar; (Redação dada pela Lei Complementar nº 385, de 19 de julho de 2017.)
 
@@ -508,7 +510,7 @@ PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS
 
 XVI – da execução dos serviços de diversão, lazer, entretenimento e congêneres, no caso dos serviços descritos nos subitens do item 12, exceto o 12.13, da lista de serviços da lista do Anexo II desta Lei Complementar;
 
-XVII – do Município onde está sendo executado o transporte, no caso dos serviços descritos pelo subitem 16.01 da lista de serviços da lista do Anexo II desta Lei Complementar;
+~~XVII – do Município onde está sendo executado o transporte, no caso dos serviços descritos pelo subitem 16.01 da lista de serviços da lista do Anexo II desta Lei Complementar;~~
 
 XVII - do Município onde está sendo executado o transporte, no caso dos serviços descritos pelo item 16 da lista de serviços do Anexo II desta Lei Complementar; (Redação dada pela Lei Complementar nº 385, de 19 de julho de 2017.)
 
@@ -522,7 +524,7 @@ XXI - do domicílio do tomador dos serviços dos subitens 4.22, 4.23 e 5.09 da l
 
 XXII - do domicílio do tomador do serviço no caso dos serviços prestados pelas administradoras de cartão de crédito ou débito e demais descritos no subitem 15.01 da lista de serviços do Anexo II desta Lei Complementar; (Incluído pela Lei Complementar nº 385, de 19 de julho de 2017.)
 
-XXIII - do domicílio do tomador dos serviços dos subitens 10.04 e 15.09 da lista de serviços do Anexo II desta Lei Complementar. (Incluído pela Lei Complementar nº 385, de 19 de julho de 2017.)
+~~XXIII - do domicílio do tomador dos serviços dos subitens 10.04 e 15.09 da lista de serviços do Anexo II desta Lei Complementar. (Incluído pela Lei Complementar nº 385, de 19 de julho de 2017.)~~
 
 XXIII - do domicílio do tomador do serviço do subitem 15.09 da lista de serviços do Anexo II a esta Lei Complementar. (Redação dada pela Lei Complementar n° 418, de 29 de setembro de 2021.)
 
@@ -686,7 +688,7 @@ b) nos itens 1, 2, 3 (exceto o subitem 3.04), 4 a 6, 8 a 10, 13 a 15, 17 (exceto
 
 XXIII - a pessoa jurídica tomadora ou intermediária de serviços, ainda que imune ou isenta, na hipótese prevista no § 4º do art. 44 desta Lei Complementar. (Incluído pela Lei Complementar nº 385, de 19 de julho de 2017.)
 
-**§ 1º** No caso dos serviços descritos nos subitens 10.04 e 15.09 da lista de serviços do Anexo II desta Lei Complementar, o valor do imposto é devido ao Município declarado como domicílio tributário da pessoa jurídica ou física tomadora do serviço, conforme informação prestada por este. (Incluído pela Lei Complementar nº 385, de 19 de julho de 2017.) (Revogado pela Lei Complementar n° 418, de 29 de setembro de 2021.)
+~~**§ 1º** No caso dos serviços descritos nos subitens 10.04 e 15.09 da lista de serviços do Anexo II desta Lei Complementar, o valor do imposto é devido ao Município declarado como domicílio tributário da pessoa jurídica ou física tomadora do serviço, conforme informação prestada por este. (Incluído pela Lei Complementar nº 385, de 19 de julho de 2017.)~~ (Revogado pela Lei Complementar n° 418, de 29 de setembro de 2021.)
 
 **§ 2º** No caso dos serviços prestados pelas administradoras de cartão de crédito e débito, descritos no subitem 15.01 da lista de serviços do Anexo II desta Lei Complementar, os terminais eletrônicos ou as máquinas das operações efetivadas deverão ser registrados no local do domicílio do tomador do serviço. (Incluído pela Lei Complementar nº 385, de 19 de julho de 2017.)
 
@@ -748,7 +750,7 @@ II – se tratar de estabelecimento ou atividade de caráter temporário ou tran
 
 III – se tratar de estabelecimento de rudimentar organização;
 
-IV – ocorrer a solidariedade dos proprietários de obras pelo imposto devido pelos construtores ou empreiteiros, na forma regulamentar.
+~~IV – ocorrer a solidariedade dos proprietários de obras pelo imposto devido pelos construtores ou empreiteiros, na forma regulamentar.~~
 
 IV - os pagamentos realizados pelo prestador a terceiros credenciados, em decorrência da execução dos serviços previstos nos subitens 4.22 e 4.23 da lista do Anexo II desta Lei Complementar, tais como: hospitais, clínicas, laboratórios, ambulatórios, prontos socorros, casas de saúde e de recuperação, bancos de sangue, de pele, de olhos, de sêmen e congêneres, médicos e demais profissionais da saúde, desde que os pagamentos sejam efetuados a fornecedores e/ou prestadores sujeitos à tributação do ISSQN que prestem serviços descritos nos demais subitens do item 4 da lista do mesmo Anexo, devidamente declarados e comprovados na forma regulamentar, limitados à 60% (sessenta por cento) da base de cálculo do imposto. (Redação dada pela Lei Complementar nº 402, de 20 de dezembro de 2018.)
 
@@ -760,7 +762,7 @@ PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS
 
 **Art. 57.** A alíquota do imposto a ser aplicada sobre a base de cálculo dos serviços constantes na lista do Anexo II desta Lei Complementar, exceto nas hipóteses de contribuintes sujeitos a alíquotas fixas, é de:
 
-I – 2% (dois por cento) para os serviços de transporte coletivo municipal urbano de passageiros, em relação às tarifas; (Revogado pela Lei Complementar nº 300, de 30 de julho de 2014.)
+~~I – 2% (dois por cento) para os serviços de transporte coletivo municipal urbano de passageiros, em relação às tarifas;~~ (Revogado pela Lei Complementar nº 300, de 30 de julho de 2014.)
 
 II – 3 % (três por cento) para os serviços de hospedagem, previsto no item 9.01;
 
@@ -826,7 +828,7 @@ II – optar pelo pagamento do imposto em parcela única, com o desconto de 10% 
 
 **§ 2o** Os órgãos municipais, estaduais e federais dos poderes executivo, legislativo e judiciário, inclusive suas autarquias e fundações, poderão utilizar o regime de caixa para recolher o imposto devido por responsabilidade tributária de retenção na fonte ou solidariedade. Seção VI Das Isenções
 
-**Art. 62.** São isentos do imposto os contribuintes que atuarem como prestadores ambulantes de serviços.
+~~**Art. 62.** São isentos do imposto os contribuintes que atuarem como prestadores ambulantes de serviços.~~
 
 **Art. 62.** São isentos do imposto: (Redação dada pela Lei Complementar nº 300, de 30 de julho de 2014.)
 
@@ -850,7 +852,7 @@ IV – solicitarem a baixa permanente ou suspensão de sua inscrição, conforme
 
 I – manterem escrita fiscal destinada ao registro dos serviços, ainda que isentos ou imunes;
 
-II – emitirem nota fiscal de serviços, se pessoa jurídica;
+~~II – emitirem nota fiscal de serviços, se pessoa jurídica;~~
 
 II - emitirem nota fiscal eletrônica de serviços, sejam prestadores de serviços pessoas físicas ou pessoas jurídicas; (Redação dada pela Lei Complementar nº 362, de 30 de dezembro de 2016.)
 
@@ -1208,11 +1210,11 @@ III – a testada do terreno para os lotes vagos.
 
 I – imóveis edificados:
 
-a) residenciais, a 7% (sete por cento) de 1 (uma) UFIP por metro cúbico construído;
+~~a) residenciais, a 7% (sete por cento) de 1 (uma) UFIP por metro cúbico construído;~~
 
 a) residenciais, a 12,25% (doze vírgula vinte e cinco por cento) de 1 (uma) UFIP por metro cúbico construído; (Redação dada pela Lei Complementar nº 387, de 19 de julho de 2017.)
 
-b) não residenciais que produzam resíduos comuns, a 6% (seis por cento) de 1 (uma) UFIP por metro cúbico construído;
+~~b) não residenciais que produzam resíduos comuns, a 6% (seis por cento) de 1 (uma) UFIP por metro cúbico construído;~~
 
 41
 
@@ -1220,11 +1222,11 @@ PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS
 
 b) não residenciais que produzam resíduos comuns, a 10,50% (dez vírgula cinquenta por cento) de 1 (uma) UFIP por metro cúbico construído; (Redação dada pela Lei Complementar nº 387, de 19 de julho de 2017.)
 
-c) não residenciais que produzam resíduos hospitalares e congêneres, a 10% (dez por cento) da UFIP por metro cúbico construído.
+~~c) não residenciais que produzam resíduos hospitalares e congêneres, a 10% (dez por cento) da UFIP por metro cúbico construído.~~
 
 c) não residenciais que produzam resíduos hospitalares e congêneres, a 17,50% (dezessete vírgula cinquenta por cento) da UFIP por metro cúbico construído; (Redação dada pela Lei Complementar nº 387, de 19 de julho de 2017.)
 
-II – imóveis não edificados, a 100% (cem por cento) de 1 (uma) UFIP por metro linear da testada.
+~~II – imóveis não edificados, a 100% (cem por cento) de 1 (uma) UFIP por metro linear da testada.~~
 
 II - imóveis não edificados, a 175,00% (cento e setenta e cinco por cento) de 1 (uma) UFIP por metro linear da testada. (Redação dada pela Lei Complementar nº 387, de 19 de julho de 2017.)
 
@@ -1250,7 +1252,7 @@ I – no caso da Taxa de Coleta de Lixo, nos prazos definidos em calendário fis
 
 II – no caso das Taxas de Expediente e Serviços Diversos, anteriormente à prestação do serviço.
 
-**§ 1o** Os contribuintes farão jus ao desconto de 20% (vinte por cento) do valor da Taxa de Coleta de Lixo, quando houver o pagamento de uma só vez, até a data do vencimento.
+~~**§ 1o** Os contribuintes farão jus ao desconto de 20% (vinte por cento) do valor da Taxa de Coleta de Lixo, quando houver o pagamento de uma só vez, até a data do vencimento.~~
 
 **§ 1º** Os contribuintes farão jus ao desconto de 10% (dez por cento) do valor da Taxa de Coleta de Lixo, quando houver o pagamento de uma só vez, até a data do vencimento. (Redação dada pela Lei Complementar nº 380, de 7 de julho de 2017.)
 
@@ -1406,19 +1408,19 @@ II – para os contribuintes detentores de imóveis edificados, mensalmente, no 
 
 Do Pagamento
 
-**Art. 117.** O valor da contribuição, no caso de imóveis não edificados, será cobrado na forma e prazos definidos em calendário fiscal a ser expedido pelo Chefe do Poder Executivo, permitido seu parcelamento em até 3 (três) vezes.
+~~**Art. 117.** O valor da contribuição, no caso de imóveis não edificados, será cobrado na forma e prazos definidos em calendário fiscal a ser expedido pelo Chefe do Poder Executivo, permitido seu parcelamento em até 3 (três) vezes.~~
 
-**Parágrafo único.** O parcelamento previsto no caput deste artigo aplica-se exclusivamente para os imóveis não edificados.
+~~**Parágrafo único.** O parcelamento previsto no caput deste artigo aplica-se exclusivamente para os imóveis não edificados.~~
 
 **Art. 117.** O valor da contribuição, no caso de imóveis não edificados e unidades consumidoras não vinculadas à concessionária de distribuição de energia elétrica do Município de Palmas, será cobrado na forma e prazos definidos em calendário fiscal a ser expedido pelo Chefe do Poder Executivo, permitido seu parcelamento. (Redação dada pela Lei Complementar nº 363, de 30 de dezembro de 2016.)
 
 **Parágrafo único.** O parcelamento previsto no caput deste artigo será realizado nas mesmas condições do IPTU. (Redação dada pela Lei Complementar nº 363, de 30 de dezembro de 2016.)
 
-**Art. 118.** Em se tratando de imóveis edificados, o valor da contribuição será pago na mesma data de vencimento da fatura de energia elétrica da unidade consumidora.
+~~**Art. 118.** Em se tratando de imóveis edificados, o valor da contribuição será pago na mesma data de vencimento da fatura de energia elétrica da unidade consumidora.~~
 
 **Art. 118.** Em se tratando de imóveis edificados com unidades consumidoras vinculadas à concessionária de distribuição de energia elétrica do Município de Palmas, o valor da contribuição será arrecadado pela referida concessionária na mesma data de vencimento da fatura de energia elétrica da unidade consumidora e repassado aos cofres do Município até o dia 20 (vinte) do mês subsequente ao da arrecadação. (Redação dada pela Lei Complementar nº 363, de 30 de dezembro de 2016.)
 
-**Art. 119.** Fica o Poder Executivo autorizado a celebrar contrato com a concessionária de energia elétrica para arrecadação da contribuição, em relação aos imóveis edificados.
+~~**Art. 119.** Fica o Poder Executivo autorizado a celebrar contrato com a concessionária de energia elétrica para arrecadação da contribuição, em relação aos imóveis edificados.~~
 
 **Art. 119.** Fica a concessionária de distribuição de energia elétrica do Município de Palmas obrigada a informar, na forma regulamentar: (Redação dada pela Lei Complementar nº 363, de 30 de dezembro de 2016.)
 
@@ -1588,13 +1590,13 @@ III – ato de lavratura de instrumento público de transmissão ou de registro 
 
 IV – baixa cadastral.
 
-**Parágrafo único.** A Certidão Negativa de Débitos poderá ser substituída pela Certidão Positiva de Débitos com Efeito de Negativa nos seguintes casos:
+~~**Parágrafo único.** A Certidão Negativa de Débitos poderá ser substituída pela Certidão Positiva de Débitos com Efeito de Negativa nos seguintes casos:~~
 
-I – inscrição, alteração cadastral e suspensão, inclusive dos sócios;
+~~I – inscrição, alteração cadastral e suspensão, inclusive dos sócios;~~
 
-II – autorização de impressão de documentos fiscais;
+~~II – autorização de impressão de documentos fiscais;~~
 
-III – realização de contratação com o Poder Público Municipal, de qualquer espécie, inclusive convênios, concessões e permissões, assim como quando dos pagamentos deles decorrentes.
+~~III – realização de contratação com o Poder Público Municipal, de qualquer espécie, inclusive convênios, concessões e permissões, assim como quando dos pagamentos deles decorrentes.~~
 
 **Parágrafo único.** Para fins do disposto no caput deste artigo, tem o mesmo efeito da negativa a certidão em que conste a existência de créditos não vencidos, em
 
@@ -1662,29 +1664,29 @@ RAIMUNDO RÊGO DE NEGREIROS
 
 Prefeito de Palmas em exercício
 
-ANEXO I À LEI COMPLEMENTAR No 285, DE 31 DE OUTUBRO DE 2013.
+~~ANEXO I À LEI COMPLEMENTAR No 285, DE 31 DE OUTUBRO DE 2013.~~
 
-ALÍQUOTAS DO IPTU
+~~ALÍQUOTAS DO IPTU~~
 
-| OCUPAÇÃO/TIPO DO IMÓVEL | VALOR VENAL – EM UFIP | ALÍQUOTA % |
+| ~~OCUPAÇÃO/TIPO DO IMÓVEL~~ | ~~VALOR VENAL – EM UFIP~~ | ~~ALÍQUOTA~~ % |
 | --- | --- | --- |
-| Edificados Residenciais | Até 8.600,01 | 0,25 |
-|  | De 8.600,01 a 17.200 | 0,30 |
-|  | De 17.200,01 a 34.400 | 0,35 |
-|  | De 34.400,01 a 68.800 | 0,40 |
-|  | Acima de 68.800 | 0,50 |
-| Edificados Comerciais | Até 12.900 | 0,40 |
-|  | De 12.900,01 a 25.800 | 0,50 |
-|  | De 25,80,01 a 51.600 | 0,60 |
-|  | De 51.600,01 a 103.200 | 0,70 |
-|  | Acima de 103.200 | 0,80 |
-| Vagos | Até 6.450 | 1,50 |
-|  | De 6.450,01 a 12.900 | 1,75 |
-|  | De 12.900,01 a 25.800 | 2,00 |
-|  | De 25.800,01 a 51.600 | 2,25 |
-|  | Acima de 51.600 | 2,50 |
-| Chácaras |  | 3,00 |
-| Glebas não parceladas (sem loteamento aprovado) |  | 5,00 |
+| ~~Edificados Residenciais~~ | ~~Até 8.600,01~~ | ~~0,25~~ |
+|  | ~~De 8.600,01 a 17.200~~ | ~~0,30~~ |
+|  | ~~De 17.200,01 a 34.400~~ | ~~0,35~~ |
+|  | ~~De 34.400,01 a 68.800~~ | ~~0,40~~ |
+|  | ~~Acima de 68.800~~ | ~~0,50~~ |
+| ~~Edificados Comerciais~~ | ~~Até 12.900~~ | ~~0,40~~ |
+|  | ~~De 12.900,01 a 25.800~~ | ~~0,50~~ |
+|  | ~~De 25,80,01 a 51.600~~ | ~~0,60~~ |
+|  | ~~De 51.600,01 a 103.200~~ | ~~0,70~~ |
+|  | ~~Acima de 103.200~~ | ~~0,80~~ |
+| ~~Vagos~~ | ~~Até 6.450~~ | ~~1,50~~ |
+|  | ~~De 6.450,01 a 12.900~~ | ~~1,75~~ |
+|  | ~~De 12.900,01 a 25.800~~ | ~~2,00~~ |
+|  | ~~De 25.800,01 a 51.600~~ | ~~2,25~~ |
+|  | ~~Acima de 51.600~~ | ~~2,50~~ |
+| ~~Chácaras~~ |  | ~~3,00~~ |
+| ~~Glebas não parceladas (sem loteamento aprovado)~~ |  | ~~5,00~~ |
 
 ANEXO I À LEI COMPLEMENTAR No 285, DE 31 DE OUTUBRO DE 2013.
 
@@ -1716,155 +1718,1007 @@ PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS
 
 (Redação dada pela Lei Complementar nº 380, de 7 de julho de 2017.)
 
-ANEXO II À LEI COMPLEMENTAR No 285, DE 31 DE OUTUBRO DE 2013.
+~~ANEXO II À LEI COMPLEMENTAR No 285, DE 31 DE OUTUBRO DE 2013.~~
+
+~~LISTA DE SERVIÇOS TRIBUTÁVEIS DO ISS~~
+
+~~SERVIÇOS TRIBUTÁVEIS~~
+
+~~1. Serviços de informática e congêneres.~~
+
+~~1.01. Análise e desenvolvimento de sistemas.~~
+
+~~1.02. Programação.~~
+
+~~1.03. Processamento de dados e congêneres.~~
+
+~~1.04. Elaboração de programas de computadores, inclusive de jogos eletrônicos.~~
+
+~~1.05. Licenciamento ou cessão de direito de uso de programas de computação.~~
+
+~~1.06. Assessoria e consultoria em informática.~~
+
+~~1.07. Suporte técnico em informática, inclusive instalação, configuração e manutenção de programas de computação e bancos de dados.~~
+
+~~1.08. Planejamento, confecção, manutenção e atualização de páginas eletrônicas.~~
+
+~~2. Serviços de pesquisas e desenvolvimento de qualquer natureza.~~
+
+~~2.01. Serviços de pesquisas e desenvolvimento de qualquer natureza.~~
+
+~~3. Serviços prestados mediante locação, cessão de direito de uso e congêneres.~~
+
+~~3.01. (vetado na Lei Complementar Federal nº 116/2003)~~
+
+~~3.02. Cessão de direito de uso de marcas e de sinais de propaganda.~~
+
+~~3.03. Exploração de salões de festas, centro de convenções, escritórios virtuais, stands, quadras esportivas, estádios, ginásios, auditórios, casas de espetáculos, parques de diversões, canchas e congêneres, para realização de eventos ou negócios de qualquer natureza.~~
+
+~~3.04. Locação, sublocação, arrendamento, direito de passagem ou permissão de uso, compartilhado ou não, de ferrovia, rodovia, postes, cabos, dutos e condutos de qualquer natureza.~~
+
+~~3.05. Cessão de andaimes, palcos, coberturas e outras estruturas de uso temporário.~~
+
+~~4. Serviços de saúde, assistência médica e congêneres.~~
+
+~~4.01. Medicina e biomedicina.~~
+
+~~4.02. Análises clínicas, patologia, eletricidade médica, radioterapia, quimioterapia, ultrassonografia, ressonância magnética, radiologia, tomografia e congêneres.~~
+
+~~4.03. Hospitais, clínicas, laboratórios, sanatórios, manicômios, casas de saúde, prontos-socorros, ambulatórios e congêneres.~~
+
+~~4.04. Instrumentação cirúrgica.~~
+
+~~4.05. Acupuntura.~~
+
+~~4.06. Enfermagem, inclusive serviços auxiliares.~~
+
+~~4.07. Serviços farmacêuticos.~~
+
+~~4.08. Terapia ocupacional, fisioterapia e fonoaudiologia.~~
+
+~~4.09. Terapias de qualquer espécie destinadas ao tratamento físico, orgânico e mental.~~
+
+~~SERVIÇOS TRIBUTÁVEIS~~
+
+~~4.10. Nutrição.~~
+
+~~4.11. Obstetrícia.~~
+
+~~4.12. Odontologia.~~
+
+~~4.13. Ortóptica.~~
+
+~~4.14. Próteses sob encomenda.~~
+
+~~4.15. Psicanálise.~~
+
+~~4.16. Psicologia.~~
+
+~~4.17. Casas de repouso e de recuperação, creches, asilos e congêneres.~~
+
+~~4.18. Inseminação artificial, fertilização in vitro e congêneres.~~
+
+~~4.19. Bancos de sangue, leite, pele, olhos, óvulos, sêmen e congêneres.~~
+
+~~4.20. Coleta de sangue, leite, tecidos, sêmen, órgãos e materiais biológicos de qualquer espécie.~~
+
+~~4.21. Unidade de atendimento, assistência ou tratamento móvel e congêneres.~~
+
+~~4.22. Planos de medicina de grupo ou individual e convênios para prestação de assistência médica, hospitalar, odontológica e congêneres.~~
+
+~~4.23. Outros planos de saúde que se cumpram através de serviços de terceiros contratados, credenciados, cooperados ou apenas pagos pelo operador do plano mediante indicação do beneficiário.~~
+
+~~5. Serviços de medicina e assistência veterinária e congêneres.~~
+
+~~5.01. Medicina veterinária e zootecnia.~~
+
+~~5.02. Hospitais, clínicas, ambulatórios, prontos-socorros e congêneres, na área veterinária.~~
+
+~~5.03. Laboratórios de análise na área veterinária.~~
+
+~~5.04. Inseminação artificial, fertilização in vitro e congêneres.~~
+
+~~5.05. Bancos de sangue e de órgãos e congêneres.~~
+
+~~5.06. Coleta de sangue, leite, tecidos, sêmen, órgãos e materiais biológicos de qualquer espécie.~~
+
+~~5.07. Unidade de atendimento, assistência ou tratamento móvel e congêneres.~~
+
+~~5.08. Guarda, tratamento, amestramento, embelezamento, alojamento e congêneres.~~
+
+~~5.09. Planos de atendimento e assistência médico-veterinária.~~
+
+~~6. Serviços de cuidados pessoais, estética, atividades físicas e congêneres.~~
+
+~~6.01. Barbearia, cabeleireiros, manicuros, pedicuros e congêneres.~~
+
+~~6.02. Esteticistas, tratamento de pele, depilação e congêneres.~~
+
+~~6.03. Banhos, duchas, sauna, massagens e congêneres.~~
+
+~~6.04. Ginástica, dança, esportes, natação, artes marciais e demais atividades físicas.~~
+
+~~6.05. Centros de emagrecimento, spa e congêneres.~~
+
+~~7. Serviços relativos a engenharia, arquitetura, geologia, urbanismo, construção civil, manutenção, limpeza, meio ambiente, saneamento e congêneres.~~
+
+~~7.01. Engenharia, agronomia, agrimensura, arquitetura, geologia, urbanismo, paisagismo e congêneres.~~
+
+~~7.02. Execução, por administração, empreitada ou subempreitada, de obras de construção civil, hidráulica ou elétrica e de outras obras semelhantes, inclusive sondagem, perfuração de poços, escavação, drenagem e irrigação, terraplanagem, pavimentação, concretagem e a instalação e montagem de produtos, peças e equipamentos (exceto o fornecimento de mercadorias produzidas pelo prestador de serviços fora do local da prestação dos serviços, que fica sujeito ao ICMS).~~
+
+~~7.03. Elaboração de planos diretores, estudos de viabilidade, estudos organizacionais e outros, relacionados com obras e serviços de engenharia; elaboração de anteprojetos, projetos básicos e projetos executivos para trabalhos de engenharia.~~
+
+~~7.04. Demolição.~~
+
+~~7.05. Reparação, conservação e reforma de edifícios, estradas, pontes, portos e congêneres (exceto o fornecimento de mercadorias produzidas pelo prestador dos serviços, fora do local da prestação dos serviços, que fica sujeito ao ICMS).~~
+
+~~7.06. Colocação e instalação de tapetes, carpetes, assoalhos, cortinas, revestimentos de parede, vidros, divisórias, placas de gesso e congêneres, com material fornecido pelo tomador do serviço.~~
+
+~~7.07. Recuperação, raspagem, polimento e lustração de pisos e congêneres.~~
+
+~~7.08. Calafetação.~~
+
+~~7.09. Varrição, coleta, remoção, incineração, tratamento, reciclagem, separação e destinação final de lixo, rejeitos e outros resíduos quaisquer.~~
+
+~~7.10. Limpeza, manutenção e conservação de vias e logradouros públicos, imóveis, chaminés, piscinas, parques, jardins e congêneres.~~
+
+~~7.11. Decoração e jardinagem, inclusive corte e poda de árvores.~~
+
+~~7.12. Controle e tratamento de efluentes de qualquer natureza e de agentes físicos, químicos e biológicos.~~
+
+~~7.13. Dedetização, desinfecção, desinsetização, imunização, higienização, desratização, pulverização e congêneres.~~
+
+~~7.14. (vetado na Lei Complementar Federal nº 116/2003)~~
+
+~~SERVIÇOS TRIBUTÁVEIS~~
+
+~~7.15. (vetado na Lei Complementar Federal nº 116/2003)~~
+
+~~7.16. Florestamento, reflorestamento, semeadura, adubação e congêneres.~~
+
+~~7.17. Escoramento, contenção de encostas e serviços congêneres.~~
+
+~~7.18. Limpeza e dragagem de rios, portos, canais, baías, lagos, lagoas, represas, açudes e congêneres.~~
+
+~~7.19. Acompanhamento e fiscalização da execução de obras de engenharia, arquitetura e urbanismo.~~
+
+~~7.20. Aerofotogrametria (inclusive interpretação), cartografia, mapeamento, levantamentos topográficos, batimétricos, geográficos, geodésicos, geológicos, geofísicos e congêneres.~~
+
+~~7.21. Pesquisa, perfuração, cimentação, mergulho, perfilagem, concretação, testemunhagem, pescaria, estimulação e outros serviços relacionados com a exploração e explotação de petróleo, gás natural e de outros recursos minerais.~~
+
+~~7.22. Nucleação e bombardeamento de nuvens e congêneres.~~
+
+~~8. Serviços de educação, ensino, orientação pedagógica e educacional, instrução, treinamento e avaliação pessoal de qualquer grau ou natureza.~~
+
+~~8.01. Ensino regular pré-escolar, fundamental, médio e superior.~~
+
+~~8.02. Instrução, treinamento, orientação pedagógica e educacional, avaliação de conhecimentos de qualquer natureza.~~
+
+~~9. Serviços relativos a hospedagem, turismo, viagens e congêneres.~~
+
+~~9.01. Hospedagem de qualquer natureza em hotéis, apart-service condominiais, flat, apart-hotéis, hotéis residência, residence- service, suite service, hotelaria marítima, motéis, pensões e congêneres; ocupação por temporada com fornecimento de serviço (o valor da alimentação e gorjeta, quando incluído no preço da diária, fica sujeito ao Imposto Sobre Serviços).~~
+
+~~9.02. Agenciamento, organização, promoção, intermediação e execução de programas de turismo, passeios, viagens, excursões, hospedagens e congêneres.~~
+
+~~9.03. Guias de turismo.~~
+
+~~10. Serviços de intermediação e congêneres.~~
+
+~~10.01. Agenciamento, corretagem ou intermediação de câmbio, de seguros, de cartões de crédito, de planos de saúde e de planos de previdência privada.~~
+
+~~10.02. Agenciamento, corretagem ou intermediação de títulos em geral, valores mobiliários e contratos quaisquer.~~
+
+~~10.03. Agenciamento, corretagem ou intermediação de direitos de propriedade industrial, artística ou literária.~~
+
+~~10.04. Agenciamento, corretagem ou intermediação de contratos de arrendamento mercantil (leasing), de franquia (franchising) e de faturização (factoring).~~
+
+~~10.05. Agenciamento, corretagem ou intermediação de bens móveis ou imóveis, não abrangidos em outros itens ou subitens, inclusive aqueles realizados no âmbito de Bolsas de Mercadorias e Futuros, por quaisquer meios.~~
+
+~~10.06. Agenciamento marítimo.~~
+
+~~10.07. Agenciamento de notícias.~~
+
+~~10.08. Agenciamento de publicidade e propaganda, inclusive o agenciamento de veiculação por quaisquer meios.~~
+
+~~10.09. Representação de qualquer natureza, inclusive comercial.~~
+
+~~10.10. Distribuição de bens de terceiros.~~
+
+~~11. Serviços de guarda, estacionamento, armazenamento, vigilância e congêneres.~~
+
+~~11.01. Guarda e estacionamento de veículos terrestres automotores, de aeronaves e de embarcações.~~
+
+~~11.02. Vigilância, segurança ou monitoramento de bens e pessoas.~~
+
+~~11.03. Escolta, inclusive de veículos e cargas.~~
+
+~~11.04. Armazenamento, depósito, carga, descarga, arrumação e guarda de bens de qualquer espécie.~~
+
+~~12. Serviços de diversões, lazer, entretenimento e congêneres.~~
+
+~~12.01. Espetáculos teatrais.~~
+
+~~12.02. Exibições cinematográficas.~~
+
+~~12.03. Espetáculos circenses.~~
+
+~~12.04. Programas de auditório.~~
+
+~~12.05. Parques de diversões, centros de lazer e congêneres.~~
+
+~~12.06. Boates, taxi-dancing e congêneres.~~
+
+~~12.07. Shows, ballet, danças, desfiles, bailes, óperas, concertos, recitais, festivais e congêneres.~~
+
+~~12.08. Feiras, exposições, congressos e congêneres.~~
+
+~~12.09. Bilhares, boliches e diversões eletrônicas ou não.~~
+
+~~12.10. Corridas e competições de animais.~~
+
+~~12.11. Competições esportivas ou de destreza física ou intelectual, com ou sem a participação do espectador.~~
+
+~~12.12. Execução de música.~~
+
+~~12.13. Produção, mediante ou sem encomenda prévia, de eventos, espetáculos, entrevistas, shows, ballet, danças, desfiles, bailes, teatros, óperas, concertos, recitais, festivais e congêneres.~~
+
+~~SERVIÇOS TRIBUTÁVEIS~~
+
+~~12.14. Fornecimento de música para ambientes fechados ou não, mediante transmissão por qualquer processo.~~
+
+~~12.15. Desfiles de blocos carnavalescos ou folclóricos, trios elétricos e congêneres.~~
+
+~~12.16. Exibição de filmes, entrevistas, musicais, espetáculos, shows, concertos, desfiles, óperas, competições esportivas, de destreza intelectual ou congêneres.~~
+
+~~12.17. Recreação e animação, inclusive em festas e eventos de qualquer natureza.~~
+
+~~13. Serviços relativos a fonografia, fotografia, cinematografia e reprografia.~~
+
+~~13.01. (vetado na Lei Complementar Federal nº 116/2003)~~
+
+~~13.02. Fonografia ou gravação de sons, inclusive trucagem, dublagem, mixagem e congêneres.~~
+
+~~13.03. Fotografia e cinematografia, inclusive revelação, ampliação, cópia, reprodução, trucagem e congêneres.~~
+
+~~13.04. Reprografia, microfilmagem e digitalização.~~
+
+~~13.05. Composição gráfica, fotocomposição, clicheria, zincografia, litografia, fotolitografia.~~
+
+~~14. Serviços relativos a bens de terceiros.~~
+
+~~14.01. Lubrificação, limpeza, lustração, revisão, carga e recarga, conserto, restauração, blindagem, manutenção e conservação de máquinas, veículos, aparelhos, equipamentos, motores, elevadores ou de qualquer objeto (exceto peças e partes empregadas, que ficam sujeitas ao ICMS).~~
+
+~~14.02. Assistência técnica.~~
+
+~~14.03. Recondicionamento de motores (exceto peças e partes empregadas, que ficam sujeitas ao ICMS).~~
+
+~~14.04. Recauchutagem ou regeneração de pneus.~~
+
+~~14.05. Restauração, recondicionamento, acondicionamento, pintura, beneficiamento, lavagem, secagem, tingimento, galvanoplastia, anodização, corte, recorte, polimento, plastificação e congêneres, de objetos quaisquer.~~
+
+~~14.06. Instalação e montagem de aparelhos, máquinas e equipamentos, inclusive montagem industrial, prestados ao usuário final, exclusivamente com material por ele fornecido.~~
+
+~~14.07. Colocação de molduras e congêneres.~~
+
+~~14.08. Encadernação, gravação e douração de livros, revistas e congêneres.~~
+
+~~14.09. Alfaiataria e costura, quando o material for fornecido pelo usuário final, exceto aviamento.~~
+
+~~14.10. Tinturaria e lavanderia.~~
+
+~~14.11. Tapeçaria e reforma de estofamentos em geral.~~
+
+~~14.12. Funilaria e lanternagem.~~
+
+~~14.13. Carpintaria e serralheria.~~
+
+~~15. Serviços relacionados ao setor bancário ou financeiro, inclusive aqueles prestados por instituições financeiras autorizadas a funcionar pela União ou por quem de direito.~~
+
+~~15.01. Administração de fundos quaisquer, de consórcio, de cartão de crédito ou débito e congêneres, de carteira de clientes, de cheques pré-datados e congêneres.~~
+
+~~15.02. Abertura de contas em geral, inclusive conta-corrente, conta de investimentos e aplicação e caderneta de poupança, no País e no exterior, bem como a manutenção das referidas contas ativas e inativas.~~
+
+~~15.03. Locação e manutenção de cofres particulares, de terminais eletrônicos, de terminais de atendimento e de bens e equipamentos em geral.~~
+
+~~15.04. Fornecimento ou emissão de atestados em geral, inclusive atestado de idoneidade, atestado de capacidade financeira e congêneres.~~
+
+~~15.05. Cadastro, elaboração de ficha cadastral, renovação cadastral e congêneres, inclusão ou exclusão no Cadastro de Emitentes de Cheques sem Fundos - CCF ou em quaisquer outros bancos cadastrais.~~
+
+~~15.06. Emissão, reemissão e fornecimento de avisos, comprovantes e documentos em geral; abono de firmas; coleta e entrega de documentos, bens e valores; comunicação com outra agência ou com a administração central; licenciamento eletrônico de veículos; transferência de veículos; agenciamento fiduciário ou depositário; devolução de bens em custódia.~~
+
+~~15.07. Acesso, movimentação, atendimento e consulta a contas em geral, por qualquer meio ou processo, inclusive por telefone, fac-símile, internet e telex, acesso a terminais de atendimento, inclusive vinte e quatro horas; acesso a outro banco e a rede compartilhada; fornecimento de saldo, extrato e demais informações relativas a contas em geral, por qualquer meio ou processo.~~
+
+~~15.08. Emissão, reemissão, alteração, cessão, substituição, cancelamento e registro de contrato de crédito; estudo, análise e avaliação de operações de crédito; emissão, concessão, alteração ou contratação de aval, fiança, anuência e congêneres; serviços relativos a abertura de crédito, para quaisquer fins.~~
+
+~~15.09. Arrendamento mercantil (leasing) de quaisquer bens, inclusive cessão de direitos e obrigações, substituição de garantia, alteração, cancelamento e registro de contrato, e demais serviços relacionados ao arrendamento mercantil (leasing).~~
+
+~~15.10. Serviços relacionados a cobranças, recebimentos ou pagamentos em geral, de títulos quaisquer, de contas ou carnês, de câmbio, de tributos e por conta de terceiros, inclusive os efetuados por meio eletrônico, automático ou por máquinas de atendimento; fornecimento de posição de cobrança, recebimento ou pagamento; emissão de carnês, fichas de compensação, impressos e documentos em geral.~~
+
+~~15.11. Devolução de títulos, protesto de títulos, sustação de protesto, manutenção de títulos, reapresentação de títulos, e demais serviços a eles relacionados.~~
+
+~~15.12. Custódia em geral, inclusive de títulos e valores mobiliários.~~
+
+~~SERVIÇOS TRIBUTÁVEIS~~
+
+~~15.13. Serviços relacionados a operações de câmbio em geral, edição, alteração, prorrogação, cancelamento e baixa de contrato de câmbio; emissão de registro de exportação ou de crédito; cobrança ou depósito no exterior; emissão, fornecimento e cancelamento de cheques de viagem; fornecimento, transferência, cancelamento e demais serviços relativos a carta de crédito de importação, exportação e garantias recebidas; envio e recebimento de mensagens em geral relacionadas a operações de câmbio.~~
+
+~~15.14. Fornecimento, emissão, reemissão, renovação e manutenção de cartão magnético, cartão de crédito, cartão de débito, cartão salário e congêneres.~~
+
+~~15.15. Compensação de cheques e títulos quaisquer; serviços relacionados a depósito, inclusive depósito identificado, a saque de contas quaisquer, por qualquer meio ou processo, inclusive em terminais eletrônicos e de atendimento.~~
+
+~~15.16. Emissão, reemissão, liquidação, alteração, cancelamento e baixa de ordens de pagamento, ordens de crédito e similares, por qualquer meio ou processo; serviços relacionados à transferência de valores, dados, fundos, pagamentos e similares, inclusive entre contas em geral.~~
+
+~~15.17. Emissão, fornecimento, devolução, sustação, cancelamento e oposição de cheques quaisquer, avulso ou por talão.~~
+
+~~15.18. Serviços relacionados a crédito imobiliário, avaliação e vistoria de imóvel ou obra, análise técnica e jurídica, emissão, reemissão, alteração, transferência e renegociação de contrato, emissão e reemissão do termo de quitação e demais serviços relacionados a crédito imobiliário.~~
+
+~~16. Serviços de transporte de natureza municipal.~~
+
+~~16.01. Serviços de transporte de natureza municipal.~~
+
+~~17. Serviços de apoio técnico, administrativo, jurídico, contábil, comercial e congêneres.~~
+
+~~17.01. Assessoria ou consultoria de qualquer natureza, não contida em outros itens desta lista; análise, exame, pesquisa, coleta, compilação e fornecimento de dados e informações de qualquer natureza, inclusive cadastro e similares.~~
+
+~~17.02. Datilografia, digitação, estenografia, expediente, secretaria em geral, resposta audível, redação, edição, interpretação, revisão, tradução, apoio e infraestrutura administrativa e congêneres.~~
+
+~~17.03. Planejamento, coordenação, programação ou organização técnica, financeira ou administrativa.~~
+
+~~17.04. Recrutamento, agenciamento, seleção e colocação de mão de obra.~~
+
+~~17.05. Fornecimento de mão de obra, mesmo em caráter temporário, inclusive de empregados ou trabalhadores, avulsos ou temporários, contratados pelo prestador de serviço.~~
+
+~~17.06. Propaganda e publicidade, inclusive promoção de vendas, planejamento de campanhas ou sistemas de publicidade, elaboração de desenhos, textos e demais materiais publicitários.~~
+
+~~17.07. (vetado na Lei Complementar Federal nº 116/2003)~~
+
+~~17.08. Franquia (franchising).~~
+
+~~17.09. Perícias, laudos, exames técnicos e análises técnicas.~~
+
+~~17.10. Planejamento, organização e administração de feiras, exposições, congressos e congêneres.~~
+
+~~17.11. Organização de festas e recepções; bufê (exceto o fornecimento de alimentação e bebidas, que fica sujeito ao ICMS).~~
+
+~~17.12. Administração em geral, inclusive de bens e negócios de terceiros.~~
+
+~~17.13. Leilão e congêneres.~~
+
+~~17.14. Advocacia.~~
+
+~~17.15. Arbitragem de qualquer espécie, inclusive jurídica.~~
+
+~~17.16. Auditoria.~~
+
+~~17.17. Análise de Organização e Métodos.~~
+
+~~17.18. Atuária e cálculos técnicos de qualquer natureza.~~
+
+~~17.19. Contabilidade, inclusive serviços técnicos e auxiliares.~~
+
+~~17.20. Consultoria e assessoria econômica ou financeira.~~
+
+~~17.21. Estatística.~~
+
+~~17.22. Cobrança em geral.~~
+
+~~17.23. Assessoria, análise, avaliação, atendimento, consulta, cadastro, seleção, gerenciamento de informações, administração de contas a receber ou a pagar e em geral, relacionados a operações de faturização (factoring).~~
+
+~~17.24. Apresentação de palestras, conferências, seminários e congêneres.~~
+
+~~18. Serviços de regulação de sinistros vinculados a contratos de seguros; inspeção e avaliação de riscos para cobertura de contratos de seguros; prevenção e gerência de riscos seguráveis e congêneres.~~
+
+~~18.01. Serviços de regulação de sinistros vinculados a contratos de seguros; inspeção e avaliação de riscos para cobertura de contratos de seguros; prevenção e gerência de riscos seguráveis e congêneres.~~
+
+~~19. Serviços de distribuição e venda de bilhetes e demais produtos de loteria, bingos, cartões, pules ou cupons de apostas, sorteios, prêmios, inclusive os decorrentes de títulos de capitalização e congêneres.~~
+
+~~19.01. Serviços de distribuição e venda de bilhetes e demais produtos de loteria, bingos, cartões, pules ou cupons de apostas, sorteios, prêmios, inclusive os decorrentes de títulos de capitalização e congêneres.~~
+
+~~20. Serviços portuários, aeroportuários, ferroportuários, de terminais rodoviários, ferroviários e metroviários.~~
+
+~~20.01. Serviços portuários, ferroportuários, utilização de porto, movimentação de passageiros, reboque de embarcações, rebocador escoteiro, atracação, desatracação, serviços de praticagem, capatazia, armazenagem de qualquer natureza,~~
+
+~~SERVIÇOS TRIBUTÁVEIS~~
+
+~~serviços acessórios, movimentação de mercadorias, serviços de apoio marítimo, de movimentação ao largo, serviços de armadores, estiva, conferência, logística e congêneres.~~
+
+~~20.02. Serviços aeroportuários, utilização de aeroporto, movimentação de passageiros, armazenagem de qualquer natureza, capatazia, movimentação de aeronaves, serviços de apoio aeroportuários, serviços acessórios, movimentação de mercadorias, logística e congêneres.~~
+
+~~20.03. Serviços de terminais rodoviários, ferroviários, metroviários, movimentação de passageiros, mercadorias, inclusive suas operações, logística e congêneres.~~
+
+~~21. Serviços de registros públicos, cartorários e notariais.~~
+
+~~21.01. Serviços de registros públicos, cartorários e notariais.~~
+
+~~22. Serviços de exploração de rodovia.~~
+
+~~22.01. Serviços de exploração de rodovia mediante cobrança de preço ou pedágio dos usuários, envolvendo execução de serviços de conservação, manutenção, melhoramentos para adequação de capacidade e segurança de trânsito, operação, monitoração, assistência aos usuários e outros serviços definidos em contratos, atos de concessão ou de permissão ou em normas oficiais.~~
+
+~~23. Serviços de programação e comunicação visual, desenho industrial e congêneres.~~
+
+~~23.01. Serviços de programação e comunicação visual, desenho industrial e congêneres.~~
+
+~~24. Serviços de chaveiros, confecção de carimbos, placas, sinalização visual, banners, adesivos e congêneres.~~
+
+~~24.01. Serviços de chaveiros, confecção de carimbos, placas, sinalização visual, banners, adesivos e congêneres.~~
+
+~~25. Serviços funerários.~~
+
+~~25.01. Funerais, inclusive fornecimento de caixão, urna ou esquifes; aluguel de capela; transporte do corpo cadavérico; fornecimento de flores, coroas e outros paramentos; desembaraço de certidão de óbito; fornecimento de véu, essa e outros adornos; embalsamento, embelezamento, conservação ou restauração de cadáveres.~~
+
+~~25.02. Cremação de corpos e partes de corpos cadavéricos.~~
+
+~~25.03. Planos ou convênio funerários.~~
+
+~~25.04. Manutenção e conservação de jazigos e cemitérios.~~
+
+~~26. Serviços de coleta, remessa ou entrega de correspondências, documentos, objetos, bens ou valores, inclusive pelos correios e suas agências franqueadas; courrier e congêneres.~~
+
+~~26.01. Serviços de coleta, remessa ou entrega de correspondências, documentos, objetos, bens ou valores, inclusive pelos correios e suas agências franqueadas; courrier e congêneres.~~
+
+~~27. Serviços de assistência social.~~
+
+~~27.01. Serviços de assistência social.~~
+
+~~28. Serviços de avaliação de bens e serviços de qualquer natureza.~~
+
+~~28.01. Serviços de avaliação de bens e serviços de qualquer natureza.~~
+
+~~29. Serviços de biblioteconomia.~~
+
+~~29.01. Serviços de biblioteconomia.~~
+
+~~30. Serviços de biologia, biotecnologia e química.~~
+
+~~30.01. Serviços de biologia, biotecnologia e química.~~
+
+~~31. Serviços técnicos em edificações, eletrônica, eletrotécnica, mecânica, telecomunicações e congêneres.~~
+
+~~31.01. Serviços técnicos em edificações, eletrônica, eletrotécnica, mecânica, telecomunicações e congêneres.~~
+
+~~32. Serviços de desenhos técnicos.~~
+
+~~32.01. Serviços de desenhos técnicos.~~
+
+~~33. Serviços de desembaraço aduaneiro, comissários, despachantes e congêneres.~~
+
+~~33.01. Serviços de desembaraço aduaneiro, comissários, despachantes e congêneres.~~
+
+~~34. Serviços de investigações particulares, detetives e congêneres.~~
+
+~~34.01. Serviços de investigações particulares, detetives e congêneres.~~
+
+~~35. Serviços de reportagem, assessoria de imprensa, jornalismo e relações públicas.~~
+
+~~35.01. Serviços de reportagem, assessoria de imprensa, jornalismo e relações públicas.~~
+
+~~36. Serviços de meteorologia.~~
+
+~~36.01. Serviços de meteorologia.~~
+
+~~37. Serviços de artistas, atletas, modelos e manequins.~~
+
+~~37.01. Serviços de artistas, atletas, modelos e manequins.~~
+
+~~38. Serviços de museologia.~~
+
+~~38.01. Serviços de museologia.~~
+
+~~39. Serviços de ourivesaria e lapidação.~~
+
+~~39.01. Serviços de ourivesaria e lapidação (quando o material for fornecido pelo tomador do serviço).~~
+
+~~SERVIÇOS TRIBUTÁVEIS~~
+
+~~40. Serviços relativos a obras de arte sob encomenda.~~
+
+~~40.01. Obras de arte sob encomenda.~~
+
+ANEXO II À LEI COMPLEMENTAR N° 285, DE 31 DE OUTUBRO DE 2013.
 
 LISTA DE SERVIÇOS TRIBUTÁVEIS DO ISS
 
-SERVIÇOS TRIBUTÁVEIS 1. Serviços de informática e congêneres. 1.01. Análise e desenvolvimento de sistemas. 1.02. Programação. 1.03. Processamento de dados e congêneres. 1.04. Elaboração de programas de computadores, inclusive de jogos eletrônicos. 1.05. Licenciamento ou cessão de direito de uso de programas de computação. 1.06. Assessoria e consultoria em informática. 1.07. Suporte técnico em informática, inclusive instalação, configuração e manutenção de programas de computação e bancos de dados. 1.08. Planejamento, confecção, manutenção e atualização de páginas eletrônicas. 2. Serviços de pesquisas e desenvolvimento de qualquer natureza. 2.01. Serviços de pesquisas e desenvolvimento de qualquer natureza. 3. Serviços prestados mediante locação, cessão de direito de uso e congêneres. 3.01. (vetado na Lei Complementar Federal nº 116/2003) 3.02. Cessão de direito de uso de marcas e de sinais de propaganda. 3.03. Exploração de salões de festas, centro de convenções, escritórios virtuais, stands, quadras esportivas, estádios, ginásios, auditórios, casas de espetáculos, parques de diversões, canchas e congêneres, para realização de eventos ou negócios de qualquer natureza. 3.04. Locação, sublocação, arrendamento, direito de passagem ou permissão de uso, compartilhado ou não, de ferrovia, rodovia, postes, cabos, dutos e condutos de qualquer natureza. 3.05. Cessão de andaimes, palcos, coberturas e outras estruturas de uso temporário. 4. Serviços de saúde, assistência médica e congêneres. 4.01. Medicina e biomedicina. 4.02. Análises clínicas, patologia, eletricidade médica, radioterapia, quimioterapia, ultrassonografia, ressonância magnética, radiologia, tomografia e congêneres. 4.03. Hospitais, clínicas, laboratórios, sanatórios, manicômios, casas de saúde, prontos-socorros, ambulatórios e congêneres. 4.04. Instrumentação cirúrgica. 4.05. Acupuntura. 4.06. Enfermagem, inclusive serviços auxiliares. 4.07. Serviços farmacêuticos. 4.08. Terapia ocupacional, fisioterapia e fonoaudiologia. 4.09. Terapias de qualquer espécie destinadas ao tratamento físico, orgânico e mental.
+SERVIÇOS TRIBUTÁVEIS
 
-59
+1. Serviços de informática e congêneres.
 
-PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS 4.10. 4.11. 4.12. 4.13. 4.14. 4.15. 4.16. 4.17. 4.18. 4.19. 4.20. 4.21. 4.22. 4.23. 5. 5.01. 5.02. 5.03. 5.04. 5.05. 5.06. 5.07. 5.08. 5.09. 6. 6.01. 6.02. 6.03. 6.04. 6.05. 7. 7.01. 7.02.
+1.01. Análise e desenvolvimento de sistemas.
 
-7.03. 7.04. 7.05. 7.06. 7.07. 7.08. 7.09. 7.10. 7.11. 7.12. 7.13. 7.14.
+1.02. Programação.
 
-SERVIÇOS TRIBUTÁVEIS Nutrição. Obstetrícia. Odontologia. Ortóptica. Próteses sob encomenda. Psicanálise. Psicologia. Casas de repouso e de recuperação, creches, asilos e congêneres. Inseminação artificial, fertilização in vitro e congêneres. Bancos de sangue, leite, pele, olhos, óvulos, sêmen e congêneres. Coleta de sangue, leite, tecidos, sêmen, órgãos e materiais biológicos de qualquer espécie. Unidade de atendimento, assistência ou tratamento móvel e congêneres. Planos de medicina de grupo ou individual e convênios para prestação de assistência médica, hospitalar, odontológica e congêneres. Outros planos de saúde que se cumpram através de serviços de terceiros contratados, credenciados, cooperados ou apenas pagos pelo operador do plano mediante indicação do beneficiário. Serviços de medicina e assistência veterinária e congêneres. Medicina veterinária e zootecnia. Hospitais, clínicas, ambulatórios, prontos-socorros e congêneres, na área veterinária. Laboratórios de análise na área veterinária. Inseminação artificial, fertilização in vitro e congêneres. Bancos de sangue e de órgãos e congêneres. Coleta de sangue, leite, tecidos, sêmen, órgãos e materiais biológicos de qualquer espécie. Unidade de atendimento, assistência ou tratamento móvel e congêneres. Guarda, tratamento, amestramento, embelezamento, alojamento e congêneres. Planos de atendimento e assistência médico-veterinária. Serviços de cuidados pessoais, estética, atividades físicas e congêneres. Barbearia, cabeleireiros, manicuros, pedicuros e congêneres. Esteticistas, tratamento de pele, depilação e congêneres. Banhos, duchas, sauna, massagens e congêneres. Ginástica, dança, esportes, natação, artes marciais e demais atividades físicas. Centros de emagrecimento, spa e congêneres. Serviços relativos a engenharia, arquitetura, geologia, urbanismo, construção civil, manutenção, limpeza, meio ambiente, saneamento e congêneres. Engenharia, agronomia, agrimensura, arquitetura, geologia, urbanismo, paisagismo e congêneres. Execução, por administração, empreitada ou subempreitada, de obras de construção civil, hidráulica ou elétrica e de outras obras semelhantes, inclusive sondagem, perfuração de poços, escavação, drenagem e irrigação, terraplanagem, pavimentação, concretagem e a instalação e montagem de produtos, peças e equipamentos (exceto o fornecimento de mercadorias produzidas pelo prestador de serviços fora do local da prestação dos serviços, que fica sujeito ao ICMS). Elaboração de planos diretores, estudos de viabilidade, estudos organizacionais e outros, relacionados com obras e serviços de engenharia; elaboração de anteprojetos, projetos básicos e projetos executivos para trabalhos de engenharia. Demolição. Reparação, conservação e reforma de edifícios, estradas, pontes, portos e congêneres (exceto o fornecimento de mercadorias produzidas pelo prestador dos serviços, fora do local da prestação dos serviços, que fica sujeito ao ICMS). Colocação e instalação de tapetes, carpetes, assoalhos, cortinas, revestimentos de parede, vidros, divisórias, placas de gesso e congêneres, com material fornecido pelo tomador do serviço. Recuperação, raspagem, polimento e lustração de pisos e congêneres. Calafetação. Varrição, coleta, remoção, incineração, tratamento, reciclagem, separação e destinação final de lixo, rejeitos e outros resíduos quaisquer. Limpeza, manutenção e conservação de vias e logradouros públicos, imóveis, chaminés, piscinas, parques, jardins e congêneres. Decoração e jardinagem, inclusive corte e poda de árvores. Controle e tratamento de efluentes de qualquer natureza e de agentes físicos, químicos e biológicos. Dedetização, desinfecção, desinsetização, imunização, higienização, desratização, pulverização e congêneres. (vetado na Lei Complementar Federal nº 116/2003)
+1.03. Processamento, armazenamento ou hospedagem de dados, textos, imagens, vídeos, páginas eletrônicas, aplicativos e sistemas de informação, entre outros formatos, e congêneres.
 
-60
+1.04. Elaboração de programas de computadores, inclusive de jogos eletrônicos, independentemente da arquitetura construtiva da máquina em que o programa será executado, incluindo tablets, smartphones e congêneres.
 
-PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS 7.15. 7.16. 7.17. 7.18. 7.19. 7.20. 7.21. 7.22. 8. 8.01. 8.02. 9. 9.01.
+1.05. Licenciamento ou cessão de direito de uso de programas de computação.
 
-9.02. 9.03. 10. 10.01. 10.02. 10.03. 10.04. 10.05. 10.06. 10.07. 10.08. 10.09. 10.10. 11. 11.01. 11.02. 11.03. 11.04. 12. 12.01. 12.02. 12.03. 12.04. 12.05. 12.06. 12.07. 12.08. 12.09. 12.10. 12.11. 12.12. 12.13.
+1.06. Assessoria e consultoria em informática.
 
-SERVIÇOS TRIBUTÁVEIS (vetado na Lei Complementar Federal nº 116/2003) Florestamento, reflorestamento, semeadura, adubação e congêneres. Escoramento, contenção de encostas e serviços congêneres. Limpeza e dragagem de rios, portos, canais, baías, lagos, lagoas, represas, açudes e congêneres. Acompanhamento e fiscalização da execução de obras de engenharia, arquitetura e urbanismo. Aerofotogrametria (inclusive interpretação), cartografia, mapeamento, levantamentos topográficos, batimétricos, geográficos, geodésicos, geológicos, geofísicos e congêneres. Pesquisa, perfuração, cimentação, mergulho, perfilagem, concretação, testemunhagem, pescaria, estimulação e outros serviços relacionados com a exploração e explotação de petróleo, gás natural e de outros recursos minerais. Nucleação e bombardeamento de nuvens e congêneres. Serviços de educação, ensino, orientação pedagógica e educacional, instrução, treinamento e avaliação pessoal de qualquer grau ou natureza. Ensino regular pré-escolar, fundamental, médio e superior. Instrução, treinamento, orientação pedagógica e educacional, avaliação de conhecimentos de qualquer natureza. Serviços relativos a hospedagem, turismo, viagens e congêneres. Hospedagem de qualquer natureza em hotéis, apart-service condominiais, flat, apart-hotéis, hotéis residência, residenceservice, suite service, hotelaria marítima, motéis, pensões e congêneres; ocupação por temporada com fornecimento de serviço (o valor da alimentação e gorjeta, quando incluído no preço da diária, fica sujeito ao Imposto Sobre Serviços). Agenciamento, organização, promoção, intermediação e execução de programas de turismo, passeios, viagens, excursões, hospedagens e congêneres. Guias de turismo. Serviços de intermediação e congêneres. Agenciamento, corretagem ou intermediação de câmbio, de seguros, de cartões de crédito, de planos de saúde e de planos de previdência privada. Agenciamento, corretagem ou intermediação de títulos em geral, valores mobiliários e contratos quaisquer. Agenciamento, corretagem ou intermediação de direitos de propriedade industrial, artística ou literária. Agenciamento, corretagem ou intermediação de contratos de arrendamento mercantil (leasing), de franquia (franchising) e de faturização (factoring). Agenciamento, corretagem ou intermediação de bens móveis ou imóveis, não abrangidos em outros itens ou subitens, inclusive aqueles realizados no âmbito de Bolsas de Mercadorias e Futuros, por quaisquer meios. Agenciamento marítimo. Agenciamento de notícias. Agenciamento de publicidade e propaganda, inclusive o agenciamento de veiculação por quaisquer meios. Representação de qualquer natureza, inclusive comercial. Distribuição de bens de terceiros. Serviços de guarda, estacionamento, armazenamento, vigilância e congêneres. Guarda e estacionamento de veículos terrestres automotores, de aeronaves e de embarcações. Vigilância, segurança ou monitoramento de bens e pessoas. Escolta, inclusive de veículos e cargas. Armazenamento, depósito, carga, descarga, arrumação e guarda de bens de qualquer espécie. Serviços de diversões, lazer, entretenimento e congêneres. Espetáculos teatrais. Exibições cinematográficas. Espetáculos circenses. Programas de auditório. Parques de diversões, centros de lazer e congêneres. Boates, taxi-dancing e congêneres. Shows, ballet, danças, desfiles, bailes, óperas, concertos, recitais, festivais e congêneres. Feiras, exposições, congressos e congêneres. Bilhares, boliches e diversões eletrônicas ou não. Corridas e competições de animais. Competições esportivas ou de destreza física ou intelectual, com ou sem a participação do espectador. Execução de música. Produção, mediante ou sem encomenda prévia, de eventos, espetáculos, entrevistas, shows, ballet, danças, desfiles, bailes, teatros, óperas, concertos, recitais, festivais e congêneres.
+1.07. Suporte técnico em informática, inclusive instalação, configuração e manutenção de programas de computação e bancos de dados.
 
-61
+1.08. Planejamento, confecção, manutenção e atualização de páginas eletrônicas.
 
-PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS 12.14. 12.15. 12.16. 12.17. 13. 13.01. 13.02. 13.03. 13.04. 13.05. 14. 14.01.
+1.09. Disponibilização, sem cessão definitiva, de conteúdos de áudio, vídeo, imagem e texto por meio da internet, respeitada a imunidade de livros, jornais e periódicos (exceto a distribuição de conteúdos pelas prestadoras de Serviço de Acesso Condicionado, de que trata a Lei nº 12.485, de 12 de setembro de 2011, sujeita ao ICMS).
 
-14.02. 14.03. 14.04. 14.05. 14.06. 14.07. 14.08. 14.09. 14.10. 14.11. 14.12. 14.13. 15. 15.01. 15.02. 15.03. 15.04. 15.05. 15.06.
+2. Serviços de pesquisas e desenvolvimento de qualquer natureza.
 
-15.07.
+2.01. Serviços de pesquisas e desenvolvimento de qualquer natureza.
 
-15.08.
+3. Serviços prestados mediante locação, cessão de direito de uso e congêneres.
 
-15.09. 15.10.
+3.01. (vetado na Lei Complementar Federal nº 116/2003)
 
-15.11. 15.12.
+3.02. Cessão de direito de uso de marcas e de sinais de propaganda.
 
-SERVIÇOS TRIBUTÁVEIS Fornecimento de música para ambientes fechados ou não, mediante transmissão por qualquer processo. Desfiles de blocos carnavalescos ou folclóricos, trios elétricos e congêneres. Exibição de filmes, entrevistas, musicais, espetáculos, shows, concertos, desfiles, óperas, competições esportivas, de destreza intelectual ou congêneres. Recreação e animação, inclusive em festas e eventos de qualquer natureza. Serviços relativos a fonografia, fotografia, cinematografia e reprografia. (vetado na Lei Complementar Federal nº 116/2003) Fonografia ou gravação de sons, inclusive trucagem, dublagem, mixagem e congêneres. Fotografia e cinematografia, inclusive revelação, ampliação, cópia, reprodução, trucagem e congêneres. Reprografia, microfilmagem e digitalização. Composição gráfica, fotocomposição, clicheria, zincografia, litografia, fotolitografia. Serviços relativos a bens de terceiros. Lubrificação, limpeza, lustração, revisão, carga e recarga, conserto, restauração, blindagem, manutenção e conservação de máquinas, veículos, aparelhos, equipamentos, motores, elevadores ou de qualquer objeto (exceto peças e partes empregadas, que ficam sujeitas ao ICMS). Assistência técnica. Recondicionamento de motores (exceto peças e partes empregadas, que ficam sujeitas ao ICMS). Recauchutagem ou regeneração de pneus. Restauração, recondicionamento, acondicionamento, pintura, beneficiamento, lavagem, secagem, tingimento, galvanoplastia, anodização, corte, recorte, polimento, plastificação e congêneres, de objetos quaisquer. Instalação e montagem de aparelhos, máquinas e equipamentos, inclusive montagem industrial, prestados ao usuário final, exclusivamente com material por ele fornecido. Colocação de molduras e congêneres. Encadernação, gravação e douração de livros, revistas e congêneres. Alfaiataria e costura, quando o material for fornecido pelo usuário final, exceto aviamento. Tinturaria e lavanderia. Tapeçaria e reforma de estofamentos em geral. Funilaria e lanternagem. Carpintaria e serralheria. Serviços relacionados ao setor bancário ou financeiro, inclusive aqueles prestados por instituições financeiras autorizadas a funcionar pela União ou por quem de direito. Administração de fundos quaisquer, de consórcio, de cartão de crédito ou débito e congêneres, de carteira de clientes, de cheques pré-datados e congêneres. Abertura de contas em geral, inclusive conta-corrente, conta de investimentos e aplicação e caderneta de poupança, no País e no exterior, bem como a manutenção das referidas contas ativas e inativas. Locação e manutenção de cofres particulares, de terminais eletrônicos, de terminais de atendimento e de bens e equipamentos em geral. Fornecimento ou emissão de atestados em geral, inclusive atestado de idoneidade, atestado de capacidade financeira e congêneres. Cadastro, elaboração de ficha cadastral, renovação cadastral e congêneres, inclusão ou exclusão no Cadastro de Emitentes de Cheques sem Fundos - CCF ou em quaisquer outros bancos cadastrais. Emissão, reemissão e fornecimento de avisos, comprovantes e documentos em geral; abono de firmas; coleta e entrega de documentos, bens e valores; comunicação com outra agência ou com a administração central; licenciamento eletrônico de veículos; transferência de veículos; agenciamento fiduciário ou depositário; devolução de bens em custódia. Acesso, movimentação, atendimento e consulta a contas em geral, por qualquer meio ou processo, inclusive por telefone, fac-símile, internet e telex, acesso a terminais de atendimento, inclusive vinte e quatro horas; acesso a outro banco e a rede compartilhada; fornecimento de saldo, extrato e demais informações relativas a contas em geral, por qualquer meio ou processo. Emissão, reemissão, alteração, cessão, substituição, cancelamento e registro de contrato de crédito; estudo, análise e avaliação de operações de crédito; emissão, concessão, alteração ou contratação de aval, fiança, anuência e congêneres; serviços relativos a abertura de crédito, para quaisquer fins. Arrendamento mercantil (leasing) de quaisquer bens, inclusive cessão de direitos e obrigações, substituição de garantia, alteração, cancelamento e registro de contrato, e demais serviços relacionados ao arrendamento mercantil (leasing). Serviços relacionados a cobranças, recebimentos ou pagamentos em geral, de títulos quaisquer, de contas ou carnês, de câmbio, de tributos e por conta de terceiros, inclusive os efetuados por meio eletrônico, automático ou por máquinas de atendimento; fornecimento de posição de cobrança, recebimento ou pagamento; emissão de carnês, fichas de compensação, impressos e documentos em geral. Devolução de títulos, protesto de títulos, sustação de protesto, manutenção de títulos, reapresentação de títulos, e demais serviços a eles relacionados. Custódia em geral, inclusive de títulos e valores mobiliários.
+3.03. Exploração de salões de festas, centro de convenções, escritórios virtuais, stands, quadras esportivas, estádios, ginásios, auditórios, casas de espetáculos, parques de diversões, canchas e congêneres, para realização de eventos ou negócios de qualquer natureza.
 
-62
+3.04. Locação, sublocação, arrendamento, direito de passagem ou permissão de uso, compartilhado ou não, de ferrovia, rodovia, postes, cabos, dutos e condutos de qualquer natureza.
 
-PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS 15.13.
+3.05. Cessão de andaimes, palcos, coberturas e outras estruturas de uso temporário.
 
-15.14. 15.15. 15.16.
+4. Serviços de saúde, assistência médica e congêneres.
 
-15.17. 15.18.
+4.01. Medicina e biomedicina.
 
-16. 16.01. 17. 17.01. 17.02. 17.03. 17.04. 17.05. 17.06. 17.07. 17.08. 17.09. 17.10. 17.11. 17.12. 17.13. 17.14. 17.15. 17.16. 17.17. 17.18. 17.19. 17.20. 17.21. 17.22. 17.23. 17.24. 18. 18.01. 19. 19.01. 20. 20.01.
+4.02. Análises clínicas, patologia, eletricidade médica, radioterapia, quimioterapia, ultrassonografia, ressonância magnética, radiologia, tomografia e congêneres.
 
-SERVIÇOS TRIBUTÁVEIS Serviços relacionados a operações de câmbio em geral, edição, alteração, prorrogação, cancelamento e baixa de contrato de câmbio; emissão de registro de exportação ou de crédito; cobrança ou depósito no exterior; emissão, fornecimento e cancelamento de cheques de viagem; fornecimento, transferência, cancelamento e demais serviços relativos a carta de crédito de importação, exportação e garantias recebidas; envio e recebimento de mensagens em geral relacionadas a operações de câmbio. Fornecimento, emissão, reemissão, renovação e manutenção de cartão magnético, cartão de crédito, cartão de débito, cartão salário e congêneres. Compensação de cheques e títulos quaisquer; serviços relacionados a depósito, inclusive depósito identificado, a saque de contas quaisquer, por qualquer meio ou processo, inclusive em terminais eletrônicos e de atendimento. Emissão, reemissão, liquidação, alteração, cancelamento e baixa de ordens de pagamento, ordens de crédito e similares, por qualquer meio ou processo; serviços relacionados à transferência de valores, dados, fundos, pagamentos e similares, inclusive entre contas em geral. Emissão, fornecimento, devolução, sustação, cancelamento e oposição de cheques quaisquer, avulso ou por talão. Serviços relacionados a crédito imobiliário, avaliação e vistoria de imóvel ou obra, análise técnica e jurídica, emissão, reemissão, alteração, transferência e renegociação de contrato, emissão e reemissão do termo de quitação e demais serviços relacionados a crédito imobiliário. Serviços de transporte de natureza municipal. Serviços de transporte de natureza municipal. Serviços de apoio técnico, administrativo, jurídico, contábil, comercial e congêneres. Assessoria ou consultoria de qualquer natureza, não contida em outros itens desta lista; análise, exame, pesquisa, coleta, compilação e fornecimento de dados e informações de qualquer natureza, inclusive cadastro e similares. Datilografia, digitação, estenografia, expediente, secretaria em geral, resposta audível, redação, edição, interpretação, revisão, tradução, apoio e infraestrutura administrativa e congêneres. Planejamento, coordenação, programação ou organização técnica, financeira ou administrativa. Recrutamento, agenciamento, seleção e colocação de mão de obra. Fornecimento de mão de obra, mesmo em caráter temporário, inclusive de empregados ou trabalhadores, avulsos ou temporários, contratados pelo prestador de serviço. Propaganda e publicidade, inclusive promoção de vendas, planejamento de campanhas ou sistemas de publicidade, elaboração de desenhos, textos e demais materiais publicitários. (vetado na Lei Complementar Federal nº 116/2003) Franquia (franchising). Perícias, laudos, exames técnicos e análises técnicas. Planejamento, organização e administração de feiras, exposições, congressos e congêneres. Organização de festas e recepções; bufê (exceto o fornecimento de alimentação e bebidas, que fica sujeito ao ICMS). Administração em geral, inclusive de bens e negócios de terceiros. Leilão e congêneres. Advocacia. Arbitragem de qualquer espécie, inclusive jurídica. Auditoria. Análise de Organização e Métodos. Atuária e cálculos técnicos de qualquer natureza. Contabilidade, inclusive serviços técnicos e auxiliares. Consultoria e assessoria econômica ou financeira. Estatística. Cobrança em geral. Assessoria, análise, avaliação, atendimento, consulta, cadastro, seleção, gerenciamento de informações, administração de contas a receber ou a pagar e em geral, relacionados a operações de faturização (factoring). Apresentação de palestras, conferências, seminários e congêneres. Serviços de regulação de sinistros vinculados a contratos de seguros; inspeção e avaliação de riscos para cobertura de contratos de seguros; prevenção e gerência de riscos seguráveis e congêneres. Serviços de regulação de sinistros vinculados a contratos de seguros; inspeção e avaliação de riscos para cobertura de contratos de seguros; prevenção e gerência de riscos seguráveis e congêneres. Serviços de distribuição e venda de bilhetes e demais produtos de loteria, bingos, cartões, pules ou cupons de apostas, sorteios, prêmios, inclusive os decorrentes de títulos de capitalização e congêneres. Serviços de distribuição e venda de bilhetes e demais produtos de loteria, bingos, cartões, pules ou cupons de apostas, sorteios, prêmios, inclusive os decorrentes de títulos de capitalização e congêneres. Serviços portuários, aeroportuários, ferroportuários, de terminais rodoviários, ferroviários e metroviários. Serviços portuários, ferroportuários, utilização de porto, movimentação de passageiros, reboque de embarcações, rebocador escoteiro, atracação, desatracação, serviços de praticagem, capatazia, armazenagem de qualquer natureza,
+4.03. Hospitais, clínicas, laboratórios, sanatórios, manicômios, casas de saúde, prontos-socorros, ambulatórios e congêneres.
 
-63
+4.04. Instrumentação cirúrgica.
 
-PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS
+4.05. Acupuntura.
 
-20.02.
+4.06. Enfermagem, inclusive serviços auxiliares.
 
-20.03. 21. 21.01. 22. 22.01.
+4.07. Serviços farmacêuticos.
 
-23. 23.01. 24. 24.01. 25. 25.01.
+4.08. Terapia ocupacional, fisioterapia e fonoaudiologia.
 
-25.02. 25.03. 25.04. 26. 26.01. 27. 27.01. 28. 28.01. 29. 29.01. 30. 30.01. 31. 31.01. 32. 32.01. 33. 33.01. 34. 34.01. 35. 35.01. 36. 36.01. 37. 37.01. 38. 38.01. 39. 39.01.
+4.09. Terapias de qualquer espécie destinadas ao tratamento físico, orgânico e mental.
 
-SERVIÇOS TRIBUTÁVEIS serviços acessórios, movimentação de mercadorias, serviços de apoio marítimo, de movimentação ao largo, serviços de armadores, estiva, conferência, logística e congêneres. Serviços aeroportuários, utilização de aeroporto, movimentação de passageiros, armazenagem de qualquer natureza, capatazia, movimentação de aeronaves, serviços de apoio aeroportuários, serviços acessórios, movimentação de mercadorias, logística e congêneres. Serviços de terminais rodoviários, ferroviários, metroviários, movimentação de passageiros, mercadorias, inclusive suas operações, logística e congêneres. Serviços de registros públicos, cartorários e notariais. Serviços de registros públicos, cartorários e notariais. Serviços de exploração de rodovia. Serviços de exploração de rodovia mediante cobrança de preço ou pedágio dos usuários, envolvendo execução de serviços de conservação, manutenção, melhoramentos para adequação de capacidade e segurança de trânsito, operação, monitoração, assistência aos usuários e outros serviços definidos em contratos, atos de concessão ou de permissão ou em normas oficiais. Serviços de programação e comunicação visual, desenho industrial e congêneres. Serviços de programação e comunicação visual, desenho industrial e congêneres. Serviços de chaveiros, confecção de carimbos, placas, sinalização visual, banners, adesivos e congêneres. Serviços de chaveiros, confecção de carimbos, placas, sinalização visual, banners, adesivos e congêneres. Serviços funerários. Funerais, inclusive fornecimento de caixão, urna ou esquifes; aluguel de capela; transporte do corpo cadavérico; fornecimento de flores, coroas e outros paramentos; desembaraço de certidão de óbito; fornecimento de véu, essa e outros adornos; embalsamento, embelezamento, conservação ou restauração de cadáveres. Cremação de corpos e partes de corpos cadavéricos. Planos ou convênio funerários. Manutenção e conservação de jazigos e cemitérios. Serviços de coleta, remessa ou entrega de correspondências, documentos, objetos, bens ou valores, inclusive pelos correios e suas agências franqueadas; courrier e congêneres. Serviços de coleta, remessa ou entrega de correspondências, documentos, objetos, bens ou valores, inclusive pelos correios e suas agências franqueadas; courrier e congêneres. Serviços de assistência social. Serviços de assistência social. Serviços de avaliação de bens e serviços de qualquer natureza. Serviços de avaliação de bens e serviços de qualquer natureza. Serviços de biblioteconomia. Serviços de biblioteconomia. Serviços de biologia, biotecnologia e química. Serviços de biologia, biotecnologia e química. Serviços técnicos em edificações, eletrônica, eletrotécnica, mecânica, telecomunicações e congêneres. Serviços técnicos em edificações, eletrônica, eletrotécnica, mecânica, telecomunicações e congêneres. Serviços de desenhos técnicos. Serviços de desenhos técnicos. Serviços de desembaraço aduaneiro, comissários, despachantes e congêneres. Serviços de desembaraço aduaneiro, comissários, despachantes e congêneres. Serviços de investigações particulares, detetives e congêneres. Serviços de investigações particulares, detetives e congêneres. Serviços de reportagem, assessoria de imprensa, jornalismo e relações públicas. Serviços de reportagem, assessoria de imprensa, jornalismo e relações públicas. Serviços de meteorologia. Serviços de meteorologia. Serviços de artistas, atletas, modelos e manequins. Serviços de artistas, atletas, modelos e manequins. Serviços de museologia. Serviços de museologia. Serviços de ourivesaria e lapidação. Serviços de ourivesaria e lapidação (quando o material for fornecido pelo tomador do serviço).
+4.10. Nutrição.
 
-64
+4.11. Obstetrícia.
 
-PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS 40. 40.01.
+4.12. Odontologia.
 
-SERVIÇOS TRIBUTÁVEIS Serviços relativos a obras de arte sob encomenda. Obras de arte sob encomenda.
+4.13. Ortóptica.
 
-ANEXO II À LEI COMPLEMENTAR N° 285, DE 31 DE OUTUBRO DE 2013. LISTA DE SERVIÇOS TRIBUTÁVEIS DO ISS
+4.14. Próteses sob encomenda.
 
-1. 1.01. 1.02. 1.03. 1.04. 1.05. 1.06. 1.07. 1.08. 1.09.
+4.15. Psicanálise.
 
-2. 2.01. 3. 3.01. 3.02. 3.03.
+4.16. Psicologia.
 
-3.04. 3.05. 4. 4.01. 4.02. 4.03. 4.04. 4.05. 4.06. 4.07. 4.08. 4.09. 4.10. 4.11. 4.12. 4.13. 4.14. 4.15. 4.16.
+SERVIÇOS TRIBUTÁVEIS
 
-SERVIÇOS TRIBUTÁVEIS Serviços de informática e congêneres. Análise e desenvolvimento de sistemas. Programação. Processamento, armazenamento ou hospedagem de dados, textos, imagens, vídeos, páginas eletrônicas, aplicativos e sistemas de informação, entre outros formatos, e congêneres. Elaboração de programas de computadores, inclusive de jogos eletrônicos, independentemente da arquitetura construtiva da máquina em que o programa será executado, incluindo tablets, smartphones e congêneres. Licenciamento ou cessão de direito de uso de programas de computação. Assessoria e consultoria em informática. Suporte técnico em informática, inclusive instalação, configuração e manutenção de programas de computação e bancos de dados. Planejamento, confecção, manutenção e atualização de páginas eletrônicas. Disponibilização, sem cessão definitiva, de conteúdos de áudio, vídeo, imagem e texto por meio da internet, respeitada a imunidade de livros, jornais e periódicos (exceto a distribuição de conteúdos pelas prestadoras de Serviço de Acesso Condicionado, de que trata a Lei nº 12.485, de 12 de setembro de 2011, sujeita ao ICMS). Serviços de pesquisas e desenvolvimento de qualquer natureza. Serviços de pesquisas e desenvolvimento de qualquer natureza. Serviços prestados mediante locação, cessão de direito de uso e congêneres. (vetado na Lei Complementar Federal nº 116/2003) Cessão de direito de uso de marcas e de sinais de propaganda. Exploração de salões de festas, centro de convenções, escritórios virtuais, stands, quadras esportivas, estádios, ginásios, auditórios, casas de espetáculos, parques de diversões, canchas e congêneres, para realização de eventos ou negócios de qualquer natureza. Locação, sublocação, arrendamento, direito de passagem ou permissão de uso, compartilhado ou não, de ferrovia, rodovia, postes, cabos, dutos e condutos de qualquer natureza. Cessão de andaimes, palcos, coberturas e outras estruturas de uso temporário. Serviços de saúde, assistência médica e congêneres. Medicina e biomedicina. Análises clínicas, patologia, eletricidade médica, radioterapia, quimioterapia, ultrassonografia, ressonância magnética, radiologia, tomografia e congêneres. Hospitais, clínicas, laboratórios, sanatórios, manicômios, casas de saúde, prontos-socorros, ambulatórios e congêneres. Instrumentação cirúrgica. Acupuntura. Enfermagem, inclusive serviços auxiliares. Serviços farmacêuticos. Terapia ocupacional, fisioterapia e fonoaudiologia. Terapias de qualquer espécie destinadas ao tratamento físico, orgânico e mental. Nutrição. Obstetrícia. Odontologia. Ortóptica. Próteses sob encomenda. Psicanálise. Psicologia.
+4.17. Casas de repouso e de recuperação, creches, asilos e congêneres.
 
-65
+4.18. Inseminação artificial, fertilização in vitro e congêneres.
 
-PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS 4.17. 4.18. 4.19. 4.20. 4.21. 4.22. 4.23. 5. 5.01. 5.02. 5.03. 5.04. 5.05. 5.06. 5.07. 5.08. 5.09. 6. 6.01. 6.02. 6.03. 6.04. 6.05. 6.06. 7. 7.01. 7.02.
+4.19. Bancos de sangue, leite, pele, olhos, óvulos, sêmen e congêneres.
 
-7.03. 7.04. 7.05. 7.06. 7.07. 7.08. 7.09. 7.10. 7.11. 7.12. 7.13. 7.14. 7.15. 7.16.
+4.20. Coleta de sangue, leite, tecidos, sêmen, órgãos e materiais biológicos de qualquer espécie.
 
-7.17. 7.18.
+4.21. Unidade de atendimento, assistência ou tratamento móvel e congêneres.
 
-SERVIÇOS TRIBUTÁVEIS Casas de repouso e de recuperação, creches, asilos e congêneres. Inseminação artificial, fertilização in vitro e congêneres. Bancos de sangue, leite, pele, olhos, óvulos, sêmen e congêneres. Coleta de sangue, leite, tecidos, sêmen, órgãos e materiais biológicos de qualquer espécie. Unidade de atendimento, assistência ou tratamento móvel e congêneres. Planos de medicina de grupo ou individual e convênios para prestação de assistência médica, hospitalar, odontológica e congêneres. Outros planos de saúde que se cumpram através de serviços de terceiros contratados, credenciados, cooperados ou apenas pagos pelo operador do plano mediante indicação do beneficiário. Serviços de medicina e assistência veterinária e congêneres. Medicina veterinária e zootecnia. Hospitais, clínicas, ambulatórios, prontos-socorros e congêneres, na área veterinária. Laboratórios de análise na área veterinária. Inseminação artificial, fertilização in vitro e congêneres. Bancos de sangue e de órgãos e congêneres. Coleta de sangue, leite, tecidos, sêmen, órgãos e materiais biológicos de qualquer espécie. Unidade de atendimento, assistência ou tratamento móvel e congêneres. Guarda, tratamento, amestramento, embelezamento, alojamento e congêneres. Planos de atendimento e assistência médico-veterinária. Serviços de cuidados pessoais, estética, atividades físicas e congêneres. Barbearia, cabeleireiros, manicuros, pedicuros e congêneres. Esteticistas, tratamento de pele, depilação e congêneres. Banhos, duchas, sauna, massagens e congêneres. Ginástica, dança, esportes, natação, artes marciais e demais atividades físicas. Centros de emagrecimento, spa e congêneres. Aplicação de tatuagens, piercings e congêneres. Serviços relativos a engenharia, arquitetura, geologia, urbanismo, construção civil, manutenção, limpeza, meio ambiente, saneamento e congêneres. Engenharia, agronomia, agrimensura, arquitetura, geologia, urbanismo, paisagismo e congêneres. Execução, por administração, empreitada ou subempreitada, de obras de construção civil, hidráulica ou elétrica e de outras obras semelhantes, inclusive sondagem, perfuração de poços, escavação, drenagem e irrigação, terraplanagem, pavimentação, concretagem e a instalação e montagem de produtos, peças e equipamentos (exceto o fornecimento de mercadorias produzidas pelo prestador de serviços fora do local da prestação dos serviços, que fica sujeito ao ICMS). Elaboração de planos diretores, estudos de viabilidade, estudos organizacionais e outros, relacionados com obras e serviços de engenharia; elaboração de anteprojetos, projetos básicos e projetos executivos para trabalhos de engenharia. Demolição. Reparação, conservação e reforma de edifícios, estradas, pontes, portos e congêneres (exceto o fornecimento de mercadorias produzidas pelo prestador dos serviços, fora do local da prestação dos serviços, que fica sujeito ao ICMS). Colocação e instalação de tapetes, carpetes, assoalhos, cortinas, revestimentos de parede, vidros, divisórias, placas de gesso e congêneres, com material fornecido pelo tomador do serviço. Recuperação, raspagem, polimento e lustração de pisos e congêneres. Calafetação. Varrição, coleta, remoção, incineração, tratamento, reciclagem, separação e destinação final de lixo, rejeitos e outros resíduos quaisquer. Limpeza, manutenção e conservação de vias e logradouros públicos, imóveis, chaminés, piscinas, parques, jardins e congêneres. Decoração e jardinagem, inclusive corte e poda de árvores. Controle e tratamento de efluentes de qualquer natureza e de agentes físicos, químicos e biológicos. Dedetização, desinfecção, desinsetização, imunização, higienização, desratização, pulverização e congêneres. (vetado na Lei Complementar Federal nº 116/2003) (vetado na Lei Complementar Federal nº 116/2003) Florestamento, reflorestamento, semeadura, adubação, reparação de solo, plantio, silagem, colheita, corte e descascamento de árvores, silvicultura, exploração florestal e dos serviços congêneres indissociáveis da formação, manutenção e colheita de florestas, para quaisquer fins e por quaisquer meios. Escoramento, contenção de encostas e serviços congêneres. Limpeza e dragagem de rios, portos, canais, baías, lagos, lagoas, represas, açudes e congêneres.
+4.22. Planos de medicina de grupo ou individual e convênios para prestação de assistência médica, hospitalar, odontológica e congêneres.
 
-66
+4.23. Outros planos de saúde que se cumpram através de serviços de terceiros contratados, credenciados, cooperados ou apenas pagos pelo operador do plano mediante indicação do beneficiário.
 
-PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS 7.19. 7.20. 7.21. 7.22. 8. 8.01. 8.02. 9. 9.01.
+5. Serviços de medicina e assistência veterinária e congêneres.
 
-9.02. 9.03. 10. 10.01. 10.02. 10.03. 10.04. 10.05. 10.06. 10.07. 10.08. 10.09. 10.10. 11. 11.01. 11.02. 11.03. 11.04. 12. 12.01. 12.02. 12.03. 12.04. 12.05. 12.06. 12.07. 12.08. 12.09. 12.10. 12.11. 12.12. 12.13. 12.14. 12.15. 12.16. 12.17.
+5.01. Medicina veterinária e zootecnia.
 
-SERVIÇOS TRIBUTÁVEIS Acompanhamento e fiscalização da execução de obras de engenharia, arquitetura e urbanismo. Aerofotogrametria (inclusive interpretação), cartografia, mapeamento, levantamentos topográficos, batimétricos, geográficos, geodésicos, geológicos, geofísicos e congêneres. Pesquisa, perfuração, cimentação, mergulho, perfilagem, concretação, testemunhagem, pescaria, estimulação e outros serviços relacionados com a exploração e explotação de petróleo, gás natural e de outros recursos minerais. Nucleação e bombardeamento de nuvens e congêneres. Serviços de educação, ensino, orientação pedagógica e educacional, instrução, treinamento e avaliação pessoal de qualquer grau ou natureza. Ensino regular pré-escolar, fundamental, médio e superior. Instrução, treinamento, orientação pedagógica e educacional, avaliação de conhecimentos de qualquer natureza. Serviços relativos a hospedagem, turismo, viagens e congêneres. Hospedagem de qualquer natureza em hotéis, apart-service condominiais, flat, apart-hotéis, hotéis residência, residenceservice, suite service, hotelaria marítima, motéis, pensões e congêneres; ocupação por temporada com fornecimento de serviço (o valor da alimentação e gorjeta, quando incluído no preço da diária, fica sujeito ao Imposto Sobre Serviços). Agenciamento, organização, promoção, intermediação e execução de programas de turismo, passeios, viagens, excursões, hospedagens e congêneres. Guias de turismo. Serviços de intermediação e congêneres. Agenciamento, corretagem ou intermediação de câmbio, de seguros, de cartões de crédito, de planos de saúde e de planos de previdência privada. Agenciamento, corretagem ou intermediação de títulos em geral, valores mobiliários e contratos quaisquer. Agenciamento, corretagem ou intermediação de direitos de propriedade industrial, artística ou literária. Agenciamento, corretagem ou intermediação de contratos de arrendamento mercantil (leasing), de franquia (franchising) e de faturização (factoring). Agenciamento, corretagem ou intermediação de bens móveis ou imóveis, não abrangidos em outros itens ou subitens, inclusive aqueles realizados no âmbito de Bolsas de Mercadorias e Futuros, por quaisquer meios. Agenciamento marítimo. Agenciamento de notícias. Agenciamento de publicidade e propaganda, inclusive o agenciamento de veiculação por quaisquer meios. Representação de qualquer natureza, inclusive comercial. Distribuição de bens de terceiros. Serviços de guarda, estacionamento, armazenamento, vigilância e congêneres. Guarda e estacionamento de veículos terrestres automotores, de aeronaves e de embarcações. Vigilância, segurança ou monitoramento de bens, pessoas e semoventes. Escolta, inclusive de veículos e cargas. Armazenamento, depósito, carga, descarga, arrumação e guarda de bens de qualquer espécie. Serviços de diversões, lazer, entretenimento e congêneres. Espetáculos teatrais. Exibições cinematográficas. Espetáculos circenses. Programas de auditório. Parques de diversões, centros de lazer e congêneres. Boates, taxi-dancing e congêneres. Shows, ballet, danças, desfiles, bailes, óperas, concertos, recitais, festivais e congêneres. Feiras, exposições, congressos e congêneres. Bilhares, boliches e diversões eletrônicas ou não. Corridas e competições de animais. Competições esportivas ou de destreza física ou intelectual, com ou sem a participação do espectador. Execução de música. Produção, mediante ou sem encomenda prévia, de eventos, espetáculos, entrevistas, shows, ballet, danças, desfiles, bailes, teatros, óperas, concertos, recitais, festivais e congêneres. Fornecimento de música para ambientes fechados ou não, mediante transmissão por qualquer processo. Desfiles de blocos carnavalescos ou folclóricos, trios elétricos e congêneres. Exibição de filmes, entrevistas, musicais, espetáculos, shows, concertos, desfiles, óperas, competições esportivas, de destreza intelectual ou congêneres. Recreação e animação, inclusive em festas e eventos de qualquer natureza.
+5.02. Hospitais, clínicas, ambulatórios, prontos-socorros e congêneres, na área veterinária.
 
-67
+5.03. Laboratórios de análise na área veterinária.
 
-PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS 13. 13.01. 13.02. 13.03. 13.04. 13.05.
+5.04. Inseminação artificial, fertilização in vitro e congêneres.
 
-14. 14.01.
+5.05. Bancos de sangue e de órgãos e congêneres.
 
-14.02. 14.03. 14.04. 14.05.
+5.06. Coleta de sangue, leite, tecidos, sêmen, órgãos e materiais biológicos de qualquer espécie.
 
-14.06. 14.07. 14.08. 14.09. 14.10. 14.11. 14.12. 14.13. 14.14. 15. 15.01. 15.02. 15.03. 15.04. 15.05. 15.06.
+5.07. Unidade de atendimento, assistência ou tratamento móvel e congêneres.
 
-15.07.
+5.08. Guarda, tratamento, amestramento, embelezamento, alojamento e congêneres.
 
-15.08.
+5.09. Planos de atendimento e assistência médico-veterinária.
 
-15.09. 15.10.
+6. Serviços de cuidados pessoais, estética, atividades físicas e congêneres.
 
-15.11. 15.12.
+6.01. Barbearia, cabeleireiros, manicuros, pedicuros e congêneres.
 
-SERVIÇOS TRIBUTÁVEIS Serviços relativos a fonografia, fotografia, cinematografia e reprografia. (vetado na Lei Complementar Federal nº 116/2003) Fonografia ou gravação de sons, inclusive trucagem, dublagem, mixagem e congêneres. Fotografia e cinematografia, inclusive revelação, ampliação, cópia, reprodução, trucagem e congêneres. Reprografia, microfilmagem e digitalização. Composição gráfica, inclusive confecção de impressos gráficos, fotocomposição, clicheria, zincografia, litografia e fotolitografia, exceto se destinados a posterior operação de comercialização ou industrialização, ainda que incorporados, de qualquer forma, a outra mercadoria que deva ser objeto de posterior circulação, tais como bulas, rótulos, etiquetas, caixas, cartuchos, embalagens e manuais técnicos e de instrução, quando ficarão sujeitos ao ICMS. Serviços relativos a bens de terceiros. Lubrificação, limpeza, lustração, revisão, carga e recarga, conserto, restauração, blindagem, manutenção e conservação de máquinas, veículos, aparelhos, equipamentos, motores, elevadores ou de qualquer objeto (exceto peças e partes empregadas, que ficam sujeitas ao ICMS). Assistência técnica. Recondicionamento de motores (exceto peças e partes empregadas, que ficam sujeitas ao ICMS). Recauchutagem ou regeneração de pneus. Restauração, recondicionamento, acondicionamento, pintura, beneficiamento, lavagem, secagem, tingimento, galvanoplastia, anodização, corte, recorte, plastificação, costura, acabamento, polimento e congêneres de objetos quaisquer. Instalação e montagem de aparelhos, máquinas e equipamentos, inclusive montagem industrial, prestados ao usuário final, exclusivamente com material por ele fornecido. Colocação de molduras e congêneres. Encadernação, gravação e douração de livros, revistas e congêneres. Alfaiataria e costura, quando o material for fornecido pelo usuário final, exceto aviamento. Tinturaria e lavanderia. Tapeçaria e reforma de estofamentos em geral. Funilaria e lanternagem. Carpintaria e serralheria. Guincho intramunicipal, guindaste e içamento. Serviços relacionados ao setor bancário ou financeiro, inclusive aqueles prestados por instituições financeiras autorizadas a funcionar pela União ou por quem de direito. Administração de fundos quaisquer, de consórcio, de cartão de crédito ou débito e congêneres, de carteira de clientes, de cheques pré-datados e congêneres. Abertura de contas em geral, inclusive conta-corrente, conta de investimentos e aplicação e caderneta de poupança, no País e no exterior, bem como a manutenção das referidas contas ativas e inativas. Locação e manutenção de cofres particulares, de terminais eletrônicos, de terminais de atendimento e de bens e equipamentos em geral. Fornecimento ou emissão de atestados em geral, inclusive atestado de idoneidade, atestado de capacidade financeira e congêneres. Cadastro, elaboração de ficha cadastral, renovação cadastral e congêneres, inclusão ou exclusão no Cadastro de Emitentes de Cheques sem Fundos - CCF ou em quaisquer outros bancos cadastrais. Emissão, reemissão e fornecimento de avisos, comprovantes e documentos em geral; abono de firmas; coleta e entrega de documentos, bens e valores; comunicação com outra agência ou com a administração central; licenciamento eletrônico de veículos; transferência de veículos; agenciamento fiduciário ou depositário; devolução de bens em custódia. Acesso, movimentação, atendimento e consulta a contas em geral, por qualquer meio ou processo, inclusive por telefone, fac-símile, internet e telex, acesso a terminais de atendimento, inclusive vinte e quatro horas; acesso a outro banco e a rede compartilhada; fornecimento de saldo, extrato e demais informações relativas a contas em geral, por qualquer meio ou processo. Emissão, reemissão, alteração, cessão, substituição, cancelamento e registro de contrato de crédito; estudo, análise e avaliação de operações de crédito; emissão, concessão, alteração ou contratação de aval, fiança, anuência e congêneres; serviços relativos a abertura de crédito, para quaisquer fins. Arrendamento mercantil (leasing) de quaisquer bens, inclusive cessão de direitos e obrigações, substituição de garantia, alteração, cancelamento e registro de contrato, e demais serviços relacionados ao arrendamento mercantil (leasing). Serviços relacionados a cobranças, recebimentos ou pagamentos em geral, de títulos quaisquer, de contas ou carnês, de câmbio, de tributos e por conta de terceiros, inclusive os efetuados por meio eletrônico, automático ou por máquinas de atendimento; fornecimento de posição de cobrança, recebimento ou pagamento; emissão de carnês, fichas de compensação, impressos e documentos em geral. Devolução de títulos, protesto de títulos, sustação de protesto, manutenção de títulos, reapresentação de títulos, e demais serviços a eles relacionados. Custódia em geral, inclusive de títulos e valores mobiliários.
+6.02. Esteticistas, tratamento de pele, depilação e congêneres.
 
-68
+6.03. Banhos, duchas, sauna, massagens e congêneres.
 
-PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS 15.13.
+6.04. Ginástica, dança, esportes, natação, artes marciais e demais atividades físicas.
 
-15.14. 15.15. 15.16.
+6.05. Centros de emagrecimento, spa e congêneres.
 
-15.17. 15.18.
+6.06. Aplicação de tatuagens, piercings e congêneres.
 
-16. 16.01. 16.02. 17. 17.01. 17.02. 17.03. 17.04. 17.05. 17.06. 17.07. 17.08. 17.09. 17.10. 17.11. 17.12. 17.13. 17.14. 17.15. 17.16. 17.17. 17.18. 17.19. 17.20. 17.21. 17.22. 17.23. 17.24. 17.25. 18. 18.01. 19. 19.01.
+7. Serviços relativos a engenharia, arquitetura, geologia, urbanismo, construção civil, manutenção, limpeza, meio ambiente, saneamento e congêneres.
 
-SERVIÇOS TRIBUTÁVEIS Serviços relacionados a operações de câmbio em geral, edição, alteração, prorrogação, cancelamento e baixa de contrato de câmbio; emissão de registro de exportação ou de crédito; cobrança ou depósito no exterior; emissão, fornecimento e cancelamento de cheques de viagem; fornecimento, transferência, cancelamento e demais serviços relativos a carta de crédito de importação, exportação e garantias recebidas; envio e recebimento de mensagens em geral relacionadas a operações de câmbio. Fornecimento, emissão, reemissão, renovação e manutenção de cartão magnético, cartão de crédito, cartão de débito, cartão salário e congêneres. Compensação de cheques e títulos quaisquer; serviços relacionados a depósito, inclusive depósito identificado, a saque de contas quaisquer, por qualquer meio ou processo, inclusive em terminais eletrônicos e de atendimento. Emissão, reemissão, liquidação, alteração, cancelamento e baixa de ordens de pagamento, ordens de crédito e similares, por qualquer meio ou processo; serviços relacionados à transferência de valores, dados, fundos, pagamentos e similares, inclusive entre contas em geral. Emissão, fornecimento, devolução, sustação, cancelamento e oposição de cheques quaisquer, avulso ou por talão. Serviços relacionados a crédito imobiliário, avaliação e vistoria de imóvel ou obra, análise técnica e jurídica, emissão, reemissão, alteração, transferência e renegociação de contrato, emissão e reemissão do termo de quitação e demais serviços relacionados a crédito imobiliário. Serviços de transporte de natureza municipal. Serviços de transporte coletivo municipal rodoviário, metroviário, ferroviário e aquaviário de passageiros. Outros serviços de transporte de natureza municipal. Serviços de apoio técnico, administrativo, jurídico, contábil, comercial e congêneres. Assessoria ou consultoria de qualquer natureza, não contida em outros itens desta lista; análise, exame, pesquisa, coleta, compilação e fornecimento de dados e informações de qualquer natureza, inclusive cadastro e similares. Datilografia, digitação, estenografia, expediente, secretaria em geral, resposta audível, redação, edição, interpretação, revisão, tradução, apoio e infraestrutura administrativa e congêneres. Planejamento, coordenação, programação ou organização técnica, financeira ou administrativa. Recrutamento, agenciamento, seleção e colocação de mão de obra. Fornecimento de mão de obra, mesmo em caráter temporário, inclusive de empregados ou trabalhadores, avulsos ou temporários, contratados pelo prestador de serviço. Propaganda e publicidade, inclusive promoção de vendas, planejamento de campanhas ou sistemas de publicidade, elaboração de desenhos, textos e demais materiais publicitários. (vetado na Lei Complementar Federal nº 116/2003) Revogado.. Perícias, laudos, exames técnicos e análises técnicas. Planejamento, organização e administração de feiras, exposições, congressos e congêneres. Organização de festas e recepções; bufê (exceto o fornecimento de alimentação e bebidas, que fica sujeito ao ICMS). Administração em geral, inclusive de bens e negócios de terceiros. Leilão e congêneres. Advocacia. Arbitragem de qualquer espécie, inclusive jurídica. Auditoria. Análise de Organização e Métodos. Atuária e cálculos técnicos de qualquer natureza. Contabilidade, inclusive serviços técnicos e auxiliares. Consultoria e assessoria econômica ou financeira. Estatística. Cobrança em geral. Assessoria, análise, avaliação, atendimento, consulta, cadastro, seleção, gerenciamento de informações, administração de contas a receber ou a pagar e em geral, relacionados a operações de faturização (factoring). Apresentação de palestras, conferências, seminários e congêneres. Inserção de textos, desenhos e outros materiais de propaganda e publicidade, em qualquer meio (exceto em livros, jornais, periódicos e nas modalidades de serviços de radiodifusão sonora e de sons e imagens de recepção livre e gratuita). Serviços de regulação de sinistros vinculados a contratos de seguros; inspeção e avaliação de riscos para cobertura de contratos de seguros; prevenção e gerência de riscos seguráveis e congêneres. Serviços de regulação de sinistros vinculados a contratos de seguros; inspeção e avaliação de riscos para cobertura de contratos de seguros; prevenção e gerência de riscos seguráveis e congêneres. Serviços de distribuição e venda de bilhetes e demais produtos de loteria, bingos, cartões, pules ou cupons de apostas, sorteios, prêmios, inclusive os decorrentes de títulos de capitalização e congêneres. Serviços de distribuição e venda de bilhetes e demais produtos de loteria, bingos, cartões, pules ou cupons de apostas, sorteios, prêmios, inclusive os decorrentes de títulos de capitalização e congêneres.
+7.01. Engenharia, agronomia, agrimensura, arquitetura, geologia, urbanismo, paisagismo e congêneres.
 
-69
+7.02. Execução, por administração, empreitada ou subempreitada, de obras de construção civil, hidráulica ou elétrica e de outras obras semelhantes, inclusive sondagem, perfuração de poços, escavação, drenagem e irrigação, terraplanagem, pavimentação, concretagem e a instalação e montagem de produtos, peças e equipamentos (exceto o fornecimento de mercadorias produzidas pelo prestador de serviços fora do local da prestação dos serviços, que fica sujeito ao ICMS).
 
-PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS 20. 20.01.
+7.03. Elaboração de planos diretores, estudos de viabilidade, estudos organizacionais e outros, relacionados com obras e serviços de engenharia; elaboração de anteprojetos, projetos básicos e projetos executivos para trabalhos de engenharia.
 
-20.02.
+7.04. Demolição.
 
-20.03. 21. 21.01. 22. 22.01.
+7.05. Reparação, conservação e reforma de edifícios, estradas, pontes, portos e congêneres (exceto o fornecimento de mercadorias produzidas pelo prestador dos serviços, fora do local da prestação dos serviços, que fica sujeito ao ICMS).
 
-23. 23.01. 24. 24.01. 25. 25.01.
+7.06. Colocação e instalação de tapetes, carpetes, assoalhos, cortinas, revestimentos de parede, vidros, divisórias, placas de gesso e congêneres, com material fornecido pelo tomador do serviço.
 
-25.02. 25.03. 25.04. 25.05. 26. 26.01. 27. 27.01. 28. 28.01. 29. 29.01. 30. 30.01. 31. 31.01. 32. 32.01. 33. 33.01. 34. 34.01. 35. 35.01. 36. 36.01. 37. 37.01. 38.
+7.07. Recuperação, raspagem, polimento e lustração de pisos e congêneres.
 
-SERVIÇOS TRIBUTÁVEIS Serviços portuários, aeroportuários, ferroportuários, de terminais rodoviários, ferroviários e metroviários. Serviços portuários, ferroportuários, utilização de porto, movimentação de passageiros, reboque de embarcações, rebocador escoteiro, atracação, desatracação, serviços de praticagem, capatazia, armazenagem de qualquer natureza, serviços acessórios, movimentação de mercadorias, serviços de apoio marítimo, de movimentação ao largo, serviços de armadores, estiva, conferência, logística e congêneres. Serviços aeroportuários, utilização de aeroporto, movimentação de passageiros, armazenagem de qualquer natureza, capatazia, movimentação de aeronaves, serviços de apoio aeroportuários, serviços acessórios, movimentação de mercadorias, logística e congêneres. Serviços de terminais rodoviários, ferroviários, metroviários, movimentação de passageiros, mercadorias, inclusive suas operações, logística e congêneres. Serviços de registros públicos, cartorários e notariais. Serviços de registros públicos, cartorários e notariais. Serviços de exploração de rodovia. Serviços de exploração de rodovia mediante cobrança de preço ou pedágio dos usuários, envolvendo execução de serviços de conservação, manutenção, melhoramentos para adequação de capacidade e segurança de trânsito, operação, monitoração, assistência aos usuários e outros serviços definidos em contratos, atos de concessão ou de permissão ou em normas oficiais. Serviços de programação e comunicação visual, desenho industrial e congêneres. Serviços de programação e comunicação visual, desenho industrial e congêneres. Serviços de chaveiros, confecção de carimbos, placas, sinalização visual, banners, adesivos e congêneres. Serviços de chaveiros, confecção de carimbos, placas, sinalização visual, banners, adesivos e congêneres. Serviços funerários. Funerais, inclusive fornecimento de caixão, urna ou esquifes; aluguel de capela; transporte do corpo cadavérico; fornecimento de flores, coroas e outros paramentos; desembaraço de certidão de óbito; fornecimento de véu, essa e outros adornos; embalsamento, embelezamento, conservação ou restauração de cadáveres. Translado intramunicipal e cremação de corpos e partes de corpos cadavéricos. Planos ou convênio funerários. Manutenção e conservação de jazigos e cemitérios. Cessão de uso de espaços em cemitérios para sepultamento. Serviços de coleta, remessa ou entrega de correspondências, documentos, objetos, bens ou valores, inclusive pelos correios e suas agências franqueadas; courrier e congêneres. Serviços de coleta, remessa ou entrega de correspondências, documentos, objetos, bens ou valores, inclusive pelos correios e suas agências franqueadas; courrier e congêneres. Serviços de assistência social. Serviços de assistência social. Serviços de avaliação de bens e serviços de qualquer natureza. Serviços de avaliação de bens e serviços de qualquer natureza. Serviços de biblioteconomia. Serviços de biblioteconomia. Serviços de biologia, biotecnologia e química. Serviços de biologia, biotecnologia e química. Serviços técnicos em edificações, eletrônica, eletrotécnica, mecânica, telecomunicações e congêneres. Serviços técnicos em edificações, eletrônica, eletrotécnica, mecânica, telecomunicações e congêneres. Serviços de desenhos técnicos. Serviços de desenhos técnicos. Serviços de desembaraço aduaneiro, comissários, despachantes e congêneres. Serviços de desembaraço aduaneiro, comissários, despachantes e congêneres. Serviços de investigações particulares, detetives e congêneres. Serviços de investigações particulares, detetives e congêneres. Serviços de reportagem, assessoria de imprensa, jornalismo e relações públicas. Serviços de reportagem, assessoria de imprensa, jornalismo e relações públicas. Serviços de meteorologia. Serviços de meteorologia. Serviços de artistas, atletas, modelos e manequins. Serviços de artistas, atletas, modelos e manequins. Serviços de museologia.
+7.08. Calafetação.
 
-70
+7.09. Varrição, coleta, remoção, incineração, tratamento, reciclagem, separação e destinação final de lixo, rejeitos e outros resíduos quaisquer.
 
-PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS
+7.10. Limpeza, manutenção e conservação de vias e logradouros públicos, imóveis, chaminés, piscinas, parques, jardins e congêneres.
 
-SERVIÇOS TRIBUTÁVEIS 38.01. Serviços de museologia. 39. Serviços de ourivesaria e lapidação. 39.01. Serviços de ourivesaria e lapidação (quando o material for fornecido pelo tomador do serviço). 40. Serviços relativos a obras de arte sob encomenda. 40.01. Obras de arte sob encomenda.
+7.11. Decoração e jardinagem, inclusive corte e poda de árvores.
+
+7.12. Controle e tratamento de efluentes de qualquer natureza e de agentes físicos, químicos e biológicos.
+
+7.13. Dedetização, desinfecção, desinsetização, imunização, higienização, desratização, pulverização e congêneres.
+
+7.14. (vetado na Lei Complementar Federal nº 116/2003)
+
+7.15. (vetado na Lei Complementar Federal nº 116/2003)
+
+7.16. Florestamento, reflorestamento, semeadura, adubação, reparação de solo, plantio, silagem, colheita, corte e descascamento de árvores, silvicultura, exploração florestal e dos serviços congêneres indissociáveis da formação, manutenção e colheita de florestas, para quaisquer fins e por quaisquer meios.
+
+7.17. Escoramento, contenção de encostas e serviços congêneres.
+
+7.18. Limpeza e dragagem de rios, portos, canais, baías, lagos, lagoas, represas, açudes e congêneres.
+
+SERVIÇOS TRIBUTÁVEIS
+
+7.19. Acompanhamento e fiscalização da execução de obras de engenharia, arquitetura e urbanismo.
+
+7.20. Aerofotogrametria (inclusive interpretação), cartografia, mapeamento, levantamentos topográficos, batimétricos, geográficos, geodésicos, geológicos, geofísicos e congêneres.
+
+7.21. Pesquisa, perfuração, cimentação, mergulho, perfilagem, concretação, testemunhagem, pescaria, estimulação e outros serviços relacionados com a exploração e explotação de petróleo, gás natural e de outros recursos minerais.
+
+7.22. Nucleação e bombardeamento de nuvens e congêneres.
+
+8. Serviços de educação, ensino, orientação pedagógica e educacional, instrução, treinamento e avaliação pessoal de qualquer grau ou natureza.
+
+8.01. Ensino regular pré-escolar, fundamental, médio e superior.
+
+8.02. Instrução, treinamento, orientação pedagógica e educacional, avaliação de conhecimentos de qualquer natureza.
+
+9. Serviços relativos a hospedagem, turismo, viagens e congêneres.
+
+9.01. Hospedagem de qualquer natureza em hotéis, apart-service condominiais, flat, apart-hotéis, hotéis residência, residence- service, suite service, hotelaria marítima, motéis, pensões e congêneres; ocupação por temporada com fornecimento de serviço (o valor da alimentação e gorjeta, quando incluído no preço da diária, fica sujeito ao Imposto Sobre Serviços).
+
+9.02. Agenciamento, organização, promoção, intermediação e execução de programas de turismo, passeios, viagens, excursões, hospedagens e congêneres.
+
+9.03. Guias de turismo.
+
+10. Serviços de intermediação e congêneres.
+
+10.01. Agenciamento, corretagem ou intermediação de câmbio, de seguros, de cartões de crédito, de planos de saúde e de planos de previdência privada.
+
+10.02. Agenciamento, corretagem ou intermediação de títulos em geral, valores mobiliários e contratos quaisquer.
+
+10.03. Agenciamento, corretagem ou intermediação de direitos de propriedade industrial, artística ou literária.
+
+10.04. Agenciamento, corretagem ou intermediação de contratos de arrendamento mercantil (leasing), de franquia (franchising) e de faturização (factoring).
+
+10.05. Agenciamento, corretagem ou intermediação de bens móveis ou imóveis, não abrangidos em outros itens ou subitens, inclusive aqueles realizados no âmbito de Bolsas de Mercadorias e Futuros, por quaisquer meios.
+
+10.06. Agenciamento marítimo.
+
+10.07. Agenciamento de notícias.
+
+10.08. Agenciamento de publicidade e propaganda, inclusive o agenciamento de veiculação por quaisquer meios.
+
+10.09. Representação de qualquer natureza, inclusive comercial.
+
+10.10. Distribuição de bens de terceiros.
+
+11. Serviços de guarda, estacionamento, armazenamento, vigilância e congêneres.
+
+11.01. Guarda e estacionamento de veículos terrestres automotores, de aeronaves e de embarcações.
+
+11.02. Vigilância, segurança ou monitoramento de bens, pessoas e semoventes.
+
+11.03. Escolta, inclusive de veículos e cargas.
+
+11.04. Armazenamento, depósito, carga, descarga, arrumação e guarda de bens de qualquer espécie.
+
+12. Serviços de diversões, lazer, entretenimento e congêneres.
+
+12.01. Espetáculos teatrais.
+
+12.02. Exibições cinematográficas.
+
+12.03. Espetáculos circenses.
+
+12.04. Programas de auditório.
+
+12.05. Parques de diversões, centros de lazer e congêneres.
+
+12.06. Boates, taxi-dancing e congêneres.
+
+12.07. Shows, ballet, danças, desfiles, bailes, óperas, concertos, recitais, festivais e congêneres.
+
+12.08. Feiras, exposições, congressos e congêneres.
+
+12.09. Bilhares, boliches e diversões eletrônicas ou não.
+
+12.10. Corridas e competições de animais.
+
+12.11. Competições esportivas ou de destreza física ou intelectual, com ou sem a participação do espectador.
+
+12.12. Execução de música.
+
+12.13. Produção, mediante ou sem encomenda prévia, de eventos, espetáculos, entrevistas, shows, ballet, danças, desfiles, bailes, teatros, óperas, concertos, recitais, festivais e congêneres.
+
+12.14. Fornecimento de música para ambientes fechados ou não, mediante transmissão por qualquer processo.
+
+12.15. Desfiles de blocos carnavalescos ou folclóricos, trios elétricos e congêneres.
+
+12.16. Exibição de filmes, entrevistas, musicais, espetáculos, shows, concertos, desfiles, óperas, competições esportivas, de destreza intelectual ou congêneres.
+
+12.17. Recreação e animação, inclusive em festas e eventos de qualquer natureza.
+
+SERVIÇOS TRIBUTÁVEIS
+
+13. Serviços relativos a fonografia, fotografia, cinematografia e reprografia.
+
+13.01. (vetado na Lei Complementar Federal nº 116/2003)
+
+13.02. Fonografia ou gravação de sons, inclusive trucagem, dublagem, mixagem e congêneres.
+
+13.03. Fotografia e cinematografia, inclusive revelação, ampliação, cópia, reprodução, trucagem e congêneres.
+
+13.04. Reprografia, microfilmagem e digitalização.
+
+13.05. Composição gráfica, inclusive confecção de impressos gráficos, fotocomposição, clicheria, zincografia, litografia e fotolitografia, exceto se destinados a posterior operação de comercialização ou industrialização, ainda que incorporados, de qualquer forma, a outra mercadoria que deva ser objeto de posterior circulação, tais como bulas, rótulos, etiquetas, caixas, cartuchos, embalagens e manuais técnicos e de instrução, quando ficarão sujeitos ao ICMS.
+
+14. Serviços relativos a bens de terceiros.
+
+14.01. Lubrificação, limpeza, lustração, revisão, carga e recarga, conserto, restauração, blindagem, manutenção e conservação de máquinas, veículos, aparelhos, equipamentos, motores, elevadores ou de qualquer objeto (exceto peças e partes empregadas, que ficam sujeitas ao ICMS).
+
+14.02. Assistência técnica.
+
+14.03. Recondicionamento de motores (exceto peças e partes empregadas, que ficam sujeitas ao ICMS).
+
+14.04. Recauchutagem ou regeneração de pneus.
+
+14.05. Restauração, recondicionamento, acondicionamento, pintura, beneficiamento, lavagem, secagem, tingimento, galvanoplastia, anodização, corte, recorte, plastificação, costura, acabamento, polimento e congêneres de objetos quaisquer.
+
+14.06. Instalação e montagem de aparelhos, máquinas e equipamentos, inclusive montagem industrial, prestados ao usuário final, exclusivamente com material por ele fornecido.
+
+14.07. Colocação de molduras e congêneres.
+
+14.08. Encadernação, gravação e douração de livros, revistas e congêneres.
+
+14.09. Alfaiataria e costura, quando o material for fornecido pelo usuário final, exceto aviamento.
+
+14.10. Tinturaria e lavanderia.
+
+14.11. Tapeçaria e reforma de estofamentos em geral.
+
+14.12. Funilaria e lanternagem.
+
+14.13. Carpintaria e serralheria.
+
+14.14. Guincho intramunicipal, guindaste e içamento.
+
+15. Serviços relacionados ao setor bancário ou financeiro, inclusive aqueles prestados por instituições financeiras autorizadas a funcionar pela União ou por quem de direito.
+
+15.01. Administração de fundos quaisquer, de consórcio, de cartão de crédito ou débito e congêneres, de carteira de clientes, de cheques pré-datados e congêneres.
+
+15.02. Abertura de contas em geral, inclusive conta-corrente, conta de investimentos e aplicação e caderneta de poupança, no País e no exterior, bem como a manutenção das referidas contas ativas e inativas.
+
+15.03. Locação e manutenção de cofres particulares, de terminais eletrônicos, de terminais de atendimento e de bens e equipamentos em geral.
+
+15.04. Fornecimento ou emissão de atestados em geral, inclusive atestado de idoneidade, atestado de capacidade financeira e congêneres.
+
+15.05. Cadastro, elaboração de ficha cadastral, renovação cadastral e congêneres, inclusão ou exclusão no Cadastro de Emitentes de Cheques sem Fundos - CCF ou em quaisquer outros bancos cadastrais.
+
+15.06. Emissão, reemissão e fornecimento de avisos, comprovantes e documentos em geral; abono de firmas; coleta e entrega de documentos, bens e valores; comunicação com outra agência ou com a administração central; licenciamento eletrônico de veículos; transferência de veículos; agenciamento fiduciário ou depositário; devolução de bens em custódia.
+
+15.07. Acesso, movimentação, atendimento e consulta a contas em geral, por qualquer meio ou processo, inclusive por telefone, fac-símile, internet e telex, acesso a terminais de atendimento, inclusive vinte e quatro horas; acesso a outro banco e a rede compartilhada; fornecimento de saldo, extrato e demais informações relativas a contas em geral, por qualquer meio ou processo.
+
+15.08. Emissão, reemissão, alteração, cessão, substituição, cancelamento e registro de contrato de crédito; estudo, análise e avaliação de operações de crédito; emissão, concessão, alteração ou contratação de aval, fiança, anuência e congêneres; serviços relativos a abertura de crédito, para quaisquer fins.
+
+15.09. Arrendamento mercantil (leasing) de quaisquer bens, inclusive cessão de direitos e obrigações, substituição de garantia, alteração, cancelamento e registro de contrato, e demais serviços relacionados ao arrendamento mercantil (leasing).
+
+15.10. Serviços relacionados a cobranças, recebimentos ou pagamentos em geral, de títulos quaisquer, de contas ou carnês, de câmbio, de tributos e por conta de terceiros, inclusive os efetuados por meio eletrônico, automático ou por máquinas de atendimento; fornecimento de posição de cobrança, recebimento ou pagamento; emissão de carnês, fichas de compensação, impressos e documentos em geral.
+
+15.11. Devolução de títulos, protesto de títulos, sustação de protesto, manutenção de títulos, reapresentação de títulos, e demais serviços a eles relacionados.
+
+15.12. Custódia em geral, inclusive de títulos e valores mobiliários.
+
+SERVIÇOS TRIBUTÁVEIS
+
+15.13. Serviços relacionados a operações de câmbio em geral, edição, alteração, prorrogação, cancelamento e baixa de contrato de câmbio; emissão de registro de exportação ou de crédito; cobrança ou depósito no exterior; emissão, fornecimento e cancelamento de cheques de viagem; fornecimento, transferência, cancelamento e demais serviços relativos a carta de crédito de importação, exportação e garantias recebidas; envio e recebimento de mensagens em geral relacionadas a operações de câmbio.
+
+15.14. Fornecimento, emissão, reemissão, renovação e manutenção de cartão magnético, cartão de crédito, cartão de débito, cartão salário e congêneres.
+
+15.15. Compensação de cheques e títulos quaisquer; serviços relacionados a depósito, inclusive depósito identificado, a saque de contas quaisquer, por qualquer meio ou processo, inclusive em terminais eletrônicos e de atendimento.
+
+15.16. Emissão, reemissão, liquidação, alteração, cancelamento e baixa de ordens de pagamento, ordens de crédito e similares, por qualquer meio ou processo; serviços relacionados à transferência de valores, dados, fundos, pagamentos e similares, inclusive entre contas em geral.
+
+15.17. Emissão, fornecimento, devolução, sustação, cancelamento e oposição de cheques quaisquer, avulso ou por talão.
+
+15.18. Serviços relacionados a crédito imobiliário, avaliação e vistoria de imóvel ou obra, análise técnica e jurídica, emissão, reemissão, alteração, transferência e renegociação de contrato, emissão e reemissão do termo de quitação e demais serviços relacionados a crédito imobiliário.
+
+16. Serviços de transporte de natureza municipal.
+
+16.01. Serviços de transporte coletivo municipal rodoviário, metroviário, ferroviário e aquaviário de passageiros.
+
+16.02. Outros serviços de transporte de natureza municipal.
+
+17. Serviços de apoio técnico, administrativo, jurídico, contábil, comercial e congêneres.
+
+17.01. Assessoria ou consultoria de qualquer natureza, não contida em outros itens desta lista; análise, exame, pesquisa, coleta, compilação e fornecimento de dados e informações de qualquer natureza, inclusive cadastro e similares.
+
+17.02. Datilografia, digitação, estenografia, expediente, secretaria em geral, resposta audível, redação, edição, interpretação, revisão, tradução, apoio e infraestrutura administrativa e congêneres.
+
+17.03. Planejamento, coordenação, programação ou organização técnica, financeira ou administrativa.
+
+17.04. Recrutamento, agenciamento, seleção e colocação de mão de obra.
+
+17.05. Fornecimento de mão de obra, mesmo em caráter temporário, inclusive de empregados ou trabalhadores, avulsos ou temporários, contratados pelo prestador de serviço.
+
+17.06. Propaganda e publicidade, inclusive promoção de vendas, planejamento de campanhas ou sistemas de publicidade, elaboração de desenhos, textos e demais materiais publicitários.
+
+17.07. (vetado na Lei Complementar Federal nº 116/2003)
+
+17.08. Revogado..
+
+17.09. Perícias, laudos, exames técnicos e análises técnicas.
+
+17.10. Planejamento, organização e administração de feiras, exposições, congressos e congêneres.
+
+17.11. Organização de festas e recepções; bufê (exceto o fornecimento de alimentação e bebidas, que fica sujeito ao ICMS).
+
+17.12. Administração em geral, inclusive de bens e negócios de terceiros.
+
+17.13. Leilão e congêneres.
+
+17.14. Advocacia.
+
+17.15. Arbitragem de qualquer espécie, inclusive jurídica.
+
+17.16. Auditoria.
+
+17.17. Análise de Organização e Métodos.
+
+17.18. Atuária e cálculos técnicos de qualquer natureza.
+
+17.19. Contabilidade, inclusive serviços técnicos e auxiliares.
+
+17.20. Consultoria e assessoria econômica ou financeira.
+
+17.21. Estatística.
+
+17.22. Cobrança em geral.
+
+17.23. Assessoria, análise, avaliação, atendimento, consulta, cadastro, seleção, gerenciamento de informações, administração de contas a receber ou a pagar e em geral, relacionados a operações de faturização (factoring).
+
+17.24. Apresentação de palestras, conferências, seminários e congêneres.
+
+17.25. Inserção de textos, desenhos e outros materiais de propaganda e publicidade, em qualquer meio (exceto em livros, jornais, periódicos e nas modalidades de serviços de radiodifusão sonora e de sons e imagens de recepção livre e gratuita).
+
+18. Serviços de regulação de sinistros vinculados a contratos de seguros; inspeção e avaliação de riscos para cobertura de contratos de seguros; prevenção e gerência de riscos seguráveis e congêneres.
+
+18.01. Serviços de regulação de sinistros vinculados a contratos de seguros; inspeção e avaliação de riscos para cobertura de contratos de seguros; prevenção e gerência de riscos seguráveis e congêneres.
+
+19. Serviços de distribuição e venda de bilhetes e demais produtos de loteria, bingos, cartões, pules ou cupons de apostas, sorteios, prêmios, inclusive os decorrentes de títulos de capitalização e congêneres.
+
+19.01. Serviços de distribuição e venda de bilhetes e demais produtos de loteria, bingos, cartões, pules ou cupons de apostas, sorteios, prêmios, inclusive os decorrentes de títulos de capitalização e congêneres.
+
+SERVIÇOS TRIBUTÁVEIS
+
+20. Serviços portuários, aeroportuários, ferroportuários, de terminais rodoviários, ferroviários e metroviários.
+
+20.01. Serviços portuários, ferroportuários, utilização de porto, movimentação de passageiros, reboque de embarcações, rebocador escoteiro, atracação, desatracação, serviços de praticagem, capatazia, armazenagem de qualquer natureza, serviços acessórios, movimentação de mercadorias, serviços de apoio marítimo, de movimentação ao largo, serviços de armadores, estiva, conferência, logística e congêneres.
+
+20.02. Serviços aeroportuários, utilização de aeroporto, movimentação de passageiros, armazenagem de qualquer natureza, capatazia, movimentação de aeronaves, serviços de apoio aeroportuários, serviços acessórios, movimentação de mercadorias, logística e congêneres.
+
+20.03. Serviços de terminais rodoviários, ferroviários, metroviários, movimentação de passageiros, mercadorias, inclusive suas operações, logística e congêneres.
+
+21. Serviços de registros públicos, cartorários e notariais.
+
+21.01. Serviços de registros públicos, cartorários e notariais.
+
+22. Serviços de exploração de rodovia.
+
+22.01. Serviços de exploração de rodovia mediante cobrança de preço ou pedágio dos usuários, envolvendo execução de serviços de conservação, manutenção, melhoramentos para adequação de capacidade e segurança de trânsito, operação, monitoração, assistência aos usuários e outros serviços definidos em contratos, atos de concessão ou de permissão ou em normas oficiais.
+
+23. Serviços de programação e comunicação visual, desenho industrial e congêneres.
+
+23.01. Serviços de programação e comunicação visual, desenho industrial e congêneres.
+
+24. Serviços de chaveiros, confecção de carimbos, placas, sinalização visual, banners, adesivos e congêneres.
+
+24.01. Serviços de chaveiros, confecção de carimbos, placas, sinalização visual, banners, adesivos e congêneres.
+
+25. Serviços funerários.
+
+25.01. Funerais, inclusive fornecimento de caixão, urna ou esquifes; aluguel de capela; transporte do corpo cadavérico; fornecimento de flores, coroas e outros paramentos; desembaraço de certidão de óbito; fornecimento de véu, essa e outros adornos; embalsamento, embelezamento, conservação ou restauração de cadáveres.
+
+25.02. Translado intramunicipal e cremação de corpos e partes de corpos cadavéricos.
+
+25.03. Planos ou convênio funerários.
+
+25.04. Manutenção e conservação de jazigos e cemitérios.
+
+25.05. Cessão de uso de espaços em cemitérios para sepultamento.
+
+26. Serviços de coleta, remessa ou entrega de correspondências, documentos, objetos, bens ou valores, inclusive pelos correios e suas agências franqueadas; courrier e congêneres.
+
+26.01. Serviços de coleta, remessa ou entrega de correspondências, documentos, objetos, bens ou valores, inclusive pelos correios e suas agências franqueadas; courrier e congêneres.
+
+27. Serviços de assistência social.
+
+27.01. Serviços de assistência social.
+
+28. Serviços de avaliação de bens e serviços de qualquer natureza.
+
+28.01. Serviços de avaliação de bens e serviços de qualquer natureza.
+
+29. Serviços de biblioteconomia.
+
+29.01. Serviços de biblioteconomia.
+
+30. Serviços de biologia, biotecnologia e química.
+
+30.01. Serviços de biologia, biotecnologia e química.
+
+31. Serviços técnicos em edificações, eletrônica, eletrotécnica, mecânica, telecomunicações e congêneres.
+
+31.01. Serviços técnicos em edificações, eletrônica, eletrotécnica, mecânica, telecomunicações e congêneres.
+
+32. Serviços de desenhos técnicos.
+
+32.01. Serviços de desenhos técnicos.
+
+33. Serviços de desembaraço aduaneiro, comissários, despachantes e congêneres.
+
+33.01. Serviços de desembaraço aduaneiro, comissários, despachantes e congêneres.
+
+34. Serviços de investigações particulares, detetives e congêneres.
+
+34.01. Serviços de investigações particulares, detetives e congêneres.
+
+35. Serviços de reportagem, assessoria de imprensa, jornalismo e relações públicas.
+
+35.01. Serviços de reportagem, assessoria de imprensa, jornalismo e relações públicas.
+
+36. Serviços de meteorologia.
+
+36.01. Serviços de meteorologia.
+
+37. Serviços de artistas, atletas, modelos e manequins.
+
+37.01. Serviços de artistas, atletas, modelos e manequins.
+
+38. Serviços de museologia.
+
+SERVIÇOS TRIBUTÁVEIS
+
+38.01. Serviços de museologia.
+
+39. Serviços de ourivesaria e lapidação.
+
+39.01. Serviços de ourivesaria e lapidação (quando o material for fornecido pelo tomador do serviço).
+
+40. Serviços relativos a obras de arte sob encomenda.
+
+40.01. Obras de arte sob encomenda.
 
 (Redação dada pela Lei Complementar nº 385, de 19 de julho de 2017.)
 
@@ -2464,32 +3318,32 @@ Tabela 4 – OCUPAÇÃO DE SOLO NAS VIAS E LOGRADOUROS PÚBLICOS
 
 PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS
 
-Tabela 5 - PUBLICIDADE E PROPAGANDA
+~~Tabela 5 - PUBLICIDADE E PROPAGANDA~~
 
-| ESPÉCIE / DESCRIÇÃO | VLR |
+| ~~ESPÉCIE / DESCRIÇÃO~~ | ~~VLR~~ |
 | --- | --- |
-| Na parte interna ou externa de veículos, qualquer espécie ou quantidade, por veículo e por mês | 37,5 |
-| Em veículos destinados a qualquer modalidade de publicidade, sonora ou escrita, quando instalada em veículos para fins de publicidade e divulgação, por veículo e por mês | 18,75 |
-| Em balões, bolas, boia flutuante e similares, com exposição terrestre, por m² e por dia | 5 |
-| Em balões, bolas, boia flutuante e similares, conduzidos por aviões ou equivalentes, por unidade e por dia | 75 |
-| Em faixas rebocadas por aeronave, por m², por dia | 75 |
-| Em relógio digital, por unidade e por ano | 237,5 |
-| Em tabuletas e similares, colocadas em terrenos, tapumes, platibandas, andaimes, muros, paredes, terraços e jardins, em locais permitidos pelo Município ou com autorização do proprietário, por m² e por ano | 4 |
-| Em mobiliário urbano como bancos, campos de esporte, clubes, associações, qualquer que seja o sistema de colocação, desde que visíveis de qualquer via ou logradouro público, inclusive rodovia, estrada e caminho federal, estadual e municipal, por unidade e por ano | 5 |
-| Por meio de galhardete, estandarte, toldo e similares, por unidade e por mês | 5 |
-| Do tipo letreiro, em torre de caixa d'água, muro e correlatos, por m² e por ano | 4 |
-| Do tipo letreiro, em tapume, por m² e por ano | 3,75 |
-| Por meio de projeção de filmes, dispositivos ou similares em vias ou logradouros públicos, por mês | 8,75 |
-| Através de placas, painel, tabuleta ou similares, colocados em área particular, por m² e por ano | 5 |
-| Através de outdoor e similares, colocados em áreas particulares, por unidade e por ano | 93,75 |
-| Através de outdoor e similares, colocados em áreas públicas, por unidade e por ano | 300 |
-| Por meio de painel luminoso do tipo back-light ou front-light e similares, colocados em áreas particulares, por unidade e por ano | 237,5 |
-| Por meio de painel luminoso do tipo back-light ou front-light e similares, colocados em áreas públicas, por unidade e por ano | 760 |
-| Através de anúncios, letreiros, programas, painéis, tabuletas, emblemas, placas, dísticos e avisos, colocados ou afixados em estabelecimentos ou não, destinados à divulgação de qualquer ramo de negócio ou atividade, não especificados nos itens anteriores, por m² e por ano | 4 |
-| Através de bandas, shows, conjuntos musicais e similares, por dia | 30 |
-| Por serviços de alto-falantes e congêneres, quando permitido, no interior de estabelecimentos de atividades econômicas, por aparelho e por mês | 12,5 |
-| Em anúncio sob a forma de cartaz ou folhetos distribuídos pelo correios, em mãos ou em domicílio, por mês | 45 |
-| Observação: Qualquer fração deve ser arredondada para um inteiro |  |
+| ~~Na parte interna ou externa de veículos, qualquer espécie ou quantidade, por veículo e por mês~~ | ~~37,5~~ |
+| ~~Em veículos destinados a qualquer modalidade de publicidade, sonora ou escrita, quando instalada em veículos para fins de publicidade e divulgação, por veículo e por mês~~ | ~~18,75~~ |
+| ~~Em balões, bolas, boia flutuante e similares, com exposição terrestre, por m² e por dia~~ | ~~5~~ |
+| ~~Em balões, bolas, boia flutuante e similares, conduzidos por aviões ou equivalentes, por unidade e por dia~~ | ~~75~~ |
+| ~~Em faixas rebocadas por aeronave, por m², por dia~~ | ~~75~~ |
+| ~~Em relógio digital, por unidade e por ano~~ | ~~237,5~~ |
+| ~~Em tabuletas e similares, colocadas em terrenos, tapumes, platibandas, andaimes, muros, paredes, terraços e jardins, em locais permitidos pelo Município ou com autorização do proprietário, por m² e por ano~~ | ~~4~~ |
+| ~~Em mobiliário urbano como bancos, campos de esporte, clubes, associações, qualquer que seja o sistema de colocação, desde que visíveis de qualquer via ou logradouro público, inclusive rodovia, estrada e caminho federal, estadual e municipal, por unidade e por ano~~ | ~~5~~ |
+| ~~Por meio de galhardete, estandarte, toldo e similares, por unidade e por mês~~ | ~~5~~ |
+| ~~Do tipo letreiro, em torre de caixa d'água, muro e correlatos, por m² e por ano~~ | ~~4~~ |
+| ~~Do tipo letreiro, em tapume, por m² e por ano~~ | ~~3,75~~ |
+| ~~Por meio de projeção de filmes, dispositivos ou similares em vias ou logradouros públicos, por mês~~ | ~~8,75~~ |
+| ~~Através de placas, painel, tabuleta ou similares, colocados em área particular, por m² e por ano~~ | ~~5~~ |
+| ~~Através de outdoor e similares, colocados em áreas particulares, por unidade e por ano~~ | ~~93,75~~ |
+| ~~Através de outdoor e similares, colocados em áreas públicas, por unidade e por ano~~ | ~~300~~ |
+| ~~Por meio de painel luminoso do tipo back-light ou front-light e similares, colocados em áreas particulares, por unidade e por ano~~ | ~~237,5~~ |
+| ~~Por meio de painel luminoso do tipo back-light ou front-light e similares, colocados em áreas públicas, por unidade e por ano~~ | ~~760~~ |
+| ~~Através de anúncios, letreiros, programas, painéis, tabuletas, emblemas, placas, dísticos e avisos, colocados ou afixados em estabelecimentos ou não, destinados à divulgação de qualquer ramo de negócio ou atividade, não especificados nos itens anteriores, por m² e por ano~~ | ~~4~~ |
+| ~~Através de bandas, shows, conjuntos musicais e similares, por dia~~ | ~~30~~ |
+| ~~Por serviços de alto-falantes e congêneres, quando permitido, no interior de estabelecimentos de atividades econômicas, por aparelho e por mês~~ | ~~12,5~~ |
+| ~~Em anúncio sob a forma de cartaz ou folhetos distribuídos pelo correios, em mãos ou em domicílio, por mês~~ | ~~45~~ |
+| ~~Observação: Qualquer fração deve ser arredondada para um inteiro~~ |  |
 
 Tabela 5 – PUBLICIDADE E PROPAGANDA
 
@@ -2837,53 +3691,53 @@ Tabela 11-B – Transportes
 
 PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS
 
-ANEXO V À LEI COMPLEMENTAR No 285, DE 31 DE OUTUBRO DE 2013.
+~~ANEXO V À LEI COMPLEMENTAR No 285, DE 31 DE OUTUBRO DE 2013.~~
 
-TAXAS DE EXPEDIENTE E SERVICOS DIVERSOS
+~~TAXAS DE EXPEDIENTE E SERVICOS DIVERSOS~~
 
-- Valores Expressos em UFIP -
+- ~~Valores Expressos em UFIP~~ -
 
-| ÁREA | ATIVIDADE | DESCRIÇÃO | VLR |
+| ~~ÁREA~~ | ~~ATIVIDADE~~ | ~~DESCRIÇÃO~~ | ~~VLR~~ |
 | --- | --- | --- | --- |
-| Fazenda Municipal | Cadastro de Atividades | Inscrição ou alteração | 8 |
-|  |  | Baixa ou suspensão | 10 |
-|  |  | Reativação | 12 |
-|  |  | Expedição do Cartão de Inscrição Cadastral | 5 |
-|  |  | Expedição de Alvará ou Autorização de Funcionamento | 15 |
-|  | Cadastro Imobiliário | Inscrição ou alteração | 5 |
-|  |  | Baixa | 7 |
-|  | Certidões Administrativas | Certidão de lançamento | 15 |
-|  |  | Certidão de cadastramento | 10 |
-|  |  | Certidão de isenção, imunidade ou não incidência | 10 |
-|  |  | Certidões, atos declaratórios e atestados não especificados | 10 |
-|  | Documentário Fiscal | Expedição de Nota Fiscal Avulsa | 10 |
-|  |  | Emissão de AIDF (exceto nota eletrônica) | 15 |
-|  |  | Autenticação de formulário contínuo, por cinquenta notas | 0,5 |
-|  |  | Autenticação de Livros fiscais, por livro. | 3 |
-|  | Arrecadação | Expedição de documento de arrecadação, por qualquer meio | 1 |
-|  | Tributação | Requerimento ou solicitação de naturezas diversas, não especificados nesta tabela | 10 |
-| Urbanismo e Meio Ambiente | Certificação de Uso do Solo | Em área urbana | 12 |
-|  |  | Em Área de Preservação Ambiental - APA ou em área de contorno de APA | 40 |
-|  | Loteamentos | Informação de uso do solo urbano | 18 |
-|  |  | Reedição de Decreto | 20 |
-|  |  | Informação da legalidade do loteamento | 15 |
-|  |  | Remanejamentos ou desmembramento de áreas (início de processo) | 15 |
-|  | Reprodução de plantas e imagens | Tipo traço em papel tamanho A4, por unidade | 7 |
-|  |  | Tipo área chapada, em papel tamanho A4, por unidade | 12 |
-|  |  | Por meio digital, com o fornecimento da mídia, por arquivo | 30 |
-|  | Demarcação de Lote | Por m² de área total demarcada | 0,4 |
-|  | Ambiental | Vistoria em área urbana para licenciamento ambiental | 40 |
-|  |  | Vistoria em área rural para licenciamento ambiental | 50 |
-|  | Diversos | 2ª via de Alvará, de Termo de Habite-se ou de Certificado de Conclusão de Obra | 90 |
-|  |  | Recarimbamento de projetos aprovados, por prancha | 10 |
-|  |  | Transferência de Responsabilidade Técnica, por m² da área do projeto | 0,9 |
-|  |  | Consulta prévia de atividades | 12 |
-| Imprensa Oficial | Publicação | Publicação de matérias em coluna do Diário Oficial do Município, por cm de altura | 3 |
-| Todas | Vistoria | Em área urbana | 25 |
-|  |  | Em área rural | 50 |
-|  | Diversos, não especificadas em outras tabelas | Certidões, Declarações, Atestados, Autorizações ou Alvarás diversos | 10 |
-|  |  | 2ª via de Certidões, Declarações, Atestados, Autorizações ou Alvarás | 12 |
-|  |  | Consulta técnica | 20 |
+| ~~Fazenda Municipal~~ | ~~Cadastro de Atividades~~ | ~~Inscrição ou alteração~~ | ~~8~~ |
+|  |  | ~~Baixa ou suspensão~~ | ~~10~~ |
+|  |  | ~~Reativação~~ | ~~12~~ |
+|  |  | ~~Expedição do Cartão de Inscrição Cadastral~~ | ~~5~~ |
+|  |  | ~~Expedição de Alvará ou Autorização de Funcionamento~~ | ~~15~~ |
+|  | ~~Cadastro Imobiliário~~ | ~~Inscrição ou alteração~~ | ~~5~~ |
+|  |  | ~~Baixa~~ | ~~7~~ |
+|  | ~~Certidões Administrativas~~ | ~~Certidão de lançamento~~ | ~~15~~ |
+|  |  | ~~Certidão de cadastramento~~ | ~~10~~ |
+|  |  | ~~Certidão de isenção, imunidade ou não incidência~~ | ~~10~~ |
+|  |  | ~~Certidões, atos declaratórios e atestados não especificados~~ | ~~10~~ |
+|  | ~~Documentário Fiscal~~ | ~~Expedição de Nota Fiscal Avulsa~~ | ~~10~~ |
+|  |  | ~~Emissão de AIDF (exceto nota eletrônica)~~ | ~~15~~ |
+|  |  | ~~Autenticação de formulário contínuo, por cinquenta notas~~ | ~~0,5~~ |
+|  |  | ~~Autenticação de Livros fiscais, por livro.~~ | ~~3~~ |
+|  | ~~Arrecadação~~ | ~~Expedição de documento de arrecadação, por qualquer meio~~ | ~~1~~ |
+|  | ~~Tributação~~ | ~~Requerimento ou solicitação de naturezas diversas, não especificados nesta tabela~~ | ~~10~~ |
+| ~~Urbanismo e Meio Ambiente~~ | ~~Certificação de Uso do Solo~~ | ~~Em área urbana~~ | ~~12~~ |
+|  |  | ~~Em Área de Preservação Ambiental - APA ou em área de contorno de APA~~ | ~~40~~ |
+|  | ~~Loteamentos~~ | ~~Informação de uso do solo urbano~~ | ~~18~~ |
+|  |  | ~~Reedição de Decreto~~ | ~~20~~ |
+|  |  | ~~Informação da legalidade do loteamento~~ | ~~15~~ |
+|  |  | ~~Remanejamentos ou desmembramento de áreas (início de processo)~~ | ~~15~~ |
+|  | ~~Reprodução de plantas e imagens~~ | ~~Tipo traço em papel tamanho A4, por unidade~~ | ~~7~~ |
+|  |  | ~~Tipo área chapada, em papel tamanho A4, por unidade~~ | ~~12~~ |
+|  |  | ~~Por meio digital, com o fornecimento da mídia, por arquivo~~ | ~~30~~ |
+|  | ~~Demarcação de Lote~~ | ~~Por m² de área total demarcada~~ | ~~0,4~~ |
+|  | ~~Ambiental~~ | ~~Vistoria em área urbana para licenciamento ambiental~~ | ~~40~~ |
+|  |  | ~~Vistoria em área rural para licenciamento ambiental~~ | ~~50~~ |
+|  | ~~Diversos~~ | ~~2ª via de Alvará, de Termo de Habite-se ou de Certificado de Conclusão de Obra~~ | ~~90~~ |
+|  |  | ~~Recarimbamento de projetos aprovados, por prancha~~ | ~~10~~ |
+|  |  | ~~Transferência de Responsabilidade Técnica, por m² da área do projeto~~ | ~~0,9~~ |
+|  |  | ~~Consulta prévia de atividades~~ | ~~12~~ |
+| ~~Imprensa Oficial~~ | ~~Publicação~~ | ~~Publicação de matérias em coluna do Diário Oficial do Município, por cm de altura~~ | ~~3~~ |
+| ~~Todas~~ | ~~Vistoria~~ | ~~Em área urbana~~ | ~~25~~ |
+|  |  | ~~Em área rural~~ | ~~50~~ |
+|  | ~~Diversos, não especificadas em outras tabelas~~ | ~~Certidões, Declarações, Atestados, Autorizações ou Alvarás diversos~~ | ~~10~~ |
+|  |  | ~~2ª via de Certidões, Declarações, Atestados, Autorizações ou Alvarás~~ | ~~12~~ |
+|  |  | ~~Consulta técnica~~ | ~~20~~ |
 
 94
 
@@ -2948,36 +3802,36 @@ PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS
 
 PREFEITURA DE PALMAS SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS
 
-ANEXO VI À LEI COMPLEMENTAR No 285, DE 31 DE OUTUBRO DE 2013.
+~~ANEXO VI À LEI COMPLEMENTAR No 285, DE 31 DE OUTUBRO DE 2013.~~
 
-CONTRIBUIÇÃO PARA O CUSTEIO DO SERVIÇO DE ILUMINAÇÃO PÚBLICA
+~~CONTRIBUIÇÃO PARA O CUSTEIO DO SERVIÇO DE ILUMINAÇÃO PÚBLICA~~
 
-- Valores Expressos em UFIP -
+- ~~Valores Expressos em UFIP~~ -
 
-Tabela 1 – Imóveis Edificados
+~~Tabela 1 – Imóveis Edificados~~
 
-| FAIXA DE CONSUMO DE ENERGIA | TIPO DO IMÓVEL / VLR MENSAL |  |
+| ~~FAIXA DE CONSUMO DE ENERGIA~~ | ~~TIPO DO IMÓVEL / VLR MENSAL~~ |  |
 | --- | --- | --- |
-|  | RESIDENCIAL | NÃO RESIDENCIAL |
-| Até 50 kWh | ISENTO | ISENTO |
-| De 51 a 100 kWh | 1,35 | 2,71 |
-| De 101 a 150 kWh | 2,65 | 3,56 |
-| De 151 a 200 kWh | 4,04 | 4,43 |
-| De 201 a 300 kWh | 4,74 | 5,43 |
-| De 301 a 400 kWh | 5,79 | 6,3 |
-| De 401 a 500 kWh | 7,23 | 8,03 |
-| De 501 a 1000 kWh | 8,94 | 9,92 |
-| De 1001 a 1500 kWh | 10,38 | 12,96 |
-| De 1501 a 2000 kWh | 13,55 | 18,2 |
-| Acima de 2000 kWh | 17,61 | 27,28 |
+|  | ~~RESIDENCIAL~~ | ~~NÃO RESIDENCIAL~~ |
+| ~~Até 50 kWh~~ | ~~ISENTO~~ | ~~ISENTO~~ |
+| ~~De 51 a 100 kWh~~ | ~~1,35~~ | ~~2,71~~ |
+| ~~De 101 a 150 kWh~~ | ~~2,65~~ | ~~3,56~~ |
+| ~~De 151 a 200 kWh~~ | ~~4,04~~ | ~~4,43~~ |
+| ~~De 201 a 300 kWh~~ | ~~4,74~~ | ~~5,43~~ |
+| ~~De 301 a 400 kWh~~ | ~~5,79~~ | ~~6,3~~ |
+| ~~De 401 a 500 kWh~~ | ~~7,23~~ | ~~8,03~~ |
+| ~~De 501 a 1000 kWh~~ | ~~8,94~~ | ~~9,92~~ |
+| ~~De 1001 a 1500 kWh~~ | ~~10,38~~ | ~~12,96~~ |
+| ~~De 1501 a 2000 kWh~~ | ~~13,55~~ | ~~18,2~~ |
+| ~~Acima de 2000 kWh~~ | ~~17,61~~ | ~~27,28~~ |
 
-Tabela 2 – Imóveis Não Edificados
+~~Tabela 2 – Imóveis Não Edificados~~
 
-| TIPO DO IMÓVEL | VLR MENSAL |
+| ~~TIPO DO IMÓVEL~~ | ~~VLR MENSAL~~ |
 | --- | --- |
-| RESIDENCIAL | 2,4 |
-| NÃO RESIDENCIAL | 4 |
-| Observação: Para o lançamento anual, o valor mensal será multiplicado por 12 meses |  |
+| ~~RESIDENCIAL~~ | ~~2,4~~ |
+| ~~NÃO RESIDENCIAL~~ | ~~4~~ |
+| ~~Observação: Para o lançamento anual, o valor mensal será multiplicado por 12 meses~~ |  |
 
 ANEXO VI À LEI COMPLEMENTAR No 285, DE 31 DE OUTUBRO DE 2013.
 

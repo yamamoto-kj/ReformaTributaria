@@ -20,6 +20,8 @@ palavras_chave:
 
 # Lei (Codigo Tributario Estadual) nº 1.287, de 2001-12-28 (TO)
 
+> **Texto riscado.** O que o PDF original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 27/12/2026 comparando com o PDF. Parte não foi localizada no texto (páginas 29, 44, 48, 54, 56, 69, 80, 82, 84, 104, 115, 122, 123, 134, 135 e 143): está na lista do fim.
+
 LEI Nº 1.287, DE 28 DE DEZEMBRO DE 2001. Publicado no Diário Oficial nº 1120, de 31/12/2001.
 
 Dispõe sobre o Código Tributário do Estado do Tocantins, e adota outras providências.
@@ -80,7 +82,7 @@ V - a entrada de mercadoria ou bem importados do exterior, por pessoa física ou
 
 Inciso V com redação determinada pela Lei nº 1.364, de 31/12/2002.
 
-V – a entrada de mercadoria e bem importado do exterior por pessoa física ou jurídica, ainda quando se tratar de bem destinado a consumo ou ativo permanente do estabelecimento;
+~~V – a entrada de mercadoria e bem importado do exterior por pessoa física ou jurídica, ainda quando se tratar de bem destinado a consumo ou ativo permanente do estabelecimento;~~
 
 VI -o serviço prestado no exterior ou cuja prestação se tenha iniciado no exterior;
 
@@ -92,7 +94,7 @@ IX - a entrada, no território deste Estado, de mercadoria ou bem oriundos de ou
 
 Inciso IX com redação determinada pela Lei nº 3.943, de 31 de maio de 2022.
 
-IX -a entrada, no estabelecimento do contribuinte, de mercadoria ou bem oriundo de outro Estado, destinado a consumo ou ativo permanente;
+~~IX -a entrada, no estabelecimento do contribuinte, de mercadoria ou bem oriundo de outro Estado, destinado a consumo ou ativo permanente;~~
 
 X - a utilização, pelo contribuinte, de serviço cuja prestação se tenha iniciado em outras unidades da Federação e não esteja vinculado à operação ou prestação subseqüente, alcançada pela incidência do imposto;
 
@@ -136,7 +138,7 @@ II - operações e prestações que destinem ao exterior mercadorias, inclusive 
 
 III -as saídas em operações interestaduais relativas a energia elétrica e petróleo, inclusive lubrificantes e combustíveis líquidos e gasosos dele derivados, quando destinados à industrialização ou à comercialização; Inciso III com redação determinada pela Lei nº 1.304, de 06/03/2002.
 
-III – operações interestaduais relativas a energia elétrica e petróleo, inclusive lubrificantes e combustíveis líquidos e gasosos dele derivados, quando destinados à industrialização ou à comercialização; cambial;
+~~III – operações interestaduais relativas a energia elétrica e petróleo, inclusive lubrificantes e combustíveis líquidos e gasosos dele derivados, quando destinados à industrialização ou à comercialização;~~ cambial;
 
 IV -operações com ouro, quando definido em lei como ativo financeiro ou instrumento
 
@@ -164,7 +166,7 @@ Inciso XII acrescentado pela Lei nº 2.006, de 17/12/2008.
 
 **Parágrafo único** com redação determinada pela Lei nº 3.835, de 15/12/2021.
 
-**Parágrafo único.** Equipara-se às operações de que trata o inciso II, a saída de mercadoria realizada com o fim específico de exportação para o exterior, destinada a:
+~~**Parágrafo único.** Equipara-se às operações de que trata o inciso II, a saída de mercadoria realizada com o fim específico de exportação para o exterior, destinada a:~~
 
 I - empresa comercial exportadora, inclusive trading ou outro estabelecimento da mesma empresa;
 
@@ -180,7 +182,7 @@ II - armazém alfandegado ou entreposto aduaneiro. Seção III Dos Benefícios F
 
 *Art. 7º com redação determinada pela Lei nº 1.320, de 04/04/2002.
 
-**Art. 7º.** Dar-se-á a suspensão quando a incidência do imposto ficar condicionada a evento futuro.
+~~**Art. 7º.** Dar-se-á a suspensão quando a incidência do imposto ficar condicionada a evento futuro.~~
 
 I - suspensão quando a incidência do imposto fique subordinada a evento futuro; Inciso I acrescentado pela Lei nº 1.320, de 04/04/2002.
 
@@ -188,27 +190,27 @@ II - diferimento quando o lançamento e o pagamento do imposto incidente sobre d
 
 **§1º.** Sairão com suspensão do imposto, nas condições estabelecidas em regulamento:
 
-I – os produtos primários de origem animal, vegetal e mineral e seus fatores de produção destinados à comercialização por intermédio de bolsas de cereais e mercadorias, conveniadas com a Central de Registros S.ª, que sejam objeto de emissão de Certificado de Mercadorias com Emissão de Garantia CMG, e que se encontrem em armazém geral credenciado pela CONAB, localizado neste Estado e credenciado por instituições financeiras garantidoras dos respectivos certificados; Inciso I revogado pela Lei nº 2.253, de 16/12/2009.
+~~I – os produtos primários de origem animal, vegetal e mineral e seus fatores de produção destinados à comercialização por intermédio de bolsas de cereais e mercadorias, conveniadas com a Central de Registros S.ª, que sejam objeto de emissão de Certificado de Mercadorias com Emissão de Garantia CMG, e que se encontrem em armazém geral credenciado pela CONAB, localizado neste Estado e credenciado por instituições financeiras garantidoras dos respectivos certificados;~~ Inciso I revogado pela Lei nº 2.253, de 16/12/2009.
 
-II – os produtos agropecuários in natura, em saídas internas, para fins de beneficiamento, classificação, imunização, secagem, cruzamento, inseminação ou outro tratamento, com o objetivo de conservação ou melhoria, inclusive acasalamento, desde que retornem ao estabelecimento de origem no prazo de trinta dias, prorrogável por igual período; Inciso II revogado pela Lei nº 2.253, de 16/12/2009.
+~~II – os produtos agropecuários in natura, em saídas internas, para fins de beneficiamento, classificação, imunização, secagem, cruzamento, inseminação ou outro tratamento, com o objetivo de conservação ou melhoria, inclusive acasalamento, desde que retornem ao estabelecimento de origem no prazo de trinta dias, prorrogável por igual período;~~ Inciso II revogado pela Lei nº 2.253, de 16/12/2009.
 
-III - as mercadorias remetidas pelo estabelecimento do produtor para estabelecimento de Cooperativa de que faça parte, situada neste Estado; Inciso III revogado pela Lei nº 2.253, de 16/12/2009.
+~~III - as mercadorias remetidas pelo estabelecimento do produtor para estabelecimento de Cooperativa de que faça parte, situada neste Estado;~~ Inciso III revogado pela Lei nº 2.253, de 16/12/2009.
 
-IV - as mercadorias remetidas pelo estabelecimento de Cooperativa de Produtores para estabelecimento, neste Estado, da própria Cooperativa, de Cooperativa Central ou de Federação de Cooperativas de que a Cooperativa remetente faça parte. Inciso IV revogado pela Lei nº 2.253, de 16/12/2009.
+~~IV - as mercadorias remetidas pelo estabelecimento de Cooperativa de Produtores para estabelecimento, neste Estado, da própria Cooperativa, de Cooperativa Central ou de Federação de Cooperativas de que a Cooperativa remetente faça parte.~~ Inciso IV revogado pela Lei nº 2.253, de 16/12/2009.
 
-**§ 2º.** O imposto devido pelas saídas mencionadas nos incisos III e IV do parágrafo anterior será recolhido pelo destinatário quando da saída subseqüente esteja esta sujeita ou não ao pagamento do tributo.
+~~**§ 2º.** O imposto devido pelas saídas mencionadas nos incisos III e IV do parágrafo anterior será recolhido pelo destinatário quando da saída subseqüente esteja esta sujeita ou não ao pagamento do tributo.~~
 
 **§2º** revogado pela Lei nº 2.253, de 16/12/2009.
 
-**§ 3º.** Nos casos de suspensão do imposto previstos neste artigo é assegurada a utilização do crédito presumido quando atribuído pela legislação tributária ao produto ou serviço objeto da operação ou prestação.
+~~**§ 3º.** Nos casos de suspensão do imposto previstos neste artigo é assegurada a utilização do crédito presumido quando atribuído pela legislação tributária ao produto ou serviço objeto da operação ou prestação.~~
 
 **§ 3º** com redação determinada pela Lei nº 1.320, de 04/04/2002.
 
 **§ 3º** revogado pela Lei nº 2.253, de 16/12/2009.
 
-**§ 3º.** Nas hipóteses previstas neste artigo é assegurado o direito de utilização do crédito presumido, quando atribuído pela legislação tributária ao produto ou serviço objeto de operação ou prestação.
+~~**§ 3º.** Nas hipóteses previstas neste artigo é assegurado o direito de utilização do crédito presumido, quando atribuído pela legislação tributária ao produto ou serviço objeto de operação ou prestação.~~
 
-**§ 4º.** Caso a mercadoria ou serviço amparado com o diferimento não seja objeto de nova operação tributável ou se submeta ao regime de isenção ou não incidência, cumpre ao promotor da operação ou prestação recolher o imposto diferido na etapa anterior.
+~~**§ 4º.** Caso a mercadoria ou serviço amparado com o diferimento não seja objeto de nova operação tributável ou se submeta ao regime de isenção ou não incidência, cumpre ao promotor da operação ou prestação recolher o imposto diferido na etapa anterior.~~
 
 **§ 4º** acrescentado pela Lei nº 1.320, de 04/04/2002.
 
@@ -222,13 +224,13 @@ Seção IV Da Sujeição Passiva Subseção I Do Contribuinte
 
 **Art. 8º** Contribuinte é qualquer pessoa física ou jurídica que realize, com habitualidade ou em volume que caracterize intuito comercial, operações de circulação de mercadoria ou prestações de serviços de transporte interestadual e intermunicipal e de comunicação, ainda que as operações e as prestações se iniciem no exterior.
 
-**Parágrafo único.** É também contribuinte a pessoa física ou jurídica que mesmo sem habitualidade ou intuito comercial:
+~~**Parágrafo único.** É também contribuinte a pessoa física ou jurídica que mesmo sem habitualidade ou intuito comercial:~~
 
 **Parágrafo único** com redação determinada pela Lei nº 1.364, de 31/12/2002.
 
 **Parágrafo único** revogado pela Lei nº 3.943, de 31/05/2022.
 
-**Parágrafo único.** É também contribuinte a pessoa física ou jurídica que mesmo sem habitualidade:
+~~**Parágrafo único.** É também contribuinte a pessoa física ou jurídica que mesmo sem habitualidade:~~
 
 I - importe mercadorias ou bens do exterior, qualquer que seja a sua finalidade;
 
@@ -240,7 +242,7 @@ IIIadquira em licitação mercadorias ou bens apreendidos ou abandonados;
 
 Inciso III com redação determinada pela Lei nº 1.364, de 31/12/2002.
 
-III – adquira em licitação mercadorias apreendidas ou abandonadas; IV adquira lubrificantes e combustíveis líquidos e gasosos derivados de petróleo e energia elétrica oriundos de outro Estado, quando não destinados à comercialização ou à industrialização.
+~~III – adquira em licitação mercadorias apreendidas ou abandonadas;~~ IV adquira lubrificantes e combustíveis líquidos e gasosos derivados de petróleo e energia elétrica oriundos de outro Estado, quando não destinados à comercialização ou à industrialização.
 
 **§1º** É também contribuinte a pessoa física ou jurídica que, mesmo sem habitualidade ou intuito comercial:
 
@@ -370,7 +372,7 @@ XV - o tutor ou o curador, em relação ao débito de seu tutelado ou curatelado
 
 XVIo fabricante do equipamento ou o credenciado que preste assistência técnica em máquinas, aparelhos e equipamentos destinados à emissão, escrituração e controle de documentos fiscais, o fabricante do software, bem como a empresa desenvolvedora ou o fornecedor do programa aplicativo fiscal, quando a irregularidade cometida por eles concorrer para a omissão ou diminuição do valor do imposto devido. Inciso XVI com redação determinada pela Lei nº 2.006, de 17/12/2008.
 
-XVI-o fabricante do equipamento ou o credenciado que preste assistência técnica em máquinas, aparelhos e equipamentos destinados à emissão, escrituração e controle de documentos fiscais, bem como o fabricante do software, quando a irregularidade cometida por eles concorrer para a omissão ou diminuição do valor do imposto devido;
+~~XVI-o fabricante do equipamento ou o credenciado que preste assistência técnica em máquinas, aparelhos e equipamentos destinados à emissão, escrituração e controle de documentos fiscais, bem como o fabricante do software, quando a irregularidade cometida por eles concorrer para a omissão ou diminuição do valor do imposto devido;~~
 
 XVIIos condomínios e os incorporadores, relativamente ao bem ou mercadoria neles encontrado sem documentos fiscais ou acompanhado de documentação inidônea;
 
@@ -400,13 +402,13 @@ XXV– o destinatário da mercadoria, bem ou serviço, pessoa física ou jurídi
 
 **§3º** com redação determinada pela Lei nº 2.006, de 17/12/2008.
 
-**§ 3º.** Aos responsáveis solidários mencionados nos incisos XI, XIII, XIV, XV e XXI só se aplicam as penalidades de caráter moratório. Subseção IV Da Responsabilidade por Substituição
+~~**§ 3º.** Aos responsáveis solidários mencionados nos incisos XI, XIII, XIV, XV e XXI só se aplicam as penalidades de caráter moratório.~~ Subseção IV Da Responsabilidade por Substituição
 
 **Art. 12.** São sujeitos passivos por substituição, relativamente às operações ou às prestações antecedentes ou concomitantes:
 
 I – a empresa geradora, a distribuidora ou qualquer outra empresa legalmente autorizada que comercializar energia elétrica; Inciso I com redação determinada pela Lei nº 2.006, de 17/12/2008.
 
-I - o estabelecimento distribuidor de energia elétrica, pelas operações relativas à produção ou importação, até a distribuição de energia;
+~~I - o estabelecimento distribuidor de energia elétrica, pelas operações relativas à produção ou importação, até a distribuição de energia;~~
 
 II - a empresa distribuidora de combustíveis, como tal definida por órgão federal competente, em relação ao álcool etílico anidro combustível - AEAC adquirido de destilarias, nas situações previstas no regulamento;
 
@@ -416,7 +418,7 @@ III - o estabelecimento adquirente de fundo de estoque ou que o receba por trans
 
 I - da entrada ou recebimento da mercadoria, do bem ou do serviço; Inciso I com redação determinada pela Lei nº 1.364, de 31/12/2002.
 
-I - da entrada ou recebimento da mercadoria ou do serviço;
+~~I - da entrada ou recebimento da mercadoria ou do serviço;~~
 
 11
 
@@ -430,21 +432,21 @@ I - o industrial ou importador em relação:
 
 a) aos produtos constantes dos segmentos do Anexo I a esta Lei; Alínea “a” com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-a)
+~~a~~)
 
-aos produtos constantes do anexo I;
+~~aos produtos constantes do anexo I;~~
 
 b) a outros produtos cuja responsabilidade pelo pagamento do ICMS tenha sido a ele atribuída, na conformidade do regulamento ou do termo de acordo de regimes especiais;
 
 IIos remetentes situados em outra unidade da Federação, em relação aos produtos constantes dos segmentos do Anexo I a esta Lei, inclusive quanto ao diferencial de alíquota; Inciso II com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-II - os remetentes situados em outra unidade da Federação, em relação aos produtos constantes do anexo I, inclusive quanto ao diferencial de alíquota;
+~~II - os remetentes situados em outra unidade da Federação, em relação aos produtos constantes do anexo I, inclusive quanto ao diferencial de alíquota;~~
 
 III - o revendedor local, em relação:
 
 a) às mercadorias constantes dos segmentos do Anexo I a esta Lei, adquiridas em outro Estado, nos casos em que o remetente não seja substituto tributário deste Estado; Alínea “a” com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-a) às mercadorias constantes do anexo I, adquiridas em outro Estado, nos casos em que o remetente não seja substituto tributário deste Estado;
+~~a) às mercadorias constantes do anexo I, adquiridas em outro Estado, nos casos em que o remetente não seja substituto tributário deste Estado;~~
 
 b) a outros produtos cuja responsabilidade pelo pagamento do ICMS tenha sido a ele atribuída, nos termos da lei ou do regulamento;
 
@@ -452,13 +454,13 @@ IV – o estabelecimento destinatário, relativamente ás operações promovidas
 
 Inciso IV com redação determinada pela Lei nº 3.019, de 30/09/2015. Inciso IV com redação determinada pela Lei nº 2.006, de 17/12/2008.
 
-IV - o estabelecimento destinatário, relativamente às operações promovidas pela empresa PETROBRÁS - Petróleo Brasileiro S.A. com os produtos indicados no item 13.17 do anexo I a esta Lei;
+~~IV - o estabelecimento destinatário, relativamente às operações promovidas pela empresa PETROBRÁS - Petróleo Brasileiro S.A. com os produtos indicados no item 13.17 do anexo I a esta Lei;~~
 
 V – a refinaria de petróleo, a central de matéria prima petroquímicaCPQ, o formulador de combustíveis, o importador de combustível, todos reconhecidos e autorizados pela ANP, por qualquer de seus estabelecimentos, relativamente a combustíveis líquidos e gasosos, derivados u não de petróleo, inclusive em razão da aquisição não destinada à comercialização ou industrialização, exceto o álcool etílico hidratado combustível; Inciso V com redação determinada pela Lei nº 2.006, de 17/12/2008.
 
 12
 
-V - a empresa PETROBRÁS - Petróleo Brasileiro S.A., por qualquer de seus estabelecimentos, relativamente a combustíveis líquidos e gasosos, derivados ou não de petróleo, inclusive em razão da aquisição não destinada à comercialização ou industrialização, exceto o álcool etílico hidratado;
+~~V - a empresa PETROBRÁS - Petróleo Brasileiro S.A., por qualquer de seus estabelecimentos, relativamente a combustíveis líquidos e gasosos, derivados ou não de petróleo, inclusive em razão da aquisição não destinada à comercialização ou industrialização, exceto o álcool etílico hidratado;~~
 
 VI - o transportador revendedor retalhista, na impossibilidade de inclusão na base de cálculo do valor equivalente ao custo do transporte por este cobrado na venda de combustíveis derivados de petróleo em operações internas, hipótese em que a este fica atribuída a responsabilidade pelo pagamento do imposto devido sobre esta parcela;
 
@@ -486,13 +488,13 @@ h) outros produtos definidos em regulamento; Alínea “h” acrescentada pela L
 
 VIII - o remetente nas operações internas e interestaduais que destinem mercadorias a revendedores, estabelecidos em território tocantinense, que efetuem venda porta-a-porta a consumidor final, promovidas por empresas que utilizem sistema de marketing direto para comercialização de seus produtos; Inciso VIII com redação determinada pela Lei nº 2.006, de 17/12/2008.
 
-VIIIo remetente nas operações internas e interestaduais que destinem mercadorias a revendedores não inscritos, estabelecidos em território tocantinense, que efetuem venda porta-aporta exclusivamente a consumidores finais, promovidas por empresas que utilizem sistema de marketing direto para comercialização de seus produtos;
+~~VIIIo remetente nas operações internas e interestaduais que destinem mercadorias a revendedores não inscritos, estabelecidos em território tocantinense, que efetuem venda porta-aporta exclusivamente a consumidores finais, promovidas por empresas que utilizem sistema de marketing direto para comercialização de seus produtos;~~
 
 IXo remetente nas operações interestaduais que destinem mercadorias a contribuintes, regularmente inscritos, que distribuam os produtos a revendedores em banca de jornal ou revista; Inciso IX com redação determinada pela Lei nº 2.006, de 17/12/2008.
 
 13
 
-IX - o remetente nas operações interestaduais que destinem mercadorias a contribuintes do imposto, regularmente inscritos, que distribuam os produtos a revendedores não inscritos para a venda porta-a-porta, em banca de jornal ou revista, mediante celebração de termo de acordo de regime especial;
+~~IX - o remetente nas operações interestaduais que destinem mercadorias a contribuintes do imposto, regularmente inscritos, que distribuam os produtos a revendedores não inscritos para a venda porta-a-porta, em banca de jornal ou revista, mediante celebração de termo de acordo de regime especial;~~
 
 X - o possuidor ou o detentor, contribuinte ou não, das mercadorias a que se refere o anexo I, desacompanhadas de documentação fiscal ou acompanhadas de documento fiscal inidôneo;
 
@@ -506,7 +508,7 @@ XIV - o revendedor de lubrificantes situado em outro Estado ou no Distrito Feder
 
 XV - o tomador do serviço, quando contribuinte do imposto neste Estado, pela prestação do serviço de transporte de carga iniciado em território tocantinense, realizado por transportador autônomo, qualquer que seja o seu domicílio, ou por empresa transportadora estabelecida fora do território tocantinense e não inscrita no cadastro de contribuintes deste Estado, na conformidade do regulamento. Inciso XV acrescentado pela Lei nº 2.006, de 17/12/2008.
 
-**Parágrafo único.** Os contribuintes citados nos incisos VIII, IX, XII e XIV deste artigo devem solicitar regime especial por meio de termo de acordo, nos termos do regulamento.
+~~**Parágrafo único.** Os contribuintes citados nos incisos VIII, IX, XII e XIV deste artigo devem solicitar regime especial por meio de termo de acordo, nos termos do regulamento.~~
 
 **Parágrafo único** acrescentado pela Lei nº 2.006, de 17/12/2008.
 
@@ -538,7 +540,7 @@ Seção V Da Substituição Tributária Subseção I Do Fato Gerador
 
 **Art. 14** com redação determinada pela Lei nº 3.019, de 30/09/2015
 
-**Art. 14.** Além das hipóteses previstas no art. 20, em relação às mercadorias constantes do anexo I a esta Lei, inclui-se, também, como fato gerador do imposto, para efeito de exigência do imposto por substituição tributária, a entrada de mercadoria ou bem no estabelecimento do adquirente ou em outro por ele indicado. Subseção II Da Base de Cálculo
+~~**Art. 14.** Além das hipóteses previstas no art. 20, em relação às mercadorias constantes do anexo I a esta Lei, inclui-se, também, como fato gerador do imposto, para efeito de exigência do imposto por substituição tributária, a entrada de mercadoria ou bem no estabelecimento do adquirente ou em outro por ele indicado.~~ Subseção II Da Base de Cálculo
 
 **Art. 15.** A base de cálculo, para fins de substituição tributária, será:
 
@@ -572,7 +574,7 @@ a margem de valor agregado, inclusive lucro, relativa às operações ou presta�
 
 **§6º** com redação determinada pela Lei nº 2.549, de 22/12/2011.
 
-**§6o** Na falta de preço a que se referem os §§ 1o e 2o deste artigo, a base de cálculo do imposto para os remetentes citados nos incisos VIII e IX do art. 12 desta Lei é o valor fixado para venda a consumidor final indicado em catálogos, listas de preços ou instrumento semelhante emitidos por estes.
+~~**§6o** Na falta de preço a que se referem os §§ 1o e 2o deste artigo, a base de cálculo do imposto para os remetentes citados nos incisos VIII e IX do art. 12 desta Lei é o valor fixado para venda a consumidor final indicado em catálogos, listas de preços ou instrumento semelhante emitidos por estes.~~
 
 **§6º** acrescentado pela Lei nº 2.006, de 17/12/2008.
 
@@ -582,7 +584,7 @@ Subseção III Da Substituição Tributária Relativa a Álcool Etílico
 
 **Art. 17.** A empresa geradora, distribuidora ou qualquer outra que comercializar energia elétrica fica responsável pelo pagamento do imposto devido nas operações antecedentes ou subseqüentes. Artigo 17 com redação determinada pela Lei nº 2.006, de 17/12/2008.
 
-**Art. 17.** A empresa distribuidora de energia elétrica fica responsável pelo pagamento do imposto devido nas operações desde a produção ou a importação até o consumo.
+~~**Art. 17.** A empresa distribuidora de energia elétrica fica responsável pelo pagamento do imposto devido nas operações desde a produção ou a importação até o consumo.~~
 
 16
 
@@ -590,7 +592,7 @@ Subseção III Da Substituição Tributária Relativa a Álcool Etílico
 
 **Parágrafo único** renumerado para §1º pela Lei nº 2.006, de 17/12/2008.
 
-**Parágrafo único.** O imposto a que se refere o caput deste artigo será pago na ocasião da saída do produto do estabelecimento da distribuidora e calculado sobre o preço praticado na operação final.
+~~**Parágrafo único.** O imposto a que se refere o caput deste artigo será pago na ocasião da saída do produto do estabelecimento da distribuidora e calculado sobre o preço praticado na operação final.~~
 
 **§ 2º** Em relação à energia elétrica destinada a adquirente tocantinense para consumo, o imposto é devido a este Estado, devendo ser recolhido e pago pelo remetente.
 
@@ -618,7 +620,7 @@ e) importado do exterior, o do domicílio do adquirente, quando não estabelecid
 
 f) aquele onde seja realizada a licitação, no caso de arrematação de mercadoria ou bem importados do exterior e apreendidos ou abandonados; Alínea "f" com redação determinada pela Lei nº 1.364, de 31/12/2002.
 
-f) aquele onde seja realizada a licitação, no caso de arrematação de mercadoria importada do exterior e apreendida;
+~~f) aquele onde seja realizada a licitação, no caso de arrematação de mercadoria importada do exterior e apreendida;~~
 
 g) o adquirente, inclusive consumidor final, nas operações interestaduais com energia elétrica e petróleo, lubrificantes e combustíveis dele derivados, quando não destinados à industrialização ou à comercialização;
 
@@ -692,7 +694,7 @@ IV - respondem pelo crédito tributário todos os estabelecimentos da mesma pess
 
 I – da saída de mercadoria de estabelecimento de contribuinte; Inciso I com redação dada pela Lei n° 4.396, de 08/05/2024.
 
-I - da saída de mercadoria de estabelecimento de contribuinte, ainda que para outro estabelecimento do mesmo titular;
+~~I - da saída de mercadoria de estabelecimento de contribuinte, ainda que para outro estabelecimento do mesmo titular;~~
 
 II - do fornecimento de alimentação, bebidas e outras mercadorias por qualquer estabelecimento;
 
@@ -716,13 +718,13 @@ b) compreendidos na competência tributária dos municípios e com indicação e
 
 IX - do desembaraço aduaneiro das mercadorias ou bens importados do exterior; Inciso IX com redação determinada pela Lei nº 1.364, de 31/12/2002.
 
-IX – do desembaraço aduaneiro das mercadorias importadas do exterior;
+~~IX – do desembaraço aduaneiro das mercadorias importadas do exterior;~~
 
 X - do recebimento, pelo destinatário, de serviço prestado no exterior;
 
 XI - da aquisição em licitação pública de mercadorias ou bens importados do exterior, apreendidas ou abandonadas; Inciso XI com redação determinada pela Lei nº 1.364, de 31/12/2002.
 
-XI – da aquisição em licitação pública de mercadorias importadas do exterior, apreendidas ou abandonadas;
+~~XI – da aquisição em licitação pública de mercadorias importadas do exterior, apreendidas ou abandonadas;~~
 
 XII - da saída, de estabelecimento industrial ou prestador de serviço, de mercadoria submetida a processo de industrialização ou prestação de serviço não compreendida na competência tributária municipal, ainda que a industrialização ou a prestação de serviço não envolva aplicação ou fornecimento de qualquer insumo, salvo se a operação e o respectivo retorno forem beneficiados com isenção;
 
@@ -756,11 +758,11 @@ d) que adentrar neste Estado, com documentação fiscal indicando como destino a
 
 XVII – das aquisições em outros Estados e no Distrito Federal, por microempresa ou empresa de pequeno porte optante do Simples Nacional, de mercadorias destinadas à comercialização ou industrialização. Inciso XVII com redação determinada pela Lei nº 2.569, de 20/03/2012.
 
-XVIIda aquisição de mercadorias em outros Estados e no Distrito Federal, destinadas à comercialização ou à industrialização, operação realizada por: Inciso XVII acrescentado pela Lei nº 2.549, de 22/12/2011.
+~~XVIIda aquisição de mercadorias em outros Estados e no Distrito Federal, destinadas à comercialização ou à industrialização, operação realizada por:~~ Inciso XVII acrescentado pela Lei nº 2.549, de 22/12/2011.
 
-1. microempresa e empresa de pequeno porte, optantes do Simples Nacional; Item 1 acrescentado pela Lei nº 2.549, de 22/12/2011.
+~~1. microempresa e empresa de pequeno porte, optantes do Simples Nacional;~~ Item 1 acrescentado pela Lei nº 2.549, de 22/12/2011.
 
-2. Microempreendedor Individual – MEI, inclusive o optante do Sistema de Recolhimento em Valores Fixos Mensais dos Tributos Abrangidos pelo Simples Nacional – SIMEI. Item 2 acrescentado pela Lei nº 2.549, de 22/12/2011.
+~~2. Microempreendedor Individual – MEI, inclusive o optante do Sistema de Recolhimento em Valores Fixos Mensais dos Tributos Abrangidos pelo Simples Nacional – SIMEI.~~ Item 2 acrescentado pela Lei nº 2.549, de 22/12/2011.
 
 XVIIIda saída de bens do estabelecimento de outra unidade da Federação, bem como do início da prestação de serviço iniciado em outra unidade da Federação, destinado a consumidor final, não contribuinte do imposto, localizado neste Estado. Inciso XVIII acrescentado pela Lei nº 3.019, de 30/09/2015.
 
@@ -794,29 +796,29 @@ IV - o cumprimento de exigências legais, regulamentares ou administrativas, ref
 
 V - o resultado econômico-financeiro obtido da operação ou da prestação do serviço.
 
-**§ 4º** . Considera-se:
+~~**§ 4º** . Considera-se:~~
 
 **§4º** com redação determinada pela Lei nº 1.443, de 25/03/2004.
 
 **§4°** revogado pela Lei nº 1.709, de 06/07/2006.
 
-**§4º.** Para efeito de determinação do fato gerador o Agente do Fisco poderá utilizar-se do arbitramento de valores, na conformidade do regulamento, facultada prova em contrário.
+~~**§4º.** Para efeito de determinação do fato gerador o Agente do Fisco poderá utilizar-se do arbitramento de valores, na conformidade do regulamento, facultada prova em contrário.~~
 
-I – saída deste Estado e a este destinada, a mercadoria; Inciso I acrescentado pela Lei nº 1.443, de 25/03/2004. Inciso I revogado pela Lei nº 1.709, de 06/07/2006.
+~~I – saída deste Estado e a este destinada, a mercadoria;~~ Inciso I acrescentado pela Lei nº 1.443, de 25/03/2004. Inciso I revogado pela Lei nº 1.709, de 06/07/2006.
 
-a) encontrada em situação fiscal irregular, permitida a aplicação da alíquota própria, caso seja inequivocamente conhecido o destino da mercadoria;
+a) ~~encontrada em situação fiscal irregular, permitida a aplicação da alíquota própria, caso seja inequivocamente conhecido o destino da mercadoria;~~
 
 Alínea “a” acrescentado pela Lei nº 1.443, de 25/03/2004. Alínea “ a” revogada pela Lei nº 1.709, de 06/07/2006.
 
-*b) consignada em documento fiscal relativo à operação de saída interestadual, sem a comprovação da respectiva saída deste Estado;
+~~*b) consignada em documento fiscal relativo à operação de saída interestadual, sem a comprovação da respectiva saída deste Estado;~~
 
 Alínea “b” acrescentada pela Lei nº 1.443, de 25/03/2004. Alínea “b” revogada pela Lei nº 1.709, de 06/07/2006.
 
-*c) que adentrar neste Estado, com documentação fiscal indicando como destino outra unidade da Federação, sem a comprovação da efetiva saída deste Estado;
+~~*c) que adentrar neste Estado, com documentação fiscal indicando como destino outra unidade da Federação, sem a comprovação da efetiva saída deste Estado;~~
 
 Alínea “c” acrescentada pela Lei nº 1.443, de 25/03/2004. Alínea “c” revogada pela Lei nº 1.709, de 06/07/2006.
 
-II – iniciado neste Estado o serviço de transporte cuja prestação seja executada em situação fiscal irregular.
+~~II – iniciado neste Estado o serviço de transporte cuja prestação seja executada em situação fiscal irregular.~~
 
 Inciso II acrescentado pela Lei nº 1.443, de 25/03/2004. Inciso II revogado pela Lei nº 1.709, de 06/07/2006.
 
@@ -904,7 +906,7 @@ quaisquer outros impostos, taxas, contribuições e despesas aduaneiras;
 
 Alínea "e" com redação determinada pela Lei nº 1.364, de 31/12/2002.
 
-e) quaisquer contribuições, despesas aduaneiras e tributos devidos na importação
+~~e) quaisquer contribuições, despesas aduaneiras e tributos devidos na importação~~
 
 VI - na hipótese do inciso X do art. 20, o valor da prestação do serviço, acrescido, se for o caso, de todos os encargos relacionados à sua utilização;
 
@@ -916,7 +918,7 @@ IX - na hipótese do inciso XIII do art. 20, o valor da operação de que decorr
 
 X – na hipótese do inciso XIV do art. 20 desta Lei, o valor da operação ou prestação no Estado de origem. Inciso X com redação determinada pela Lei nº 3.019, de 30/09/2015
 
-Xna hipótese do inciso XIV e XV do art. 20, o valor da operação ou prestação no Estado de origem;
+~~Xna hipótese do inciso XIV e XV do art. 20, o valor da operação ou prestação no Estado de origem;~~
 
 XI - o preço corrente da mercadoria no mercado atacadista acrescido do valor resultante da aplicação de percentual de lucro bruto fixado em ato do Secretário de Estado da Fazenda: Inciso XI acrescentado pela Lei nº 1.443, de 25/03/2004.
 
@@ -942,7 +944,7 @@ XII - nas operações realizadas com programa para computador (software), não p
 
 XIIIna hipótese do inciso XVII do art. 20 desta Lei, o valor da operação constante da respectiva nota fiscal de aquisição; Inciso XIII com redação determinada pela Lei nº 2.574, de 19/04/2012.
 
-XIIIna hipótese do inciso XVII do art. 20 desta Lei, o valor total da nota fiscal ou o valor de pauta fiscal, inclusive seguro, transporte, IPI, se for o caso, e outras despesas debitadas ao estabelecimento destinatário; Inciso XIII acrescentado pela Lei nº 2.549, de 22/12/2011.
+~~XIIIna hipótese do inciso XVII do art. 20 desta Lei, o valor total da nota fiscal ou o valor de pauta fiscal, inclusive seguro, transporte, IPI, se for o caso, e outras despesas debitadas ao estabelecimento destinatário;~~ Inciso XIII acrescentado pela Lei nº 2.549, de 22/12/2011.
 
 XIVna hipótese do inciso I, alínea “g”, do art. 21 desta Lei, o resultado da diferença entre o valor informado pelo contribuinte e o informado pela administradora de shopping center, centro comercial, feira, exposição e empreendimento ou assemelhada que pratique a mesma atividade. Inciso XIV acrescentado pela Lei nº 2.549, de 22/12/2011.
 
@@ -964,11 +966,11 @@ XVII - nas hipóteses dos incisos XX e XXII do art. 20 desta Lei, para calcular 
 
 25
 
-*§ 1º. Integra a base de cálculo do imposto, inclusive na hipótese do inciso V do caput:
+~~*§ 1º. Integra a base de cálculo do imposto, inclusive na hipótese do inciso V do caput:~~
 
 **§1º** com redação determinada pela Lei 1.364, de 31/12/2002 e alterada pela Lei nº 3.943, de 31/05/2022.
 
-**§ 1º.** Integra a base de cálculo do imposto:
+~~**§ 1º.** Integra a base de cálculo do imposto:~~
 
 Io montante do próprio imposto, constituindo o respectivo destaque mera indicação para fins de controle;
 
@@ -982,19 +984,19 @@ b) frete, caso o transporte seja efetuado pelo próprio remetente ou por sua con
 
 **§3º** No caso do inciso X, o imposto a pagar será o valor resultante da aplicação do percentual equivalente à diferença entre a alíquota interna e a interestadual sobre o valor da prestação.
 
-**§ 4º.** Na saída de mercadoria para estabelecimento pertencente ao mesmo titular, localizado em outro Estado, a base de cálculo do imposto é:
+~~**§ 4º.** Na saída de mercadoria para estabelecimento pertencente ao mesmo titular, localizado em outro Estado, a base de cálculo do imposto é:~~
 
-**§ 4°** revogado pela Lei n° 4.396, de 08/05/2024.
+~~**§ 4°** revogado pela Lei n° 4.396, de 08/05/2024.~~
 
-I - o valor correspondente à entrada mais recente da mercadoria; Inciso I revogado pela Lei n° 4.396, de 08/05/2024.
+~~I - o valor correspondente à entrada mais recente da mercadoria; Inciso I revogado pela Lei n° 4.396, de 08/05/2024.~~
 
-II - o custo da mercadoria produzida, assim entendida a soma do custo da matériaprima, material secundário, mão-de-obra e acondicionamento;
+~~II - o custo da mercadoria produzida, assim entendida a soma do custo da matériaprima, material secundário, mão-de-obra e acondicionamento;~~
 
-Inciso II revogado pela Lei n° 4.396, de 08/05/2024.
+~~Inciso II revogado pela Lei n° 4.396, de 08/05/2024.~~
 
-III tratando-se de mercadorias não industrializadas, o seu preço corrente no mercado atacadista do estabelecimento remetente.
+~~III tratando-se de mercadorias não industrializadas, o seu preço corrente no mercado atacadista do estabelecimento remetente.~~
 
-Inciso III revogado pela Lei n° 4.396, de 08/05/2024.
+~~Inciso III revogado pela Lei n° 4.396, de 08/05/2024.~~
 
 **§ 5º.** Nas operações e prestações interestaduais entre estabelecimentos de contribuintes diferentes, caso haja reajuste do valor depois da remessa ou da prestação, a diferença fica sujeita ao imposto no estabelecimento do remetente ou do prestador. *§ 6º. O disposto no inciso XII deste artigo não se aplica aos jogos eletrônicos de vídeo (videogames), ainda que educativos, independentemente da natureza do seu suporte físico e do equipamento no qual sejam empregados. *§ 6º acrescentado pela Lei nº 1.691, de 7/06/2006.
 
@@ -1046,13 +1048,13 @@ III - uma locar ou transferir à outra, a qualquer título, veículo destinado a
 
 **Art. 27.** As alíquotas do imposto são: *I – 27% nas operações e prestações internas relativas a: *Redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-I - 25% nas operações e prestações internas relativas a:
+~~I - 25% nas operações e prestações internas relativas a:~~
 
-a) serviço de comunicação;*Declarada Inconstitucional pela ADI nº 7.113, de 30/08/2022 com efeitos a partir do exercício financeiro de 2024.
+~~a) serviço de comunicação;~~*Declarada Inconstitucional pela ADI nº 7.113, de 30/08/2022 com efeitos a partir do exercício financeiro de 2024.
 
-b)
+~~b~~)
 
-energia elétrica; (Revogada pela Lei nº 3.019, de 30/09/2015)
+~~energia elétrica;~~ (Revogada pela Lei nº 3.019, de 30/09/2015)
 
 c)
 
@@ -1062,9 +1064,9 @@ d)
 
 álcool etílico (metanol), anidro ou hidratado para fins carburantes;
 
-e)
+~~e~~)
 
-querosene de aviação; (Revogada pela Lei nº 1.320, de 04/04/2002.)
+~~querosene de aviação;~~ (Revogada pela Lei nº 1.320, de 04/04/2002.)
 
 f)
 
@@ -1072,13 +1074,13 @@ jóias, excluídas as bijuterias;
 
 *g) perfumes e águas-de-colônia; *Alínea “g” com redação determinada pela Lei nº 1.788, de 15/05/2007
 
-g)
+~~g~~)
 
-perfumes e águas-de-colônia, conforme definido no regulamento;
+~~perfumes e águas-de-colônia, conforme definido no regulamento;~~
 
 *h) bebidas alcoólicas; *Alínea “h”com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-h) bebidas alcoólicas, inclusive cervejas e chopes;
+~~h) bebidas alcoólicas, inclusive cervejas e chopes;~~
 
 i) fumo;
 
@@ -1094,9 +1096,9 @@ m) embarcações de esporte e recreio; *n) cervejas e chopes sem álcool. *Alín
 
 *(Redação determinada pela Lei nº 4.141, de 22/03/2023).
 
-*II – 18% nas operações e prestações internas, exceto as de que trata os incisos I e VI do caput deste artigo; *Inciso II com redação determinada pela Lei nº 3.019, de 30/09/2015.
+~~*II – 18% nas operações e prestações internas, exceto as de que trata os incisos I e VI do caput deste artigo;~~ *Inciso II com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-II - 17% nas operações e prestações internas, exceto as de que trata o inciso I;
+~~II - 17% nas operações e prestações internas, exceto as de que trata o inciso I;~~
 
 III - 12% nas operações e prestações interestaduais; *IV – 4% nas: *Inciso IV ada pela Lei nº 2.681, de 20/12/2012.
 
@@ -1106,7 +1108,7 @@ III - 12% nas operações e prestações interestaduais; *IV – 4% nas: *Inciso
 
 postal;
 
-IV - 4% nas prestações interestaduais de serviços de transporte aéreo de carga e mala
+~~IV - 4% nas prestações interestaduais de serviços de transporte aéreo de carga e mala~~
 
 V - equivalentes à diferença entre a alíquota interna utilizada neste Estado e a alíquota interestadual aplicada no Estado de origem, relativamente à:
 
@@ -1114,11 +1116,11 @@ a) entrada, no estabelecimento de contribuinte do imposto, de mercadoria ou bem 
 
 b) utilização, por contribuinte do imposto, de serviços de transporte ou de comunicação, cuja prestação tenha se iniciado em outro Estado e não estejam vinculados à operação ou prestação subseqüente. *c) aquisições em outra unidade da Federação, de mercadorias destinadas à comercialização ou industrialização, por microempreendedor individual, microempresa ou empresa de pequeno porte optantes do Simples Nacional; *Redação determinada pela Lei nº 3.019, de 30/09/2015. *Redação determinada pela Lei nº 2.569, de 20/03/2012.
 
-*c) aquisição de mercadorias em outros Estados e no Distrito Federal, destinadas à comercialização ou à industrialização, operação realizada por: *1. microempresa e empresa de pequeno porte, optantes do Simples Nacional; *2. Microempreendedor Individual –MEI, inclusive o optante do SIMEI. *Alínea “c”acrescentada pela Lei nº 2.549, de 22/12/2011.
+~~*c) aquisição de mercadorias em outros Estados e no Distrito Federal, destinadas à comercialização ou à industrialização, operação realizada por: *1. microempresa e empresa de pequeno porte, optantes do Simples Nacional; *2. Microempreendedor Individual –MEI, inclusive o optante do SIMEI.~~ *Alínea “c”acrescentada pela Lei nº 2.549, de 22/12/2011.
 
 *d) saída, nas operações e prestações que destinem bens e serviços a consumidor final, não contribuinte do imposto, localizado neste Estado. *Alínea “d” acrescentada pela Lei nº 3.019, de 30/09/2015.
 
-*VI - 25% nas operações e prestações internas relativas à energia elétrica.
+~~*VI - 25% nas operações e prestações internas relativas à energia elétrica.~~
 
 *Acrescentado pela Lei nº 3.019, de 30/09/2015 *Declarada Inconstitucional pela ADI nº 7.113, de 30/08/2022, com efeitos a partir do exercício financeiro de 2024.
 
@@ -1132,23 +1134,23 @@ II - da entrada de mercadoria importada e das prestações de serviços de comun
 
 III - da arrematação de mercadorias e bens apreendidos;
 
-IV - das saídas interestaduais em que o remetente não seja inscrito no cadastro de contribuintes do Estado. ; (Revogado pela Lei nº 3.019, de 30/09/2015) *§2º. Nas operações e prestações que destinem bens e serviços a consumidor final, contribuinte o não do imposto, localizado em outra unidade da Federação, adotar-se-á a alíquota interestadual.*Redação determinada pela Lei nº 3.019, de 30/09/2015.
+~~IV - das saídas interestaduais em que o remetente não seja inscrito no cadastro de contribuintes do Estado.~~ ; (Revogado pela Lei nº 3.019, de 30/09/2015) *§2º. Nas operações e prestações que destinem bens e serviços a consumidor final, contribuinte o não do imposto, localizado em outra unidade da Federação, adotar-se-á a alíquota interestadual.*Redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-**§ 2º.** Nas operações e prestações que destinem bens e serviços a consumidor final, localizado em outra unidade da Federação, adotar-se-á:
+~~**§ 2º.** Nas operações e prestações que destinem bens e serviços a consumidor final, localizado em outra unidade da Federação, adotar-se-á:~~
 
-I -
+~~I~~ -
 
-a alíquota interestadual, quando o destinatário for contribuinte do imposto;
+~~a alíquota interestadual, quando o destinatário for contribuinte do imposto;~~
 
-II -
+~~II~~ -
 
-a alíquota interna, quando o destinatário não o for. ;
+~~a alíquota interna, quando o destinatário não o for.~~ ;
 
 (Revogado pela Lei nº 3.019, de 30/09/2015) (Revogado pela Lei nº 3.019, de 30/09/2015)
 
 **§ 3º.** Em se tratando de devolução de mercadorias, utilizar-se-ão a alíquota e a base de cálculo adotadas no documento fiscal que houver acobertado a operação anterior.
 
-**§ 4º.** O disposto no inciso V, alínea “a”, aplica-se, também, quando a mercadoria for adquirida para comercialização ou industrialização e posteriormente destinada a uso, consumo final ou à integração ao ativo fixo. *§ 5º O disposto na alínea “b” do inciso IV deste artigo aplica-se aos bens e às mercadorias importados do exterior que, após desembaraço aduaneiro: *I -não sofreram processo de industrialização; *II -se submetidos a transformação, beneficiamento, montagem, acondicionamento, reacondicionamento, renovação ou recondicionamento, resultem em bens ou mercadoria com Conteúdo de Importação superior a 40%. *§5º e incisos I e II acrescentados pela Lei nº 2.681, de 20/12/2012. *§ 6º O Conteúdo de Importação a que se refere o inciso II do §5o deste artigo é o percentual correspondente ao quociente entre o valor da parcela importada do exterior e o valor total da operação de saída interestadual da mercadoria ou do bem. *§6º acrescentado pela Lei nº 2.681, de 20/12/2012. *§7º O processo de Certificação de Conteúdo de Importação – CCI obedece, também, às normas editadas pelo Conselho Nacional de Política Fazendária – Confaz. *§7º com redação determinada pela Lei nº 3.019, de 30/09/2015. *§ 7º O processo de Certificação de Conteúdo de Importação – CCI obedece, também, às normas editas pelo Conselho Nacional de Política Fazendária - Confaz. *§7º acrescentado pela Lei nº 2.681, de 20/12/2012. *§ 8º O disposto nos §§5o e 6o deste artigo não se aplica: *I -aos bens e às mercadorias importados do exterior sem similar nacional, definidos em lista editada pelo Conselho de Ministros da Câmara de Comércio Exterior – Camex;
+**§ 4º.** O disposto no inciso V, alínea “a”, aplica-se, também, quando a mercadoria for adquirida para comercialização ou industrialização e posteriormente destinada a uso, consumo final ou à integração ao ativo fixo. *§ 5º O disposto na alínea “b” do inciso IV deste artigo aplica-se aos bens e às mercadorias importados do exterior que, após desembaraço aduaneiro: *I -não sofreram processo de industrialização; *II -se submetidos a transformação, beneficiamento, montagem, acondicionamento, reacondicionamento, renovação ou recondicionamento, resultem em bens ou mercadoria com Conteúdo de Importação superior a 40%. *§5º e incisos I e II acrescentados pela Lei nº 2.681, de 20/12/2012. *§ 6º O Conteúdo de Importação a que se refere o inciso II do §5o deste artigo é o percentual correspondente ao quociente entre o valor da parcela importada do exterior e o valor total da operação de saída interestadual da mercadoria ou do bem. *§6º acrescentado pela Lei nº 2.681, de 20/12/2012. *§7º O processo de Certificação de Conteúdo de Importação – CCI obedece, também, às normas editadas pelo Conselho Nacional de Política Fazendária – Confaz. *§7º com redação determinada pela Lei nº 3.019, de 30/09/2015. ~~*§ 7º O processo de Certificação de Conteúdo de Importação – CCI obedece, também, às normas editas pelo Conselho Nacional de Política Fazendária - Confaz.~~ *§7º acrescentado pela Lei nº 2.681, de 20/12/2012. *§ 8º O disposto nos §§5o e 6o deste artigo não se aplica: *I -aos bens e às mercadorias importados do exterior sem similar nacional, definidos em lista editada pelo Conselho de Ministros da Câmara de Comércio Exterior – Camex;
 
 30
 
@@ -1178,7 +1180,7 @@ III -se o montante dos débitos do período superar o montante dos créditos, a 
 
 IV -se o montante dos créditos superar o dos débitos, a diferença será transportada para o período seguinte;
 
-V - o imposto será recolhido antecipadamente em relação às mercadorias constantes do anexo II, na conformidade do regulamento. (Revogado pela Lei nº 1.754, de 28/12/2006) *Art. 28-A. Pode ser exigido o recolhimento antecipado do imposto nas condições e prazos previstos em regulamento. *Art. 28-A acrescentado pela Lei nº 1.754, de 28/12/2006
+~~V - o imposto será recolhido antecipadamente em relação às mercadorias constantes do anexo II, na conformidade do regulamento.~~ (Revogado pela Lei nº 1.754, de 28/12/2006) *Art. 28-A. Pode ser exigido o recolhimento antecipado do imposto nas condições e prazos previstos em regulamento. *Art. 28-A acrescentado pela Lei nº 1.754, de 28/12/2006
 
 **Art. 29.** Para efeito de aplicação do disposto no artigo anterior os saldos credores poderão ser imputados a outros estabelecimentos da mesma pessoa jurídica e da mesma atividade econômica, localizados neste Estado, na conformidade do regulamento. *§1º Os saldos credores acumulados por estabelecimentos de produtor rural e de cooperativa de produtores rurais que realizem operações e prestações de que tratam o inciso II do caput e o parágrafo único do art. 4º desta Lei, na proporção que estas saídas representem do total das operações realizadas pelo estabelecimento, podem ser transferidos, nos termos do regulamento e mediante a emissão pela autoridade competente que reconheça o crédito, sucessivamente:
 
@@ -1248,15 +1250,15 @@ do documento e comprovada a efetiva entrada da mercadoria ou utilização do ser
 
 **Art. 34.** Na aplicação do art. 31 observar-se-á o seguinte: *I - somente darão direito de crédito as mercadorias destinadas ao uso ou consumo do estabelecimento, nele entradas a partir de 1º de janeiro de 2033; *Inciso I com redação determinada pela Lei nº 3.835, de 15/12/2021.
 
-*I – somente dão direito de crédito as mercadorias destinadas ao uso ou consumo do estabelecimento, nele entradas a partir de 1º de janeiro de 2020; (NR)
+~~*I – somente dão direito de crédito as mercadorias destinadas ao uso ou consumo do estabelecimento, nele entradas a partir de 1º de janeiro de 2020; (NR)~~
 
 *Inciso I com redação determinada pela Lei Complementar nº 70, de 24/03/2011.
 
-*I – somente dão direito de crédito as mercadorias destinadas ao uso ou consumo do estabelecimento, nele entradas a partir de 1º de janeiro de 2011; *Inciso I com redação determinada pela Lei nº 1.744, de 15/12/2006.
+~~*I – somente dão direito de crédito as mercadorias destinadas ao uso ou consumo do estabelecimento, nele entradas a partir de 1º de janeiro de 2011;~~ *Inciso I com redação determinada pela Lei nº 1.744, de 15/12/2006.
 
-*I - somente darão direito de crédito as mercadorias destinadas ao uso ou consumo do estabelecimento, nele entradas a partir de 1º de janeiro de 2007; *Inciso I com redação determinada pela Lei nº 1.364, de 31/12/2002.
+~~*I - somente darão direito de crédito as mercadorias destinadas ao uso ou consumo do estabelecimento, nele entradas a partir de 1º de janeiro de 2007;~~ *Inciso I com redação determinada pela Lei nº 1.364, de 31/12/2002.
 
-I – somente darão direito de crédito as mercadorias destinadas ao uso ou consumo do estabelecimento, nele entradas a partir de 1º de janeiro de 2003;
+~~I – somente darão direito de crédito as mercadorias destinadas ao uso ou consumo do estabelecimento, nele entradas a partir de 1º de janeiro de 2003;~~
 
 II -
 
@@ -1270,13 +1272,13 @@ c) caso seu consumo resultar em operação de saída ou prestação para o exter
 
 *Alínea “d” com redação determinada pela Lei nº 3.835, de 15/12/2021.
 
-*d) a partir de 1º de janeiro de 2020, nas demais hipóteses; (NR) *Alínea "d" com redação determinada pela Lei Complementar nº 70, de 24/03/2011.
+~~*d) a partir de 1º de janeiro de 2020, nas demais hipóteses; (NR)~~ *Alínea "d" com redação determinada pela Lei Complementar nº 70, de 24/03/2011.
 
-*d) a partir de 1º de janeiro de 2011, nas demais hipóteses; *Alínea "d" com redação determinada pela Lei nº 1.744, de 15/12/2006.
+~~*d) a partir de 1º de janeiro de 2011, nas demais hipóteses;~~ *Alínea "d" com redação determinada pela Lei nº 1.744, de 15/12/2006.
 
-*d) a partir de 1º de janeiro de 2007, nas demais hipóteses; *Alínea "d" com redação determinada pela Lei nº 1.364, de 31/12/2002.
+~~*d) a partir de 1º de janeiro de 2007, nas demais hipóteses;~~ *Alínea "d" com redação determinada pela Lei nº 1.364, de 31/12/2002.
 
-d) a partir de 1º de janeiro de 2003, nas demais hipóteses;
+~~d) a partir de 1º de janeiro de 2003, nas demais hipóteses;~~
 
 34
 
@@ -1290,15 +1292,15 @@ b) quando sua utilização resultar em operação de saída ou prestação para 
 
 *Alínea “c” com redação determinada pela Lei nº 3.835, de 15/12/2021.
 
-*c) a partir de 1º de janeiro de 2020, nas demais hipóteses; (NR) *Alínea "c" com redação determinada pela Lei Complementar nº 70, de 24/03/2011.
+~~*c) a partir de 1º de janeiro de 2020, nas demais hipóteses; (NR)~~ *Alínea "c" com redação determinada pela Lei Complementar nº 70, de 24/03/2011.
 
-*c) a partir de 1º de janeiro de 2011, nas demais hipóteses; *Alínea "c" com redação determinada pela Lei nº 1.744, de 15/12/2006.
+~~*c) a partir de 1º de janeiro de 2011, nas demais hipóteses;~~ *Alínea "c" com redação determinada pela Lei nº 1.744, de 15/12/2006.
 
-*c) a partir de 1º de janeiro de 2007, nas demais hipóteses. *Alínea "c" com redação determinada pela Lei nº 1.364, de 31/12/2002.
+~~*c) a partir de 1º de janeiro de 2007, nas demais hipóteses.~~ *Alínea "c" com redação determinada pela Lei nº 1.364, de 31/12/2002.
 
-c)
+~~c~~)
 
-a partir de 1º de janeiro de 2003, nas demais hipóteses. Seção XIII Da Manutenção do Crédito
+~~a partir de 1º de janeiro de 2003, nas demais hipóteses.~~ Seção XIII Da Manutenção do Crédito
 
 **Art. 35.** Operações tributadas, posteriores às saídas de que tratam os incisos I e II do § 2º do art. 37, dão ao estabelecimento que as praticar direito a creditar-se do imposto cobrado nas operações anteriores às isentas ou não tributadas, sempre que forem relativas a:
 
@@ -1320,7 +1322,7 @@ Seção XIV Da Vedação do Crédito
 
 **Art. 37.** O sujeito passivo efetuará o estorno do imposto de que se tiver creditado sempre que o serviço tomado ou a mercadoria entrada no estabelecimento: *I - for objeto de saída ou prestação de serviço não tributada, isenta ou diferida, sendo esta circunstância imprevisível na data da entrada da mercadoria ou da utilização do serviço; *Inciso I com redação determinada pela Lei nº 1.338, de 16/10/2002.
 
-I – for objeto de saída ou prestação de serviço não tributada ou isenta, sendo esta circunstância imprevisível na data da entrada da mercadoria ou da utilização do serviço;
+~~I – for objeto de saída ou prestação de serviço não tributada ou isenta, sendo esta circunstância imprevisível na data da entrada da mercadoria ou da utilização do serviço;~~
 
 II - for integrada ou consumida em processo de industrialização, quando a saída do produto resultante não for tributada ou estiver isenta do imposto;
 
@@ -1336,7 +1338,7 @@ I - integração ou consumo em processo de industrialização ou produção rura
 
 II - comercialização ou prestação de serviço, quando a saída ou a prestação subseqüente não for tributada ou estiver isenta do imposto, exceto a destinada ao exterior. Seção XV Do Cadastro *Art. 38. Os contribuintes deverão inscrever-se, obrigatoriamente, no Cadastro de Contribuintes do ICMS do Estado do Tocantins – CCI-TO, na conformidade do regulamento. *Artigo 38 com redação determinada pela Lei nº 2006, de 17/12/2008.
 
-**Art. 38.** Os contribuintes deverão inscrever-se, obrigatoriamente, no cadastro de contribuintes do Estado, CAD-ICMS, na conformidade do regulamento. Seção XVI Dos Regimes Especiais
+~~**Art. 38.** Os contribuintes deverão inscrever-se, obrigatoriamente, no cadastro de contribuintes do Estado, CAD-ICMS, na conformidade do regulamento.~~ Seção XVI Dos Regimes Especiais
 
 **Art. 39.** Em casos peculiares e objetivando facilitar o cumprimento das obrigações principal e acessória poder-se-á adotar regime especial.
 
@@ -1376,7 +1378,7 @@ II - entregues a destinatário diverso, no território tocantinense, as não con
 
 *b) aos livros fiscais próprios, a escrituração fiscal digital. *Alínea “b” acrescentada pela Lei nº 2.549, de 22/12/2011.
 
-**Parágrafo único.** O regulamento poderá autorizar, em substituição à nota fiscal própria, a utilização de outros documentos fiscais, na forma que estabelecer.
+~~**Parágrafo único.** O regulamento poderá autorizar, em substituição à nota fiscal própria, a utilização de outros documentos fiscais, na forma que estabelecer.~~
 
 **Art. 43.** Considera-se inidôneo, para todos os efeitos fiscais, o documento que:
 
@@ -1394,11 +1396,11 @@ não possibilite a identificação da procedência ou do destino das mercadorias
 
 *Inciso III com redação determinada pela Lei nº 2.299, de 11/03/2010.
 
-*III - o remetente da mercadoria ou prestador do serviço ou o seu destinatário ou usuário, se contribuinte do imposto, não esteja regularmente inscrito no Cadastro de Contribuintes do ICMS do Estado do Tocantins – CCI-TO;
+~~*III - o remetente da mercadoria ou prestador do serviço ou o seu destinatário ou usuário, se contribuinte do imposto, não esteja regularmente inscrito no Cadastro de Contribuintes do ICMS do Estado do Tocantins – CCI-TO;~~
 
 *Inciso III com redação determinada pela Lei nº 2.006, de 17/12/2008.
 
-III - o remetente da mercadoria ou prestador do serviço ou o seu destinatário ou usuário, se contribuinte do imposto, não esteja regularmente inscrito no cadastro de contribuintes do Estado, CAD-ICMS;
+~~III - o remetente da mercadoria ou prestador do serviço ou o seu destinatário ou usuário, se contribuinte do imposto, não esteja regularmente inscrito no cadastro de contribuintes do Estado, CAD-ICMS;~~
 
 IV - especifique mercadoria ou descreva serviço não correspondente ao que for objeto da operação ou prestação;
 
@@ -1424,9 +1426,9 @@ VIIIembora atendendo a todos os requisitos, esteja acobertando mercadoria encont
 
 *Inciso I com redação determinada pela Lei nº 2.006, de 17/12/2008.
 
-I - inscrever-se no cadastro de contribuintes do Estado, CAD-ICMS, e manter-se atualizado, na conformidade do regulamento; *II – escriturar nos livros próprios, com fidedignidade, na forma e nos prazos normativos , as operações ou prestações realizadas, ainda que contribuinte substituto ou substituído; *Inciso II com redação determinada pela Lei nº 2.549, de 22/12/2011.
+~~I - inscrever-se no cadastro de contribuintes do Estado, CAD-ICMS, e manter-se atualizado, na conformidade do regulamento;~~ *II – escriturar nos livros próprios, com fidedignidade, na forma e nos prazos normativos , as operações ou prestações realizadas, ainda que contribuinte substituto ou substituído; *Inciso II com redação determinada pela Lei nº 2.549, de 22/12/2011.
 
-II - escriturar nos livros próprios, com fidedignidade e nos prazos legais, as operações ou prestações que realizar, ainda que contribuinte substituto ou substituído;
+~~II - escriturar nos livros próprios, com fidedignidade e nos prazos legais, as operações ou prestações que realizar, ainda que contribuinte substituto ou substituído;~~
 
 III - emitir, com fidedignidade, documento fiscal correspondente a cada operação ou prestação, tributada ou não, inclusive sujeita ao regime de substituição tributária, ainda que dispensada a escrituração;
 
@@ -1436,15 +1438,15 @@ IV - escriturar no livro próprio e apresentar o inventário de mercadorias em e
 
 *b) arquivos, registros e sistemas aplicativos em meios magnético, óptico, eletrônico digital ou similar; *Inciso V com redação determinada pela Lei nº 2.549, de 22/12/2011.
 
-V - entregar ou apresentar ao Fisco:
+~~V - entregar ou apresentar ao Fisco:~~
 
-a) nos prazos legais os livros, papéis, guias e documentos, inclusive os de informação, exigidos na legislação;
+~~a) nos prazos legais os livros, papéis, guias e documentos, inclusive os de informação, exigidos na legislação;~~
 
 39
 
-b)
+~~b~~)
 
-os arquivos, registros ou sistemas aplicativos em meios magnéticos;
+~~os arquivos, registros ou sistemas aplicativos em meios magnéticos;~~
 
 *VI – manter sob sua guarda e armazenagem, na forma e nos prazos normativos, de modo a evitar o extravio, o dano ou a inutilização: *Inciso VI com redação determinada pela Lei nº 2.549, de 22/12/2011.
 
@@ -1458,9 +1460,9 @@ os arquivos, registros ou sistemas aplicativos em meios magnéticos;
 
 *Alínea “d” acrescentada pela Lei nº 2.549, de 22/12/2011.
 
-*VI manter sob sua guarda os livros, documentos e equipamentos fiscais, evitando o extravio ou a inutilização; *Inciso VI com redação determinada pela Lei nº 1.709, de 06/07/2006
+~~*VI manter sob sua guarda os livros, documentos e equipamentos fiscais, evitando o extravio ou a inutilização;~~ *Inciso VI com redação determinada pela Lei nº 1.709, de 06/07/2006
 
-VI - manter sob sua guarda os livros e documentos fiscais, evitando-lhes o extravio ou a inutilização;
+~~VI - manter sob sua guarda os livros e documentos fiscais, evitando-lhes o extravio ou a inutilização;~~
 
 VII -
 
@@ -1510,7 +1512,7 @@ XXIcumprir as demais obrigações acessórias previstas na legislação tributá
 
 *Inciso XXII com redação determinada pela Lei nº 3.835, de 15/12/2021.
 
-*XXIIinformar ao fisco estadual a totalidade das operações e prestações realizadas pelos estabelecimentos de contribuintes, cujos pagamentos sejam feitos por meio de seus sistemas de crédito, débito ou similares, com ou sem transferência eletrônica de fundos, nas condições previstas na legislação tributária, observado o parágrafo único deste artigo;
+~~*XXIIinformar ao fisco estadual a totalidade das operações e prestações realizadas pelos estabelecimentos de contribuintes, cujos pagamentos sejam feitos por meio de seus sistemas de crédito, débito ou similares, com ou sem transferência eletrônica de fundos, nas condições previstas na legislação tributária, observado o parágrafo único deste artigo;~~
 
 *Inciso XXII acrescentado pela Lei nº 2.006, de 17/12/2008.
 
@@ -1564,7 +1566,7 @@ XXIcumprir as demais obrigações acessórias previstas na legislação tributá
 
 *Inciso XXXV com redação determinada pela Lei nº 3.619, de 18/12/2019.
 
-*XXXVimplantar e utilizar programas para geração e transmissão de arquivos, quando obrigatório, nas condições e nos prazos previstos na legislação tributária.
+~~*XXXVimplantar e utilizar programas para geração e transmissão de arquivos, quando obrigatório, nas condições e nos prazos previstos na legislação tributária.~~
 
 * Inciso XXXV acrescentado pela Lei nº 3.019, de 30/09/2015.
 
@@ -1588,9 +1590,9 @@ b) para acobertar operação ou prestação, em que se consigne data, valor, qua
 
 42
 
-*II - adulterar, viciar ou falsificar livros, documentos e equipamentos fiscais, ou utilizálos com o propósito da obtenção de vantagens ilícitas, ainda que em proveito de terceiros; *Inciso II com redação determinada pela Lei nº 1.709, de 06/07/2006
+~~*II - adulterar, viciar ou falsificar livros, documentos e equipamentos fiscais, ou utilizálos com o propósito da obtenção de vantagens ilícitas, ainda que em proveito de terceiros;~~ *Inciso II com redação determinada pela Lei nº 1.709, de 06/07/2006
 
-II - adulterar, viciar ou falsificar livros ou documentos fiscais, ou utilizá-los com o propósito da obtenção de vantagens ilícitas, ainda que em proveito de terceiros;
+~~II - adulterar, viciar ou falsificar livros ou documentos fiscais, ou utilizá-los com o propósito da obtenção de vantagens ilícitas, ainda que em proveito de terceiros;~~
 
 III - entregar, remeter, deter, transportar, receber, estocar ou depositar mercadorias em situação fiscal irregular;
 
@@ -1616,13 +1618,13 @@ XIIIutilizar documento fiscal que não atenda aos requisitos estabelecidos na le
 
 *Inciso XIV com redação determinada pela Lei nº 2.006, de 17/12/2008.
 
-XIV-
+~~XIV~~-
 
-utilizar irregularmente o ECF;
+~~utilizar irregularmente o ECF;~~
 
 *XV - utilizar, em recinto de atendimento ao público, qualquer equipamento que possibilite registro, processamento ou impressão de dados relativos às operações com mercadorias, ou prestação de serviço não integrado a ECF previamente autorizado pela Secretaria da Fazenda; *Inciso XV com redação determinada pela Lei nº 1.709, de 06/07/2006.
 
-XV - utilizar, em recinto de atendimento ao público, aparelho que possibilite registro ou processamento de dados relativo às operações com mercadorias ou prestação de serviço não integrado a ECF previamente autorizado pela Secretaria da Fazenda; legais;
+~~XV - utilizar, em recinto de atendimento ao público, aparelho que possibilite registro ou processamento de dados relativo às operações com mercadorias ou prestação de serviço não integrado a ECF previamente autorizado pela Secretaria da Fazenda;~~ legais;
 
 XVIconfeccionar ou imprimir documentos fiscais sem observância das exigências
 
@@ -1630,7 +1632,7 @@ XVIconfeccionar ou imprimir documentos fiscais sem observância das exigências
 
 *XVIIomitir informações, prestá-las incorretamente ou apresentar arquivos e respectivos registros em meios magnético, óptico, eletrônico, digital ou similar em desacordo com a legislação tributária; *Inciso XVII com redação determinada pela Lei nº 2.549, de 22/12/2011.
 
-XVIIomitir informações, prestá-las incorretamente ou apresentar arquivos e respectivos registros em meios magnéticos em desacordo com a legislação tributária;
+~~XVIIomitir informações, prestá-las incorretamente ou apresentar arquivos e respectivos registros em meios magnéticos em desacordo com a legislação tributária;~~
 
 XVIII-
 
@@ -1638,7 +1640,7 @@ aproveitar créditos do imposto em desacordo com a legislação tributária;
 
 *XIXembaraçar, de qualquer forma, o exercício da fiscalização, em especial recusar-se a apresentar livros, documentos, arquivos eletrônicos ou digitais, equipamentos dispositivos ou programas aplicativos solicitados pelo Fisco; *Inciso XIX com redação determinada pela Lei nº 2.549, de 22/12/2011.
 
-XIXembaraçar, de qualquer forma, o exercício da fiscalização, ou recusar-se a apresentar livros ou documentos solicitados pelo Fisco;
+~~XIXembaraçar, de qualquer forma, o exercício da fiscalização, ou recusar-se a apresentar livros ou documentos solicitados pelo Fisco;~~
 
 XX - violar lacre de carga, móvel ou imóvel, aposto pela fiscalização;
 
@@ -1656,7 +1658,7 @@ XXIV - alterar o valor real do custo das mercadorias ou bens no livro de registr
 
 rompido.
 
-*XXV - utilizar o ECF e bomba medidora de combustível sem lacre ou com lacre
+~~*XXV - utilizar o ECF e bomba medidora de combustível sem lacre ou com lacre~~
 
 *XXVI – possuir, utilizar ou manter equipamento que possibilite a emissão de comprovante de pagamento das operações ou prestações efetuado por meio de cartões de crédito, débito ou similares, não integrado ao ECF e não vinculado ao respectivo cupom fiscal, exceto nos casos em que seja adotado o procedimento de autorização junto às administradoras ou operadoras de cartão de crédito, débito ou similares, relativo ao fornecimento de informações sobre as operações realizadas nessa modalidade de pagamento, nas condições estabelecidas na legislação tributária;
 
@@ -1702,7 +1704,7 @@ Seção XIX Das Infrações e Penalidades Subseção I Das Infrações
 
 **Art. 47.** Ao infrator da legislação do ICMS serão aplicadas as seguintes penalidades: *I -multa proporcional ao valor do imposto devido ou da operação, quando decorrer de infração relativa à total ou parcial omissão de pagamento; *Inciso I com redação determinada pela Lei nº 1.304, de 06/03/2002.
 
-I – multa proporcional ao valor do imposto devido, quando decorrer de infração relativa à total ou parcial omissão de pagamento;
+~~I – multa proporcional ao valor do imposto devido, quando decorrer de infração relativa à total ou parcial omissão de pagamento;~~
 
 II - multa formal, quando decorrer de infração relativa ao descumprimento de obrigação acessória;
 
@@ -1712,13 +1714,13 @@ III - as previstas no art. 51. forma:
 
 *Caput do art. 48 com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-**Art. 48.** A multa prevista no inciso I do artigo anterior será aplicada na forma a seguir: *I – 60% na hipótese de não recolhimento do imposto declarado em documento de informação e apuração, com exceção do disposto no parágrafo único deste artigo. *Inciso I com redação determinada pela Lei nº 3.019, de 30/09/2015. *Inciso I com redação determinada pela Lei nº 2.253, de 16/12/2009.
+~~**Art. 48.** A multa prevista no inciso I do artigo anterior será aplicada na forma a seguir:~~ *I – 60% na hipótese de não recolhimento do imposto declarado em documento de informação e apuração, com exceção do disposto no parágrafo único deste artigo. *Inciso I com redação determinada pela Lei nº 3.019, de 30/09/2015. *Inciso I com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-I - 30%, na hipótese de não recolhimento do imposto declarado; *II - 80%, na hipótese de não recolhimento do imposto registrado e apurado em livros próprios e não declarado, inclusive o exigido por antecipação; *Inciso II com redação determinada pela Lei nº 2.253, de 16/12/2009.
+~~I - 30%, na hipótese de não recolhimento do imposto declarado;~~ *II - 80%, na hipótese de não recolhimento do imposto registrado e apurado em livros próprios e não declarado, inclusive o exigido por antecipação; *Inciso II com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-II - 40%, na hipótese de não recolhimento do imposto registrado e apurado em livros próprios e não declarado, inclusive o exigido por antecipação; *III -100%, quando a falta de recolhimento do imposto decorrer da: *Inciso III com redação determinada pela Lei nº 2.253, de 16/12/2009.
+~~II - 40%, na hipótese de não recolhimento do imposto registrado e apurado em livros próprios e não declarado, inclusive o exigido por antecipação;~~ *III -100%, quando a falta de recolhimento do imposto decorrer da: *Inciso III com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-III -50%, quando a falta de recolhimento do imposto decorrer da:
+~~III -50%, quando a falta de recolhimento do imposto decorrer da:~~
 
 a) omissão de registro, ou registro a menor, de operações ou prestações de saídas, no livro próprio;
 
@@ -1740,17 +1742,17 @@ f)
 
 apuração a menor do imposto devido;
 
-*g) posse, transporte, recebimento, depósito, entrega ou remessa de mercadorias a consumidor final, não inscrito como contribuinte do ICMS, com a habitualidade ou em volume que caracterize intuito comercial.
+~~*g) posse, transporte, recebimento, depósito, entrega ou remessa de mercadorias a consumidor final, não inscrito como contribuinte do ICMS, com a habitualidade ou em volume que caracterize intuito comercial.~~
 
 *Alínea “g”acrescentada pela Lei nº 2.006, de 17/12/2008 e revogado pela Lei nº 2.253, de 16/12/2009).
 
 *h) falta de recolhimento da complementação de alíquota devida pelas microempresas e empresas de pequeno porte. *Alínea “h”com redação determinada pela Lei nº 2.569, de 20/03/2012.
 
-*h) falta de recolhimento da complementação de alíquota devida pelas microempresas, empresas de pequeno porte e Microempreendedor Individual – MEI, inclusive o optante pelo SIMEI; *Alínea “h” acrescentada pela Lei nº 2.549, de 22/12/2011.
+~~*h) falta de recolhimento da complementação de alíquota devida pelas microempresas, empresas de pequeno porte e Microempreendedor Individual – MEI, inclusive o optante pelo SIMEI;~~ *Alínea “h” acrescentada pela Lei nº 2.549, de 22/12/2011.
 
 *IV -120%, quando a falta de recolhimento do imposto resultar de: *Inciso IV com redação determinada pela Lei nº 2.253, de 16/12/2009
 
-IV - 60%, quando a falta de recolhimento do imposto resultar de:
+~~IV - 60%, quando a falta de recolhimento do imposto resultar de:~~
 
 a) livro próprio;
 
@@ -1778,11 +1780,11 @@ omissão de estorno do crédito do imposto quando exigido pela legislação;
 
 47
 
-*Parágrafo único. Na hipótese de não recolhimento do imposto declarado no documento de Informação e Apuração, e antes de qualquer procedimento fiscal, a multa é de: *I - 0,33% do valor do imposto declarado, por dia de atraso do primeiro ao trigésimo dia seguinte ao do vencimento do prazo para pagamento ou parcelamento;
+~~*Parágrafo único. Na hipótese de não recolhimento do imposto declarado no documento de Informação e Apuração, e antes de qualquer procedimento fiscal, a multa é de:~~ *I - 0,33% do valor do imposto declarado, por dia de atraso do primeiro ao trigésimo dia seguinte ao do vencimento do prazo para pagamento ou parcelamento;
 
 *(Redação determinada pela Lei nº 4.148, de 28/04/2023).
 
-*I – 0,2% do valor do imposto declarado, por dia de atraso do primeiro ao trigésimo dia seguinte ao do vencimento do prazo para pagamento ou parcelamento; *II – 10% do valor do imposto declarado, após o trigésimo dia do vencimento do prazo para pagamento ou parcelamento. *Parágrafo único e Incisos I e II acrescentados pela Lei nº 3.019, de 30/09/2015.
+~~*I – 0,2% do valor do imposto declarado, por dia de atraso do primeiro ao trigésimo dia seguinte ao do vencimento do prazo para pagamento ou parcelamento;~~ *II – 10% do valor do imposto declarado, após o trigésimo dia do vencimento do prazo para pagamento ou parcelamento. *Parágrafo único e Incisos I e II acrescentados pela Lei nº 3.019, de 30/09/2015.
 
 seguir:
 
@@ -1792,7 +1794,7 @@ seguir:
 
 seguir:
 
-**Art. 49.** Aplica-se a multa de 100% sobre o valor do imposto devido nas infrações a
+~~**Art. 49.** Aplica-se a multa de 100% sobre o valor do imposto devido nas infrações a~~
 
 I - omissão do registro de operações ou prestações em razão de fraude nos livros fiscais ou contábeis;
 
@@ -1802,7 +1804,7 @@ III - emissão de documento fiscal com valores divergentes em suas respectivas v
 
 *Inciso IV com redação determinada pela Lei nº 2.006, de 17/12/2008.
 
-IV - emissão irregular de documento fiscal sobre operação ou prestação interestadual;
+~~IV - emissão irregular de documento fiscal sobre operação ou prestação interestadual;~~
 
 V - registro de operação ou prestação tributada como não tributada;
 
@@ -1818,7 +1820,7 @@ XI - internar no território tocantinense mercadoria indicada como em trânsito 
 
 **Art. 50.** A multa prevista no inciso II do art. 47 será aplicada, na forma a seguir, em moeda nacional, cumulativamente com o pagamento do imposto devido, se for o caso: *I -50% do valor da operação que: *Inciso I com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-I -30% do valor da operação que:
+~~I -30% do valor da operação que:~~
 
 a) internar no território tocantinense mercadoria indicada como em trânsito para outra unidade da Federação;
 
@@ -1826,17 +1828,17 @@ b) simular saída para outra unidade da Federação de mercadoria efetivamente d
 
 c) simular saída para o exterior, inclusive por intermédio de empresa comercial exportadora ou trading company, de mercadoria efetivamente destinada ao território nacional; *d) motivar em adulteração, vício ou falsificação de livros ou documentos fiscais ou contábeis, ou a sua utilização com o propósito da obtenção de vantagens ilícitas, ainda que em proveito de terceiros; *Alínea “d” com redação determinada pela Lei nº 1.876, de 20/12/2007.
 
-d) da operação quando a infração se motivar em adulteração, vício ou falsificação de livros ou documentos fiscais, ou a sua utilização com o propósito da obtenção de vantagens ilícitas, ainda que em proveito de terceiros; *e) seja destinada mercadoria em volume que caracterize intuito comercial à pessoa física e entregue ou descarregada em local onde funcione empresa regularmente cadastrada. *Alínea “e” acrescentada pela Lei nº 3.019, de 30/09/2015.
+~~d) da operação quando a infração se motivar em adulteração, vício ou falsificação de livros ou documentos fiscais, ou a sua utilização com o propósito da obtenção de vantagens ilícitas, ainda que em proveito de terceiros;~~ *e) seja destinada mercadoria em volume que caracterize intuito comercial à pessoa física e entregue ou descarregada em local onde funcione empresa regularmente cadastrada. *Alínea “e” acrescentada pela Lei nº 3.019, de 30/09/2015.
 
 *II - 40% do valor: *Inciso II com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-II - 20% do valor:
+~~II - 20% do valor:~~
 
 a) das mercadorias existentes em estoque no estabelecimento, à data do extravio, perda, destruição ou inutilização dos livros ou dos documentos fiscais, quando o fato inviabilizar a fiscalização do imposto;
 
 b) das mercadorias desacompanhadas de documento de controle de trânsito ou que já tenha produzido seus efeitos fiscais, se exigido em regulamento, considerando-se infrator o transportador; *III - 30% do valor da operação ou da prestação quando a infração se motivar da: *Inciso III com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-III - 15% do valor da operação ou da prestação quando a infração se motivar da:
+~~III - 15% do valor da operação ou da prestação quando a infração se motivar da:~~
 
 a) falta de registro de aquisição de mercadorias ou serviços, não sujeitos ao pagamento do imposto, ainda que não tenham transitado pelo estabelecimento do adquirente; *b) pela falta de emissão de documento fiscal correspondente a cada operação ou prestação não sujeita ao pagamento do imposto, ressalvada a hipótese do inciso XXVIII;
 
@@ -1844,7 +1846,7 @@ a) falta de registro de aquisição de mercadorias ou serviços, não sujeitos a
 
 49
 
-b) falta de emissão de documento fiscal correspondente a cada operação ou prestação não sujeita ao pagamento do imposto;
+~~b) falta de emissão de documento fiscal correspondente a cada operação ou prestação não sujeita ao pagamento do imposto;~~
 
 c) emissão de documento fiscal para acobertar operação ou prestação, não sujeita ao pagamento do imposto, em que se consigne valor, quantidade, espécie, origem ou destino diferente nas respectivas vias;
 
@@ -1852,7 +1854,7 @@ d) entrega, remessa, posse, transporte, recebimento, estocagem ou depósito de m
 
 e) prestação ou utilização de serviços, não sujeitos ao pagamento do imposto, na mesma situação da alínea anterior; *IV - 20% do valor da operação ou da prestação quando a infração se motivar da: *Inciso IV com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-IV - 10% do valor da operação ou da prestação quando a infração se motivar da:
+~~IV - 10% do valor da operação ou da prestação quando a infração se motivar da:~~
 
 a) falta de emissão do documento fiscal correspondente a cada operação ou prestação tributada, inclusive sujeita ao regime de substituição tributária; prestação;
 
@@ -1866,15 +1868,15 @@ falta de registro das operações ou prestações a varejo no ECF, quando usuár
 
 *Alínea “d” com redação determinada pela Lei nº 1.709, de 06/07/2006.
 
-d)
+~~d~~)
 
-falta de registro no ECF, quando obrigatório, das operações ou prestações a varejo;
+~~falta de registro no ECF, quando obrigatório, das operações ou prestações a varejo;~~
 
 e) não tributadas;
 
 falta de registro de operações ou prestações de saídas de mercadorias isentas ou
 
-f) falta de entrega de informações ou informações divergentes das constantes do documento fiscal, utilizadas pelo Sistema Integrado de Informações sobre Operações Interestaduais com Mercadorias - SINTEGRA/ICMS, não podendo ser inferior a R$ 500,00;
+~~f) falta de entrega de informações ou informações divergentes das constantes do documento fiscal, utilizadas pelo Sistema Integrado de Informações sobre Operações Interestaduais com Mercadorias - SINTEGRA/ICMS, não podendo ser inferior a R$ 500,00;~~
 
 (Revogado pela Lei nº 2.006, de 17/12/2008)
 
@@ -1888,17 +1890,17 @@ V - 2% do valor: *a) do inventário anual de mercadoria ou bem, excluído o inve
 
 50
 
-a)
+~~a~~)
 
-do inventário, não podendo ser inferior a R$ 150,00:
+~~do inventário, não podendo ser inferior a R$ 150,00:~~
 
-1.
+~~1.~~
 
-pela sua não apresentação à coletoria estadual do domicílio do contribuinte;
+~~pela sua não apresentação à coletoria estadual do domicílio do contribuinte;~~
 
-2.
+~~2.~~
 
-pelo seu falso registro;
+~~pelo seu falso registro;~~
 
 *(Item 1 revogado pela Lei nº 2.253, de 16/12/2009).
 
@@ -1906,21 +1908,21 @@ pelo seu falso registro;
 
 *b) da operação ou prestação, no uso de sistema eletrônico de processamento de dados para emissão e preenchimento de documento fiscal ou a escrituração de livros fiscais, sem prévio pedido de autorização ao Fisco, não podendo ser inferior a R$ 1.500,00; *Alínea “b” com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-b) da operação ou prestação, no uso de sistema eletrônico de processamento de dados para emissão e preenchimento de documento fiscal ou a escrituração de livros fiscais, sem prévio pedido de autorização ao Fisco, não podendo ser inferior a R$ 500,00; *c) da operação pela entrega ou fornecimento de informações em meio magnético, eletrônico ou digital que impossibilitem a sua leitura ou que divirjam do estabelecido na legislação, não podendo ser inferior a R$ 1.500,00, excetuadas as guias de informação e apuração do imposto;
+~~b) da operação ou prestação, no uso de sistema eletrônico de processamento de dados para emissão e preenchimento de documento fiscal ou a escrituração de livros fiscais, sem prévio pedido de autorização ao Fisco, não podendo ser inferior a R$ 500,00;~~ *c) da operação pela entrega ou fornecimento de informações em meio magnético, eletrônico ou digital que impossibilitem a sua leitura ou que divirjam do estabelecido na legislação, não podendo ser inferior a R$ 1.500,00, excetuadas as guias de informação e apuração do imposto;
 
 *Alínea “c” com redação determinada pela Lei nº 2.253, de 16/12/2009. *Alínea “c” com redação determinada pela Lei nº 2.006, de 17/12/2008.
 
-c) da operação pela entrega de informações em meio magnético em condições que impossibilitem a sua leitura, excetuadas as guias de informação e apuração do imposto, não podendo ser inferior a R$ 500,00; *d) da operação pelo fornecimento de informação em meio magnético, eletrônico ou digital, divergente da estabelecida pela legislação, na podendo ser inferior a R$ 500,00;
+~~c) da operação pela entrega de informações em meio magnético em condições que impossibilitem a sua leitura, excetuadas as guias de informação e apuração do imposto, não podendo ser inferior a R$ 500,00; *d) da operação pelo fornecimento de informação em meio magnético, eletrônico ou digital, divergente da estabelecida pela legislação, na podendo ser inferior a R$ 500,00;~~
 
 *Alínea “d” com redação determinada pela Lei nº 2.006, de 17/12/2008 e revogado pela Lei nº 2.253, de 16/12/2009.
 
-d) da operação pelo fornecimento de informação divergente da estabelecida pela legislação, não podendo ser inferior a R$ 500,00; *e) da operação pelo não fornecimento de informação em meio magnético, eletrônico ou digital não podendo ser inferior a R$ 1.500,00, excetuadas as guias de informação e apuração do imposto; *Alínea “e” com redação determinada pela Lei nº 2.253, de 16/12/2009.
+~~d) da operação pelo fornecimento de informação divergente da estabelecida pela legislação, não podendo ser inferior a R$ 500,00;~~ *e) da operação pelo não fornecimento de informação em meio magnético, eletrônico ou digital não podendo ser inferior a R$ 1.500,00, excetuadas as guias de informação e apuração do imposto; *Alínea “e” com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-*e) da operação pelo não fornecimento de informação em meio magnético, eletrônico ou digital não podendo ser inferior a R$ 500,00; *Alínea “e” com redação determinada pela Lei nº 2.006, de 17/12/2008.
+~~*e) da operação pelo não fornecimento de informação em meio magnético, eletrônico ou digital não podendo ser inferior a R$ 500,00;~~ *Alínea “e” com redação determinada pela Lei nº 2.006, de 17/12/2008.
 
-e) da operação pelo não fornecimento de informação em meio magnético, não podendo ser inferior a R$ 500,00; *f) pela falta de entrega de informações ou informações divergentes das constantes do documento fiscal, utilizadas pelo Sistema Integrado de Informações sobre Operações Interestaduais com Mercadorias – SINTEGRA/ICMS, não podendo ser inferior a R$ 1.500,00; *Alínea “f” com redação determinada pela Lei nº 2.253, de 16/12/2009.
+~~e) da operação pelo não fornecimento de informação em meio magnético, não podendo ser inferior a R$ 500,00;~~ *f) pela falta de entrega de informações ou informações divergentes das constantes do documento fiscal, utilizadas pelo Sistema Integrado de Informações sobre Operações Interestaduais com Mercadorias – SINTEGRA/ICMS, não podendo ser inferior a R$ 1.500,00; *Alínea “f” com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-*f) pela falta de entrega de informações ou informações divergentes das constantes do documento fiscal, utilizadas pelo Sistema Integrado de Informações sobre Operações Interestaduais com Mercadorias – SINTEGRA/ICMS, não podendo ser inferior a R$ 500,00. *Alínea “f” acrescentado pela Lei nº 2.006, de 17/12/2008.
+~~*f) pela falta de entrega de informações ou informações divergentes das constantes do documento fiscal, utilizadas pelo Sistema Integrado de Informações sobre Operações Interestaduais com Mercadorias – SINTEGRA/ICMS, não podendo ser inferior a R$ 500,00.~~ *Alínea “f” acrescentado pela Lei nº 2.006, de 17/12/2008.
 
 51
 
@@ -1930,7 +1932,7 @@ e) da operação pelo não fornecimento de informação em meio magnético, não
 
 *VI - 5% do valor do inventário anual de mercadoria ou bem, excluído o inventário de rebanho, não podendo ser inferior a R$ 1.500,00: *Inciso VI com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-VI R$ 3,00 por nota fiscal ou outro documento que utilize para acobertar suas operações e prestações, nas hipóteses de seu extravio ou inutilização, por microempresa ou empresa de pequeno porte, como definidas em regulamento; *a) pelo seu falso registro; *Alínea “a” acrescentada pela Lei nº 2.253, de 16/12/2009.
+~~VI R$ 3,00 por nota fiscal ou outro documento que utilize para acobertar suas operações e prestações, nas hipóteses de seu extravio ou inutilização, por microempresa ou empresa de pequeno porte, como definidas em regulamento;~~ *a) pelo seu falso registro; *Alínea “a” acrescentada pela Lei nº 2.253, de 16/12/2009.
 
 *b) pela falsificação do: *Alínea “b” acrescentada pela Lei nº 2.253, de 16/12/2009.
 
@@ -1938,9 +1940,9 @@ VI R$ 3,00 por nota fiscal ou outro documento que utilize para acobertar suas op
 
 *2. recebimento eletrônico de dados do inventário anual; *Item 2 acrescentado pela Lei nº 2.253, de 16/12/2009 e com redação determinada pela Lei nº 2.299, de 11/03/2010.
 
-*2.
+~~*2.~~
 
-recebimento eletrônico do dados do inventário anual;
+~~recebimento eletrônico do dados do inventário anual;~~
 
 *VII – R$ 20,00 por: *Inciso VII com redação determinada pela Lei nº 2.549, de 22/12/2011.
 
@@ -1948,17 +1950,17 @@ recebimento eletrônico do dados do inventário anual;
 
 *b) documento que deu origem à escrituração fiscal digital, nas hipóteses de extravio, inutilização ou dano; *Alínea “b” acrescentada pela Lei nº 2.549, de 22/12/2011.
 
-*VII -R$ 10,00 por nota fiscal ou outro documento que utilize para acobertar suas operações e prestações, nas hipóteses de seu extravio ou inutilização, por microempresa e empresa de pequeno porte optantes pelo Simples Nacional e que recolha o ICMS na forma desse regime e R$ 20,00 para as demais empresas; *Inciso VII com redação determinada pela Lei nº 2.253, de 16/12/2009.
+~~*VII -R$ 10,00 por nota fiscal ou outro documento que utilize para acobertar suas operações e prestações, nas hipóteses de seu extravio ou inutilização, por microempresa e empresa de pequeno porte optantes pelo Simples Nacional e que recolha o ICMS na forma desse regime e R$ 20,00 para as demais empresas;~~ *Inciso VII com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-VII R$ 10,00 por nota fiscal ou outro documento que utilize para acobertar suas operações e prestações, nas hipóteses de seu extravio ou inutilização; *VIII - R$ 50,00 por: *Inciso VIII com redação determinada pela Lei nº 2.253, de 16/12/2009.
+~~VII R$ 10,00 por nota fiscal ou outro documento que utilize para acobertar suas operações e prestações, nas hipóteses de seu extravio ou inutilização;~~ *VIII - R$ 50,00 por: *Inciso VIII com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
 52
 
-VIII-
+~~VIII~~-
 
-R$ 20,00 por:
+~~R$ 20,00 por:~~
 
-a) livro, por mês ou fração, a partir do dia em que se tornar obrigatória a sua manutenção ou da data da utilização irregular; (Revogado pela Lei nº 2.006, de 17/12/2008)
+~~a) livro, por mês ou fração, a partir do dia em que se tornar obrigatória a sua manutenção ou da data da utilização irregular;~~ (Revogado pela Lei nº 2.006, de 17/12/2008)
 
 b) documento fiscal, pela falta de escrituração de operações de saídas de mercadorias ou prestação de serviços, ainda que não tributadas; regulamento;
 
@@ -1968,23 +1970,23 @@ c) documento fiscal, pela falta de remessa de suas vias ao destino previsto em
 
 *IX - R$ 100,00 por: *Inciso IX com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-IX incorreções;
+~~IX~~ incorreções;
 
 a)
 
-R$ 30,00 por: preenchimento de documento fiscal de forma omissa, ilegível, com rasuras ou
+~~R$ 30,00 por:~~ preenchimento de documento fiscal de forma omissa, ilegível, com rasuras ou
 
 b) utilização de documento fiscal cujas características não guardem fidelidade com os requisitos estabelecidos na legislação; *c) livro, por período de apuração, na escrituração de livros fiscais ou contábeis de forma irregular, ilegível, com rasuras, incorreções ou em desacordo com a legislação tributária, exceto a escrituração fiscal digital; *Alínea “c”com redação determinada pela Lei nº 2.549, de 22/12/2011.
 
-*c) livro, por período de apuração, na escrituração de livros fiscais ou contábeis de forma irregular, ilegível, com rasuras, incorreções, ou, em desacordo com a legislação tributária;
+~~*c) livro, por período de apuração, na escrituração de livros fiscais ou contábeis de forma irregular, ilegível, com rasuras, incorreções, ou, em desacordo com a legislação tributária;~~
 
 *Alínea “c” com redação determinada pela Lei nº 2.006, de 17/12/2008.
 
-*c) falta de escrituração dos livros fiscais ou contábeis nos prazos regulamentares, por livro e período de apuração; *Alínea “c” com redação determinada pela Lei nº 1.876, de 20/12/2007.
+~~*c) falta de escrituração dos livros fiscais ou contábeis nos prazos regulamentares, por livro e período de apuração;~~ *Alínea “c” com redação determinada pela Lei nº 1.876, de 20/12/2007.
 
-c) falta de escrituração dos livros fiscais nos prazos regulamentares, por livro e período de apuração; *d) falta de apresentação, depois de notificado, dos arquivos, registros ou sistemas aplicativos em meios magnético, eletrônico ou digital, observado o disposto no § 3º; *Alínea ‘d” com redação determinada pela Lei nº 2.253, de 16/12/2009.
+~~c) falta de escrituração dos livros fiscais nos prazos regulamentares, por livro e período de apuração;~~ *d) falta de apresentação, depois de notificado, dos arquivos, registros ou sistemas aplicativos em meios magnético, eletrônico ou digital, observado o disposto no § 3º; *Alínea ‘d” com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-d) falta de apresentação, depois de notificado, dos arquivos, registros ou sistemas aplicativos em meios magnéticos, observado o disposto no § 3º; Fisco;
+~~d) falta de apresentação, depois de notificado, dos arquivos, registros ou sistemas aplicativos em meios magnéticos, observado o disposto no § 3º;~~ Fisco;
 
 e)
 
@@ -1992,15 +1994,15 @@ retirada, do estabelecimento, de livros e documentos fiscais sem autorização d
 
 *X - R$ 150,00 por: *Inciso X com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-X -
+~~X~~ -
 
-R$ 60,00 por:
+~~R$ 60,00 por:~~
 
 53
 
 *a) extravio ou inutilização de livro ou documento, excetuadas as hipóteses previstas nos incisos VI, VII, XIV, alínea “g”, e XV, alínea “m”, deste artigo; *Alínea “a” com redação determinada pela Lei nº 2.549, de 22/12/2011.
 
-a) extravio ou inutilização de livro ou documento, excetuadas as hipóteses previstas nos incisos VI e VII;
+~~a) extravio ou inutilização de livro ou documento, excetuadas as hipóteses previstas nos incisos VI e VII;~~
 
 b)
 
@@ -2018,27 +2020,27 @@ descumprimento de outras obrigações acessórias previstas na legislação trib
 
 *XI - R$ 200,00 por: *Inciso XI com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-XI -
+~~XI~~ -
 
-R$ 100,00 por:
+~~R$ 100,00 por:~~
 
-*a) embaraço ao exercício da fiscalização, exceto na hipótese prevista no inciso IV, alínea “h” observado o disposto no § 3º; (Alínea “a” com redação determinada pela Lei nº 1.709, de 06/07/2006 e revogado pela Lei nº 2.006, de 17/12/2008)
+~~*a) embaraço ao exercício da fiscalização, exceto na hipótese prevista no inciso IV, alínea “h” observado o disposto no § 3º;~~ (Alínea “a” com redação determinada pela Lei nº 1.709, de 06/07/2006 e revogado pela Lei nº 2.006, de 17/12/2008)
 
 alínea “h”;
 
-a)
+~~a~~)
 
-embaraço ao exercício da fiscalização, exceto na hipótese prevista no inciso IV,
+~~embaraço ao exercício da fiscalização, exceto na hipótese prevista no inciso IV,~~
 
-b) falta de entrega ou apresentação, por documento, de livros, papéis, guias ou documentos, inclusive os de informação, exigida na legislação, observado o disposto no § 3º; (Revogado pela Lei nº 2.006, de 17/12/2008)
+~~b) falta de entrega ou apresentação, por documento, de livros, papéis, guias ou documentos, inclusive os de informação, exigida na legislação, observado o disposto no § 3º;~~ (Revogado pela Lei nº 2.006, de 17/12/2008)
 
 *c) omissão de entrega de guias de informação e apuração do imposto em meio magnético, eletrônico ou digital, bem como sua apresentação contendo informação incorreta ou incompleta referente a qualquer campo de registro, inclusive aquele que apresente valor de operação ou prestação divergente com o valor da operação ou prestação realizada pelo contribuinte; *Alínea “c” com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-*c) omissão de guias de informação e apuração do imposto em meio magnético, eletrônico ou digital, bem como sua apresentação contendo informações omissas, ilegíveis, com rasuras, incorreções ou em desacordo com a legislação;
+~~*c) omissão de guias de informação e apuração do imposto em meio magnético, eletrônico ou digital, bem como sua apresentação contendo informações omissas, ilegíveis, com rasuras, incorreções ou em desacordo com a legislação;~~
 
 *Alínea “c” com redação determinada pela Lei nº 2.006, de 17/12/2008.
 
-c) omissão ou prestação incorreta de informações ou apresentação de arquivos e registros em meios magnéticos, em desacordo com a legislação;
+~~c) omissão ou prestação incorreta de informações ou apresentação de arquivos e registros em meios magnéticos, em desacordo com a legislação;~~
 
 d) deixar de entregar nos postos fiscais os documentos relativos ao controle de trânsito de mercadorias; *e) falta de requerimento de exclusão do Cadastro de Contribuintes do ICMS do Estado do Tocantins – CCI-TO, no prazo fixado na legislação, ou de intrega ao Fisco, para destruição, dos documentos fiscais utilizados, por livro ou bloco de documentos;
 
@@ -2046,15 +2048,15 @@ d) deixar de entregar nos postos fiscais os documentos relativos ao controle de 
 
 54
 
-e) falta de requerimento de exclusão do cadastro de contribuintes do Estado, CADICMS, no prazo fixado na legislação, ou de entrega ao Fisco, para destruição, dos documentos fiscais não utilizados, por livro ou bloco de documentos; *f) início da atividade antes do deferimento do pedido de inscrição no Cadastro de Contribuintes do ICMS do Estado do Tocantins –CCI-TO;
+~~e) falta de requerimento de exclusão do cadastro de contribuintes do Estado, CADICMS, no prazo fixado na legislação, ou de entrega ao Fisco, para destruição, dos documentos fiscais não utilizados, por livro ou bloco de documentos;~~ *f) início da atividade antes do deferimento do pedido de inscrição no Cadastro de Contribuintes do ICMS do Estado do Tocantins –CCI-TO;
 
 *Alínea “f” com redação determinada pela Lei nº 2.006, de 17/12/2008.
 
-f) início da atividade antes do deferimento do pedido de inscrição no cadastro de contribuintes do Estado, CAD-ICMS;
+~~f) início da atividade antes do deferimento do pedido de inscrição no cadastro de contribuintes do Estado, CAD-ICMS;~~
 
 g) equipamento, pela posse ou utilização de ECF sem a etiqueta de identificação ou com a etiqueta danificada ou adulterada; *h) falta de escrituração dos livros fiscais ou contábeis nos prazos regulamentares, por livro e período de apuração, exceto a escrituração fiscal digital; *Alínea “h” com redação determinada pela Lei nº 2.549, de 22/12/2011.
 
-*h) falta de escrituração dos livros fiscais ou contábeis nos prazos regulamentares, por livro e período de apuração;
+~~*h) falta de escrituração dos livros fiscais ou contábeis nos prazos regulamentares, por livro e período de apuração;~~
 
 *Alínea “h” acrescentado pela Lei nº 2.006, de 17/12/2008.
 
@@ -2090,11 +2092,11 @@ R$ 500,00 pela:
 
 *a)falta de implantação de ECF dentro dos prazos previstos em regulamento, sendo este obrigatório, observado o § 3º; *Alínea “a” com redação determinada pela Lei nº 1.709, de 06/07/2006.
 
-a) falta de implantação de ECF dentro dos prazos previstos em regulamento, sendo este obrigatório; tributária;
+~~a) falta de implantação de ECF dentro dos prazos previstos em regulamento, sendo este obrigatório;~~ tributária;
 
-b) utilização de
+~~b) utilização de~~
 
-programas aplicativos em ECF desconforme com a legislação
+~~programas aplicativos em ECF desconforme com a legislação~~
 
 (Revogado pela Lei nº 3.019, de 30/09/2015)
 
@@ -2102,7 +2104,7 @@ programas aplicativos em ECF desconforme com a legislação
 
 *Alínea “c” com redação determinada pela Lei nº 3.835, de 15/12/2021.
 
-*c) falta de entrega, nos prazos regulamentares, das informações prestadas pela administradora ou operadora de cartão de crédito, débito ou similares sobre a totalidade das operações ou prestações realizadas por estabelecimento de contribuinte, cujos pagamentos sejam efetuados por meio de seus sistemas de crédito, débito ou similares, por contribuinte, e por período não informado;
+~~*c) falta de entrega, nos prazos regulamentares, das informações prestadas pela administradora ou operadora de cartão de crédito, débito ou similares sobre a totalidade das operações ou prestações realizadas por estabelecimento de contribuinte, cujos pagamentos sejam efetuados por meio de seus sistemas de crédito, débito ou similares, por contribuinte, e por período não informado;~~
 
 *Alínea “c” acrescentado pela Lei nº 2.006, de 17/12/2008.
 
@@ -2116,7 +2118,7 @@ programas aplicativos em ECF desconforme com a legislação
 
 *f) falta de entrega ou apresentação, por documento, de livros, papéis, guias ou documentos, excluídos os documentos de informações, exigidos na legislação, observado o disposto no § 3º deste artigo; *Alínea “f” com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-*f) falta de entrega ou apresentação, por documento, de livros, papéis, guias ou documentos, inclusive os de informação, exigido na legislação, observado o disposto no § 3o deste artigo;
+~~*f) falta de entrega ou apresentação, por documento, de livros, papéis, guias ou documentos, inclusive os de informação, exigido na legislação, observado o disposto no § 3o deste artigo;~~
 
 *Alínea “f” acrescentado pela Lei nº 2.006, de 17/12/2008.
 
@@ -2128,9 +2130,9 @@ programas aplicativos em ECF desconforme com a legislação
 
 56
 
-XV -
+~~XV~~ -
 
-R$ 1.000,00:
+~~R$ 1.000,00:~~
 
 a) por lacre, quando este for aposto pelo Fisco ou sob sua autorização, pela sua violação ou rompimento;
 
@@ -2180,11 +2182,11 @@ R$ 2.000,00 pela:
 
 *Alínea “a” com redação determinada pela Lei nº 2.006, de 17/12/2008.
 
-a) utilização de forma irregular de ECF e de outros equipamentos previstos na legislação tributária; *b) violação ou adulteração da memória de trabalho, memória de fita detalhe ou memória fiscal e da etiqueta ou lacre do software básico de ECF; *Alínea “b” com redação determinada pela Lei nº 1.709, de 06/07/2006.
+~~a) utilização de forma irregular de ECF e de outros equipamentos previstos na legislação tributária;~~ *b) violação ou adulteração da memória de trabalho, memória de fita detalhe ou memória fiscal e da etiqueta ou lacre do software básico de ECF; *Alínea “b” com redação determinada pela Lei nº 1.709, de 06/07/2006.
 
-b) violação de memória fiscal ou memória de trabalho de ECF e de outros equipamentos previstos na legislação tributária;
+~~b) violação de memória fiscal ou memória de trabalho de ECF e de outros equipamentos previstos na legislação tributária;~~
 
-c) falta de autenticação, nos prazos regulamentares, dos livros fiscais escriturados por processamento eletrônico de dados; (Revogado pela Lei nº 2.006, de 17/12/2008) *d) não entrega do arquivo da escrituração fiscal digital ou pela sua transmissão com omissão de movimento, por arquivo e por período de apuração; *Alínea “d” acrescentada pela Lei nº 2.549, de 22/12/2011.
+~~c) falta de autenticação, nos prazos regulamentares, dos livros fiscais escriturados por processamento eletrônico de dados;~~ (Revogado pela Lei nº 2.006, de 17/12/2008) *d) não entrega do arquivo da escrituração fiscal digital ou pela sua transmissão com omissão de movimento, por arquivo e por período de apuração; *Alínea “d” acrescentada pela Lei nº 2.549, de 22/12/2011.
 
 *e) não realização da inclusão de nova versão do PAF-ECF, junto à Secretaria da Fazenda, referente à atualização obrigatória prevista na legislação tributária;
 
@@ -2208,25 +2210,25 @@ c) falta de autenticação, nos prazos regulamentares, dos livros fiscais escrit
 
 *Alínea “i” acrescentada pela Lei nº 3019, de 30/09/2015 e com redação determinada pela Lei nº 3.619, de 18/12/2019.
 
-*i) não implantação ou não utilização de programas para geração e transmissão de arquivos, quando obrigatório, nas condições e nos prazos previstos na legislação tributária. *XVII – R$ 3.500,00 pelo: *a) extravio ou destruição de ECF e de outros equipamentos previstos na legislação tributária, autorizados a emitir cupom fiscal, observado o disposto no § 4º; *b) utilização no ECF de software básico divergente do autorizado. *Inciso XVII com redação determinada pela Lei nº 1.709, de 06/07/2006
+~~*i) não implantação ou não utilização de programas para geração e transmissão de arquivos, quando obrigatório, nas condições e nos prazos previstos na legislação tributária.~~ *XVII – R$ 3.500,00 pelo: *a) extravio ou destruição de ECF e de outros equipamentos previstos na legislação tributária, autorizados a emitir cupom fiscal, observado o disposto no § 4º; *b) utilização no ECF de software básico divergente do autorizado. *Inciso XVII com redação determinada pela Lei nº 1.709, de 06/07/2006
 
 *c) dano ou pela perda de arquivos da escrituração fiscal digital, por arquivo e por período de apuração; *Alínea “c” acrescentada pela Lei nº 2.549, de 22/12/2011.
 
 *d) extravio ou pela inutilização, por unidade, de dispositivo de armazenamento da Memória de Fita-Detalhe; *Alínea “d” acrescentada pela Lei nº 2.549, de 22/12/2011.
 
-XVIIR$ 3.500,00 pelo extravio ou destruição de ECF e de outros equipamentos previstos na legislação tributária, autorizados a emitir cupom fiscal, observado o disposto no § 4º. *XVIIIde entrada no território tocantinense de mercadorias oriundas de outra Unidade da Federação, destinadas à empresa de construção civil, não contribuintes do ICMS, observado os termos do Convênio ICMS 137/02, nos percentuais de:
+~~XVIIR$ 3.500,00 pelo extravio ou destruição de ECF e de outros equipamentos previstos na legislação tributária, autorizados a emitir cupom fiscal, observado o disposto no § 4º. *XVIIIde entrada no território tocantinense de mercadorias oriundas de outra Unidade da Federação, destinadas à empresa de construção civil, não contribuintes do ICMS, observado os termos do Convênio ICMS 137/02, nos percentuais de:~~
 
 *(Inciso XVIII acrescentado pela Lei nº 1.876, de 20/12/2007 e revogado pela Lei nº 2.172, de 27/10/2009)
 
-*a) 10% do valor da operação, quando o fornecedor das mercadorias não adotar a alíquota interna da Unidade Federada de sua localização, advindas das regiões Sul e Sudeste, exceto do Estado do Espírito Santo;
+~~*a) 10% do valor da operação, quando o fornecedor das mercadorias não adotar a alíquota interna da Unidade Federada de sua localização, advindas das regiões Sul e Sudeste, exceto do Estado do Espírito Santo;~~
 
 (Alínea “a” acrescentada pela Lei nº 1.876, de 20/12/2007 e revogado pela Lei nº 2.172, de 27/10/2009)
 
-*b) 5% do valor da operação, quando o fornecedor das mercadorias não adotar a alíquota interna da Unidade Federada de sua localização, advindas das regiões Norte, Nordeste e Centro-Oeste, inclusive do Estado do Espírito Santo.
+~~*b) 5% do valor da operação, quando o fornecedor das mercadorias não adotar a alíquota interna da Unidade Federada de sua localização, advindas das regiões Norte, Nordeste e Centro-Oeste, inclusive do Estado do Espírito Santo.~~
 
 *(Alínea ‘b” acrescentada pela Lei nº 1.876, de 20/12/2007 e revogado pela Lei nº 2.172, de 27/10/2009)
 
-*XIX70% do valor da operação ou prestação, pela aquisição de mercadoria, bem ou serviço, em operação ou prestação interestadual, acobertada por documento fiscal, no qual se consigne indevidamente, a alíquota interestadual, sob a pretensa condição de contribuinte do destinatário da mercadoria, bem ou serviço.(NR)
+~~*XIX70% do valor da operação ou prestação, pela aquisição de mercadoria, bem ou serviço, em operação ou prestação interestadual, acobertada por documento fiscal, no qual se consigne indevidamente, a alíquota interestadual, sob a pretensa condição de contribuinte do destinatário da mercadoria, bem ou serviço.(NR)~~
 
 *(Inciso XIX acrescentado pela Lei nº 2.357, de 19/05/2010 e revogado pela Lei nº 2.640, de 24/10/2012).
 
@@ -2264,7 +2266,7 @@ XVIIR$ 3.500,00 pelo extravio ou destruição de ECF e de outros equipamentos pr
 
 *(Redação determinada pela Lei nº 4.093, de 28/12/2022).
 
-*XXVIIR$ 15.000,00 por desenvolver, fornecer, instalar ou utilizar Programa Aplicativo Fiscal – PAF-ECF, Sistema de Gestão ou Retaguarda, software ou dispositivo que possibilite o uso irregular de equipamento, resultando em omissão de operações ou prestações, por empresa usuária. *Inciso XXVII acrescentado pela Lei nº 3.019, de 30/09/2015.
+~~*XXVIIR$ 15.000,00 por desenvolver, fornecer, instalar ou utilizar Programa Aplicativo Fiscal – PAF-ECF, Sistema de Gestão ou Retaguarda, software ou dispositivo que possibilite o uso irregular de equipamento, resultando em omissão de operações ou prestações, por empresa usuária.~~ *Inciso XXVII acrescentado pela Lei nº 3.019, de 30/09/2015.
 
 *XXVIII - 2% do valor da operação quando a infração decorrer da falta de emissão de documento fiscal correspondente a cada operação ou prestação não sujeita ao pagamento do imposto referente ao gado vivo de qualquer espécie. *Inciso XXVIII acrescentado pela Lei nº 3.153, de 13/12/2016.
 
@@ -2272,33 +2274,33 @@ XVIIR$ 3.500,00 pelo extravio ou destruição de ECF e de outros equipamentos pr
 
 **§ 2º.** A aplicação de uma penalidade exclui as demais em relação ao mesmo ilícito fiscal, preferindo a maior delas. *§3º Nas hipóteses previstas nos incisos IX, alínea “d”, XIV, alíneas “a”, “e” e “f”, XV, alínea “k”, e XVI, alíneas “f” e “h”, deste artigo, a intimação deve ser repetida tanto quanto necessário, sujeitando-se o infrator, relativamente a cada uma delas, ao dobro da multa cobrada na intimação anterior, atendido o §6o deste artigo. *§3º com redação determinada pela Lei nº nº 3.019, de 30/09/2015. *§3º com redação determinada pela Lei nº 2.549, de 22/12/2011. *§ 3º com redação determinada pela Lei nº 2.084, de 06/07/2009. *§ 3º com redação determinada pela Lei nº 2.006, de 17/12/2008. *§ 3º com redação determinada pela Lei nº 1.709, de 06/07/2006. *§ 3º com redação determinada pela Lei nº 1.304, de 06/03/2002.
 
-**§ 3º.** Nas hipóteses previstas nos incisos IX, alínea “d”, e XI, alínea “d”, repetir-se-á a notificação, quantas vezes necessárias, sujeitando-se o infrator, relativamente a cada uma delas, ao dobro da multa cobrada na notificação anterior.
+~~**§ 3º.** Nas hipóteses previstas nos incisos IX, alínea “d”, e XI, alínea “d”, repetir-se-á a notificação, quantas vezes necessárias, sujeitando-se o infrator, relativamente a cada uma delas, ao dobro da multa cobrada na notificação anterior.~~
 
 **§ 4º.** Nas hipóteses previstas no inciso XVII a multa será cobrada em dobro em cada reincidência.
 
 **§ 5º.** Nas hipóteses previstas nos incisos VI e VII, o Agente do Fisco, após a verificação de que não houve dolo, poderá aplicar a penalidade por grupo de documentos. *§ 6º. Na hipótese do descumprimento da quarta intimação efetuada nos termos do §3º deste artigo, o agente do Fisco pode solicitar, por intermédio do Delegado Regional , a exibição judicial dos documentos, guias, equipamentos e livros fiscais. (NR) *§ 6º com redação determinada pela Lei nº 2.084, de 06/07/2009.
 
-*§ 6º. Na hipótese do § 3o deste artigo, havendo o descumprimento da penúltima intimação prevista, o agente do Fisco deve solicitar, por intermédio do Delegado Regional, a
+~~*§ 6º. Na hipótese do § 3o deste artigo, havendo o descumprimento da penúltima intimação prevista, o agente do Fisco deve solicitar, por intermédio do Delegado Regional, a~~
 
 61
 
-exibição judicial dos documentos, guias, equipamentos e livros fiscais, sem prejuízo da lavratura do auto de infração. *§6º acrescentado pela Lei nº 2.006, de 17/12/2008.
+~~exibição judicial dos documentos, guias, equipamentos e livros fiscais, sem prejuízo da lavratura do auto de infração.~~ *§6º acrescentado pela Lei nº 2.006, de 17/12/2008.
 
 *Art. 51. O não cumprimento de acordo, de obrigação principal ou acessória, bem assim a inscrição de crédito tributário em dívida ativa, sujeita o contribuinte: *Caput do art. 51 com redação determinada pela Lei nº 1.523, de 17/12/2004.
 
-**Art. 51.** Pelo descumprimento de acordos firmados, obrigações acessórias, ou na existência de débito inscrito na dívida ativa, serão aplicadas, pela Secretaria da Fazenda, as seguintes penalidades a contribuintes inadimplentes: *I - a regime especial de controle, fiscalização e recolhimento do imposto; *Inciso I com redação determinada pela Lei nº 1.523, de 17/12/2004.
+~~**Art. 51.** Pelo descumprimento de acordos firmados, obrigações acessórias, ou na existência de débito inscrito na dívida ativa, serão aplicadas, pela Secretaria da Fazenda, as seguintes penalidades a contribuintes inadimplentes:~~ *I - a regime especial de controle, fiscalização e recolhimento do imposto; *Inciso I com redação determinada pela Lei nº 1.523, de 17/12/2004.
 
-I - sujeição a regime especial de controle, fiscalização e recolhimento do imposto; *II -à suspensão temporária ou perda definitiva de benefício fiscal ou regime especial; *Inciso II com redação determinada pela Lei nº 1.523, de 17/12/2004.
+~~I - sujeição a regime especial de controle, fiscalização e recolhimento do imposto;~~ *II -à suspensão temporária ou perda definitiva de benefício fiscal ou regime especial; *Inciso II com redação determinada pela Lei nº 1.523, de 17/12/2004.
 
-II - suspensão temporária ou perda definitiva de benefícios fiscais ou regimes especiais concedidos; *III -à proibição de transacionar com órgãos da administração do Estado; *Inciso III com redação determinada pela Lei nº 1.523, de 17/12/2004.
+~~II - suspensão temporária ou perda definitiva de benefícios fiscais ou regimes especiais concedidos;~~ *III -à proibição de transacionar com órgãos da administração do Estado; *Inciso III com redação determinada pela Lei nº 1.523, de 17/12/2004.
 
-III - proibição de transacionar com órgãos da administração do Estado. *IV - suspensão de inscrição no cadastro de contribuintes do Estado. *Inciso IV acrescentado pela Lei nº 1.570, de 27/04/2005.
+~~III - proibição de transacionar com órgãos da administração do Estado.~~ *IV - suspensão de inscrição no cadastro de contribuintes do Estado. *Inciso IV acrescentado pela Lei nº 1.570, de 27/04/2005.
 
 *§ 1º. Deixar de recolher por três meses consecutivos ou intercalados o imposto apurado em livro próprio implica a: *I - sanção prevista no inciso I deste artigo; *II -antecipação parcial e pagamento do imposto em valor equivalente à diferença da alíquota interestadual de origem e a interna, ao evento do ingresso da mercadoria no território do Estado. *§1º com redação determinada pela Lei nº 1.523, de 17/12/2004.
 
-**§ 1º.** As penalidades previstas neste artigo serão aplicadas por ato fundamentado do Secretário da Fazenda. *§ 2º. Saneada a pendência, suspendem-se os efeitos da pena aplicada. *§2º com redação determinada pela Lei nº 1.523, de 17/12/2004.
+~~**§ 1º.** As penalidades previstas neste artigo serão aplicadas por ato fundamentado do Secretário da Fazenda.~~ *§ 2º. Saneada a pendência, suspendem-se os efeitos da pena aplicada. *§2º com redação determinada pela Lei nº 1.523, de 17/12/2004.
 
-**§ 2º.** Cessado o motivo da penalidade, será, concomitante e imediatamente, revogado o ato a que se refere o parágrafo anterior. *§ 3º. As penalidades previstas neste artigo são aplicadas por ato motivado do Secretário de Estado da Fazenda. *§3º acrescentado pela Lei nº 1.523, de 17/12/2004.
+~~**§ 2º.** Cessado o motivo da penalidade, será, concomitante e imediatamente, revogado o ato a que se refere o parágrafo anterior.~~ *§ 3º. As penalidades previstas neste artigo são aplicadas por ato motivado do Secretário de Estado da Fazenda. *§3º acrescentado pela Lei nº 1.523, de 17/12/2004.
 
 *Art. 52. O valor das multas previstas nos incisos II a IV do art. 48, no art. 49 e nos
 
@@ -2306,13 +2308,13 @@ III - proibição de transacionar com órgãos da administração do Estado. *IV
 
 incisos I a V do art. 50 é reduzido em: *Caput do art. 52 com redação determinada pela Lei nº 3.019, de 30/09/2015. *Art.52 com redação determinada pela Lei nº 1.662, de 22/02/2006. *Caput do art 52 com redação determinada pela Lei nº 1.304, de 06/03/2002.
 
-**Art. 52.** O valor das multas proporcionais, previstas nos arts. 48, 49 e 50, I a V, será reduzido em: *I - 50%, se o pagamento ou o parcelamento for efetuado no prazo de cinco dias, contado da ciência pelo sujeito passivo do auto de infração ou notificação;
+~~**Art. 52.** O valor das multas proporcionais, previstas nos arts. 48, 49 e 50, I a V, será reduzido em:~~ *I - 50%, se o pagamento ou o parcelamento for efetuado no prazo de cinco dias, contado da ciência pelo sujeito passivo do auto de infração ou notificação;
 
 *Inciso I com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-*I -50%, se o pagamento for efetuado no prazo de cinco dias, contado da ciência pelo sujeito passivo do auto de infração ou notificação; *Inciso I com redação determinada pela Lei nº 2.253, de 16/12/2009.
+~~*I -50%, se o pagamento for efetuado no prazo de cinco dias, contado da ciência pelo sujeito passivo do auto de infração ou notificação;~~ *Inciso I com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-*I 85%, se o pagamento for efetuado no prazo de cinco dias, contado da ciência pelo sujeito passivo do auto de infração ou notificação;
+~~*I 85%, se o pagamento for efetuado no prazo de cinco dias, contado da ciência pelo sujeito passivo do auto de infração ou notificação;~~
 
 *Inciso I com redação determinada pela Lei nº 1.662, de 22/02/2006.
 
@@ -2320,25 +2322,25 @@ incisos I a V do art. 50 é reduzido em: *Caput do art. 52 com redação determi
 
 *Inciso II com redação determinada pela Lei nº 3.019, de 30/09/2015. *Inciso II com redação determinada pela Lei nº 2.253, de 16/12/2009. *Inciso II com redação determinada pela Lei nº 1.662, de 22/02/2006.
 
-*II 40%, se o sujeito passivo efetuar o pagamento no prazo fixado para cumprimento da decisão de primeira instância administrativa; *III - 30%, se o sujeito passivo efetuar o pagamento no prazo estabelecido para cumprimento da decisão de primeira instância administrativa; *Inciso III com redação determinada pela Lei nº 2.253, de 16/12/2009. *Inciso III com redação determinada pela Lei nº 1.662, de 22/02/2006.
+~~*II 40%, se o sujeito passivo efetuar o pagamento no prazo fixado para cumprimento da decisão de primeira instância administrativa;~~ *III - 30%, se o sujeito passivo efetuar o pagamento no prazo estabelecido para cumprimento da decisão de primeira instância administrativa; *Inciso III com redação determinada pela Lei nº 2.253, de 16/12/2009. *Inciso III com redação determinada pela Lei nº 1.662, de 22/02/2006.
 
-*III 30%, se o sujeito passivo efetuar o pagamento no prazo estabelecido para cumprimento da decisão de segunda instância administrativa; *IV30%, se o sujeito passivo efetuar o pagamento ou parcelamento no prazo estabelecido para cumprimento da decisão de primeira instância administrativa;
+~~*III 30%, se o sujeito passivo efetuar o pagamento no prazo estabelecido para cumprimento da decisão de segunda instância administrativa;~~ *IV30%, se o sujeito passivo efetuar o pagamento ou parcelamento no prazo estabelecido para cumprimento da decisão de primeira instância administrativa;
 
 *Inciso IV com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-IV -
+~~IV~~ -
 
-20%, se o pagamento for efetuado antes do ajuizamento da ação de execução.
+~~20%, se o pagamento for efetuado antes do ajuizamento da ação de execução.~~
 
 *Inciso IV com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-*IV 30%, se o sujeito passivo efetuar o pagamento no prazo estabelecido para cumprimento da decisão de segunda instância administrativa; *Inciso IV com redação determinada pela Lei nº 1.662, de 22/02/2006.
+~~*IV 30%, se o sujeito passivo efetuar o pagamento no prazo estabelecido para cumprimento da decisão de segunda instância administrativa;~~ *Inciso IV com redação determinada pela Lei nº 1.662, de 22/02/2006.
 
 *V - 20%, se o sujeito passivo efetuar o pagamento ou parcelamento no prazo estabelecido para cumprimento da decisão de segunda instância administrativa;
 
 *Inciso V com redação determinada pela Lei nº 3.019, de 30/09/2015. *Inciso V com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-V20%, se o pagamento for efetuado antes do ajuizamento da ação de execução. *Inciso V com redação determinada pela Lei nº 1.662, de 22/02/2006.
+~~V20%, se o pagamento for efetuado antes do ajuizamento da ação de execução.~~ *Inciso V com redação determinada pela Lei nº 1.662, de 22/02/2006.
 
 63
 
@@ -2356,17 +2358,17 @@ III - fora do estabelecimento do destinatário, ainda que pertencentes a contrib
 
 **§ 2º.** Nas hipóteses do parágrafo anterior, o pagamento da importância devida implica renúncia tácita de defesa ou recurso administrativo, reduzindo-se o valor da multa nos percentuais a seguir: *I - 50%, se o pagamento for efetuado até o primeiro dia útil seguinte ao da constatação da infração e antes da lavratura do termo de apreensão; *Inciso I com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-*I - 80%, se o pagamento for efetuado até o primeiro dia útil seguinte ao da constatação da infração; *Inciso I com redação determinada pela Lei nº 1.662, de 22/02/2006.
+~~*I - 80%, se o pagamento for efetuado até o primeiro dia útil seguinte ao da constatação da infração;~~ *Inciso I com redação determinada pela Lei nº 1.662, de 22/02/2006.
 
-I 50%, se o pagamento for efetuado até o primeiro dia útil seguinte ao da constatação da infração; *II - 20%, até o vigésimo dia da lavratura do termo de apreensão; *Inciso II com redação determinada pela Lei nº 2.253, de 16/12/2009.
+~~I 50%, se o pagamento for efetuado até o primeiro dia útil seguinte ao da constatação da infração;~~ *II - 20%, até o vigésimo dia da lavratura do termo de apreensão; *Inciso II com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-*II - 40%, até o vigésimo dia da lavratura do termo de apreensão; *Inciso II com redação determinada pela Lei nº 1.662, de 22/02/2006.
+~~*II - 40%, até o vigésimo dia da lavratura do termo de apreensão;~~ *Inciso II com redação determinada pela Lei nº 1.662, de 22/02/2006.
 
-*II - 30%, até o vigésimo dia da lavratura do termo de apreensão. *Inciso II com redação determinada pela Lei nº 1.304, de 06/03/2002.
+~~*II - 30%, até o vigésimo dia da lavratura do termo de apreensão.~~ *Inciso II com redação determinada pela Lei nº 1.304, de 06/03/2002.
 
-II -
+~~II~~ -
 
-30% até o trigésimo dia da lavratura do termo de apreensão.
+~~30% até o trigésimo dia da lavratura do termo de apreensão.~~
 
 *§ 3º. As reduções estabelecidas neste artigo para multas previstas nos arts. 48 e 49 não podem ser inferiores às previstas no art. 128, § 3º. *§3º acrescentado pela Lei nº 1.662, de 22/02/2006.
 
@@ -2392,39 +2394,39 @@ CAPÍTULO II Do Imposto Sobre a Transmissão Causa Mortis e Doação de Quaisque
 
 *V -bem incorpóreo em geral, inclusive título e crédito que o represente, qualquer direito ou ação que tenha de ser exercido e direitos autorais. *Inciso V com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-**Art. 53.** O Imposto sobre a Transmissão Causa Mortis e Doação de Quaisquer Bens ou Direitos - ITCD incide sobre a transmissão Causa Mortis e doação de quaisquer bens ou direitos. *§1º. O pagamento do imposto devido na renúncia de herança, de legado ou de doação, não exclui a incidência verificada na sucessão Causa Mortis ou doação anterior a que está sujeito o renunciante, respondendo pelo pagamento aquele a quem passarem a pertencer os bens. *§1º com redação determinada pela Lei nº 3.019, de 30/09/2015.
+~~**Art. 53.** O Imposto sobre a Transmissão Causa Mortis e Doação de Quaisquer Bens ou Direitos - ITCD incide sobre a transmissão Causa Mortis e doação de quaisquer bens ou direitos.~~ *§1º. O pagamento do imposto devido na renúncia de herança, de legado ou de doação, não exclui a incidência verificada na sucessão Causa Mortis ou doação anterior a que está sujeito o renunciante, respondendo pelo pagamento aquele a quem passarem a pertencer os bens. *§1º com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-**§ 1º.** Ocorrem tantos fatos geradores distintos quantos forem os herdeiros, legatários, donatários ou usufrutuários, ainda que o bem ou direito seja indivisível. *§2º Doação é:
+~~**§ 1º.** Ocorrem tantos fatos geradores distintos quantos forem os herdeiros, legatários, donatários ou usufrutuários, ainda que o bem ou direito seja indivisível.~~ *§2º Doação é:
 
 *§2º com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-**§ 2º.** Doação é o contrato em que uma pessoa, por liberalidade, transfere do seu patrimônio bens ou vantagens para outrem, que os aceita, expressa, tácita ou presumidamente. *I -o ato contratual ou a situação em que o doador, por liberalidade, transmite bem, vantagem ou direito de seu patrimônio ao donatário que o aceita, expressa, tácita ou presumidamente;
+~~**§ 2º.** Doação é o contrato em que uma pessoa, por liberalidade, transfere do seu patrimônio bens ou vantagens para outrem, que os aceita, expressa, tácita ou presumidamente.~~ *I -o ato contratual ou a situação em que o doador, por liberalidade, transmite bem, vantagem ou direito de seu patrimônio ao donatário que o aceita, expressa, tácita ou presumidamente;
 
 *Inciso I com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
 65
 
-*I - a sucessão legítima ou testamentária, inclusive a sucessão provisória; *Inciso I acrescentado pela Lei nº 2.253, de 16/12/2009.
+~~*I - a sucessão legítima ou testamentária, inclusive a sucessão provisória;~~ *Inciso I acrescentado pela Lei nº 2.253, de 16/12/2009.
 
 *II - a cessão não onerosa, a renúncia em favor de determinada pessoa, a instituição convencional de direito real e o excedente de quinhão ou de meação; *Inciso II com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-*II -
+~~*II~~ -
 
-doação, a qualquer título;
+~~doação, a qualquer título;~~
 
 *Inciso II acrescentado pela Lei nº 2.253, de 16/12/2009.
 
 *III a transmissão onerosa da propriedade ou a instituição onerosa de direito real, em favor de pessoa que não comprove o pagamento por meio de recursos próprios; *Inciso III com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-*III qualquer título ou direito representativo do patrimônio ou capital de sociedade e companhia, inclusive ação, quota, quinhão, participação civil ou comercial, nacional ou estrangeira, bem como direito societário, debênture, dividendo e crédito de qualquer natureza; *Inciso III acrescentado pela Lei nº 2.253, de 16/12/2009.
+~~*III qualquer título ou direito representativo do patrimônio ou capital de sociedade e companhia, inclusive ação, quota, quinhão, participação civil ou comercial, nacional ou estrangeira, bem como direito societário, debênture, dividendo e crédito de qualquer natureza;~~ *Inciso III acrescentado pela Lei nº 2.253, de 16/12/2009.
 
 *IV a transmissão onerosa de bem ou direito, na situação em que uma pessoa os adquire de outrem e o pagamento é efetuado por um terceiro que age como interveniente pagador, expressa ou implicitamente; *Inciso IV com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-*IV dinheiro, haver monetário em moeda nacional ou estrangeira e título que o represente, depósito bancário e crédito em conta corrente, depósito em caderneta de poupança e a prazo fixo, quota ou participação em fundo mútuo de ações, de renda fixa, de curto prazo, e qualquer outra aplicação financeira e de risco, seja qual for o prazo e a forma de garantia; *Inciso IV acrescentado pela Lei nº 2.253, de 16/12/2009.
+~~*IV dinheiro, haver monetário em moeda nacional ou estrangeira e título que o represente, depósito bancário e crédito em conta corrente, depósito em caderneta de poupança e a prazo fixo, quota ou participação em fundo mútuo de ações, de renda fixa, de curto prazo, e qualquer outra aplicação financeira e de risco, seja qual for o prazo e a forma de garantia;~~ *Inciso IV acrescentado pela Lei nº 2.253, de 16/12/2009.
 
 *V o valor recebido em contrato de empréstimo firmado entre ascendente e descendente ou entre a empresa e sócio com ausência de: *Inciso V com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-*V - bem incorpóreo em geral, inclusive título e crédito que o represente, qualquer direito ou ação que tenha de ser exercido e direitos autorais. *Inciso V acrescentado pela Lei nº 2.253, de 16/12/2009.
+~~*V - bem incorpóreo em geral, inclusive título e crédito que o represente, qualquer direito ou ação que tenha de ser exercido e direitos autorais.~~ *Inciso V acrescentado pela Lei nº 2.253, de 16/12/2009.
 
 *a) prazo de devolução do empréstimo; *Alínea “a” acrescentada pela Lei nº 3.019, de 30/09/2015.
 
@@ -2494,9 +2496,9 @@ partidos políticos, inclusive suas fundações;
 
 *d) entidades sindicais de trabalhadores; *Alínea “d ” com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-d)
+~~d~~)
 
-entidades sindicais de trabalhadores, instituição de educação e de assistência social;
+~~entidades sindicais de trabalhadores, instituição de educação e de assistência social;~~
 
 *e) instituições educacionais e de assistência social, sem fins lucrativos, atendidos os requisitos da lei; *Alínea “e ”acrescentada pela Lei nº 2.253, de 16/12/2009.
 
@@ -2504,87 +2506,87 @@ entidades sindicais de trabalhadores, instituição de educação e de assistên
 
 II - de livro, jornal, periódico e de papel destinado à sua impressão. *§ 1º As não-incidências das alíneas “a” e “f” do inciso I do caput deste artigo, não se aplica ao patrimônio, à renda e aos serviços, relacionados com exploração de atividades econômicas regidas pelas normas aplicáveis a empreendimentos privados, ou em que haja contraprestação ou pagamento de preços ou tarifas pelo usuário, nem exonera o promitente comprador da obrigação de pagar imposto relativamente ao bem imóvel. *§1º com redação determinada pela Lei n° 2.253, de 16/12/2009.
 
-**§1º** O ITCD não incide, também, sobre a:
+~~**§1º** O ITCD não incide, também, sobre a:~~
 
-I - Transmissão em que o herdeiro ou o legatário renuncie a herança ou ao legado desde q feita sem ressalva ou condição, em benefício do monte e não tenha o renunciante praticado qualquer ato que demonstre ter havido aceitação da herança ou do legado.
+~~I - Transmissão em que o herdeiro ou o legatário renuncie a herança ou ao legado desde q feita sem ressalva ou condição, em benefício do monte e não tenha o renunciante praticado qualquer ato que demonstre ter havido aceitação da herança ou do legado.~~
 
-II - Transmissão de seguro de vida, pecúlio por morte, vencimentos, salários, remuneração ou honorários profissionais não recebidos em vida pelo cujus.
+~~II - Transmissão de seguro de vida, pecúlio por morte, vencimentos, salários, remuneração ou honorários profissionais não recebidos em vida pelo cujus.~~
 
-III - extinção de usufruto, desde que este tenha sido instituído pelo nu-proprietário;
+~~III - extinção de usufruto, desde que este tenha sido instituído pelo nu-proprietário;~~
 
-IVextinção de usufruto relativo a bem móvel ou imóvel, titulo e crédito, e o direito a ele relativo, quando houver sido tributada integralmente a transmissão da nua propriedade. *§ 2º A não-incidência expressa nas alíneas “b” a “e” do inciso I do caput deste artigo, compreende somente o patrimônio, a renda e os serviços, relacionados com as finalidades essenciais das entidades nelas mencionadas. *§2º com redação determinada pela Lei n° 2.253, de 16/12/2009.
+~~IVextinção de usufruto relativo a bem móvel ou imóvel, titulo e crédito, e o direito a ele relativo, quando houver sido tributada integralmente a transmissão da nua propriedade.~~ *§ 2º A não-incidência expressa nas alíneas “b” a “e” do inciso I do caput deste artigo, compreende somente o patrimônio, a renda e os serviços, relacionados com as finalidades essenciais das entidades nelas mencionadas. *§2º com redação determinada pela Lei n° 2.253, de 16/12/2009.
 
-**§ 2º** A não-incidência prevista no inciso I, alínea “a”, do caput é extensiva ás autarquias e fundações instituídas e mantidas pelo Poder Público, vinculadas ás suas finalidades essenciais ou delas decorrentes.
+~~**§ 2º** A não-incidência prevista no inciso I, alínea “a”, do caput é extensiva ás autarquias e fundações instituídas e mantidas pelo Poder Público, vinculadas ás suas finalidades essenciais ou delas decorrentes.~~
 
 68
 
 *§ 3º A não-incidência de que trata as alíneas “c”, “d” e “e” do inciso I do caput: *I - compreende somente o bem relacionado à finalidade essencial das entidades especificadas ou as delas decorrentes; *II - se sujeita à observância dos seguintes requisitos pelas entidades nelas referidas: *a) não distribuir qualquer parcela de seu patrimônio ou de sua renda, a título de lucro ou participação no seu resultado; *b) aplicar integralmente no País os seus recursos, para fim da manutenção dos objetivos institucionais; *c) manter escrituração de suas receitas e despesas em livros revestidos de formalidades capazes de assegurar sua exatidão. *§3º com redação determinada pela Lei n° 2.253, de 16/12/2009.
 
-§ 3a A não-incidência de que trata as alíneas “c” e “d’ do inciso I do caput.
+~~§ 3a A não-incidência de que trata as alíneas “c” e “d’ do inciso I do caput.~~
 
-Icompreende somente o bem relacionado à finalidade essencial das entidades nelas discriminadas ou as delas decorrentes
+~~Icompreende somente o bem relacionado à finalidade essencial das entidades nelas discriminadas ou as delas decorrentes~~
 
-IIsujeita-se à observância dos seguintes requisitos pelas entidades nelas referidas:
+~~IIsujeita-se à observância dos seguintes requisitos pelas entidades nelas referidas:~~
 
-a) não distribuir qualquer parcela de seu patrimônio ou de sua renda, a título de lucro ou participação no seu resultado;
+~~a) não distribuir qualquer parcela de seu patrimônio ou de sua renda, a título de lucro ou participação no seu resultado;~~
 
-b) aplicar integralmente, no País, os seus recursos na manutenção dos seus objetivos institucionais
+~~b) aplicar integralmente, no País, os seus recursos na manutenção dos seus objetivos institucionais~~
 
-c) manter escrituração de suas receitas e despesas em livras revestidos de formalidades capazes de assegurar sua exatidão. *§ 4º A não-incidência prevista nas alíneas “b” a “e” do inciso I do caput deste artigo é previamente reconhecida pela administração tributária, na conformidade do Regulamento. *§4º com redação determinada pela Lei n° 2.253, de 16/12/2009.
+~~c) manter escrituração de suas receitas e despesas em livras revestidos de formalidades capazes de assegurar sua exatidão.~~ *§ 4º A não-incidência prevista nas alíneas “b” a “e” do inciso I do caput deste artigo é previamente reconhecida pela administração tributária, na conformidade do Regulamento. *§4º com redação determinada pela Lei n° 2.253, de 16/12/2009.
 
-§ 4a Nas hipóteses previstas nos §§ 1a ao 3a, a não-incidência será previamente reconhecida peia administração tributária por ato do Diretor da Receita. Seção III Da Isenção *Art. 55. É isento do pagamento do ITCD: *Art. 55 com redação determinada pela Lei nº 2.253, de 16/12/2009.
+~~§ 4a Nas hipóteses previstas nos §§ 1a ao 3a, a não-incidência será previamente reconhecida peia administração tributária por ato do Diretor da Receita.~~ Seção III Da Isenção *Art. 55. É isento do pagamento do ITCD: *Art. 55 com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-**Art. 55.** É isento do pagamento do ITCD o: *I - o herdeiro ou legatário, que receber quinhão ou legado, cujo valor seja igual ou inferior a R$ 25.000,00; *Inciso I com redação determinada pela Lei nº 3.019, de 30/09/2015.
+~~**Art. 55.** É isento do pagamento do ITCD o:~~ *I - o herdeiro ou legatário, que receber quinhão ou legado, cujo valor seja igual ou inferior a R$ 25.000,00; *Inciso I com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
 imóvel:
 
--herdeiro, o legatário ou o donatário que houver sido aquinhoado com um bem
+-~~herdeiro, o legatário ou o donatário que houver sido aquinhoado com um bem~~
 
 69
 
-a) urbano, edificado, destinado à moradia própria ou de sua família, desde que, cumulativamente;
+~~a) urbano, edificado, destinado à moradia própria ou de sua família, desde que, cumulativamente;~~
 
 (Revogado pela Lei nº 3.019, de 30/09/2015)
 
-*1. o beneficiário não possua outro imóvel;
+~~*1. o beneficiário não possua outro imóvel;~~
 
 (Item 1 com redação determinada pela Lei nº 2.253, de 16/12/2009 e revogado pela Lei nº 3.019, de 30/09/2015)
 
-1.
+~~1.~~
 
-o beneficiário não possua outro imóvel residencial;
+~~o beneficiário não possua outro imóvel residencial;~~
 
-2.
+~~2.~~
 
-a doação, a legação ou a participação na herança limite-se a esse bem;
+~~a doação, a legação ou a participação na herança limite-se a esse bem;~~
 
 (Revogado pela Lei nº 3.019, de 30/09/2015)
 
-*3. o valor do bem seja igual ou inferior a R$ 25.000,00;
+~~*3. o valor do bem seja igual ou inferior a R$ 25.000,00;~~
 
 (Item 3 com redação determinada pela Lei nº 2.253, de 16/12/2009 e revogado pela Lei nº 3.019, de 30/09/2015)
 
-3.
+~~3.~~
 
-o valor do bem seja igual ou inferior a R$ 20.000,00;
+~~o valor do bem seja igual ou inferior a R$ 20.000,00;~~
 
-*b) rural, de cuja exploração do solo depende o sustento da família do herdeiro ou do cônjuge a que tenha cabido partilha, desde que cumulativamente sejam atendidas as exigências dos itens 1 a 3 da alínea anterior;
+~~*b) rural, de cuja exploração do solo depende o sustento da família do herdeiro ou do cônjuge a que tenha cabido partilha, desde que cumulativamente sejam atendidas as exigências dos itens 1 a 3 da alínea anterior;~~
 
 (Alínea “b”com redação determinada pela Lei nº 2.253, de 16/12/2009 e revogado pela Lei nº 3.019, de 30/09/2015)
 
-b)
+~~b~~)
 
-rural, cuja área não ultrapasse o módulo rural da região;
+~~rural, cuja área não ultrapasse o módulo rural da região;~~
 
 *Inciso I com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
 *II - o donatário de imóvel doado pelo Poder Público com o objetivo de implantar programas de casa própria ou reforma agrária; *Inciso II com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-II - donatário de imóvel doado pelo Poder Público com o objetivo de implantar programas de casa própria ou reforma agrária; *III - o donatário de lote urbanizado, doado pelo Poder Público, para edificação de unidade habitacional destinada à própria moradia; *Inciso III com redação determinada pela Lei nº 2.253, de 16/12/2009.
+~~II - donatário de imóvel doado pelo Poder Público com o objetivo de implantar programas de casa própria ou reforma agrária;~~ *III - o donatário de lote urbanizado, doado pelo Poder Público, para edificação de unidade habitacional destinada à própria moradia; *Inciso III com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-III - donatário de lote urbanizado, doado pelo Poder Público, para edificação de unidade habitacional destinada à própria moradia; *IV - o donatário, quando o valor do bem ou direito doado for igual ou inferior a R$ 1.000,00; *Inciso IV com redação determinada pela Lei nº 3.019, de 30/09/2015.
+~~III - donatário de lote urbanizado, doado pelo Poder Público, para edificação de unidade habitacional destinada à própria moradia;~~ *IV - o donatário, quando o valor do bem ou direito doado for igual ou inferior a R$ 1.000,00; *Inciso IV com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-*IV o herdeiro, o legatário ou o donatário, quando o valor do bem ou direito transmitido ou doado for igual ou inferior a R$ 1.000,00. *Inciso IV com redação determinada pela Lei nº 2.253, de 16/12/2009.
+~~*IV o herdeiro, o legatário ou o donatário, quando o valor do bem ou direito transmitido ou doado for igual ou inferior a R$ 1.000,00.~~ *Inciso IV com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
 IVherdeiro, o legatário ou o donatário, quando o valor do bem ou direito transmitido ou doado for igual ou inferior a RS 1.000,00. *V - a transmissão em que o herdeiro ou o legatário renuncie à herança ou ao legado desde que feita sem ressalva ou condição, em benefício do monte e não tenha o renunciante praticado qualquer ato que demonstre ter havido aceitação da herança ou do legado; *Inciso V acrescentado pela Lei nº 2.253, de 16/12/2009.
 
@@ -2592,7 +2594,7 @@ IVherdeiro, o legatário ou o donatário, quando o valor do bem ou direito trans
 
 *VI – a transmissão de seguro de vida, pecúlio por morte e quantia devida ao empregado por institutos de seguro social e previdência, oficiais ou privadas e, de vencimentos, salários, rendimentos de aposentadoria ou pensão, remuneração, honorário profissional, verbas e prestações de caráter alimentar, não recebidos em vida pelo de cujus da fonte pagadora, decorrentes de relação de trabalho ou prestação de serviços; *Inciso VI com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-*VI -a transmissão de seguro de vida, pecúlio por morte, vencimentos, salários, rendimentos de aposentadoria ou pensão, remuneração ou honorários profissionais não recebidos em vida pelo de cujus; *Inciso VI acrescentado pela Lei nº 2.253, de 16/12/2009.
+~~*VI -a transmissão de seguro de vida, pecúlio por morte, vencimentos, salários, rendimentos de aposentadoria ou pensão, remuneração ou honorários profissionais não recebidos em vida pelo de cujus;~~ *Inciso VI acrescentado pela Lei nº 2.253, de 16/12/2009.
 
 *VII - a extinção de usufruto, desde que este tenha sido instituído pelo nu-proprietário; *Inciso VII acrescentado pela Lei nº 2.253, de 16/12/2009.
 
@@ -2606,27 +2608,27 @@ IVherdeiro, o legatário ou o donatário, quando o valor do bem ou direito trans
 
 *XII – a doação de roupa, utensílio agrícola de uso manual, móvel, aparelho de uso doméstico que guarneçam as residências familiares e obras de arte, exceto aquelas sujeitas a declaração à Receita Federal do Brasil ou que sejam cobertas por contrato de seguro específico. *Inciso XII com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-*XII - a doação de roupa, utensílio agrícola de uso manual, móvel e aparelho de uso doméstico que guarneçam as residências familiares, exceto as obras de arte sujeitas a declaração à Receita Federal do Brasil ou que sejam cobertas por contrato de seguro específico. *Inciso XII acrescentado pela Lei nº 2.253, de 16/12/2009.
+~~*XII - a doação de roupa, utensílio agrícola de uso manual, móvel e aparelho de uso doméstico que guarneçam as residências familiares, exceto as obras de arte sujeitas a declaração à Receita Federal do Brasil ou que sejam cobertas por contrato de seguro específico.~~ *Inciso XII acrescentado pela Lei nº 2.253, de 16/12/2009.
 
 **§ 1º.** A isenção prevista no inciso I é limitada à única transmissão realizada entre transmitente e beneficiário ou recebedor do mesmo bem ou direito. *§ 2º A isenção de que trata o inciso XI do caput deste artigo é condicionada ao pronunciamento prévio da Secretaria da Indústria e Comércio. *§ 2º com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-*§ 2º. A isenção prevista neste artigo é previamente reconhecida pela administração tributária, por ao do Superintendente de Gestão Tributária. *§2º com redação determinada pela Lei nº 2.006, de 17/12/2008.
+~~*§ 2º. A isenção prevista neste artigo é previamente reconhecida pela administração tributária, por ao do Superintendente de Gestão Tributária.~~ *§2º com redação determinada pela Lei nº 2.006, de 17/12/2008.
 
 71
 
-**§ 2º.** A isenção prevista no inciso I, alínea “a”, será previamente reconhecida pela administração tributária, por ato do Diretor da Receita. *§ 3º. As isenções previstas neste artigo são reconhecidas pela Administração Tributária, na conformidade do Regulamento. *§ 3º acrescentado pela Lei nº 2.253, de 16/12/2009.
+~~**§ 2º.** A isenção prevista no inciso I, alínea “a”, será previamente reconhecida pela administração tributária, por ato do Diretor da Receita.~~ *§ 3º. As isenções previstas neste artigo são reconhecidas pela Administração Tributária, na conformidade do Regulamento. *§ 3º acrescentado pela Lei nº 2.253, de 16/12/2009.
 
 Seção IV Da Sujeição Passiva Subseção I Do Contribuinte
 
 **Art. 56.** Contribuinte do ITCD é o: *I - herdeiro ou o legatário, na transmissão por sucessão legítima ou testamentária; *Inciso I com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-I - herdeiro ou o legatário, na transmissão Causa Mortis;
+~~I - herdeiro ou o legatário, na transmissão Causa Mortis;~~
 
 II - donatário, na doação;
 
 III - beneficiário, na desistência de quinhão ou de direito, por herdeiro ou legatário; *IVcessionário, na cessão de herança ou de bem ou direito a título não oneroso; *Inciso IV com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-IV - cessionário, na cessão não onerosa. *V - o fiduciário, no fideicomisso; *Inciso V acrescentado pela Lei nº 2.253, de 16/12/2009.
+~~IV - cessionário, na cessão não onerosa.~~ *V - o fiduciário, no fideicomisso; *Inciso V acrescentado pela Lei nº 2.253, de 16/12/2009.
 
 *VI - o usufrutuário, na constituição do usufruto. *Inciso VI acrescentado pela Lei nº 2.253, de 16/12/2009.
 
@@ -2638,7 +2640,7 @@ IV - cessionário, na cessão não onerosa. *V - o fiduciário, no fideicomisso;
 
 Subseção II Da Responsabilidade Solidária *Art. 57. Na impossibilidade de exigência do cumprimento da obrigação principal pelo contribuinte, respondem solidariamente com este nos atos em que intervierem ou pelas omissões de que forem responsáveis: *Art. 57 com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-**Art. 57.** É solidariamente obrigado ao pagamento do ITCD devido pelo contribuinte ou responsável:
+~~**Art. 57.** É solidariamente obrigado ao pagamento do ITCD devido pelo contribuinte ou responsável:~~
 
 72
 
@@ -2648,7 +2650,7 @@ donatário;
 
 *Inciso I com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-I - o doador ou o cedente;
+~~I - o doador ou o cedente;~~
 
 II - o tabelião, o escrivão e os demais serventuários de justiça, em relação aos atos praticados por eles ou perante eles, em razão de seu ofício, bem como a autoridade judicial que não exigir o cumprimento da obrigação;
 
@@ -2718,15 +2720,15 @@ III - data da formalização do ato ou negócio jurídico, nos casos não previs
 
 Seção VI Da Base de Cálculo *Art. 60. A base de cálculo do ITCD é o valor venal dos bens ou direitos, ou o valor dos títulos ou créditos, transmitidos ou doados. *Art. 60 com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-**Art. 60.** A base de cálculo do ITCD é o valor venal do bem e do direito a ele relativo, do título ou do crédito transmitido ou doado. *§ 1º Considera-se valor venal o valor do bem ou direito transmitido ou doado, na data da avaliação. *§1º com redação determinada pela Lei nº 3.019, de 30/09/2015.
+~~**Art. 60.** A base de cálculo do ITCD é o valor venal do bem e do direito a ele relativo, do título ou do crédito transmitido ou doado.~~ *§ 1º Considera-se valor venal o valor do bem ou direito transmitido ou doado, na data da avaliação. *§1º com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
 74
 
-*§ 1º Para os efeitos desta Lei, considera-se valor venal o valor de mercado do bem ou direito na data da abertura da sucessão ou da avaliação ou da realização do ato ou contrato de doação. *§1º com redação determinada pela Lei nº 2.253, de 16/12/2009.
+~~*§ 1º Para os efeitos desta Lei, considera-se valor venal o valor de mercado do bem ou direito na data da abertura da sucessão ou da avaliação ou da realização do ato ou contrato de doação.~~ *§1º com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-*§1º O valor venal deve ser apurado mediante avaliação procedida pela Fazenda Pública, na data da ocorrência do fato gerador, segundo os critérios fixados em ato do Secretário de Estado da Fazenda. *§1º com redação determinada pela Lei nº 1.770, de 14/03/2007
+~~*§1º O valor venal deve ser apurado mediante avaliação procedida pela Fazenda Pública, na data da ocorrência do fato gerador, segundo os critérios fixados em ato do Secretário de Estado da Fazenda.~~ *§1º com redação determinada pela Lei nº 1.770, de 14/03/2007
 
-**§ 1º.** O valor venal será apurado mediante avaliação procedida pela Fazenda Pública, na data da ocorrência do fato gerador, segundo os critérios fixados em regulamento.
+~~**§ 1º.** O valor venal será apurado mediante avaliação procedida pela Fazenda Pública, na data da ocorrência do fato gerador, segundo os critérios fixados em regulamento.~~
 
 **§ 2º.** A base de cálculo do imposto corresponde a cinqüenta por cento do valor de avaliação do bem imóvel, nas seguintes situações:
 
@@ -2736,13 +2738,13 @@ II - extinção do usufruto, com a consolidação da propriedade na pessoa do nu
 
 III - transmissão de direito real de usufruto, uso, habitação ou renda expressamente constituída, quando o período de duração do direito real for igual ou superior a cinco anos, calculando-se proporcionalmente esse valor quando essa duração for inferior. *§ 3º. O valor do bem ou direito transmitido, declarado pelo contribuinte, expresso em moeda nacional, deve ser submetido ao procedimento de avaliação e homologação pelo Fisco Estadual, na conformidade do regulamento. *§3º com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-*§3º O valor venal do bem ou direito transmitido é declarado pelo contribuinte, sujeito a homologação pela Secretaria da Fazenda, mediante procedimento de avaliação, na conformidade do Regulamento. *§3º com redação determinada pela Lei nº 2.253, de 16/12/2009.
+~~*§3º O valor venal do bem ou direito transmitido é declarado pelo contribuinte, sujeito a homologação pela Secretaria da Fazenda, mediante procedimento de avaliação, na conformidade do Regulamento.~~ *§3º com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-**§ 3º.** Havendo discordância quanto ao valor da avaliação para efeito de base de cálculo:
+~~**§ 3º.** Havendo discordância quanto ao valor da avaliação para efeito de base de cálculo:~~
 
-I - nos processos de inventário, será decidida pelo juízo da causa;
+~~I - nos processos de inventário, será decidida pelo juízo da causa;~~
 
-II - nos demais casos será constituído o crédito tributário em relação à parte controversa. *§ 4º O contribuinte que discordar da avaliação prevista no § 3º , pode requerer avaliação contraditória no prazo de 20 dias úteis contados do momento em que comprovadamente tiver ciência do fato. *§4º acrescentado pela Lei nº 2.253, de 16/12/2009.
+~~II - nos demais casos será constituído o crédito tributário em relação à parte controversa.~~ *§ 4º O contribuinte que discordar da avaliação prevista no § 3º , pode requerer avaliação contraditória no prazo de 20 dias úteis contados do momento em que comprovadamente tiver ciência do fato. *§4º acrescentado pela Lei nº 2.253, de 16/12/2009.
 
 *§5º No caso de valores mobiliários, ativos financeiros e outros bens negociados em bolsa, considera-se valor venal o da cotação média publicada na data do fato gerador. *§5º acrescentado pela Lei nº 2.253, de 16/12/2009.
 
@@ -2760,19 +2762,19 @@ Seção VII Das Alíquotas
 
 **Art. 61.** As alíquotas do ITCD são: *I -2%, quando a base de cálculo for superior a R$ 25.000,00 e até R$ 100.000,00; *Inciso I com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-I -2%, quando a base de cálculo for igual ou inferior a R$ 20.000,00; *II R$ 500.000,00;
+~~I -2%, quando a base de cálculo for igual ou inferior a R$ 20.000,00;~~ *II R$ 500.000,00;
 
 4%, quando a base de cálculo for superior a R$ 100.000,00 e até
 
 *Inciso II com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-II -3%, quando a base de cálculo for superior a R$ 20.000,00 e até R$ 100.000,00; *III R$ 2.000.000,00;
+~~II -3%, quando a base de cálculo for superior a R$ 20.000,00 e até R$ 100.000,00;~~ *III R$ 2.000.000,00;
 
 6%, quando a base de cálculo for superior a R$ 500.000,00 e até
 
 *Inciso III com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-III -4%, quando a base de cálculo for superior a R$ 100.000,00. *IV -
+~~III -4%, quando a base de cálculo for superior a R$ 100.000,00.~~ *IV -
 
 8%, quando a base de cálculo for superior a R$ 2.000.000,00.
 
@@ -2794,13 +2796,13 @@ III -4%, quando a base de cálculo for superior a R$ 100.000,00. *IV -
 
 *II – apresentar ao fisco, declaração mediante a qual será apurado, lançado e cobrado o Imposto, relativa à transmissão Causa Mortis ou doações de quaisquer bens e direitos efetuadas, na forma, condições e prazos estabelecidos nesta Lei, no seu regulamento e em legislação complementar; *Inciso II com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-*II - prestar ao fisco informações relativas à transmissão Causa Mortis ou doações de quaisquer bens e direitos efetuadas, bem como relacionadas à apuração e recolhimento do imposto correspondente, na forma, condições e prazos estabelecidos nesta Lei, no seu regulamento e em legislação complementar; *Inciso II acrescentado pela Lei nº 2.253, de 16/12/2009.
+~~*II - prestar ao fisco informações relativas à transmissão Causa Mortis ou doações de quaisquer bens e direitos efetuadas, bem como relacionadas à apuração e recolhimento do imposto correspondente, na forma, condições e prazos estabelecidos nesta Lei, no seu regulamento e em legislação complementar;~~ *Inciso II acrescentado pela Lei nº 2.253, de 16/12/2009.
 
 *III -exibir ou entregar ao Fisco, quando exigidos pela legislação ou quando solicitados, documentos e outros elementos relacionados com a condição de contribuinte do imposto ou com a sucessão verificada ou doação realizada; *Inciso III acrescentado pela Lei nº 2.253, de 16/12/2009.
 
 *IV não embaraçar a ação fiscal e assegurar ao Auditor Fiscal da Receita Estadual o acesso aos seus estabelecimentos, depósitos, dependências, móveis, imóveis, utensílios, veículos, máquinas e equipamentos, programas de computador, dados eletrônicos ou óticos, mercadorias, ações, títulos ou direito a eles relativos, papéis de controle e outros elementos relacionados ao fato gerador do ITCD e seu recolhimento; *Inciso IV com redação determinada pela Lei nº 2.549, de 22/12/2011.
 
-*IV não embaraçar a ação fiscal e assegurar ao Auditor Fiscal da Receita Estadual o acesso aos seus estabelecimentos, depósitos, dependências, móveis, imóveis, utensílios, veículos, máquinas e equipamentos, programas de computador, dados magnéticos ou óticos, mercadorias, ações, títulos ou direitos a eles relativos, papéis de controle e outros elementos relacionados ao fato gerador do ITCD e seu recolhimento; *Inciso IV acrescentado pela Lei nº 2.253, de 16/12/2009.
+~~*IV não embaraçar a ação fiscal e assegurar ao Auditor Fiscal da Receita Estadual o acesso aos seus estabelecimentos, depósitos, dependências, móveis, imóveis, utensílios, veículos, máquinas e equipamentos, programas de computador, dados magnéticos ou óticos, mercadorias, ações, títulos ou direitos a eles relativos, papéis de controle e outros elementos relacionados ao fato gerador do ITCD e seu recolhimento;~~ *Inciso IV acrescentado pela Lei nº 2.253, de 16/12/2009.
 
 *V - conservar os documentos de arrecadação do imposto e, quando for o caso, os de reconhecimento de desoneração, bem como os demais documentos concernentes à transmissão Causa Mortis ou doação de quaisquer bens ou direitos, por prazo não inferior a 5 anos, contados do primeiro exercício seguinte àquele em que ocorreu o fato gerador ou o recolhimento do imposto; *Inciso V acrescentado pela Lei nº 2.253, de 16/12/2009.
 
@@ -2810,7 +2812,7 @@ III -4%, quando a base de cálculo for superior a R$ 100.000,00. *IV -
 
 *Seção VIII com redação determinada pela Lei nº 2.253, de 16/12/2009
 
-Seção VIII Do Vencimento e do Pagamento *Subseção I *Do Vencimento e do Pagamento
+~~Seção VIII Do Vencimento e do Pagamento~~ *Subseção I *Do Vencimento e do Pagamento
 
 *Subseção I acrescentada pela Lei nº 3.019, de 30/09/2015.
 
@@ -2820,15 +2822,15 @@ Seção VIII Do Vencimento e do Pagamento *Subseção I *Do Vencimento e do Paga
 
 *I -transmissão Causa Mortis, trinta dias após a ciência do contribuinte, da homologação do cálculo do imposto de Fisco Estadual; *Inciso I com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-*I -transmissão Causa Mortis, sessenta dias após a ocorrência do fato gerador, observado o disposto no § 1o deste artigo; *Inciso I com redação determinada pela Lei nº 2.253, de 16/12/2009.
+~~*I -transmissão Causa Mortis, sessenta dias após a ocorrência do fato gerador, observado o disposto no § 1o deste artigo;~~ *Inciso I com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-I - transmissão Causa Mortis, no último dia do mês subseqüente ao da ocorrência do fato gerador; *II – doação ou cessão não onerosa, antes da realização do ato ou da celebração do contrato correspondente, observado o disposto no §2º deste artigo. *Inciso II com redação determinada pela Lei nº 3.019, de 30/09/2015.
+~~I - transmissão Causa Mortis, no último dia do mês subseqüente ao da ocorrência do fato gerador;~~ *II – doação ou cessão não onerosa, antes da realização do ato ou da celebração do contrato correspondente, observado o disposto no §2º deste artigo. *Inciso II com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-*II - doação ou cessão não onerosa no momento em que o ato se efetivar, observado o disposto no § 2º deste artigo. *Inciso II com redação determinada pela Lei nº 2.253, de 16/12/2009.
+~~*II - doação ou cessão não onerosa no momento em que o ato se efetivar, observado o disposto no § 2º deste artigo.~~ *Inciso II com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-II - doação ou cessão não onerosa, no momento em que o ato se efetivar. *§1º. O ITCD será pago antes da lavratura da escritura pública ou do registro de qualquer instrumento. *Inciso II com redação determinada pela Lei nº 3.019, de 30/09/2015.
+~~II - doação ou cessão não onerosa, no momento em que o ato se efetivar.~~ *§1º. O ITCD será pago antes da lavratura da escritura pública ou do registro de qualquer instrumento. *Inciso II com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-*§1º Os procedimentos administrativos de que tratam os §§3o e 4o do art. 60 desta Lei interrompem a fluência do prazo regulamentar de pagamento do tributo, reiniciando sua contagem a partir da ciência ao contribuinte da homologação da declaração ou da decisão final da avaliação contraditória. *§1º acrescentado pela Lei nº 2.253, de 16/12/2009.
+~~*§1º Os procedimentos administrativos de que tratam os §§3o e 4o do art. 60 desta Lei interrompem a fluência do prazo regulamentar de pagamento do tributo, reiniciando sua contagem a partir da ciência ao contribuinte da homologação da declaração ou da decisão final da avaliação contraditória.~~ *§1º acrescentado pela Lei nº 2.253, de 16/12/2009.
 
 *§ 2º Na hipótese prevista no inciso II do caput deste artigo: *a) na partilha de bem ou divisão de patrimônio comum, o imposto é pago, quando devido, antes da expedição da respectiva carta ou da lavratura da escritura pública; *b) ocorrendo por meio de instrumento particular, os contratantes ficam também obrigados a efetuar o recolhimento do ITCD antes da celebração e mencionar em seu texto, data, valor e demais dados do documento de arrecadação; *c) na doação de qualquer bem ou direito, objeto de instrumento lavrado em outro Estado, o prazo para o pagamento do ITCD é de 30 dias contados da lavratura do instrumento; *d) sendo ajustada verbalmente, aplicam-se no que couber as disposições deste artigo, devendo os contratantes, na forma prevista em regulamento, fazer constar no documento de arrecadação dados suficientes para identificar o ato jurídico efetivado; *e) todo aquele que praticar, registrar ou intervier em ato ou contrato, relativo à doação de bens ou direitos, está obrigado a exigir dos contratantes a apresentação do respectivo documento de arrecadação do imposto; *f) em se tratando de veículos, a apresentação do respectivo instrumento ao DETRAN/TO é sempre precedida do pagamento do imposto. *§2º e alíneas acrescentados pela Lei nº 2.253, de 16/12/2009.
 
@@ -2870,7 +2872,7 @@ II - doação ou cessão não onerosa, no momento em que o ato se efetivar. *§1
 
 *Art. 63. O lançamento do imposto é efetuado: *Art. 63 com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-**Art. 63.** O local, o prazo e a forma de pagamento do ITCD devem ser estabelecidos em regulamento. *I - mediante declaração do sujeito passivo, sujeito à homologação de que trata o § 3º do art. 60 desta Lei; *Inciso I acrescentado pela Lei nº 2.253, de 16/12/2009.
+~~**Art. 63.** O local, o prazo e a forma de pagamento do ITCD devem ser estabelecidos em regulamento.~~ *I - mediante declaração do sujeito passivo, sujeito à homologação de que trata o § 3º do art. 60 desta Lei; *Inciso I acrescentado pela Lei nº 2.253, de 16/12/2009.
 
 *II – de ofício quando: *Inciso II com redação determinada pela Lei nº 2.549, de 22/12/2011.
 
@@ -2878,15 +2880,15 @@ II - doação ou cessão não onerosa, no momento em que o ato se efetivar. *§1
 
 Lei;
 
-*a) o pagamento do imposto não tiver sido recolhido no prazo previsto no art. 62 desta
+~~*a) o pagamento do imposto não tiver sido recolhido no prazo previsto no art. 62 desta~~
 
 *Alínea “a” acrescentada pela Lei nº 2.549, de 22/12/2011.
 
 *b) em qualquer hipótese, for constatado omissão de pagamento do imposto devido. *Alínea “b” com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-*b) constatado que o contribuinte declarou em guia de informação e apuração do imposto, base de cálculo inferior ao valor venal dos bens ou direitos transmitidos, na forma do Regulamento. *Alínea “b” acrescentada pela Lei nº 2.549, de 22/12/2011.
+~~*b) constatado que o contribuinte declarou em guia de informação e apuração do imposto, base de cálculo inferior ao valor venal dos bens ou direitos transmitidos, na forma do Regulamento.~~ *Alínea “b” acrescentada pela Lei nº 2.549, de 22/12/2011.
 
-*II - de ofício, quando o pagamento do imposto não tiver sido recolhido no prazo previsto no art. 62 desta Lei. *Inciso II acrescentado pela Lei nº 2.253, de 16/12/2009.
+~~*II - de ofício, quando o pagamento do imposto não tiver sido recolhido no prazo previsto no art. 62 desta Lei.~~ *Inciso II acrescentado pela Lei nº 2.253, de 16/12/2009.
 
 **§ 1º.** Na doação ou cessão não onerosa de bem imóvel, o pagamento do imposto deve ser feito antes da lavratura do respectivo instrumento público. sentença.
 
@@ -2894,21 +2896,21 @@ Lei;
 
 *Art. 63-A. Constatado o não pagamento do imposto é lavrado o respectivo documento de constituição do crédito tributário. *Art. 63-A com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-*Art. 63-A. O Agente do Fisco que apurar qualquer infração à legislação do ITCD deve notificar o contribuinte ou o responsável solidário, concedendo-lhes prazo de 5 dias, para pagamento: *Art. 63-A acrescentado pela Lei nº 2.253, de 16/12/2009.
+~~*Art. 63-A. O Agente do Fisco que apurar qualquer infração à legislação do ITCD deve notificar o contribuinte ou o responsável solidário, concedendo-lhes prazo de 5 dias, para pagamento:~~ *Art. 63-A acrescentado pela Lei nº 2.253, de 16/12/2009.
 
 80
 
-*I -do imposto devido, quando a infração decorrer da total ou parcial omissão de pagamento nos prazos previstos; *Inciso I acrescentado pela Lei nº 2.253, de 16/12/2009 e revogado pela Lei nº 3.019, de 30/09/2015.
+~~*I -do imposto devido, quando a infração decorrer da total ou parcial omissão de pagamento nos prazos previstos;~~ *Inciso I acrescentado pela Lei nº 2.253, de 16/12/2009 e revogado pela Lei nº 3.019, de 30/09/2015.
 
-*II - das multas previstas no inciso II do art. 64 desta Lei *Inciso II acrescentado pela Lei nº 2.253, de 16/12/2009 e revogado pela Lei nº 3.019, de 30/09/2015.
+~~*II - das multas previstas no inciso II do art. 64 desta Lei~~ *Inciso II acrescentado pela Lei nº 2.253, de 16/12/2009 e revogado pela Lei nº 3.019, de 30/09/2015.
 
 *§1º O documento de constituição do crédito tributário de que trata o caput é processado, revisado, decidido e reexaminado, na forma e prazos estabelecidos em regulamento. *§1º com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-*§ 1º Decorrido o prazo previsto no caput deste artigo, sem o pagamento do débito apurado, é lavrado o respectivo auto de infração. *§1º acrescentado pela Lei nº 2.253, de 16/12/2009.
+~~*§ 1º Decorrido o prazo previsto no caput deste artigo, sem o pagamento do débito apurado, é lavrado o respectivo auto de infração.~~ *§1º acrescentado pela Lei nº 2.253, de 16/12/2009.
 
 *§ 2º No procedimento relativo ao lançamento de ofício, o crédito tributário é instrumentado e formalizado na conformidade do §1º deste artigo, não se submetendo ao rito e processo administrativo tributário previsto na Lei 1.288, de 28 de dezembro de 2001. *§2º com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-*§ 2º O procedimento relativo ao lançamento de ofício, observa, no que couber, o disposto na Lei 1.288, de 28 de dezembro de 2001, que dispõe sobre o Processo Administrativo Tributário – PAT, no Estado do Tocantins. *§2º acrescentado pela Lei nº 2.253, de 16/12/2009.
+~~*§ 2º O procedimento relativo ao lançamento de ofício, observa, no que couber, o disposto na Lei 1.288, de 28 de dezembro de 2001, que dispõe sobre o Processo Administrativo Tributário – PAT, no Estado do Tocantins.~~ *§2º acrescentado pela Lei nº 2.253, de 16/12/2009.
 
 *Art. 63-B. O crédito tributário decorrente do imposto lançado e não recolhido no prazo previsto é inscrito em Dívida Ativa. *Art. 63-B acrescentado pela Lei nº 3.019, de 30/09/2015.
 
@@ -2916,13 +2918,13 @@ Seção IX Das Infrações e das Penalidades *Art. 64. O descumprimento das obri
 
 *Art. 64. A falta de pagamento do ITCD, no todo ou em parte, ou o atraso no seu pagamento sujeita o contribuinte ou responsável: *Art. 64 com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-**Art. 64.** A falta de pagamento do ITCD, no todo ou em parte, ou o atraso no seu pagamento, acarreta a: *I equivalente a:
+~~**Art. 64.** A falta de pagamento do ITCD, no todo ou em parte, ou o atraso no seu pagamento, acarreta a:~~ *I equivalente a:
 
 -na transmissão Causa Mortis, o imposto é calculado com acréscimo de multa
 
 *Inciso I com redação determinada pela Lei nº 3.019,de 30/09/2015.
 
-I - exigência de juros de mora e atualização monetária até a data do pagamento; *a) 10% do imposto devido se o atraso na entrega da Declaração do ITCD for superior a 60 dias e até 180 dias da abertura da sucessão; *Alínea “a” acrescentada pela Lei nº 3.019, de 30/09/2015.
+~~I - exigência de juros de mora e atualização monetária até a data do pagamento;~~ *a) 10% do imposto devido se o atraso na entrega da Declaração do ITCD for superior a 60 dias e até 180 dias da abertura da sucessão; *Alínea “a” acrescentada pela Lei nº 3.019, de 30/09/2015.
 
 *b) 20% do imposto devido se o atraso na entrega da Declaração do ITCD for superior a 180 dias da abertura da sucessão; *Alínea “b” acrescentada pela Lei nº 3.019, de 30/09/2015.
 
@@ -2930,33 +2932,33 @@ I - exigência de juros de mora e atualização monetária até a data do pagame
 
 *II - 40% do valor do imposto devido, quando não recolhido no prazo legal, na hipótese de lançamento de ofício; *Inciso II com redação determinada pela Lei nº 3.019,de 30/09/2015.
 
-*II após o início do procedimento fiscal, às cumulativamente com o pagamento do imposto devido, se for o caso:
+~~*II após o início do procedimento fiscal, às cumulativamente com o pagamento do imposto devido, se for o caso:~~
 
 seguintes
 
 penalidades,
 
-*a) 20% do valor do imposto devido, na transmissão Causa Mortis, quando o inventário não for aberto até 180 dias após o óbito ou 50% do valor do imposto devido, se o atraso exceder a 180 dias; *(Revogada pela Lei nº 3.019,de 30/09/2015).
+~~*a) 20% do valor do imposto devido, na transmissão Causa Mortis, quando o inventário não for aberto até 180 dias após o óbito ou 50% do valor do imposto devido, se o atraso exceder a 180 dias;~~ *(Revogada pela Lei nº 3.019,de 30/09/2015).
 
-*b) 50% do valor do imposto devido, na ocorrência de omissão ou de inexatidão de declaração, sem ficar caracterizada a intenção fraudulenta; (Revogada pela Lei nº 3.019,de 30/09/2015). *c) 100% da diferença do imposto não recolhido, sem prejuízo do pagamento desta e dos acréscimos cabíveis, apurando-se que o valor atribuído ao bem ou direito, objeto de transmissão Causa Mortis ou doação, em documento particular ou público, tenha sido inferior ao praticado no mercado; (Revogada pela Lei nº 3.019,de 30/09/2015).
+~~*b) 50% do valor do imposto devido, na ocorrência de omissão ou de inexatidão de declaração, sem ficar caracterizada a intenção fraudulenta;~~ (Revogada pela Lei nº 3.019,de 30/09/2015). ~~*c) 100% da diferença do imposto não recolhido, sem prejuízo do pagamento desta e dos acréscimos cabíveis, apurando-se que o valor atribuído ao bem ou direito, objeto de transmissão Causa Mortis ou doação, em documento particular ou público, tenha sido inferior ao praticado no mercado;~~ (Revogada pela Lei nº 3.019,de 30/09/2015).
 
-*d) 120% do imposto devido, pela falta de recolhimento do imposto por omissão, inclusive decorrente de declaração falsa ou sonegação de bens, do contribuinte, responsável, serventuário de justiça, tabelião ou terceiro; (Revogada pela Lei nº 3.019,de 30/09/2015).
+~~*d) 120% do imposto devido, pela falta de recolhimento do imposto por omissão, inclusive decorrente de declaração falsa ou sonegação de bens, do contribuinte, responsável, serventuário de justiça, tabelião ou terceiro;~~ (Revogada pela Lei nº 3.019,de 30/09/2015).
 
-*e) 150% do valor do imposto e demais acréscimos, para aquele que falsificar, viciar ou adulterar documento de arrecadação ou que o utilizar como comprovante de quitação do imposto, sem prejuízo das sanções criminais; (Revogada pela Lei nº 3.019,de 30/09/2015).
+~~*e) 150% do valor do imposto e demais acréscimos, para aquele que falsificar, viciar ou adulterar documento de arrecadação ou que o utilizar como comprovante de quitação do imposto, sem prejuízo das sanções criminais;~~ (Revogada pela Lei nº 3.019,de 30/09/2015).
 
-*f) R$ 100,00 ao servidor da Justiça que deixar de dar vista dos autos ao Agente do Fisco, nos casos previstos em lei; (Revogada pela Lei nº 3.019,de 30/09/2015).
+~~*f) R$ 100,00 ao servidor da Justiça que deixar de dar vista dos autos ao Agente do Fisco, nos casos previstos em lei;~~ (Revogada pela Lei nº 3.019,de 30/09/2015).
 
-*g) R$ 150,00 pelo descumprimento de outras obrigações acessórias, prevista nesta Lei, em regulamento ou em legislação complementar; (Revogada pela Lei nº 3.019,de 30/09/2015).
+~~*g) R$ 150,00 pelo descumprimento de outras obrigações acessórias, prevista nesta Lei, em regulamento ou em legislação complementar;~~ (Revogada pela Lei nº 3.019,de 30/09/2015).
 
-*h) R$ 200,00 na hipótese de não incidência ou isenção do imposto, sem o prévio reconhecimento do benefício; (Revogada pela Lei nº 3.019,de 30/09/2015). *i)
+~~*h) R$ 200,00 na hipótese de não incidência ou isenção do imposto, sem o prévio reconhecimento do benefício;~~ (Revogada pela Lei nº 3.019,de 30/09/2015). ~~*i~~)
 
-R$ 1.000,00 pela não apresentação das informações exigidas no art. 67.
+~~R$ 1.000,00 pela não apresentação das informações exigidas no art. 67.~~
 
 (Revogada pela Lei nº 3.019,de 30/09/2015).
 
-*§ 1º A multa prevista nos incisos IV e V deste artigo é aplicada a qualquer pessoa que intervenha no negócio jurídico ou declaração e seja conivente ou auxiliar na inexatidão ou omissão praticada, inclusive o serventuário ou o servidor. *§ 2º A imposição de penalidade ou o pagamento da multa respectiva não exime o infrator de cumprir a obrigação inobservada. *Inciso II e alíneas de “a” a “i” com redação determinada pela Lei nº 2.253, de 16/12/2009.
+~~*§ 1º A multa prevista nos incisos IV e V deste artigo é aplicada a qualquer pessoa que intervenha no negócio jurídico ou declaração e seja conivente ou auxiliar na inexatidão ou omissão praticada, inclusive o serventuário ou o servidor. *§ 2º A imposição de penalidade ou o pagamento da multa respectiva não exime o infrator de cumprir a obrigação inobservada.~~ *Inciso II e alíneas de “a” a “i” com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-II - aplicação das penalidades previstas no artigo seguinte. *III -60% do valor do imposto, em virtude de omissão, fraude, dolo, simulação ou falsificação;
+~~II - aplicação das penalidades previstas no artigo seguinte.~~ *III -60% do valor do imposto, em virtude de omissão, fraude, dolo, simulação ou falsificação;
 
 *Inciso III acrescentado pela Lei nº 3.019, de 30/09/2015.
 
@@ -2976,7 +2978,7 @@ Lei.
 
 *§ 1º As multas previstas nos incisos IV a VII deste artigo, são aplicadas a qualquer pessoa que intervenha no negócio jurídico ou declaração e seja conivente ou auxiliar na inexatidão ou omissão praticada, inclusive o serventuário ou o servidor. *§1º com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-*§ 1º A multa prevista nos incisos IV e V deste artigo é aplicada a qualquer pessoa que intervenha no negócio jurídico ou declaração e seja conivente ou auxiliar na inexatidão ou omissão praticada, inclusive o serventuário ou o servidor. *1º acrescentado pela Lei nº 2.253, de 16/12/2009.
+~~*§ 1º A multa prevista nos incisos IV e V deste artigo é aplicada a qualquer pessoa que intervenha no negócio jurídico ou declaração e seja conivente ou auxiliar na inexatidão ou omissão praticada, inclusive o serventuário ou o servidor.~~ *1º acrescentado pela Lei nº 2.253, de 16/12/2009.
 
 *§ 2º A imposição de penalidade ou o pagamento da multa respectiva não exime o infrator de cumprir a obrigação inobservada. *§2º acrescentado pela Lei nº 2.253, de 16/12/2009.
 
@@ -2986,19 +2988,19 @@ Lei.
 
 *Parágrafo único. O pagamento efetuado com a redução prevista no caput deste artigo importa a renúncia de defesa e o reconhecimento integral do crédito lançado. *Parágrafo único com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-*Art. 65. As multas previstas no art. 64 são reduzidas em 50% se o pagamento do valor exigido for efetivado dentro do prazo previsto na notificação de que trata o art. 63-A. *Art. 65 com redação determinada pela Lei nº 2.253, de 16/12/2009.
+~~*Art. 65. As multas previstas no art. 64 são reduzidas em 50% se o pagamento do valor exigido for efetivado dentro do prazo previsto na notificação de que trata o art. 63-A.~~ *Art. 65 com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-*Parágrafo único. O pagamento efetuado com a redução prevista no caput deste artigo importa a renúncia de defesa e o reconhecimento integral do crédito lançado. *Parágrafo único com redação determinada pela Lei nº 2.253, de 16/12/2009.
+~~*Parágrafo único. O pagamento efetuado com a redução prevista no caput deste artigo importa a renúncia de defesa e o reconhecimento integral do crédito lançado.~~ *Parágrafo único com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-**Parágrafo único.** Os responsáveis sujeitam-se às mesmas penalidades.
+~~**Parágrafo único.** Os responsáveis sujeitam-se às mesmas penalidades.~~
 
-**Art. 65.** As infrações relacionadas ao ITCD são punidas com multas de:
+~~**Art. 65.** As infrações relacionadas ao ITCD são punidas com multas de:~~
 
 83
 
-I - 50% do valor do imposto devido, quando não pago no prazo legal e após o início do procedimento fiscal; tributária.
+~~I - 50% do valor do imposto devido, quando não pago no prazo legal e após o início do procedimento fiscal;~~ tributária.
 
-II - R$ 150,00 pelo descumprimento de obrigação acessória, prevista na legislação *Seção IX-A Da Restituição de Indébito *Seção IX-A acrescentado pela Lei nº 2.253, de 16/12/2009.
+~~II - R$ 150,00 pelo descumprimento de obrigação acessória, prevista na legislação~~ *Seção IX-A Da Restituição de Indébito *Seção IX-A acrescentado pela Lei nº 2.253, de 16/12/2009.
 
 *Art. 65-A. Fica assegurada a restituição das quantias recolhidas indevidamente aos cofres públicos, no todo ou em parte, àqueles que comprovarem o indébito, conforme dispuser o regulamento. *§ 1º No caso de aparecimento do ausente, fica assegurada a restituição do imposto recolhido pela sucessão provisória. *§ 2º Será também restituído o imposto recolhido, se declarado, por decisão judicial passada em julgado, nulo o ato ou contrato respectivo. *Art. 65-A e §§1º e 2º acrescentados pela Lei nº 2.253, de 16/12/2009.
 
@@ -3006,9 +3008,9 @@ II - R$ 150,00 pelo descumprimento de obrigação acessória, prevista na legisl
 
 *Seção X com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-Seção X Das Obrigações Tributárias Acessórias *Art. 66. Os responsáveis solidários referidos no inciso II do art. 57, ao lavrarem registro público, registro ou averbação de atos, instrumentos ou títulos relativos à transmissão de imóveis ou de direitos reais imobiliários, inclusive formais de partilha e cartas de adjudicação, bem como os referentes à transmissão de títulos, de créditos, de ações, de quotas, de valores e de outros bens móveis de qualquer natureza ou de direitos reais a eles relativos, de que resulte obrigação de pagar o imposto, devem: *Art. 66 com redação determinada pela Lei nº 2.253, de 16/12/2009.
+~~Seção X Das Obrigações Tributárias Acessórias~~ *Art. 66. Os responsáveis solidários referidos no inciso II do art. 57, ao lavrarem registro público, registro ou averbação de atos, instrumentos ou títulos relativos à transmissão de imóveis ou de direitos reais imobiliários, inclusive formais de partilha e cartas de adjudicação, bem como os referentes à transmissão de títulos, de créditos, de ações, de quotas, de valores e de outros bens móveis de qualquer natureza ou de direitos reais a eles relativos, de que resulte obrigação de pagar o imposto, devem: *Art. 66 com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-**Art. 66.** A carta precatória oriunda de outro Estado ou a carta rogatória para avaliação de bem, título e crédito alcançados pela incidência do ITCD, não será devolvida ao juízo deprecante ou rogante, antes da comprovação verificada pela Fazenda Pública Estadual do pagamento do imposto devido. *I -confirmar previamente o seu pagamento devidamente homologado pela Secretaria da Fazenda, ou, se a operação for isenta ou não tributada, a existência do ato de sua desoneração, se o for o caso; *Inciso I acrescentado pela Lei nº 2.253, de 16/12/2009.
+~~**Art. 66.** A carta precatória oriunda de outro Estado ou a carta rogatória para avaliação de bem, título e crédito alcançados pela incidência do ITCD, não será devolvida ao juízo deprecante ou rogante, antes da comprovação verificada pela Fazenda Pública Estadual do pagamento do imposto devido.~~ *I -confirmar previamente o seu pagamento devidamente homologado pela Secretaria da Fazenda, ou, se a operação for isenta ou não tributada, a existência do ato de sua desoneração, se o for o caso; *Inciso I acrescentado pela Lei nº 2.253, de 16/12/2009.
 
 *II -mencionar no documento público de transmissão, os dados relativos ao pagamento do imposto, como número e data do documento de arrecadação, valor venal avaliado pela Secretaria da Fazenda, a instituição financeira recebedora do imposto e o respectivo valor pago ou o número do ato referente a sua desoneração, se for o caso. *Inciso II acrescentado pela Lei nº 2.253, de 16/12/2009.
 
@@ -3044,13 +3046,13 @@ do Fisco:
 
 *Art. 67 com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-**Art. 67.** Será consignado no instrumento público de transferência da propriedade, em razão de doação de qualquer bem ou direito, o documento que comprove: *I - dos processos em que sejam inventariados, avaliados, partilhados ou adjudicados bens de espólio e dos de liquidação de sociedades em virtude de falecimento de sócio;
+~~**Art. 67.** Será consignado no instrumento público de transferência da propriedade, em razão de doação de qualquer bem ou direito, o documento que comprove:~~ *I - dos processos em que sejam inventariados, avaliados, partilhados ou adjudicados bens de espólio e dos de liquidação de sociedades em virtude de falecimento de sócio;
 
 *Inciso I com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-I - prévia avaliação, pela Secretaria da Fazenda, do bem ou direito objeto da doação, na conformidade do regulamento; *II - de precatórias ou rogatórias para avaliação de bens de espólio; *Inciso II com redação determinada pela Lei nº 2.253, de 16/12/2009.
+~~I - prévia avaliação, pela Secretaria da Fazenda, do bem ou direito objeto da doação, na conformidade do regulamento;~~ *II - de precatórias ou rogatórias para avaliação de bens de espólio; *Inciso II com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-II - o pagamento do imposto ou a sua desoneração, se for o caso.
+~~II - o pagamento do imposto ou a sua desoneração, se for o caso.~~
 
 85
 
@@ -3070,13 +3072,13 @@ II - o pagamento do imposto ou a sua desoneração, se for o caso.
 
 *Art. 67-C. O contribuinte deve conservar os documentos de arrecadação do imposto e, quando for o caso, os de reconhecimento de desoneração, bem como os demais documentos concernentes à transmissão Causa Mortis ou doação de quaisquer bens ou direitos, para exibição ao Fisco, observados os prazos decadencial e prescricional. *Art. 67-C acrescentado pela Lei nº 3.019, de 30/09/2015.
 
-*Art. 68. Incumbe à Junta Comercial do Estado do Tocantins – JUCETINS enviar mensalmente à Secretaria da Fazenda informações sobre os atos realizados no mês imediatamente anterior relativos à constituição, modificação e extinção de pessoa jurídica e de empresário individual. *(Art. 68 com redação determinada pela Lei nº 2.549, de 22/12/2011 e revogado pela Lei nº 2.574, de 19/04/2012)
+~~*Art. 68. Incumbe à Junta Comercial do Estado do Tocantins – JUCETINS enviar mensalmente à Secretaria da Fazenda informações sobre os atos realizados no mês imediatamente anterior relativos à constituição, modificação e extinção de pessoa jurídica e de empresário individual.~~ *(Art. 68 com redação determinada pela Lei nº 2.549, de 22/12/2011 e revogado pela Lei nº 2.574, de 19/04/2012)
 
-*Art. 68. A Junta Comercial do Estado do Tocantins deve enviar mensalmente a Secretaria da Fazenda informações sobre todos os atos relativos à constituição, modificação e extinção de Pessoas Jurídicas, bem como de empresário individual, realizados no mês imediatamente anterior, que constituam fato gerador do imposto. *Caput do art. 68 com redação determinada pela Lei nº 2.253, de 16/12/2009.
+~~*Art. 68. A Junta Comercial do Estado do Tocantins deve enviar mensalmente a Secretaria da Fazenda informações sobre todos os atos relativos à constituição, modificação e extinção de Pessoas Jurídicas, bem como de empresário individual, realizados no mês imediatamente anterior, que constituam fato gerador do imposto.~~ *Caput do art. 68 com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-**Art. 68.** Nos dez primeiros dias de cada mês os cartórios de registro civil de pessoas naturais e as escrivanias de família, órfãos e sucessões informarão à Secretaria da Fazenda os:
+~~**Art. 68.** Nos dez primeiros dias de cada mês os cartórios de registro civil de pessoas naturais e as escrivanias de família, órfãos e sucessões informarão à Secretaria da Fazenda os:~~
 
-I - óbitos registrados no mês anterior, evidenciando a existência de bens a inventariar e o nome dos herdeiros; (Revogado pela Lei nº 2.549, de 22/12/2011) *II - processos de arrolamento e de adjudicação, de que trata o Código de Processo Civil, iniciados no mês anterior, evidenciando nome e endereço dos herdeiros, relação dos bens a partilhar e respectivas avaliações.
+~~I - óbitos registrados no mês anterior, evidenciando a existência de bens a inventariar e o nome dos herdeiros;~~ (Revogado pela Lei nº 2.549, de 22/12/2011) ~~*II - processos de arrolamento e de adjudicação, de que trata o Código de Processo Civil, iniciados no mês anterior, evidenciando nome e endereço dos herdeiros, relação dos bens a partilhar e respectivas avaliações.~~
 
 *(Revogado pela Lei nº 2.549, de 22/12/2011)
 
@@ -3112,11 +3114,11 @@ II - aplicar integralmente, no País, os seus recursos na manutenção dos seus 
 
 III - manter escrituração de suas receitas e despesas em livros revestidos de formalidades capazes de assegurar-lhes exatidão. *§ 2º. A não-incidência prevista no inciso III do caput deste artigo deve ser previamente reconhecida pela administração tributária, por ato do Superintendente de Gestão Tributária. *§2º com redação determinada pela Lei nº 2.006, de 17/12/2008.
 
-**§ 2º.** A não-incidência prevista no inciso III do caput será previamente reconhecida pela administração tributária, por ato do Diretor da Receita. *§ 3º. A não incidência de que trata a alínea “b” do inciso III deste artigo no que se refere às instituições de assistência social, condiciona-se à apresentação do Certificado de Entidade Beneficente de Assistência Social, fornecido pelo órgão competente. *§3º com redação determinada pela Lei nº 3.019, de 30/09/2015.
+~~**§ 2º.** A não-incidência prevista no inciso III do caput será previamente reconhecida pela administração tributária, por ato do Diretor da Receita.~~ *§ 3º. A não incidência de que trata a alínea “b” do inciso III deste artigo no que se refere às instituições de assistência social, condiciona-se à apresentação do Certificado de Entidade Beneficente de Assistência Social, fornecido pelo órgão competente. *§3º com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
 87
 
-*§ 3º. A não-incidência de que trata a alínea “b” do inciso III deste artigo no que se refere às instituições de assistência social, condiciona-se à apresentação do Atestado ou Certificado de Registro de Entidade Beneficente de Assistência Social, fornecido pelo Conselho Nacional de Assistência Social – CNAS. *§3º acrescentado pela Lei nº 2.006, de 17/12/2008.
+~~*§ 3º. A não-incidência de que trata a alínea “b” do inciso III deste artigo no que se refere às instituições de assistência social, condiciona-se à apresentação do Atestado ou Certificado de Registro de Entidade Beneficente de Assistência Social, fornecido pelo Conselho Nacional de Assistência Social – CNAS.~~ *§3º acrescentado pela Lei nº 2.006, de 17/12/2008.
 
 *§ 4º. Cessado o motivo ou a condição que lhe der causa, cessa a não-incidência.
 
@@ -3142,21 +3144,21 @@ VI - adquiridos por pessoas com deficiência física, visual, mental severa ou p
 
 Inciso VI com redação dada pela Lei nº 4.426, de 27/05/2024.
 
-*VI adquiridos por pessoas com deficiência física, visual, mental severa ou profunda, surdas ou com deficiência auditiva, síndrome de Down ou autistas, de valor não superior a R$ 70.000,00, limitada a isenção a um veículo por proprietário;
+~~*VI adquiridos por pessoas com deficiência física, visual, mental severa ou profunda, surdas ou com deficiência auditiva, síndrome de Down ou autistas, de valor não superior a R$ 70.000,00, limitada a isenção a um veículo por proprietário;~~
 
-Redação determinada pela Lei nº 4.142, de 22/03/2023.
+~~Redação determinada pela Lei nº 4.142, de 22/03/2023.~~
 
-*VI – adquiridos por pessoas portadoras de deficiência física, visual, mental severa ou profunda, ou autistas, de valor não superior a R$ 70.000,00, limitada a isenção a um veículo por proprietário;
+~~*VI – adquiridos por pessoas portadoras de deficiência física, visual, mental severa ou profunda, ou autistas, de valor não superior a R$ 70.000,00, limitada a isenção a um veículo por proprietário;~~
 
 *Inciso VI com redação determinada pela Lei nº 3.019, de 30/09/2015. *Inciso VI com redação determinada pela Lei nº 2.681, de 20/12/2012.
 
-VI fabricados especialmente para uso de deficientes físico ou para tal finalidade adaptados, limitada a isenção a um veículo por proprietário; *VII -
+~~VI fabricados especialmente para uso de deficientes físico ou para tal finalidade adaptados, limitada a isenção a um veículo por proprietário;~~ *VII -
 
 ônibus de transporte coletivo urbano;
 
 *Inciso VII com redação determinada pela Lei nº 1.691, de 7/06/2006.
 
-VII ônibus de transporte coletivo urbano, que tenha rampa ou outro equipamento especial de ascenso e descenso para deficiente físico;
+~~VII ônibus de transporte coletivo urbano, que tenha rampa ou outro equipamento especial de ascenso e descenso para deficiente físico;~~
 
 88
 
@@ -3164,53 +3166,53 @@ VII ônibus de transporte coletivo urbano, que tenha rampa ou outro equipamento 
 
 *Inciso VIII com redação determinada pela Lei nº 2.006, de 17/12/2008.
 
-*VIIIde aluguel (táxi ou mototáxi), dotados ou não de taxímetro, destinados ao transporte de pessoa, limitada a isenção a um veículo por proprietário; *Inciso VIII com redação determinada pela Lei nº 1.338, de 16/10/2002.
+~~*VIIIde aluguel (táxi ou mototáxi), dotados ou não de taxímetro, destinados ao transporte de pessoa, limitada a isenção a um veículo por proprietário;~~ *Inciso VIII com redação determinada pela Lei nº 1.338, de 16/10/2002.
 
-VIII – de aluguel (táxi), dotados ou não de taxímetro, destinados ao transporte de pessoa, limitada a isenção a um veículo por proprietário; IX embarcações de pescador profissional, pessoa natural, com capacidade de carga de até três toneladas, por ele utilizado na atividade pesqueira, limitada a isenção a uma embarcação por proprietário; *Xpertencentes à empresa pública, exclusivamente quanto aos veículos vinculados a suas finalidades essenciais ou às delas decorrentes, vedado à aplicação do benefício aos veículos relacionados com exploração de atividades econômicas regidas pelas normas aplicáveis a empreendimentos privados, ou em que haja contraprestação ou pagamento de preços ou tarifas pelo usuário;
+~~VIII – de aluguel (táxi), dotados ou não de taxímetro, destinados ao transporte de pessoa, limitada a isenção a um veículo por proprietário;~~ IX embarcações de pescador profissional, pessoa natural, com capacidade de carga de até três toneladas, por ele utilizado na atividade pesqueira, limitada a isenção a uma embarcação por proprietário; *Xpertencentes à empresa pública, exclusivamente quanto aos veículos vinculados a suas finalidades essenciais ou às delas decorrentes, vedado à aplicação do benefício aos veículos relacionados com exploração de atividades econômicas regidas pelas normas aplicáveis a empreendimentos privados, ou em que haja contraprestação ou pagamento de preços ou tarifas pelo usuário;
 
 *Inciso X com redação determinada pela Lei nº 2.006, de 17/12/2008.
 
-X-
+~~X~~-
 
-pertencentes a:
+~~pertencentes a:~~
 
-a)
+~~a~~)
 
-empresas públicas;
+~~empresas públicas;~~
 
-b) sociedade de economia mista em que a União, os Estados, o Distrito Federal ou os Municípios sejam detentores de mais de cinqüenta por cento do seu capital; *XIcuja posse tenha sido injustamente subtraída de seu proprietário, em decorrência de furto ou roubo, desde que haja registrado a ocorrência policial à época do fato e comunicação pelo sistema RENAVAM ao Departamento Estadual de Trânsito – DERAN-TO; *Inciso XI com redação determinada pela Lei nº 2.006, de 17/12/2008.
+~~b) sociedade de economia mista em que a União, os Estados, o Distrito Federal ou os Municípios sejam detentores de mais de cinqüenta por cento do seu capital;~~ *XIcuja posse tenha sido injustamente subtraída de seu proprietário, em decorrência de furto ou roubo, desde que haja registrado a ocorrência policial à época do fato e comunicação pelo sistema RENAVAM ao Departamento Estadual de Trânsito – DERAN-TO; *Inciso XI com redação determinada pela Lei nº 2.006, de 17/12/2008.
 
-*XI -cuja posse tenha sido injustamente subtraída de seu proprietário, desde que haja registrado a ocorrência policial à época do fato e comunicação pelo sistema RENAVAM ao Departamento Estadual de Trânsito-DETRAN-TO; *Inciso XI com redação determinada pela Lei nº 1.443, de 25/03/2004.
+~~*XI -cuja posse tenha sido injustamente subtraída de seu proprietário, desde que haja registrado a ocorrência policial à época do fato e comunicação pelo sistema RENAVAM ao Departamento Estadual de Trânsito-DETRAN-TO;~~ *Inciso XI com redação determinada pela Lei nº 1.443, de 25/03/2004.
 
-XI - cuja posse tenha sido injustamente subtraída de seu proprietário, desde que haja, à época do fato, registrado a ocorrência policial e comunicado ao Departamento Estadual de Trânsito do Estado do Tocantins - DETRAN;
+~~XI - cuja posse tenha sido injustamente subtraída de seu proprietário, desde que haja, à época do fato, registrado a ocorrência policial e comunicado ao Departamento Estadual de Trânsito do Estado do Tocantins - DETRAN;~~
 
-XII - pertencentes à igreja de qualquer culto, compreendendo somente os veículos vinculados às suas finalidades essenciais; (revogado pela Lei nº 1.506, de 18/11/2004). *XIIIcom quinze anos ou mais de uso, contados a partir do primeiro dia do ano civil seguinte ao de sua fabricação;
+~~XII - pertencentes à igreja de qualquer culto, compreendendo somente os veículos vinculados às suas finalidades essenciais;~~ (revogado pela Lei nº 1.506, de 18/11/2004). ~~*XIIIcom quinze anos ou mais de uso, contados a partir do primeiro dia do ano civil seguinte ao de sua fabricação;~~
 
 *(Inciso XIII com redação determinada pela Lei nº 2.549, de 22/12/2011 e revogado pela Lei nº 3.019, de 30/09/2015)
 
-XIIIcom quinze anos ou mais de uso;
+~~XIIIcom quinze anos ou mais de uso;~~
 
 89
 
 *XIV - ônibus ou microônibus destinado exclusivamente ao transporte de escolares ou turístico de passageiros, desde que credenciado nos órgãos de regulação, controle e fiscalização desses serviços; *Inciso XIV com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-*XIVônibus ou microônibus destinado ao transporte de escolares ou turístico de passageiros, desde que credenciado nos órgãos de regulação, controle e fiscalização desses serviços; *Inciso XIV acrescentado pela Lei nº 1.338, de 16/10/2002.
+~~*XIVônibus ou microônibus destinado ao transporte de escolares ou turístico de passageiros, desde que credenciado nos órgãos de regulação, controle e fiscalização desses serviços;~~ *Inciso XIV acrescentado pela Lei nº 1.338, de 16/10/2002.
 
 *XV - automotor novo, desde que adquirido:
 
-XVautomotor novo, desde que adquirido de estabelecimento fabricante, montador ou revendedor localizado no Estado do Tocantins: Tocantins;
+~~XVautomotor novo, desde que adquirido de estabelecimento fabricante, montador ou revendedor localizado no Estado do~~ Tocantins: ~~Tocantins;~~
 
 *a) de estabelecimento fabricante, montador ou revendedor localizado no Estado do
 
-a) no ano civil de aquisição e no exercício fiscal imediatamente seguinte, quando se tratar de veículo movido a álcool; *b) por empresa, cuja atividade principal seja a locação de veículo sem condutor, atendido o disposto no §7º deste artigo; *Alínea “b”com redação determinada pela Lei nº 2.549, de 22/12/2011.
+~~a) no ano civil de aquisição e no exercício fiscal imediatamente seguinte, quando se tratar de veículo movido a álcool;~~ *b) por empresa, cuja atividade principal seja a locação de veículo sem condutor, atendido o disposto no §7º deste artigo; *Alínea “b”com redação determinada pela Lei nº 2.549, de 22/12/2011.
 
-*b) por empresa com atividade econômica de locação de veículos, observado o disposto no § 7º deste artigo; (NR) *Alínea “b” com redação determinada pela Lei nº 1.744, de 15/12/2006.
+~~*b) por empresa com atividade econômica de locação de veículos, observado o disposto no § 7º deste artigo; (NR) *Alínea “b” com redação determinada pela Lei nº 1.744, de 15/12/2006.~~
 
-*b) por empresa com atividade econômica de locação de veículos; *Alínea “b” com nova redação pela Lei nº 1.570, de 27/04/2005.
+~~*b) por empresa com atividade econômica de locação de veículos; *Alínea “b” com nova redação pela Lei nº 1.570, de 27/04/2005.~~
 
-*c) por frotista, observado o disposto nos §§ 6º e 7º deste artigo. (NR) *(Alínea “c” com redação determinada pela Lei nº 1.744, de 15/12/2006 *Revogado pela Lei nº 2.549, de 22/12/2011)
+~~*c) por frotista, observado o disposto nos §§ 6º e 7º deste artigo. (NR) *(Alínea “c” com redação determinada pela Lei nº 1.744, de 15/12/2006 *Revogado pela Lei nº 2.549, de 22/12/2011)~~
 
-*c) por frotista, observado o § 6º. *Inciso XV com alíneas “a” e “b” acrescentados pela Lei 1.338, de 16/10/2002 e com nova redação pela Lei 1.570, de 27/04/2005.
+~~*c) por frotista, observado o § 6º.~~ *Inciso XV com alíneas “a” e “b” acrescentados pela Lei 1.338, de 16/10/2002 e com nova redação pela Lei 1.570, de 27/04/2005.
 
 *d) de estabelecimento localizado no Estado do Tocantins, fabricante, montador ou revendedor de veículos utilizados no transporte de passageiros ou de cargas.
 
@@ -3218,7 +3220,7 @@ a) no ano civil de aquisição e no exercício fiscal imediatamente seguinte, qu
 
 *XVI – leiloados pelo poder público, quando: *a) apreendidos, a partir do mês da apreensão até o último dia do exercício fiscal da arrematação; *b) oficiais, até o último mês do exercício fiscal da arrematação. *Inciso XVI com redação determinada e alíneas “a” e “b”acrescentados pela Lei nº 3.019, de 30/09/2015.
 
-*XVIapreendidos e leiloados pelo poder público, compreendendo o mês da apreensão ao último mês do exercício fiscal da arrematação, observado o disposto no art. 83-A desta Lei;
+~~*XVIapreendidos e leiloados pelo poder público, compreendendo o mês da apreensão ao último mês do exercício fiscal da arrematação, observado o disposto no art. 83-A desta Lei;~~
 
 *Inciso XVI acrescentado pela Lei nº 2.006, de 17/12/2008.
 
@@ -3236,25 +3238,25 @@ reais);
 
 *XIX – movidos à força motriz elétrica, assim como os híbridos que possuem mais de um motor de propulsão, sendo pelo menos um deles acionado por energia elétrica, no exercício de 2026 e 2027, quando sua aquisição ocorrer por meio de concessionária estabelecida neste Estado. *Inciso XIX com nova redação determinada pela Lei nº 5061, de 1º/07/2026.
 
-*XIX – até 31 de dezembro de 2026, movidos à força motriz elétrica, assim como os híbridos que possuem mais de um motor de propulsão, sendo pelo menos um deles acionado por energia elétrica quando sua aquisição ocorrer por meio de concessionária estabelecida neste Estado. *Inciso XIX acrescentado pela Lei nº 4.903, de 27/11/2025.
+~~*XIX – até 31 de dezembro de 2026, movidos à força motriz elétrica, assim como os híbridos que possuem mais de um motor de propulsão, sendo pelo menos um deles acionado por energia elétrica quando sua aquisição ocorrer por meio de concessionária estabelecida neste Estado. *Inciso XIX acrescentado pela Lei nº 4.903, de 27/11/2025.~~
 
 **§1º** Cessado o motivo ou a condição que lhe der causa, cessa a isenção.
 
-**§ 2º.** A isenção prevista no inciso VI alcança os veículos que, mesmo não tendo sido fabricados ou adaptados especialmente para uso de deficiente físico, sejam dotados de dispositivos que permitam serem por eles conduzidos.(Revogado pela Lei nº 2.681, de 20/12/2012.) *§ 3º. As isenções previstas nos incisos VI a XI, XIV a XVII do caput deste artigo são previamente reconhecidas pela Administração Tributária, conforme ato do Secretário de Estado da Fazenda. *§3º com redação determinada pela Lei nº 3.019, de 30/09/2015. *§3º com redação determinada pela Lei nº 2.006, de 17/12/2008.
+~~**§ 2º.** A isenção prevista no inciso VI alcança os veículos que, mesmo não tendo sido fabricados ou adaptados especialmente para uso de deficiente físico, sejam dotados de dispositivos que permitam serem por eles conduzidos.~~(Revogado pela Lei nº 2.681, de 20/12/2012.) *§ 3º. As isenções previstas nos incisos VI a XI, XIV a XVII do caput deste artigo são previamente reconhecidas pela Administração Tributária, conforme ato do Secretário de Estado da Fazenda. *§3º com redação determinada pela Lei nº 3.019, de 30/09/2015. *§3º com redação determinada pela Lei nº 2.006, de 17/12/2008.
 
-**§ 3º.** As isenções previstas nos incisos VI a XI serão previamente reconhecidas pela administração tributária, por ato do Diretor da Receita. *§ 4º A dispensa de pagamento do IPVA, nas hipóteses dos incisos XI e XVII, se dá a partir do mês seguinte ao da data do evento, observado que: *§4º com redação determinada pela Lei nº 2.006, de 17/12/2008.
+~~**§ 3º.** As isenções previstas nos incisos VI a XI serão previamente reconhecidas pela administração tributária, por ato do Diretor da Receita.~~ *§ 4º A dispensa de pagamento do IPVA, nas hipóteses dos incisos XI e XVII, se dá a partir do mês seguinte ao da data do evento, observado que: *§4º com redação determinada pela Lei nº 2.006, de 17/12/2008.
 
-**§ 4º.** O disposto no inciso XI não se aplica ao período em que o veículo esteve na posse de seu proprietário: *I – a isenção é processada pela Secretaria da Fazenda, independentemente de solicitação, quando da inserção dos dados da ocorrência policial no Cadastro Geral de Veículos do DETRAN/TO;
+~~**§ 4º.** O disposto no inciso XI não se aplica ao período em que o veículo esteve na posse de seu proprietário:~~ *I – a isenção é processada pela Secretaria da Fazenda, independentemente de solicitação, quando da inserção dos dados da ocorrência policial no Cadastro Geral de Veículos do DETRAN/TO;
 
 *Inciso I com redação determinada pela Lei nº 2.006, de 17/12/2008.
 
-I - anterior à sua subtração injusta; *II – cabe pedido de restituição do imposto pago proporcionalmente à razão de um doze avos, contados a partir do mês seguinte à data do evento, desde que haja o prévio reconhecimento da isenção na forma do inciso anterior;
+~~I - anterior à sua subtração injusta;~~ *II – cabe pedido de restituição do imposto pago proporcionalmente à razão de um doze avos, contados a partir do mês seguinte à data do evento, desde que haja o prévio reconhecimento da isenção na forma do inciso anterior;
 
 *Inciso II com redação determinada pela Lei nº 2.006, de 17/12/2008.
 
-II -
+~~II~~ -
 
-posterior à sua recuperação.
+~~posterior à sua recuperação.~~
 
 91
 
@@ -3278,13 +3280,13 @@ posterior à sua recuperação.
 
 *§5º com redação determinada pela Lei nº 2.006, de 17/12/2008.
 
-*§5º. Os documentos necessários à concessão da isenção prevista nos incisos XIV e XV deste artigo são definidos em ato do Secretário da Fazenda. *§5º acrescentado pela Lei nº 1.338, de 16/10/2002.
+~~*§5º. Os documentos necessários à concessão da isenção prevista nos incisos XIV e XV deste artigo são definidos em ato do Secretário da Fazenda. *§5º acrescentado pela Lei nº 1.338, de 16/10/2002.~~
 
-I - I a V, XIII, XVI e XVIII do caput deste artigo são processadas pela -Secretaria da Fazenda, independentemente de solicitação; *(Redação determinada pela Lei nº 4.140, de 22/03/2023). *I – I a V, XIII e XVI do caput deste artigo são processadas pela Secretaria da Fazenda, independentemente de solicitação;
+I - I a V, XIII, XVI e XVIII do caput deste artigo são processadas pela -Secretaria da Fazenda, independentemente de solicitação; *(Redação determinada pela Lei nº 4.140, de 22/03/2023). ~~*I – I a V, XIII e XVI do caput deste artigo são processadas pela Secretaria da Fazenda, independentemente de solicitação;~~
 
 *Inciso I com redação determinada pela Lei nº 2.549, de 22/12/2011.
 
-*I - I a V, XIII e XVI são processadas pela Secretaria da Fazenda, independentemente de solicitação;
+~~*I - I a V, XIII e XVI são processadas pela Secretaria da Fazenda, independentemente de solicitação;~~
 
 *Inciso I acrescentado pela Lei nº 2.006, de 17/12/2008.
 
@@ -3292,11 +3294,11 @@ I - I a V, XIII, XVI e XVIII do caput deste artigo são processadas pela -Secret
 
 *Inciso II com redação determinada pela Lei nº 4.903, de 27/11/2025.
 
-*II - VI a XI, XIV, XV e XVII do caput deste artigo são requeridas conforme ato baixado pelo Secretário de Estado da Fazenda.
+~~*II - VI a XI, XIV, XV e XVII do caput deste artigo são requeridas conforme ato baixado pelo Secretário de Estado da Fazenda.~~
 
 *Inciso II com redação determinada pela Lei nº 2.549, de 22/12/2011.
 
-*II – VI a X, XIV e XV devem ser requeridas na conformidade de ato do Secretário de Estado da Fazenda.
+~~*II – VI a X, XIV e XV devem ser requeridas na conformidade de ato do Secretário de Estado da Fazenda.~~
 
 *Inciso II acrescentado pela Lei nº 2.006, de 17/12/2008.
 
@@ -3304,17 +3306,17 @@ I - I a V, XIII, XVI e XVIII do caput deste artigo são processadas pela -Secret
 
 92
 
-*§ 6º. Para usufruir o benefício previsto no inciso XV, alínea “c”, deste artigo, considera-se frotista a pessoa jurídica que possua no mínimo cinco veículos. (§6º com redação determinada pela Lei nº 1.615, de 07/10/2005 e revogado pela Lei nº 2.549, de 22/12/2011)
+~~*§ 6º. Para usufruir o benefício previsto no inciso XV, alínea “c”, deste artigo, considera-se frotista a pessoa jurídica que possua no mínimo cinco veículos.~~ (§6º com redação determinada pela Lei nº 1.615, de 07/10/2005 e revogado pela Lei nº 2.549, de 22/12/2011)
 
-*§ 6º. Para usufruir do benefício previsto no inciso XV, alínea "c", deste artigo, considera-se frotista a pessoa jurídica com estabelecimento cadastrado no Estado e que possua no mínimo cinco veículos. *§6º acrescentado pela Lei nº 1.570, de 27/04/2005.
+~~*§ 6º. Para usufruir do benefício previsto no inciso XV, alínea "c", deste artigo, considera-se frotista a pessoa jurídica com estabelecimento cadastrado no Estado e que possua no mínimo cinco veículos.~~ *§6º acrescentado pela Lei nº 1.570, de 27/04/2005.
 
 *§ 7º A empresa referida na alínea “b” do inciso XV deste artigo perde o benefício da isenção do IPVA na transferência de propriedade do veículo no mesmo exercício de sua aquisição. *§7º com redação determinada pela Lei nº 2.549, de 22/12/2011.
 
-*§ 7º. As empresas referidas nas alíneas “b” e “c” do inciso XV deste artigo perdem o benefício da isenção do IPVA, na transferência de propriedade do veículo no mesmo exercício de sua aquisição, quando adquirido em outra Unidade da Federação. *§7º acrescentado pela Lei nº 1.744, de 15/12/2006.
+~~*§ 7º. As empresas referidas nas alíneas “b” e “c” do inciso XV deste artigo perdem o benefício da isenção do IPVA, na transferência de propriedade do veículo no mesmo exercício de sua aquisição, quando adquirido em outra Unidade da Federação.~~ *§7º acrescentado pela Lei nº 1.744, de 15/12/2006.
 
 *§ 8º. Não confere ao sujeito passivo, beneficiário das isenções previstas neste artigo, direito à restituição das importâncias pagas antes da concessão do benefício, ressalvado o disposto nos incisos XI, XV e XVII deste artigo. *§8º com redação determinada pela Lei nº 2.549, de 22/12/2011.
 
-*§ 8º. Não confere ao sujeito passivo beneficiário das isenções previstas neste artigo qualquer direito à restituição das importâncias pagas antes da concessão do benefício, ressalvado o disposto nos incisos XI e XVII deste artigo. *§8º acrescentado pela Lei nº 2.006, de 17/12/2008.
+~~*§ 8º. Não confere ao sujeito passivo beneficiário das isenções previstas neste artigo qualquer direito à restituição das importâncias pagas antes da concessão do benefício, ressalvado o disposto nos incisos XI e XVII deste artigo.~~ *§8º acrescentado pela Lei nº 2.006, de 17/12/2008.
 
 *§9º O disposto no inciso XVIII deste artigo não se aplica a valores anteriormente adimplidos ou referentes a exercícios fiscais anteriores.*(Acrescentado pela Lei nº 4.140, de 22/03/2023). Seção IV Da Sujeição Passiva Subseção I Do Contribuinte terrestre.
 
@@ -3352,17 +3354,17 @@ informação cadastral de veículo com o objetivo de eliminar ou reduzir imposto
 
 *§ 2º. A comunicação a que se refere o inciso VI deste artigo desobriga o alienante de responsabilidade relativa a imposto cujo fato gerador ocorra posteriormente a ela, bem como dos acréscimos legais. *§2º acrescentado pela Lei nº 3.019, de 30/09/2015.
 
-*Parágrafo único. A solidariedade prevista neste artigo não comporta benefício de
+~~*Parágrafo único. A solidariedade prevista neste artigo não comporta benefício de~~
 
-ordem. *(Parágrafo único acrescentado pela Lei nº 2.549, de 22/12/2011 e revogado pela Lei nº 3.019, de 30/09/2015) Subseção IV Da Responsabilidade por Substituição
+~~ordem.~~ *(Parágrafo único acrescentado pela Lei nº 2.549, de 22/12/2011 e revogado pela Lei nº 3.019, de 30/09/2015) Subseção IV Da Responsabilidade por Substituição
 
 30/09/2015)
 
-**Art. 75.** É sujeito passivo por substituição tributária o: (Revogado pela Lei nº 3.019, de
+~~**Art. 75.** É sujeito passivo por substituição tributária o:~~ (Revogado pela Lei nº 3.019, de
 
-I devedor fiduciário, no caso de alienação fiduciária em garantia; (Revogado pela Lei nº 3.019, de 30/09/2015) 30/09/2015)
+~~I devedor fiduciário, no caso de alienação fiduciária em garantia;~~ (Revogado pela Lei nº 3.019, de 30/09/2015) 30/09/2015)
 
-II arrendatário, no caso de arrendamento mercantil. (Revogado pela Lei nº 3.019, de Seção V Do Fato Gerador
+~~II arrendatário, no caso de arrendamento mercantil.~~ (Revogado pela Lei nº 3.019, de Seção V Do Fato Gerador
 
 **Art. 76.** Ocorre o fato gerador do IPVA:
 
@@ -3428,29 +3430,29 @@ II – 40% (quarenta por cento), para o exercício de 2029; *Inciso II incluído
 
 III – 30% (trinta por cento), para o exercício de 2030. *Inciso III incluído pela Lei nº 5061, de 1º/07/2026.
 
-**§4º** A base de cálculo prevista no caput deste artigo será reduzida em 30% (trinta por cento) do valor da operação, na aquisição de veículos movidos a motor elétrico, adquiridos através de concessionária estabelecida neste Estado.
+~~**§4º** A base de cálculo prevista no caput deste artigo será reduzida em 30% (trinta por cento) do valor da operação, na aquisição de veículos movidos a motor elétrico, adquiridos através de concessionária estabelecida neste Estado.~~
 
-§ 4°, acrescentado pela Lei n° 4.371, de 08/01/2024.
+~~§ 4°, acrescentado pela Lei n° 4.371, de 08/01/2024.~~
 
 Seção VII Das Alíquotas
 
 **Art. 78.** As alíquotas do IPVA são: *I – 1% (um por cento) para veículos terrestres utilizados no transporte de passageiros e de carga, a seguir indicados. *Inciso I com nova redação determinada pela Le nº 5061, de 1º/07/2026.
 
-*I - 1,25% para veículos terrestres utilizados no transporte de passageiros e de cargas, a seguir relacionados: *Inciso I com redação determinada pela Lei nº 3.036, de 17/11/2015.
+~~*I - 1,25% para veículos terrestres utilizados no transporte de passageiros e de cargas, a seguir relacionados: *Inciso I com redação determinada pela Lei nº 3.036, de 17/11/2015.~~
 
-*I - 2%, para veículos: *Inciso I com redação determinada pela Lei nº 3.019, de 30/09/2015.
+~~*I - 2%, para veículos: *Inciso I com redação determinada pela Lei nº 3.019, de 30/09/2015.~~
 
-I - 1%, para veículos: *a)ônibus;
+~~I - 1%, para veículos:~~ *a)ônibus;
 
 *Alínea “a” com redação determinada pela Lei nº 3.036, de 17/11/2015. *Alínea “a” com redação determinada pela Lei nº 2.006, de 17/12/2008.
 
-a) terrestres utilizados no transporte de passageiros e de cargas excetuadas as camionetas pick-up e furgões; *b) microônibus;
+~~a) terrestres utilizados no transporte de passageiros e de cargas excetuadas as camionetas pick-up e furgões;~~ *b) microônibus;
 
 *Alínea “b” com redação determinada pela Lei nº 3.036, de.17/11/2015.
 
-b)
+~~b~~)
 
-aéreos;
+~~aéreos;~~
 
 96
 
@@ -3458,15 +3460,15 @@ aéreos;
 
 *Alínea “c” com redação determinada pela Lei nº 3.036, de.17/11/2015.
 
-c)
+~~c~~)
 
-aquáticos;
+~~aquáticos;~~
 
-*d) adquiridos e destinados exclusivamente à locação, observado o § 1º deste artigo; *(Alínea “d” com redação determinada pela Lei nº 1.662, de 22/02/2006) *(Revogado pela Lei nº 3.019, de 30/09/2015)
+~~*d) adquiridos e destinados exclusivamente à locação, observado o § 1º deste artigo;~~ *(Alínea “d” com redação determinada pela Lei nº 1.662, de 22/02/2006) *(Revogado pela Lei nº 3.019, de 30/09/2015)
 
-d) adquiridos e destinados exclusivamente à locação, observado o parágrafo único; *Alínea “d”acrescentada pela Lei nº 1.443, de 25/03/2004.
+~~d) adquiridos e destinados exclusivamente à locação, observado o parágrafo único;~~ *Alínea “d”acrescentada pela Lei nº 1.443, de 25/03/2004.
 
-*e) adquiridos por frotista, observado o § 2º deste artigo. (Alínea “e” acrescentada pela Lei nº 1.662, de 22/02/2006 e revogado pela Lei nº 2.549, de 22/12/2011)
+~~*e) adquiridos por frotista, observado o § 2º deste artigo.~~ (Alínea “e” acrescentada pela Lei nº 1.662, de 22/02/2006 e revogado pela Lei nº 2.549, de 22/12/2011)
 
 *f) caminhão trator; *Alínea “f” acrescentada pela Lei nº 3.036, de 17/11/2015.
 
@@ -3478,25 +3480,25 @@ d) adquiridos e destinados exclusivamente à locação, observado o parágrafo �
 
 *b) aquáticos; *Alínea “b” com redação determinada pela Lei nº 3.036, de 17/11/2015.
 
-*II – 4% para os demais veículos. *Inciso II com redação determinada pela Lei nº 3.019, de 30/09/2015.
+~~*II – 4% para os demais veículos.~~ *Inciso II com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-II - 2%, para:
+~~II - 2%, para:~~
 
-a) veículos automóveis de passageiros, camionetas pick-up e furgões equipados com motor de até 100 HP de potência bruta (SEAE);
+~~a) veículos automóveis de passageiros, camionetas pick-up e furgões equipados com motor de até 100 HP de potência bruta (SEAE);~~
 
-b) motocicletas e ciclomotores equipados com motor de até 180 cm3 de cilindrada;
+~~b) motocicletas e ciclomotores equipados com motor de até 180 cm3 de cilindrada;~~
 
-c)
+~~c~~)
 
-veículos automotores não relacionados neste artigo;
+~~veículos automotores não relacionados neste artigo;~~
 
-III -3%, para: ( Revogado pela Lei nº 3.019, de 30/09/2015)
+~~III -3%, para:~~ ( Revogado pela Lei nº 3.019, de 30/09/2015)
 
-a) veículos automóveis de passageiros, camionetas pick-up e furgões equipados com motor acima de 100 HP de potência bruta (SEAE);
+a) ~~veículos automóveis de passageiros, camionetas pick-up e furgões equipados com motor acima de 100 HP de potência bruta (SEAE);~~
 
 *(Revogado pela Lei nº 3.019, de 30/09/2015)
 
-b) motocicletas e ciclomotores equipados com motor acima de 180 cm3 de cilindrada. ( Revogado pela Lei nº 3.019, de 30/09/2015)
+~~b) motocicletas e ciclomotores equipados com motor acima de 180 cm3 de cilindrada.~~ ( Revogado pela Lei nº 3.019, de 30/09/2015)
 
 *IV - 2,5% para: *Inciso IV acrescentado pela Lei nº 3.036, de 17/11/2015.
 
@@ -3530,15 +3532,15 @@ motocicletas e ciclomotores equipados com motor acima de 180 cm3 de cilindrada.
 
 *Alínea “b” acrescentada pela Lei nº 3.036, de 17/11/2015.
 
-*§ 1º. A alíquota prevista no inciso I, alínea “d”, deste artigo, somente é aplicada a veículo destinado à locação quando operado por empresa com ramo de atividade econômica de locação de veículos. (Parágrafo único transformando em §1º pela Lei nº 1.662, de 22/02/2006 e revogado pela Lei nº 3.019, de 30/09/2015)
+~~*§ 1º. A alíquota prevista no inciso I, alínea “d”, deste artigo, somente é aplicada a veículo destinado à locação quando operado por empresa com ramo de atividade econômica de locação de veículos.~~ (Parágrafo único transformando em §1º pela Lei nº 1.662, de 22/02/2006 e revogado pela Lei nº 3.019, de 30/09/2015)
 
-*Parágrafo único. A alíquota prevista no inciso I, alínea “d”, deste artigo, somente é aplicada a veículo destinado à locação quando operado por empresa com ramo de atividade econômica de locação de veículos. (Parágrafo único acrescentado pela Lei nº 1.443, de 25/03/2004 e revogado pela Lei nº 3.019, de 30/09/2015).
+~~*Parágrafo único. A alíquota prevista no inciso I, alínea “d”, deste artigo, somente é aplicada a veículo destinado à locação quando operado por empresa com ramo de atividade econômica de locação de veículos.~~ (Parágrafo único acrescentado pela Lei nº 1.443, de 25/03/2004 e revogado pela Lei nº 3.019, de 30/09/2015).
 
-*§ 2º. Para efeitos desta Lei, considera-se frotista a pessoa jurídica que possua no mínimo cinco veículos. (§2º acrescentado pela Lei nº 1.662, de 22/02/2006 e revogado pela Lei nº 2.549, de 22/12/2011)
+~~*§ 2º. Para efeitos desta Lei, considera-se frotista a pessoa jurídica que possua no mínimo cinco veículos.~~ (§2º acrescentado pela Lei nº 1.662, de 22/02/2006 e revogado pela Lei nº 2.549, de 22/12/2011)
 
 *§3º Para os efeitos da alínea “c” do inciso I deste artigo, entende-se por caminhão o veículo rodoviário com capacidade de carga igual ou superior a 3.500 kg. *§3º com redação determinada pela Lei nº 3.036, de 17/11/2015.
 
-*§ 3º. Para os efeitos do item 3 da alínea “a” do inciso I deste artigo, entende-se por caminhão o veículo rodoviário com capacidade de carga igual ou superior a 3.500 kg. *§3º acrescentado pela Lei nº 2.006, de 17/12/2008.
+~~*§ 3º. Para os efeitos do item 3 da alínea “a” do inciso I deste artigo, entende-se por caminhão o veículo rodoviário com capacidade de carga igual ou superior a 3.500 kg.~~ *§3º acrescentado pela Lei nº 2.006, de 17/12/2008.
 
 *§4º A alíquota prevista no IV, alínea “c”, deste artigo, somente é aplicada a veículo destinado à locação quando operado por empresa com ramo de atividade econômica de locação de veículos. *§4º acrescentado pela Lei nº 3.036, de 17/11/2015.
 
@@ -3552,15 +3554,15 @@ Seção VIII *Do Cadastro, do lançamento, do Pagamento e da Fiscalização *Red
 
 98
 
-t. 79. O lançamento, o local, o prazo e a forma de pagamento do IPVA serão determinados em ato do Secretário de Estado da Fazenda.
+~~t. 79. O lançamento, o local, o prazo e a forma de pagamento do IPVA serão determinados em ato do Secretário de Estado da Fazenda.~~
 
 **Art. 79 com redação determinada pela Lei nº 1.350, de 16/12/2002.
 
-*Parágrafo único. É o Chefe do Poder Executivo autorizado a conceder desconto no valor do IPVA do exercício em que ocorrer o fato gerador, em caso de antecipação do seu pagamento. *Parágrafo único com redação determinada pela Lei nº 1.350, de 16/12/2002.
+~~*Parágrafo único. É o Chefe do Poder Executivo autorizado a conceder desconto no valor do IPVA do exercício em que ocorrer o fato gerador, em caso de antecipação do seu pagamento.~~ *Parágrafo único com redação determinada pela Lei nº 1.350, de 16/12/2002.
 
-**Art. 79.** O local, o prazo e a forma de pagamento do IPVA serão estabelecidos em ato do Secretário da Fazenda.
+~~**Art. 79.** O local, o prazo e a forma de pagamento do IPVA serão estabelecidos em ato do Secretário da Fazenda.~~
 
-**Parágrafo único.** É o Chefe do Poder Executivo autorizado a conceder desconto no valor do IPVA do exercício em que ocorrer o fato gerador, em razão da antecipação de seu pagamento em parcela única. *§ 1º O cadastro de veículos é mantido atualizado: *I – pelo DETRAN/TO, em relação aos veículos rodoviários; *II – pela Secretaria da Fazenda, na forma estabelecida em ato do Secretário de Estado da Fazenda, em relação às embarcações e aeronaves.
+~~**Parágrafo único.** É o Chefe do Poder Executivo autorizado a conceder desconto no valor do IPVA do exercício em que ocorrer o fato gerador, em razão da antecipação de seu pagamento em parcela única.~~ *§ 1º O cadastro de veículos é mantido atualizado: *I – pelo DETRAN/TO, em relação aos veículos rodoviários; *II – pela Secretaria da Fazenda, na forma estabelecida em ato do Secretário de Estado da Fazenda, em relação às embarcações e aeronaves.
 
 *§1º e incisos I e II acrescentados pela Lei nº 2.006, de 17/12/2008.
 
@@ -3572,7 +3574,7 @@ I – a possibilidade de concessão ao licenciamento caso haja a formalização 
 
 II – a hipótese de transferência da propriedade ou da posse do veículo no mesmo município, até o prazo final de pagamento do imposto estipulado no calendário fiscal para o exercício corrente, desde que o imposto dos exercícios anteriores estejam quitados, observado o disposto no §2º do art. 81 desta lei. Inciso II acrescentado pela Lei nº 4.394, de 08/05/2024.
 
-*§ 2º É vedado ao DETRAN/TO o licenciamento ou a transferência de propriedade de veículos automotores, sem a quitação integral do imposto devido nos exercícios anteriores e do exercício corrente, ressalvada a possibilidade de concessão ao licenciamento caso haja a formalização de parcelamento dos débitos do IPVA dos exercícios anteriores ao corrente. *§2º acrescentado pela Lei nº 2.006, de 17/12/2008. *§ 3º É obrigatória à inscrição do contribuinte do IPVA no órgão responsável pelo registro do veículo automotor, devendo o referido órgão fornecer à Secretaria da Fazenda os dados cadastrais relativos aos veículos e seus respectivos proprietários e possuidores a qualquer título. *§2º acrescentado pela Lei nº 2.006, de 17/12/2008.
+~~*§ 2º É vedado ao DETRAN/TO o licenciamento ou a transferência de propriedade de veículos automotores, sem a quitação integral do imposto devido nos exercícios anteriores e do exercício corrente, ressalvada a possibilidade de concessão ao licenciamento caso haja a formalização de parcelamento dos débitos do IPVA dos exercícios anteriores ao corrente. *§2º acrescentado pela Lei nº 2.006, de 17/12/2008.~~ *§ 3º É obrigatória à inscrição do contribuinte do IPVA no órgão responsável pelo registro do veículo automotor, devendo o referido órgão fornecer à Secretaria da Fazenda os dados cadastrais relativos aos veículos e seus respectivos proprietários e possuidores a qualquer título. *§2º acrescentado pela Lei nº 2.006, de 17/12/2008.
 
 *Subseção II *Do Lançamento
 
@@ -3580,47 +3582,47 @@ II – a hipótese de transferência da propriedade ou da posse do veículo no m
 
 *Art. 79-A O lançamento do IPVA para veículo usado é realizado de ofício e anualmente. *Art. 79-A com redação determinada pela Lei nº 3.019, de 30/09/2015
 
-*Art. 79-A O lançamento do IPVA para veículo usado é realizado de ofício e anualmente, conforme modelo estabelecido em ato do Secretário de Estado da Fazenda. *Art. 79-A com redação determinada pela Lei nº 2.549, de 22/12/2011
+~~*Art. 79-A O lançamento do IPVA para veículo usado é realizado de ofício e anualmente, conforme modelo estabelecido em ato do Secretário de Estado da Fazenda.~~ *Art. 79-A com redação determinada pela Lei nº 2.549, de 22/12/2011
 
 99
 
-*Art. 79-A. O lançamento do IPVA dá-se de ofício e anualmente, na forma de ato do Secretário de Estado da Fazenda. *Parágrafo único. É o Chefe do Poder Executivo autorizado a conceder desconto no valor do IPVA do exercício em que ocorrer o fato gerador, em caso de antecipação do seu pagamento. *Art. 79-A e Parágrafo único acrescentados pela Lei nº 2.006, de 17/12/2008.
+~~*Art. 79-A. O lançamento do IPVA dá-se de ofício e anualmente, na forma de ato do Secretário de Estado da Fazenda. *Parágrafo único. É o Chefe do Poder Executivo autorizado a conceder desconto no valor do IPVA do exercício em que ocorrer o fato gerador, em caso de antecipação do seu pagamento.~~ *Art. 79-A e Parágrafo único acrescentados pela Lei nº 2.006, de 17/12/2008.
 
 *§ 1º O procedimento administrativo tributário referente ao IPVA iniciar-se-á com a notificação do lançamento ou por meio do auto de infração. *§1º com redação determinada pela Lei nº 3.019, de 30/09/2015
 
-*§ 1º O lançamento do IPVA de que trata este artigo é emitido pela Diretoria de Fiscalização e contém, no mínimo: *a) a identificação do sujeito passivo;
+~~*§ 1º O lançamento do IPVA de que trata este artigo é emitido pela Diretoria de Fiscalização e contém, no mínimo: *a) a identificação do sujeito passivo;~~
 
 *Alínea “a” acrescentada pela Lei nº 2.549, de 22/12/2011 e revogada pela Lei nº 3.019, de 30/09/2015.
 
-*b) a identificação do veículo;
+~~*b) a identificação do veículo;~~
 
 *Alínea “b” acrescentada pela Lei nº 2.549, de 22/12/2011 e revogada pela Lei nº 3.019, de 30/09/2015.
 
-*c) o valor da base de cálculo, da alíquota e do imposto devido;
+~~*c) o valor da base de cálculo, da alíquota e do imposto devido;~~
 
 *Alínea “c” acrescentada pela Lei nº 2.549, de 22/12/2011 e revogada pela Lei nº 3.019, de 30/09/2015.
 
-*d) a data para recolhimento;
+~~*d) a data para recolhimento;~~
 
 *Alínea “d” acrescentada pela Lei nº 2.549, de 22/12/2011 e revogada pela Lei nº 3.019, de 30/09/2015.
 
-*e) a intimação para pagamento ou impugnação;
+~~*e) a intimação para pagamento ou impugnação;~~
 
 *Alínea “d” acrescentada pela Lei nº 2.549, de 22/12/2011 e revogada pela Lei nº 3.019, de 30/09/2015.
 
-*f) a indicação do órgão e da autoridade administrativa que o emitiu.
+~~*f) a indicação do órgão e da autoridade administrativa que o emitiu.~~
 
 *Alínea “d” acrescentada pela Lei nº 2.549, de 22/12/2011 e revogada pela Lei nº 3.019, de 30/09/2015.
 
 *§2º A notificação de lançamento contém, no mínimo: *I - a identificação do sujeito passivo; *II - a identificação do veículo; *III - o valor da base de cálculo, da alíquota e do imposto devido; *IV - a forma como o débito fiscal pode ser recolhido; *VI - a intimação para recolhimento do valor devido ou impugnação; *VII - a repartição fiscal e a autoridade que deve ser dirigida eventual impugnação; *VIIIa identificação do agente do fisco responsável pelo ato; *§2º com redação determinada pela Lei nº 3.019, de 30/09/2015
 
-**§ 2º** É o Chefe do Poder Executivo autorizado a conceder desconto no valor do IPVA do exercício em que ocorrer o fato gerador, em caso de antecipação do pagamento. *§2º acrescentado pela Lei nº 2.549, de 22/12/2011
+~~**§ 2º** É o Chefe do Poder Executivo autorizado a conceder desconto no valor do IPVA do exercício em que ocorrer o fato gerador, em caso de antecipação do pagamento.~~ *§2º acrescentado pela Lei nº 2.549, de 22/12/2011
 
 *§3º A notificação de lançamento é efetuada por um dos seguintes meios: *I - publicação no Diário Oficial; *II - por meio eletrônico; *III - pessoalmente, mediante ciência para demonstrar seu recebimento pelo contribuinte, responsável ou mandatário;
 
 100
 
-*IV - mediante envio de carta registrada ao sujeito passivo, para o endereço constante no Cadastro de Contribuintes do IPVA ou de seu domicílio, que tenha sido identificado pela Secretaria da Fazenda por qualquer meio. *§3º Cumpre ao Secretário de Estado da Fazenda fixar os demais procedimentos relativos ao lançamento do crédito tributário do IPVA. (NR) *§3º acrescentado pela Lei nº 2.549, de 22/12/2011
+*IV - mediante envio de carta registrada ao sujeito passivo, para o endereço constante no Cadastro de Contribuintes do IPVA ou de seu domicílio, que tenha sido identificado pela Secretaria da Fazenda por qualquer meio. ~~*§3º Cumpre ao Secretário de Estado da Fazenda fixar os demais procedimentos relativos ao lançamento do crédito tributário do IPVA. (NR)~~ *§3º acrescentado pela Lei nº 2.549, de 22/12/2011
 
 *§4º Os meios de notificação de lançamento previstos neste artigo não estão sujeitos à ordem de preferência. *§4º acrescentado pela Lei nº 3.019, de 30/09/2015
 
@@ -3646,7 +3648,7 @@ eletrônico.
 
 101
 
-*I – na hipótese dos incisos I a IV do art. 77 desta Lei, no prazo de até 30 dias contados da data do evento; *II – na hipótese do inciso V do artigo 77 desta Lei, nas datas fixadas em ato do Secretário de Estado da Fazenda; *III – na hipótese do inciso VI do art. 77 desta Lei, 30 dias contados da data da recuperação do veículo. *§ 1º Ato do Secretário de Estado da Fazenda fixa o local, a forma e o calendário fiscal de pagamento do IPVA, devendo o recolhimento ser efetuado junto à rede bancária autorizada pela Secretaria da Fazenda; *§ 2º O não pagamento do IPVA no prazo legal implica na exigência de multa, correção monetária e juros de mora, nos termos desta Lei. *§2º-A. Não haverá recolhimento, retenção ou apreensão do veículo pela identificação do não pagamento do IPVA, exceto se existir outra hipótese de recolhimento ou retenção prevista na Lei Federal nº 9.503/97 ou em Lei Estadual vigente. *§2º-A acrescentado pela Lei nº 3.361, de 4/04/2018. *§ 3º Na hipótese de parcelamento do IPVA de exercícios anteriores juntamente com o IPVA do exercício de ocorrência do fator gerador, o pagamento da primeira parcela dá direito ao proprietário do veículo ou ao responsável, de requerer junto ao DETRAN/TO a liberação do Certificado de Registro e Licenciamento do Veículo – CRLV, referente ao exercício anterior, para a circulação do veículo até a quitação da última parcela, exigida para a liberação do licenciamento do exercício corrente. *§ 4º No caso de ocorrer pagamento indevido do IPVA, o valor recolhido a maior pode ser compensado com outros débitos do IPVA do mesmo veículo, ou sua restituição solicitada na forma prevista na legislação tributária estadual. *§ 5º Os débitos do IPVA de exercícios anteriores ao corrente, são inscritos em dívida ativa caso não sejam quitados até a data do vencimento previsto no calendário fiscal de que trata o § 1º deste artigo. *§5º com redação determinada pela Lei nº 2.253, de 16/12/2009. *§ 5º Os débitos do IPVA de exercícios anteriores ao corrente, são inscritos em dívida ativa caso não sejam quitados até o último dia útil deste mesmo exercício. *§ 6º Ficam suspensas, com vistas a ajuizamento, as inscrições em Dívida Ativa dos débitos do IPVA, cujos montantes atualizados e devidos pelo contribuinte não excedam a R$ 100,00, observando o prazo prescricional. *Art. 79-B e §§ 1º a 6º acrescentados pela Lei nº 2.006, de 17/12/2008.
+*I – na hipótese dos incisos I a IV do art. 77 desta Lei, no prazo de até 30 dias contados da data do evento; *II – na hipótese do inciso V do artigo 77 desta Lei, nas datas fixadas em ato do Secretário de Estado da Fazenda; *III – na hipótese do inciso VI do art. 77 desta Lei, 30 dias contados da data da recuperação do veículo. *§ 1º Ato do Secretário de Estado da Fazenda fixa o local, a forma e o calendário fiscal de pagamento do IPVA, devendo o recolhimento ser efetuado junto à rede bancária autorizada pela Secretaria da Fazenda; *§ 2º O não pagamento do IPVA no prazo legal implica na exigência de multa, correção monetária e juros de mora, nos termos desta Lei. *§2º-A. Não haverá recolhimento, retenção ou apreensão do veículo pela identificação do não pagamento do IPVA, exceto se existir outra hipótese de recolhimento ou retenção prevista na Lei Federal nº 9.503/97 ou em Lei Estadual vigente. *§2º-A acrescentado pela Lei nº 3.361, de 4/04/2018. *§ 3º Na hipótese de parcelamento do IPVA de exercícios anteriores juntamente com o IPVA do exercício de ocorrência do fator gerador, o pagamento da primeira parcela dá direito ao proprietário do veículo ou ao responsável, de requerer junto ao DETRAN/TO a liberação do Certificado de Registro e Licenciamento do Veículo – CRLV, referente ao exercício anterior, para a circulação do veículo até a quitação da última parcela, exigida para a liberação do licenciamento do exercício corrente. *§ 4º No caso de ocorrer pagamento indevido do IPVA, o valor recolhido a maior pode ser compensado com outros débitos do IPVA do mesmo veículo, ou sua restituição solicitada na forma prevista na legislação tributária estadual. *§ 5º Os débitos do IPVA de exercícios anteriores ao corrente, são inscritos em dívida ativa caso não sejam quitados até a data do vencimento previsto no calendário fiscal de que trata o § 1º deste artigo. *§5º com redação determinada pela Lei nº 2.253, de 16/12/2009. ~~*§ 5º Os débitos do IPVA de exercícios anteriores ao corrente, são inscritos em dívida ativa caso não sejam quitados até o último dia útil deste mesmo exercício.~~ *§ 6º Ficam suspensas, com vistas a ajuizamento, as inscrições em Dívida Ativa dos débitos do IPVA, cujos montantes atualizados e devidos pelo contribuinte não excedam a R$ 100,00, observando o prazo prescricional. *Art. 79-B e §§ 1º a 6º acrescentados pela Lei nº 2.006, de 17/12/2008.
 
 **Art. 80.** O valor do IPVA compreende tantos doze avos do seu valor quantos forem os meses faltantes para o término do ano civil, incluindo-se o mês da ocorrência do evento, nas seguintes situações:
 
@@ -3676,15 +3678,15 @@ VI - restabelecimento da propriedade ou posse, quando injustamente subtraída.
 
 **§2°** acrescentado pela Lei n° 4.394, de 08/05/2024.
 
-**Art. 81.** O IPVA deve ser recolhido na data em que ocorrer a alienação, a transferência da propriedade ou da posse de veículo.
+~~**Art. 81.** O IPVA deve ser recolhido na data em que ocorrer a alienação, a transferência da propriedade ou da posse de veículo.~~
 
-**Art. 81** com redação determinada pela Lei nº 1.770, de 14/03/2007.
+~~**Art. 81** com redação determinada pela Lei nº 1.770, de 14/03/2007.~~
 
-**Art. 81.** Na transferência da propriedade ou da posse de veículo o IPVA será recolhido na data da realização do ato. Art 81 com redação determinada pela Lei nº 1.304, de 06/03/2002.
+~~**Art. 81.** Na transferência da propriedade ou da posse de veículo o IPVA será recolhido na data da realização do ato. Art 81 com redação determinada pela Lei nº 1.304, de 06/03/2002.~~
 
-**Art. 81.** Na alienação ou transferência da propriedade ou da posse de veículo o IPVA será recolhido na data da realização do ato.
+~~**Art. 81.** Na alienação ou transferência da propriedade ou da posse de veículo o IPVA será recolhido na data da realização do ato.~~
 
-**Parágrafo único.** O disposto neste artigo não se aplica às transferências realizadas entre pessoas domiciliadas no mesmo município.
+~~**Parágrafo único.** O disposto neste artigo não se aplica às transferências realizadas entre pessoas domiciliadas no mesmo município.~~
 
 **Parágrafo único** acrescentado pela Lei nº 1.304, de 06/03/2002.
 
@@ -3708,9 +3710,9 @@ Seção IX Das Infrações e das Penalidades *Art. 82. As infrações relacionad
 
 *c) 25% do valor do imposto, em exercício seguinte; *Alínea “c” acrescentada pela Lei nº 2.640, de 24/10/2012.
 
-*II - de 50% do valor do imposto devido, quando não pago no prazo estabelecido pelo calendário fiscal anual previsto em ato do Secretário da Fazenda; *Inciso II com redação determinada pela Lei nº 2.253, de 16/12/2009.
+~~*II - de 50% do valor do imposto devido, quando não pago no prazo estabelecido pelo calendário fiscal anual previsto em ato do Secretário da Fazenda;~~ *Inciso II com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-*III - de 100% do valor do imposto devido, quando iniciado procedimento fiscal ou policial de trânsito;
+~~*III - de 100% do valor do imposto devido, quando iniciado procedimento fiscal ou policial de trânsito;~~
 
 *(Inciso III acrescentado pela Lei nº 2.253, de 16/12/2009 *Revogado pela Lei nº 2.640, de 24/10/2012)
 
@@ -3728,11 +3730,11 @@ Seção IX Das Infrações e das Penalidades *Art. 82. As infrações relacionad
 
 *Parágrafo único. São aplicadas em dobro as multas previstas nas alíneas a, b e c do inciso II deste artigo quando iniciado procedimento fiscal ou policial de trânsito. *Parágrafo único acrescentado pela Lei nº 2.640, de 24/10/2012.
 
-**Art. 82.** As infrações relacionadas ao IPVA são punidas com multa de cinqüenta por cento do valor do imposto devido, quando: trânsito;
+~~**Art. 82.** As infrações relacionadas ao IPVA são punidas com multa de cinqüenta por cento do valor do imposto devido, quando:~~ trânsito;
 
-I - não pago no prazo legal e após o início de procedimento fiscal ou policial de
+~~I - não pago no prazo legal e após o início de procedimento fiscal ou policial de~~
 
-II - o sujeito passivo utilizar-se de documento adulterado, falso ou indevido, com o propósito de tentar comprovar regularidade tributária.
+~~II - o sujeito passivo utilizar-se de documento adulterado, falso ou indevido, com o propósito de tentar comprovar regularidade tributária.~~
 
 104
 
@@ -3744,7 +3746,7 @@ II - o sujeito passivo utilizar-se de documento adulterado, falso ou indevido, c
 
 *Parágrafo único com redação determinada pela Lei nº 3.019, de 30/09/2015
 
-*Parágrafo único. Do produto apurado na venda, quitados os débitos e as despesas previstas no inciso I deste artigo, restando saldo, o mesmo deve ser recolhido à instituição financeira indicada pela pessoa que figurar no registro como proprietária do veículo quando da realização do leilão, ou de seu representante legal, na forma da lei. *Artigo 83-A, incisos e parágrafo único acrescentados pela Lei nº 2.006, de 17/12/2008.
+~~*Parágrafo único. Do produto apurado na venda, quitados os débitos e as despesas previstas no inciso I deste artigo, restando saldo, o mesmo deve ser recolhido à instituição financeira indicada pela pessoa que figurar no registro como proprietária do veículo quando da realização do leilão, ou de seu representante legal, na forma da lei.~~ *Artigo 83-A, incisos e parágrafo único acrescentados pela Lei nº 2.006, de 17/12/2008.
 
 *Art. 83-B. O contribuinte ou o responsável deve manter arquivados, pelo prazo de cinco anos, contados do primeiro dia do exercício seguinte àquele em que ocorreu o fato gerador, os comprovantes de pagamento do imposto. *Art. 83-B acrescentado pela Lei nº 2.006, de 17/12/2008.
 
@@ -3760,7 +3762,7 @@ pagamento do imposto, para fins de comprovação de sua quitação, quando solic
 
 CAPÍTULO IV Da Taxa Judiciária - TXJ Seção I Da Incidência *Art. 84. A Taxa JudiciáriaTXJ incide sobre o valor das ações nas causas cíveis e atos judiciais previstos no Anexo III, excluídos os serviços notariais e registrais. * Art. 84 com redação determinada pela Lei nº 2.828, de 12/03/2014.
 
-**Art. 84.** A Taxa Judiciária - TXJ incide sobre o valor das ações nas causas cíveis e atos judiciais e extrajudiciais previstos no anexo III. *§ 1º. A Taxa Judiciária incide sobre os serviços de atuação dos magistrados, e dos membros do Ministério Público, em qualquer procedimento judicial, e é devida, conforme o caso, por aqueles que recorrerem à Justiça Estadual, perante qualquer Juízo ou Tribunal. *§1º acrescentado pela Lei nº 2.006, de 17/12/2008.
+~~**Art. 84.** A Taxa Judiciária - TXJ incide sobre o valor das ações nas causas cíveis e atos judiciais e extrajudiciais previstos no anexo III.~~ *§ 1º. A Taxa Judiciária incide sobre os serviços de atuação dos magistrados, e dos membros do Ministério Público, em qualquer procedimento judicial, e é devida, conforme o caso, por aqueles que recorrerem à Justiça Estadual, perante qualquer Juízo ou Tribunal. *§1º acrescentado pela Lei nº 2.006, de 17/12/2008.
 
 *§2º Consideram-se ações autônomas, obrigando aqueles que as promoverem ao pagamento da taxa correspondente a: *a) reconvenção; *b) intervenção de terceiros, inclusive oposição; *c) habilitações incidentes; *d) processos acessórios, inclusive embargos de terceiros; *e) habilitações de crédito nos processos de falência ou concordata; *f) embargos do devedor.
 
@@ -3906,17 +3908,17 @@ nos processos em que não se questione sobre valores;
 
 **Art. 91.** O pagamento da taxa judiciária (TXJ) devida nas ações judiciais propostas no Poder Judiciário poderá ser efetuado em até 08 (oito) parcelas iguais, mensais e sucessivas sujeitas à correção monetária a partir da segunda prestação, respeitado o valor mínimo de R$ 100,00 (cem reais) por parcela. *“caput” do art. 91 com redação determinada pela Lei nº 4.646, de 17/01/2025.
 
-**Art. 91.** O pagamento da TXJ devida nas causas que se processarem em juízo poderá ser efetuado em duas parcelas de igual valor, sendo a:
+~~**Art. 91.** O pagamento da TXJ devida nas causas que se processarem em juízo poderá ser efetuado em duas parcelas de igual valor, sendo a:~~
 
-I - primeira no momento do ajuizamento da ação; *Inciso “I” revogado pela Lei nº 4.646, de 17/01/2025.
+~~I - primeira no momento do ajuizamento da ação;~~ *Inciso “I” revogado pela Lei nº 4.646, de 17/01/2025.
 
-II - segunda na conclusão dos autos para prolatação da sentença, definitiva ou terminativa do processo em primeira instância.
+~~II - segunda na conclusão dos autos para prolatação da sentença, definitiva ou terminativa do processo em primeira instância.~~
 
 *Inciso “II” revogado pela Lei nº 4.646, de 17/01/2025.
 
 *§1º Havendo modificação, para maior, do valor da causa, o pagamento da diferença da TXJ deve ser efetuado dentro do prazo de até cinco dias, contados a partir da data da decisão. *Parágrafo único transformado em §1º pela Lei nº 2.006, de 17/12/2008.
 
-**Parágrafo único.** Havendo modificação, para maior, do valor da causa, o pagamento da diferença da TXJ será efetuado dentro do prazo de até cinco dias, contados a partir da data da decisão.
+~~**Parágrafo único.** Havendo modificação, para maior, do valor da causa, o pagamento da diferença da TXJ será efetuado dentro do prazo de até cinco dias, contados a partir da data da decisão.~~
 
 §1º-A O número de parcelas previsto no caput deste artigo será definido pelo magistrado de acordo com a capacidade econômica do beneficiário e o valor da taxa judiciária a ser paga da seguinte forma: *”§1º-A” acrescentado pela Lei nº 4.646, de 17/01/2025.
 
@@ -3990,7 +3992,7 @@ VI - atos praticados para fins eleitorais e militares;
 
 VII - atos praticados em favor de entidades filantrópicas; *VIIIatos e qualquer documento solicitado às repartições estaduais, para instauração de processo de defesa ou de interesse ou direito imediato do Estado e do Município; *Inciso VIII com redação determinada pela Lei nº 1.418, de 28/11/2003.
 
-VIIIatos e qualquer documento solicitado às repartições estaduais, para instauração de processo de defesa ou de interesse ou direito imediato do Estado;
+~~VIIIatos e qualquer documento solicitado às repartições estaduais, para instauração de processo de defesa ou de interesse ou direito imediato do Estado;~~
 
 IX - atos e documentos relacionados com pessoas reconhecidamente pobres. *X - atos de emissão de nota fiscal avulsa relativos às operações com arroz, feijão, milho, farinha de mandioca, rapadura e hortifrutigranjeiros, quando adquiridos pelas Associações de Apoio às Escolas, dos pequenos produtores, observado o Parágrafo único deste artigo. *Inciso X acrescentado pela Lei nº 1.662, de 22/02/2006.
 
@@ -4016,35 +4018,35 @@ Seção III Do Contribuinte
 
 CAPÍTULO VI Da Taxa Florestal – TXF Seção I Da Incidência e do Fato Gerador
 
-**Art. 95.** Constitui fato gerador da Taxa Florestal – TXF o exercício do poder de polícia atribuído por lei ao Instituto Natureza do Tocantins – NATURATINS constante do anexo V a esta Lei. (Revogado pela Lei nº 3.019, de 30/09/2015)
+~~**Art. 95.** Constitui fato gerador da Taxa Florestal – TXF o exercício do poder de polícia atribuído por lei ao Instituto Natureza do Tocantins – NATURATINS constante do anexo V a esta Lei.~~ (Revogado pela Lei nº 3.019, de 30/09/2015)
 
 Seção II Dos Contribuintes
 
-**Art. 96.** São contribuintes da TXF os produtores rurais e extratores, pessoas naturais ou jurídicas, que exerçam atividades de industrialização, transformação, armazenagem, comercialização e consumo de produtos e subprodutos de origem florestal. . (Revogado pela Lei nº 3.019, de 30/09/2015)
+~~**Art. 96.** São contribuintes da TXF os produtores rurais e extratores, pessoas naturais ou jurídicas, que exerçam atividades de industrialização, transformação, armazenagem, comercialização e consumo de produtos e subprodutos de origem florestal.~~ . (Revogado pela Lei nº 3.019, de 30/09/2015)
 
-**Parágrafo único.** Para os fins desta Lei consideram-se:
+~~**Parágrafo único.** Para os fins desta Lei consideram-se:~~
 
 (Revogado pela Lei nº 3.019, de 30/09/2015)
 
-I produtos florestais a lenha, a madeira, as raízes ou tubérculos, as cascas, as folhas, os frutos, as resinas, a seiva, as sementes, as amêndoas, os óleos vegetais de origem silvestre e quaisquer outros produtos extraídos ou destacados de espécies florestais; (Revogado pela Lei nº 3.019, de 30/09/2015)
+~~I produtos florestais a lenha, a madeira, as raízes ou tubérculos, as cascas, as folhas, os frutos, as resinas, a seiva, as sementes, as amêndoas, os óleos vegetais de origem silvestre e quaisquer outros produtos extraídos ou destacados de espécies florestais;~~ (Revogado pela Lei nº 3.019, de 30/09/2015)
 
-II subprodutos florestais o carvão vegetal e quaisquer outros resultantes da transformação de algum produto vegetal por interferência do homem ou ação de agentes naturais. (Revogado pela Lei nº 3.019, de 30/09/2015)
+~~II subprodutos florestais o carvão vegetal e quaisquer outros resultantes da transformação de algum produto vegetal por interferência do homem ou ação de agentes naturais.~~ (Revogado pela Lei nº 3.019, de 30/09/2015)
 
 Seção III Dos Responsáveis
 
-**Art. 97.** São responsáveis solidários pela TXF: (Revogado pela Lei nº 3.019, de 30/09/2015)
+~~**Art. 97.** São responsáveis solidários pela TXF:~~ (Revogado pela Lei nº 3.019, de 30/09/2015)
 
 Estado;
 
-I - a indústria que utilize como combustível lenha ou carvão vegetal extraído no
+~~I - a indústria que utilize como combustível lenha ou carvão vegetal extraído no~~
 
 (Revogado pela Lei nº 3.019, de 30/09/2015)
 
-II - o laboratório, a drogaria ou indústria química que utilize, de qualquer forma, espécies vegetais no preparo de medicamentos, essências, óleos, extratos ou perfumaria;
+~~II - o laboratório, a drogaria ou indústria química que utilize, de qualquer forma, espécies vegetais no preparo de medicamentos, essências, óleos, extratos ou perfumaria;~~
 
 (Revogado pela Lei nº 3.019, de 30/09/2015)
 
-III - qualquer indústria de aproveitamento de produtos vegetais que utilize madeira bruta ou beneficiada.
+~~III - qualquer indústria de aproveitamento de produtos vegetais que utilize madeira bruta ou beneficiada.~~
 
 (Revogado pela Lei nº 3.019, de 30/09/2015)
 
@@ -4052,35 +4054,35 @@ III - qualquer indústria de aproveitamento de produtos vegetais que utilize mad
 
 Seção IV Do Recolhimento
 
-**Art. 98.** A TXF será recolhida na rede bancária autorizada por intermédio de documento de arrecadação aprovado em ato do Secretário da Fazenda:
+~~**Art. 98.** A TXF será recolhida na rede bancária autorizada por intermédio de documento de arrecadação aprovado em ato do Secretário da Fazenda:~~
 
 (Revogado pela Lei nº 3.019, de 30/09/2015)
 
-I até o décimo quinto dia do mês subseqüente, para os contribuintes deste Estado que estejam autorizados a emitir notas fiscais;
+~~I até o décimo quinto dia do mês subseqüente, para os contribuintes deste Estado que estejam autorizados a emitir notas fiscais;~~
 
 (Revogado pela Lei nº 3.019, de 30/09/2015)
 
-II no ato da emissão da nota fiscal, nos demais casos.
+~~II no ato da emissão da nota fiscal, nos demais casos.~~
 
 (Revogado pela Lei nº 3.019, de 30/09/2015)
 
-**Art. 99.** Os valores da TXF poderão ser reduzidos em cinqüenta por cento se a origem do produto estiver vinculada a complexos ou atividades de reposição florestal.
+~~**Art. 99.** Os valores da TXF poderão ser reduzidos em cinqüenta por cento se a origem do produto estiver vinculada a complexos ou atividades de reposição florestal.~~
 
 (Revogado pela Lei nº 3.019, de 30/09/2015)
 
-**Parágrafo único.** A redução de que trata este artigo terá por base laudo técnico expedido pelo NATURATINS.
+~~**Parágrafo único.** A redução de que trata este artigo terá por base laudo técnico expedido pelo NATURATINS.~~
 
 (Revogado pela Lei nº 3.019, de 30/09/2015)
 
 Seção V Das Infrações e Penalidades
 
-**Art. 100.** A falta de recolhimento da TXF nos termos fixados no artigo anterior sujeita o contribuinte ou responsável ao pagamento de juros de mora e multa de cinqüenta por cento calculados na forma da legislação tributária. (Revogado pela Lei nº 3.019, de 30/09/2015)
+~~**Art. 100.** A falta de recolhimento da TXF nos termos fixados no artigo anterior sujeita o contribuinte ou responsável ao pagamento de juros de mora e multa de cinqüenta por cento calculados na forma da legislação tributária.~~ (Revogado pela Lei nº 3.019, de 30/09/2015)
 
 Seção VI Do Controle e Fiscalização
 
-**Art. 101.** A TXF destina-se a cobrir despesas decorrentes do exercício de administração, fiscalização e do poder de polícia do NATURATINS, na forma da lei. (Revogado pela Lei nº 3.019, de 30/09/2015)
+~~**Art. 101.** A TXF destina-se a cobrir despesas decorrentes do exercício de administração, fiscalização e do poder de polícia do NATURATINS, na forma da lei.~~ (Revogado pela Lei nº 3.019, de 30/09/2015)
 
-**Art. 102.** Os mecanismos de arrecadação e controle do trânsito dos produtos e subprodutos sujeitos ao pagamento da TXF serão definidos em regulamento. (Revogado pela Lei nº 3.019, de 30/09/2015)
+~~**Art. 102.** Os mecanismos de arrecadação e controle do trânsito dos produtos e subprodutos sujeitos ao pagamento da TXF serão definidos em regulamento.~~ (Revogado pela Lei nº 3.019, de 30/09/2015)
 
 *CAPÍTULO VI-A *Das Taxas para Emissão dos Atos Administrativos de Licenciamento, Autorização e Concessão Ambiental, de Competência do Instituto Natureza do Tocantins – NATURATINS *Capítulo VI-A acrescentado pela Lei nº 2.253, de 16/12/2009.
 
@@ -4094,41 +4096,41 @@ Seção VI Do Controle e Fiscalização
 
 *Art. 102-B. Para fins do disposto neste Capítulo, considera-se: *I - Agenda Verde – o conjunto dos procedimentos relativos ao cadastro ambiental rural e implementação do Programa de Regularização Ambiental, à execução do ordenamento florestal, controle dos produtos e subprodutos florestais e da reposição florestal obrigatória; *Inciso I com redação determinada pela Lei nº 3.019, de 30/09/2015
 
-*I - Agenda Verde - o conjunto dos procedimentos relativos à execução do ordenamento florestal, controle dos produtos e subprodutos florestais e da reposição florestal obrigatória; *II - Agenda Azul - o conjunto dos procedimentos relativos à autorização do direito de utilizar os recursos hídricos superficiais e subterrâneos e de neles intervir; *III - Agenda Marrom - o conjunto dos procedimentos relativos à execução do licenciamento ambiental das atividades e dos empreendimentos considerados efetiva ou potencialmente poluidores; *IV - Estudos Ambientais - os instrumentos apresentados como subsídio para a análise dos requerimentos dos atos administrativos pertinentes ao licenciamento ambiental; *V - Condicionante - a condição específica atribuída durante o procedimento de licenciamento ambiental que valida os atos administrativos; *VI - Vistoria - visita técnica ao empreendimento objetivando verificar a concordância da realidade em campo com as informações prestadas nos autos; *VII - Vistoria Adicional - aquela motivada por incorreções constantes dos estudos ambientais apresentados; *VIII - Organismos Hidróbios - os seres vivos que passam pelo menos uma fase do ciclo de vida em ambiente aquático. *Seção II *Dos Atos Administrativos *Seção II acrescentada pela Lei nº 2.253, de 16/12/2009.
+~~*I - Agenda Verde - o conjunto dos procedimentos relativos à execução do ordenamento florestal, controle dos produtos e subprodutos florestais e da reposição florestal obrigatória;~~ *II - Agenda Azul - o conjunto dos procedimentos relativos à autorização do direito de utilizar os recursos hídricos superficiais e subterrâneos e de neles intervir; *III - Agenda Marrom - o conjunto dos procedimentos relativos à execução do licenciamento ambiental das atividades e dos empreendimentos considerados efetiva ou potencialmente poluidores; *IV - Estudos Ambientais - os instrumentos apresentados como subsídio para a análise dos requerimentos dos atos administrativos pertinentes ao licenciamento ambiental; *V - Condicionante - a condição específica atribuída durante o procedimento de licenciamento ambiental que valida os atos administrativos; *VI - Vistoria - visita técnica ao empreendimento objetivando verificar a concordância da realidade em campo com as informações prestadas nos autos; *VII - Vistoria Adicional - aquela motivada por incorreções constantes dos estudos ambientais apresentados; *VIII - Organismos Hidróbios - os seres vivos que passam pelo menos uma fase do ciclo de vida em ambiente aquático. *Seção II *Dos Atos Administrativos *Seção II acrescentada pela Lei nº 2.253, de 16/12/2009.
 
 *Art. 102-C. O NATURATINS, no âmbito dos processos administrativos para licenciamento ambiental, expedirá os seguintes atos: *Art. 102-B e incisos de I a VIII acrescentados pela Lei nº 2.253, de 16/12/2009. *Art. 102-C acrescentado pela Lei nº 2.253, de 16/12/2009.
 
 *I - Certificado do Cadastro Ambiental Rural – CCAR, destina-se a cadastrar e controlar as informações dos imóveis rurais, referentes a seu perímetro e localização, aos remanescentes de vegetação nativa, às áreas de interesse social, às áreas de utilidade pública, às Áreas de Preservação Permanente, às Áreas de Uso Restrito, às áreas consolidadas e às Reservas Legais, nos termos do art. 29 da Lei Federal 12.651, de 25 de maio de 2012; *Inciso I com redação determinada pela Lei nº 3.019, de 30/09/2015. *Inciso I com redação determinada pela Lei nº 2.713, de 9/05/2013.
 
-*I - Certificado de Regularidade Florestal – CRF, atesta a regularização da propriedade rural objeto de licenciamento florestal;
+~~*I - Certificado de Regularidade Florestal – CRF, atesta a regularização da propriedade rural objeto de licenciamento florestal;~~
 
 117
 
 *II - Autorização de Exploração Florestal – AEF, autoriza a supressão de vegetação nativa efetuada à corte raso, a supressão de árvores em áreas de pastagens e a limpeza de pasto com rendimento lenhoso; *Inciso II com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-*II - Autorização de Exploração Florestal – AEF, autoriza o corte raso de vegetação, a supressão de vegetação nativa em áreas de preservação permanente, o corte sem fins lucrativos seletivo de árvores, aproveitamento de material lenhoso e manejo sustentável de produtos florestais madeireiros e não-madeireiros; *III - Autorização de Queima Controlada – AQC, autoriza o uso de fogo para queima de resíduos florestais ou culturais provenientes de práticas agropecuárias mediante a verificação da regularidade da propriedade rural; *IV - Certidão para Fins de Desmembramento/Unificação de Imóveis Rurais – CDUR, ato administrativo que autoriza o cartório de registro de imóveis a desmembrar ou unificar imóveis rurais com reserva legal averbada à margem da respectiva matrícula; *Inciso IV com redação determinada pela Lei nº 3.019, de 30/09/2015.
+~~*II - Autorização de Exploração Florestal – AEF, autoriza o corte raso de vegetação, a supressão de vegetação nativa em áreas de preservação permanente, o corte sem fins lucrativos seletivo de árvores, aproveitamento de material lenhoso e manejo sustentável de produtos florestais madeireiros e não-madeireiros;~~ *III - Autorização de Queima Controlada – AQC, autoriza o uso de fogo para queima de resíduos florestais ou culturais provenientes de práticas agropecuárias mediante a verificação da regularidade da propriedade rural; *IV - Certidão para Fins de Desmembramento/Unificação de Imóveis Rurais – CDUR, ato administrativo que autoriza o cartório de registro de imóveis a desmembrar ou unificar imóveis rurais com reserva legal averbada à margem da respectiva matrícula; *Inciso IV com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-*IV - Autorização de Desmembramento/Unificação de Imóveis Rurais -ADUR, ato administrativo que autoriza o cartório de registro de imóveis a desmembrar ou unificar imóveis rurais com reserva legal averbada à margem da respectiva matrícula; *V - Termo de Responsabilidade de Averbação de Reserva Legal -TERARLE, autoriza a averbação de reserva legal junto ao cartório de registro de imóveis; ( Revogado pela Lei nº 2.713, de 9/05/2013. *VI - Termo Aditivo de Retificação de Reserva Legal -TARREL, autoriza a retificação de reserva legal junto ao cartório de registro de imóveis ; ( Revogado pela Lei nº 2.713, de 9/05/2013. *VII - Termo de Compromisso de Regularização Futura da Propriedade Rural, firma o compromisso com vistas à regularização da propriedade rural, nos termos da legislação vigente;(Inciso VII com redação determinada pela Lei nº 2.713, de 9/05/2013 e revogado pela Lei nº 3.019, de 30/09/2015) *VII - Termo de Compromisso de Averbação Futura de Reserva Legal -TECAF, firma o compromisso de averbação de reserva legal entre as partes, para imóveis que não possuam título definitivo; *VIII - Termo de Compromisso de Reparação de Dano Ambiental -TECORDA, firma o compromisso de reparação de dano ambiental; *IX -Certidão de Concessão de Créditos de Reposição Florestal -CCRF, documento que certifica a concessão dos Créditos de Reposição Florestal após a comprovação da vinculação do plantio por meio do Termo de Vinculação de Floresta Plantada; *(Inciso IX revogado pela Lei nº 3.019, de 30/09/2015)
+~~*IV - Autorização de Desmembramento/Unificação de Imóveis Rurais -ADUR, ato administrativo que autoriza o cartório de registro de imóveis a desmembrar ou unificar imóveis rurais com reserva legal averbada à margem da respectiva matrícula; *V - Termo de Responsabilidade de Averbação de Reserva Legal -TERARLE, autoriza a averbação de reserva legal junto ao cartório de registro de imóveis;~~ ( Revogado pela Lei nº 2.713, de 9/05/2013. ~~*VI - Termo Aditivo de Retificação de Reserva Legal -TARREL, autoriza a retificação de reserva legal junto ao cartório de registro de imóveis~~ ; ( Revogado pela Lei nº 2.713, de 9/05/2013. ~~*VII - Termo de Compromisso de Regularização Futura da Propriedade Rural, firma o compromisso com vistas à regularização da propriedade rural, nos termos da legislação vigente;~~(Inciso VII com redação determinada pela Lei nº 2.713, de 9/05/2013 e revogado pela Lei nº 3.019, de 30/09/2015) ~~*VII - Termo de Compromisso de Averbação Futura de Reserva Legal -TECAF, firma o compromisso de averbação de reserva legal entre as partes, para imóveis que não possuam título definitivo;~~ *VIII - Termo de Compromisso de Reparação de Dano Ambiental -TECORDA, firma o compromisso de reparação de dano ambiental; ~~*IX -Certidão de Concessão de Créditos de Reposição Florestal -CCRF, documento que certifica a concessão dos Créditos de Reposição Florestal após a comprovação da vinculação do plantio por meio do Termo de Vinculação de Floresta Plantada;~~ *(Inciso IX revogado pela Lei nº 3.019, de 30/09/2015)
 
 *X - Outorga de Direito de Uso dos Recursos Hídricos – ORH, ato administrativo mediante o qual o órgão gestor de recursos hídricos faculta ao requerente o direito de uso dos recursos hídricos, por prazo determinado, nos termos e condições expressas no respectivo ato, considerando as legislações específicas vigentes; *Inciso X com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-*X Portaria de Outorga de Direito de Uso dos Recursos Hídricos -ORH, ato administrativo mediante o qual o órgão gestor de recursos hídricos faculta ao requerente o direito de
+~~*X Portaria de Outorga de Direito de Uso dos Recursos Hídricos -ORH, ato administrativo mediante o qual o órgão gestor de recursos hídricos faculta ao requerente o direito de~~
 
 118
 
-uso dos recursos hídricos, por prazo determinado, nos termos e condições expressas no respectivo ato, considerando as legislações específicas vigentes; *XI Declaração de Uso Insignificante -DUI, autoriza o uso dos recursos hídricos em manancial superficial ou subterrâneo de vazão máxima de 21,60m3/dia; *XII - Declaração de Reserva de Disponibilidade Hídrica - RDH, reserva as vazões necessárias à viabilidade do aproveitamento Hidrelétrico, criando as condições para o exercício do direito de acesso à água, planejado pelo setor elétrico; *XIII – Declaração de Disponibilidade Hídrica - DH, ato administrativo emitido com a finalidade de declarar a disponibilidade de água para os usos requeridos, que não confere direito de uso de recursos hídricos e se destina a reservar a razão passível de outorga, possibilitando ao requerente o planejamento de empreendimentos que necessitem desses recursos; *XIV água subterrânea;
+~~uso dos recursos hídricos, por prazo determinado, nos termos e condições expressas no respectivo ato, considerando as legislações específicas vigentes;~~ *XI Declaração de Uso Insignificante -DUI, autoriza o uso dos recursos hídricos em manancial superficial ou subterrâneo de vazão máxima de 21,60m3/dia; *XII - Declaração de Reserva de Disponibilidade Hídrica - RDH, reserva as vazões necessárias à viabilidade do aproveitamento Hidrelétrico, criando as condições para o exercício do direito de acesso à água, planejado pelo setor elétrico; *XIII – Declaração de Disponibilidade Hídrica - DH, ato administrativo emitido com a finalidade de declarar a disponibilidade de água para os usos requeridos, que não confere direito de uso de recursos hídricos e se destina a reservar a razão passível de outorga, possibilitando ao requerente o planejamento de empreendimentos que necessitem desses recursos; *XIV água subterrânea;
 
 Anuência Prévia -AP, autoriza a execução de obras de perfuração para extrair
 
-*XVDeclaração de Dispensa de Licenciamento Ambiental - DLA, informa que o empreendimento ou a atividade não estão sujeitos ao licenciamento ambiental; *XVILicença Previa - P, emitida na fase preliminar do planejamento do empreendimento ou atividade, destina-se a aprovar a localização e concepção, atestar a viabilidade ambiental e estabelecer os requisitos básicos e condicionantes a serem atendidos nas próximas fases de implementação; *XVII - Licença de Instalação - LI, emitida antes do início das obras de implantação do empreendimento ou atividade, autoriza a instalação, alteração e/ou ampliação do empreendimento ou atividade de acordo com as especificações constantes dos planos, programas e projetos aprovados, incluindo as medidas de controle ambiental e demais condicionantes da qual constituem motivo determinante; *XVIIILicença de Operação - O, emitida antes do início da operação do empreendimento ou atividade, autoriza o início da operação do empreendimento ou atividade após respectiva execução, de acordo com o projeto aprovado, e o efetivo cumprimento de exigências das licenças anteriores, além de observados as medidas de controle ambiental e os condicionantes determinados para a operação; *XIXLicença de Instalação e Operação – LIO, autoriza a instalação e operação de empreendimentos de assentamento rural promovidos pelo Instituto Nacional de Colonização e Reforma Agrária – INCRA, conforme regulamento específico; (Revogado pela Lei nº 3.019, de 30/09/2015) *XX - Autorização Ambiental - AA, autoriza a operação de empreendimentos ou atividades temporários e/ou móveis potencialmente poluidores ou degradadores; *XXIAutorização para Transporte de Cargas Perigosas - ATCP, autoriza o tráfego no Estado do Tocantins de veículos transportadores de produtos químicos ou outras substâncias nocivas ao meio ambiente; *XXIIAutorização para Transporte/Comércio de Pescado - ATP, autoriza a comercialização de organismos hidróbios em geral, respeitando-se os regulamentos específicos; *XXIIIAutorização para Manejo de Animais Silvestres - AMAS, autoriza a coleta e a captura de espécimes da fauna silvestre para fins de diagnóstico, monitoramento e resgate de fauna durante o processo de licenciamento de um empreendimento, conforme regulamento específico;
+*XVDeclaração de Dispensa de Licenciamento Ambiental - DLA, informa que o empreendimento ou a atividade não estão sujeitos ao licenciamento ambiental; *XVILicença Previa - P, emitida na fase preliminar do planejamento do empreendimento ou atividade, destina-se a aprovar a localização e concepção, atestar a viabilidade ambiental e estabelecer os requisitos básicos e condicionantes a serem atendidos nas próximas fases de implementação; *XVII - Licença de Instalação - LI, emitida antes do início das obras de implantação do empreendimento ou atividade, autoriza a instalação, alteração e/ou ampliação do empreendimento ou atividade de acordo com as especificações constantes dos planos, programas e projetos aprovados, incluindo as medidas de controle ambiental e demais condicionantes da qual constituem motivo determinante; *XVIIILicença de Operação - O, emitida antes do início da operação do empreendimento ou atividade, autoriza o início da operação do empreendimento ou atividade após respectiva execução, de acordo com o projeto aprovado, e o efetivo cumprimento de exigências das licenças anteriores, além de observados as medidas de controle ambiental e os condicionantes determinados para a operação; ~~*XIXLicença de Instalação e Operação – LIO, autoriza a instalação e operação de empreendimentos de assentamento rural promovidos pelo Instituto Nacional de Colonização e Reforma Agrária – INCRA, conforme regulamento específico;~~ (Revogado pela Lei nº 3.019, de 30/09/2015) *XX - Autorização Ambiental - AA, autoriza a operação de empreendimentos ou atividades temporários e/ou móveis potencialmente poluidores ou degradadores; *XXIAutorização para Transporte de Cargas Perigosas - ATCP, autoriza o tráfego no Estado do Tocantins de veículos transportadores de produtos químicos ou outras substâncias nocivas ao meio ambiente; *XXIIAutorização para Transporte/Comércio de Pescado - ATP, autoriza a comercialização de organismos hidróbios em geral, respeitando-se os regulamentos específicos; *XXIIIAutorização para Manejo de Animais Silvestres - AMAS, autoriza a coleta e a captura de espécimes da fauna silvestre para fins de diagnóstico, monitoramento e resgate de fauna durante o processo de licenciamento de um empreendimento, conforme regulamento específico;
 
 119
 
-*XXIVAutorização para Pesquisa em Unidade de Conservação - APUC, autoriza a realização de pesquisas científicas em Unidade de Conservação estadual; *XXV - Declaração de Bioma Amazônia - DBA, declara a localização da atividade e do empreendimento em relação ao referido Bioma; *XXVIDeclaração de Regularidade de Auto-monitoramento - DRA, emitido para atividades e empreendimentos que estejam em conformidade com os procedimentos inerentes; (Revogado pela Lei nº 3.019, de 30/09/2015)
+*XXIVAutorização para Pesquisa em Unidade de Conservação - APUC, autoriza a realização de pesquisas científicas em Unidade de Conservação estadual; *XXV - Declaração de Bioma Amazônia - DBA, declara a localização da atividade e do empreendimento em relação ao referido Bioma; ~~*XXVIDeclaração de Regularidade de Auto-monitoramento - DRA, emitido para atividades e empreendimentos que estejam em conformidade com os procedimentos inerentes;~~ (Revogado pela Lei nº 3.019, de 30/09/2015)
 
 *XXVII – Declaração de Regularidade Ambiental – DRA, emitido para atividades e empreendimentos que estejam em conformidade com os pré-requisitos das licenças ambientais e não possuam restrição ambiental em nenhuma das agendas ambientais; *Inciso XXVII com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-*XXVII -Certificado de Regularidade Ambiental - CRA, emitido para atividades e empreendimentos que estejam em conformidade com os pré-requisitos das licenças ambientais e não possuam restrição ambiental em nenhuma das agendas ambientais; *XXVIIIDeclaração de Encerramento de Atividade - DEA: emitida para os empreendimentos que concluírem as atividades previstas nos Estudos Ambientais ou que forem desativados sem passivos ambientais. *Inciso XXVIII acrescentado pela Lei nº 2.253, de 16/12/2009.
+~~*XXVII -Certificado de Regularidade Ambiental - CRA, emitido para atividades e empreendimentos que estejam em conformidade com os pré-requisitos das licenças ambientais e não possuam restrição ambiental em nenhuma das agendas ambientais;~~ *XXVIIIDeclaração de Encerramento de Atividade - DEA: emitida para os empreendimentos que concluírem as atividades previstas nos Estudos Ambientais ou que forem desativados sem passivos ambientais. *Inciso XXVIII acrescentado pela Lei nº 2.253, de 16/12/2009.
 
 *XXIX - Suplementação de Volume de Material Lenhoso – SVML, liberação de determinado volume de madeira, por meio do reconhecimento pelo órgão ambiental, da diferença entre o volume estimado do inventário florestal aprovado e o volume gerado dos desmatamentos com destoca; *Inciso XXIX acrescentado pela Lei nº 3.019, de 30/09/2015.
 
@@ -4166,35 +4168,35 @@ Anuência Prévia -AP, autoriza a execução de obras de perfuração para extra
 
 *Seção III acrescentada pela Lei nº 2.253, de 16/12/2009.
 
-*Art. 102-D. Os requerimentos para emissão dos atos administrativos de que trata o ant. 102-C são instruídos com estudos ambientais, definidos para cada caso, apresentados nas diferentes fases de tramitação do processo, conforme as características do projeto.*(Revogado pela Lei nº 3.019, de 30/09/2015). *Parágrafo único. Para fins deste artigo, são estudos ambientais.*(Revogado pela Lei nº 3.019, de 30/09/2015).: *I Projeto do Cadastro Ambiental Rural, apresentado para emissão do CCAR; *Inciso I com redação determinada pela Lei nº 2.713, de 9/05/2013. *I -Projeto de Licenciamento Florestal da Propriedade Rural – LFPR, apresentado para emissão do CRF;
+~~*Art. 102-D. Os requerimentos para emissão dos atos administrativos de que trata o ant. 102-C são instruídos com estudos ambientais, definidos para cada caso, apresentados nas diferentes fases de tramitação do processo, conforme as características do projeto.~~*(Revogado pela Lei nº 3.019, de 30/09/2015). ~~*Parágrafo único. Para fins deste artigo, são estudos ambientais.~~*(Revogado pela Lei nº 3.019, de 30/09/2015).: ~~*I Projeto do Cadastro Ambiental Rural, apresentado para emissão do CCAR;~~ *Inciso I com redação determinada pela Lei nº 2.713, de 9/05/2013. ~~*I -Projeto de Licenciamento Florestal da Propriedade Rural – LFPR, apresentado para emissão do CRF;~~
 
 121
 
-*II -
+~~*II~~ -
 
-Projeto de Exploração Florestal – PEF, apresentado para emissão de AEF;
+~~Projeto de Exploração Florestal – PEF, apresentado para emissão de AEF;~~
 
-*III Plano de Manejo Florestal Sustentável – PMFS, apresentado para emissão de AEF, no caso de manejo sustentável; *IV -
+~~*III Plano de Manejo Florestal Sustentável – PMFS, apresentado para emissão de AEF, no caso de manejo sustentável; *IV~~ -
 
-Plano de Queima Controlada – PQC, apresentado para emissão de AQC;
+~~Plano de Queima Controlada – PQC, apresentado para emissão de AQC;~~
 
-*V - Projeto de Desmembramento/Unificação de Imóveis Rurais – PDU, apresentado para emissão de Autorização de Desmembramento/Unificação de Imóveis Rurais; *VI -
+~~*V - Projeto de Desmembramento/Unificação de Imóveis Rurais – PDU, apresentado para emissão de Autorização de Desmembramento/Unificação de Imóveis Rurais; *VI~~ -
 
-Diagnóstico de Floresta Plantada – DFP, apresentado para emissão de CCRF;
+~~Diagnóstico de Floresta Plantada – DFP, apresentado para emissão de CCRF;~~
 
-*VII -
+~~*VII~~ -
 
-Relatório Técnico para Outorga, apresentado para emissão de ORH e DUI;
+~~Relatório Técnico para Outorga, apresentado para emissão de ORH e DUI;~~
 
-*VIII - Projeto Ambiental – PA, apresentado para emissão de AA, ATCP, LP, LI e LO para atividades e empreendimentos de pequeno porte; *IX Relatório de Controle Ambiental – RCA, apresentado para emissão de LP para atividades e empreendimentos de médio porte; *X - Estudo de Impacto Ambiental e Relatório de Impacto Ambiental – EIA/RIMA, apresentado para emissão de LP para atividades e empreendimentos de grande porte; *XI Plano de Controle Ambiental – PCA, apresentado para emissão de LI para atividades e empreendimentos de médio porte; *XII Projetos Básicos Ambientais – PBA, apresentados para emissão de LI para atividades e empreendimentos de grande porte; XIII Relatórios de Execução de PCA – apresentados periodicamente, durante a vigência da LI, para emissão de LO para atividades e empreendimentos de médio porte; *XIV - Relatórios de Execução de PBA – apresentados periodicamente, durante a vigência da LI, para emissão de LO destinada a atividades e empreendimentos de grande porte e durante a vigência da LO, para sua renovação; *XV Relatório de Viabilidade Ambiental – RVA, apresentado para emissão de LP, que atesta a viabilidade da implantação de projetos de assentamentos rurais com a finalidade de reforma agrária; *XVI - Plano de Desenvolvimento de Assentamento – PDA e Plano de Recuperação de Assentamento – PRA, apresentados para emissão de LIO; *XVII - Plano de Trabalho – PT, apresentado para emissão da AMAS; *XVIIILaudo de Conformidade – LC, apresentado para a emissão de LAS; *XIX -
+~~*VIII - Projeto Ambiental – PA, apresentado para emissão de AA, ATCP, LP, LI e LO para atividades e empreendimentos de pequeno porte; *IX Relatório de Controle Ambiental – RCA, apresentado para emissão de LP para atividades e empreendimentos de médio porte; *X - Estudo de Impacto Ambiental e Relatório de Impacto Ambiental – EIA/RIMA, apresentado para emissão de LP para atividades e empreendimentos de grande porte; *XI Plano de Controle Ambiental – PCA, apresentado para emissão de LI para atividades e empreendimentos de médio porte; *XII Projetos Básicos Ambientais – PBA, apresentados para emissão de LI para atividades e empreendimentos de grande porte; XIII Relatórios de Execução de PCA – apresentados periodicamente, durante a vigência da LI, para emissão de LO para atividades e empreendimentos de médio porte; *XIV - Relatórios de Execução de PBA – apresentados periodicamente, durante a vigência da LI, para emissão de LO destinada a atividades e empreendimentos de grande porte e durante a vigência da LO, para sua renovação; *XV Relatório de Viabilidade Ambiental – RVA, apresentado para emissão de LP, que atesta a viabilidade da implantação de projetos de assentamentos rurais com a finalidade de reforma agrária; *XVI - Plano de Desenvolvimento de Assentamento – PDA e Plano de Recuperação de Assentamento – PRA, apresentados para emissão de LIO; *XVII - Plano de Trabalho – PT, apresentado para emissão da AMAS; *XVIIILaudo de Conformidade – LC, apresentado para a emissão de LAS; *XIX~~ -
 
-Projeto de Pesquisa – PP, apresentado para emissão de APUC;
+~~Projeto de Pesquisa – PP, apresentado para emissão de APUC;~~
 
-*XX Plano de Recuperação de Área Degradada – PRAD, apresentado para recuperação de áreas alteradas e ou degradadas, para reconformação de relevo e ou recomposição da vegetação, quando necessários; *XXI - Relatório de Automonitoramento – RA, apresentado durante a vigência da LO ou da AA para emissão do DRA; DCA;
+~~*XX Plano de Recuperação de Área Degradada – PRAD, apresentado para recuperação de áreas alteradas e ou degradadas, para reconformação de relevo e ou recomposição da vegetação, quando necessários; *XXI - Relatório de Automonitoramento – RA, apresentado durante a vigência da LO ou da AA para emissão do DRA;~~ DCA;
 
-*XXII - Relatório de Encerramento de Atividade – REA, apresentado para emissão da
+~~*XXII - Relatório de Encerramento de Atividade – REA, apresentado para emissão da~~
 
-*XXIII -Relatório de Atividades de Controle Ambiental – RAC, apresentado para renovação de LO inerente a atividades e empreendimentos de pequeno e médio porte.(Art. 102-D e *incisos de I a XXIII acrescentados pela Lei nº 2.253, de 16/12/2009 e revogados pela Lei nº 3.019, de 30/09/2015).
+~~*XXIII -Relatório de Atividades de Controle Ambiental – RAC, apresentado para renovação de LO inerente a atividades e empreendimentos de pequeno e médio porte.~~(Art. 102-D e ~~*incisos de I a XXIII acrescentados pela Lei nº 2.253, de 16/12/2009 e revogados pela Lei nº 3.019, de 30/09/2015~~).
 
 122
 
@@ -4206,29 +4208,29 @@ Projeto de Pesquisa – PP, apresentado para emissão de APUC;
 
 *Subseção Única acrescentada pela Lei nº 2.253, de 16/12/2009.
 
-*Art. 102-E. É instituída a taxa referente aos Valores dos Serviços Administrativos – VSA, equivalente a R$ 72,11. (Redação determinada pela Lei nº 3.019, de 30/09/2015. *Art. 102-E. É instituída a taxa referente aos Valores dos Serviços Administrativos – VSA, equivalente a R$52,50. (Acrescentado pela Lei nº 2.253, de 16/12/2009 *Parágrafo único. Para a atualização monetária do VSA é aplicado o Índice Geral de PreçoDisponibilidade Interna ( IGP-DI). *(Acrescentado pela Lei nº 3.019, de 30/09/2015 Revogado pela Lei nº 4.148, de 28/04/2023).
+*Art. 102-E. É instituída a taxa referente aos Valores dos Serviços Administrativos – VSA, equivalente a R$ 72,11. (Redação determinada pela Lei nº 3.019, de 30/09/2015. ~~*Art. 102-E. É instituída a taxa referente aos Valores dos Serviços Administrativos – VSA, equivalente a R$52,50.~~ (Acrescentado pela Lei nº 2.253, de 16/12/2009 ~~*Parágrafo único. Para a atualização monetária do VSA é aplicado o Índice Geral de PreçoDisponibilidade Interna ( IGP-DI).~~ *(Acrescentado pela Lei nº 3.019, de 30/09/2015 Revogado pela Lei nº 4.148, de 28/04/2023).
 
 *Art. 102-F. São instituídos, a título de taxas, os valores relativos aos custos operacionais da entidade para emissão, retificação, prorrogação ou renovação de: *Art. 102-F acrescentado pela Lei nº 2.253, de 16/12/2009.
 
 *ICCAR, AEF, AQC, SVML, AML, AEPMFS, CCRF, ADUR e AEFP, calculados de acordo com os índices e fórmula constante na Tabela I do Anexo VIII a esta Lei; *Inciso I com redação determinada pela Lei nº 3.019, de 30/09/2015. *Inciso I com redação determinada pela Lei nº 2.713, de 9/05/2013.
 
-*I -CRF, AEF, AQC, CCRF e ADUR, calculados de acordo com os índices e fórmula constantes nas Tabelas I e I-A do Anexo VIII a esta Lei; *II - ORH, AP, DUI, DDH e DRDH, calculados de acordo com os índices e fórmula constantes na Tabela I do Anexo VIII a esta Lei;
+~~*I -CRF, AEF, AQC, CCRF e ADUR, calculados de acordo com os índices e fórmula constantes nas Tabelas I e I-A do Anexo VIII a esta Lei;~~ *II - ORH, AP, DUI, DDH e DRDH, calculados de acordo com os índices e fórmula constantes na Tabela I do Anexo VIII a esta Lei;
 
 *Inciso II com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-*II -ORH, AP, DUI, DDH e DRDH, calculados de acordo com os índices e fórmula constantes nas Tabelas II, II – A e II – B do Anexo VIII a esta Lei; *III - LP, LI, LO, LAS, LAC, ATCP e de AA, calculadas de acordo com os índices e fórmulas constantes nas Tabelas I e II do Anexo VIII a esta Lei; *Inciso III com redação determinada pela Lei nº 3.019, de 30/09/2015.
+~~*II -ORH, AP, DUI, DDH e DRDH, calculados de acordo com os índices e fórmula constantes nas Tabelas II, II – A e II – B do Anexo VIII a esta Lei;~~ *III - LP, LI, LO, LAS, LAC, ATCP e de AA, calculadas de acordo com os índices e fórmulas constantes nas Tabelas I e II do Anexo VIII a esta Lei; *Inciso III com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-*III -LP, LI, LO e de AA, calculadas de acordo com os índices e fórmulas constantes nas Tabelas III, III – A e III – B do Anexo VIII a esta Lei; *IV - ATP, AMAS, ACAP, ACCP, ATPS e APUC, calculados de acordo com a Tabela III do Anexo VIII a esta Lei; *Inciso IV com redação determinada pela Lei nº 3.019, de 30/09/2015.
+~~*III -LP, LI, LO e de AA, calculadas de acordo com os índices e fórmulas constantes nas Tabelas III, III – A e III – B do Anexo VIII a esta Lei;~~ *IV - ATP, AMAS, ACAP, ACCP, ATPS e APUC, calculados de acordo com a Tabela III do Anexo VIII a esta Lei; *Inciso IV com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
 Lei;
 
-*IV -ATP, AMAS e ATCP, calculados de acordo com a Tabela IV do Anexo VIII a esta
+~~*IV -ATP, AMAS e ATCP, calculados de acordo com a Tabela IV do Anexo VIII a esta~~
 
 *V - DLA, CNDA, DBA, DCRA, e DEA, calculados de acordo com a Tabela IV do Anexo VIII a esta Lei; *Inciso V com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
 123
 
-*V -APUC, DBA, CRA, e DEA, equivalente a 1 VSA; lei;
+~~*V -APUC, DBA, CRA, e DEA, equivalente a 1 VSA;~~ lei;
 
 *VI - Licenças para pesca, calculados de acordo com a Tabela V do Anexo VIII a esta
 
@@ -4238,11 +4240,11 @@ Lei;
 
 *§ 1º. Os valores de que trata o caput deste artigo são calculados separadamente por meio das fórmulas e dos coeficientes previstos no Anexo VIII a esta Lei, de acordo com o ato administrativo requerido. *§1º com redação determinada pela Lei nº 3.019, de 30/09/2015. *§1º com redação determinada pela Lei nº 2.713, de 9/05/2013.
 
-*§ 1º Os valores de que trata o caput deste artigo são calculados separadamente por meio das fórmulas e coeficientes previstos no Anexo VIII a esta Lei, de acordo com o ato administrativo requerido; *§ 2º O porte do empreendimento e o Coeficiente de Complexidade – CC é definido conforme enquadramento contido em Resoluções do Conselho Estadual do Meio Ambiente – COEMA ou do Conselho Estadual de Recursos Hídricos; *§2º com redação determinada pela Lei nº 3.019, de 30/09/2015.
+~~*§ 1º Os valores de que trata o caput deste artigo são calculados separadamente por meio das fórmulas e coeficientes previstos no Anexo VIII a esta Lei, de acordo com o ato administrativo requerido;~~ *§ 2º O porte do empreendimento e o Coeficiente de Complexidade – CC é definido conforme enquadramento contido em Resoluções do Conselho Estadual do Meio Ambiente – COEMA ou do Conselho Estadual de Recursos Hídricos; *§2º com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-*§ 2º O porte do empreendimento é enquadrado de acordo com as definições contidas nas Resoluções do Conselho Estadual do Meio Ambiente – COEMA; *§ 3º A Outorga de direito de uso dos recursos hídricos será enquadrada de acordo com a demanda geral do empreendimento; (Revogado pela Lei nº 3.019, de 30/09/2015) *§ 4º O cálculo da taxa para emissão da Autorização para Manejo de Animais Silvestres considerará o número de grupos faunísticos a serem levantados e/ou monitorados; *§ 5º Será cobrado: *I -50% do custo originário, devidamente atualizado, para prorrogação de qualquer ato administrativo; *II -o custo integral, calculado no momento do requerimento, para renovação de qualquer ato administrativo; *III -o valor do VSA para expedição de segunda via de qualquer ato administrativo. *§ 6º Quando for solicitada a emissão, renovação e retificação de mais de um ato administrativo, os valores serão cobrados cumulativamente. *Art. 102-G. A elaboração de laudo de vistoria adicional deve ser justificada por meio de relatório técnico, mediante o recolhimento prévio do valor devido. *Art. 102-G. A realização de vistoria adicional deve ser justificada por meio de relatório técnico, mediante o recolhimento prévio do valor devido. *Parágrafo único. Os cálculos para cobrança da vistoria adicional serão feitos de acordo com Tabela VI do Anexo VIII a esta lei. *Art. 102-G e Parágrafo único com redação determinada pela Lei nº 3.019, de 30/09/2015.
+~~*§ 2º O porte do empreendimento é enquadrado de acordo com as definições contidas nas Resoluções do Conselho Estadual do Meio Ambiente – COEMA; *§ 3º A Outorga de direito de uso dos recursos hídricos será enquadrada de acordo com a demanda geral do empreendimento;~~ (Revogado pela Lei nº 3.019, de 30/09/2015) *§ 4º O cálculo da taxa para emissão da Autorização para Manejo de Animais Silvestres considerará o número de grupos faunísticos a serem levantados e/ou monitorados; *§ 5º Será cobrado: *I -50% do custo originário, devidamente atualizado, para prorrogação de qualquer ato administrativo; *II -o custo integral, calculado no momento do requerimento, para renovação de qualquer ato administrativo; *III -o valor do VSA para expedição de segunda via de qualquer ato administrativo. *§ 6º Quando for solicitada a emissão, renovação e retificação de mais de um ato administrativo, os valores serão cobrados cumulativamente. *Art. 102-G. A elaboração de laudo de vistoria adicional deve ser justificada por meio de relatório técnico, mediante o recolhimento prévio do valor devido. ~~*Art. 102-G. A realização de vistoria adicional deve ser justificada por meio de relatório técnico, mediante o recolhimento prévio do valor devido.~~ *Parágrafo único. Os cálculos para cobrança da vistoria adicional serão feitos de acordo com Tabela VI do Anexo VIII a esta lei. *Art. 102-G e Parágrafo único com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-*Parágrafo único. Os cálculos para cobrança da vistoria adicional serão feitos considerando o porte do empreendimento e de acordo com Anexo VIII a esta Lei. *Art. 102-G acrescentado pela Lei nº 2.253, de 16/12/2009.
+~~*Parágrafo único. Os cálculos para cobrança da vistoria adicional serão feitos considerando o porte do empreendimento e de acordo com Anexo VIII a esta Lei.~~ *Art. 102-G acrescentado pela Lei nº 2.253, de 16/12/2009.
 
 124
 
@@ -4334,7 +4336,7 @@ Seção V Das Infrações e Penalidades *Art. 109-F. A falta do recolhimento da 
 
 Da Taxa de Controle, Acompanhamento e Fiscalização das Atividades de Pesquisa, Lavra, Exploração e Aproveitamento de Recursos Minerários - TFRM. *Seção I Da Incidência e do Fato Gerador *Art. 109-H. A Taxa de Controle, Acompanhamento e Fiscalização das Atividades de Pesquisa, Lavra, Exploração e Aproveitamento de Recursos Minerários - TFRM tem como fato gerador o exercício do poder de polícia exercido pela Agência de Mineração do Estado do Tocantins – AMETO, ou a utilização de serviços públicos, sobre a atividade de pesquisa, lavra, exploração e aproveitamento dos recursos minerários. *Seção II Das Isenções *Art. 109-I. São isentos da TFRM:
 
-I - o Microempreendedor Individual – MEI; *II - a Microempresa e a Empresa de Pequeno Porte, optantes do Simples Nacional. *(Inciso II revogado pela Lei nº 4.929, de 22/12/2025.)
+I - o Microempreendedor Individual – MEI; ~~*II - a Microempresa e a Empresa de Pequeno Porte, optantes do Simples Nacional.~~ *(Inciso II revogado pela Lei nº 4.929, de 22/12/2025.)
 
 *Seção III Do Contribuinte *Art. 109-J. O Contribuinte da TFRM é a pessoa, física ou jurídica, a qualquer título, autorizada a realizar pesquisa, lavra, exploração ou o aproveitamento de recursos minerários do Estado. *Seção IV Do Valor e do Recolhimento *Art. 109-K. O valor da TFRM corresponde ao constante do item 16.2 do Anexo IV a esta Lei, observadas as seguintes regras:
 
@@ -4342,17 +4344,17 @@ I - o Microempreendedor Individual – MEI; *II - a Microempresa e a Empresa de 
 
 128
 
-*Art. 109-K. O valor da TFRM corresponde a R$ 15,00 (quinze reais), por tonelada de minério extraído, observando-se o seguinte: *I – na hipótese de a quantidade de minério ou minerais corresponder a fração de tonelada, o valor devido será calculado proporcionalmente à quantidade efetivamente movimentada;
+~~*Art. 109-K. O valor da TFRM corresponde a R$ 15,00 (quinze reais), por tonelada de minério extraído, observando-se o seguinte:~~ *I – na hipótese de a quantidade de minério ou minerais corresponder a fração de tonelada, o valor devido será calculado proporcionalmente à quantidade efetivamente movimentada;
 
 *(Nova redação determinada pela Lei nº 4.929, de 22/12/2025.)
 
-I - caso a quantidade extraída corresponda a uma fração de tonelada, o montante devido será proporcional; rejeitos;
+~~I - caso a quantidade extraída corresponda a uma fração de tonelada, o montante devido será proporcional;~~ rejeitos;
 
 II – para os fins do disposto neste artigo, considera-se minério somente a parcela livre de
 
 *(Nova redação determinada pela Lei nº 4.929, de 22/12/2025.)
 
-II - para os fins do disposto neste artigo, considera-se minério extraído somente a parcela livre de rejeitos;
+~~II - para os fins do disposto neste artigo, considera-se minério extraído somente a parcela livre de rejeitos;~~
 
 III - entende-se como livre de rejeito o minério que foi submetido a todas as etapas de beneficiamento até o último estágio antes da incidência do Imposto sobre Produtos Industrializados – IPI;
 
@@ -4360,15 +4362,15 @@ IV - em se tratando de ouro ou outro material nobre de valor equivalente, a unid
 
 V - em se tratando de prata e tantalita, a unidade de medida será o quilograma.
 
-**§1º** No caso de a quantidade extraída corresponder a uma fração de tonelada, o montante devido deve ser proporcional. *(§1º revogado pela Lei nº 4.929, de 22/12/2025.)
+~~**§1º** No caso de a quantidade extraída corresponder a uma fração de tonelada, o montante devido deve ser proporcional.~~ *(§1º revogado pela Lei nº 4.929, de 22/12/2025.)
 
-**§2º** Para os fins do disposto neste artigo, considera-se minério extraído somente a parcela livre de rejeitos. *(§2º revogado pela Lei nº 4.929, de 22/12/2025.)
+~~**§2º** Para os fins do disposto neste artigo, considera-se minério extraído somente a parcela livre de rejeitos.~~ *(§2º revogado pela Lei nº 4.929, de 22/12/2025.)
 
 *Art. 109-L. O Poder Executivo pode reduzir o valor da TFRM com o fim de evitar onerosidade excessiva e de atender as peculiaridades inerentes às diversidades do setor minerário. *Art. 109-M. Havendo exigência de emissão da Guia de Trânsito Mineral, a TFRM será apurada mensalmente e recolhida até o último dia do mês subsequente ao da emissão da Nota Fiscal.
 
 *(Nova redação determinada pela Lei nº 4.929, de 22/12/2025.)
 
-*Art. 109-M. A TFRM é apurada mensalmente e recolhida até o último dia do mês seguinte ao de extração do recurso minerário.
+~~*Art. 109-M. A TFRM é apurada mensalmente e recolhida até o último dia do mês seguinte ao de extração do recurso minerário.~~
 
 **Parágrafo único.** O contribuinte deve remeter à AMETO, na forma, no prazo e nas condições estabelecidas em regulamento, informações relativas à apuração e ao pagamento da TFRM. *Seção V Das Infrações e Penalidades *Art. 109-N. O pagamento da TFRM fora do prazo fixado no art. 109-M desta Lei fica sujeito aos seguintes acréscimos:
 
@@ -4380,7 +4382,7 @@ II - multa de 80% do valor da taxa devida, quando exigido por meio de Auto de
 
 III - multa de 100% do valor da taxa devida para quem utilizar ou propiciar a utilização de documento de arrecadação adulterado, falsificado ou indevido, com o propósito de comprovar regularidade tributária;
 
-IV - juros de mora de 1% ao mês ou fração, desde a data que deveria ser paga até o efetivo pagamento.(Revogado pela Lei nº 4.148, de 28/04/2023).
+~~IV - juros de mora de 1% ao mês ou fração, desde a data que deveria ser paga até o efetivo pagamento.~~(Revogado pela Lei nº 4.148, de 28/04/2023).
 
 **Parágrafo único.** A penalidade de que trata o inciso II deste artigo será reduzida em:
 
@@ -4448,7 +4450,7 @@ V - a determinação da parcela do custo da obra a ser coberto pela CME. Seção
 
 **Art. 120.** Cabem recursos contra os lançamentos tributários relativos a CME, conforme previsto no Código de Procedimentos Administrativo-Tributário, ainda que versem sobre as avaliações realizadas. Seção VIII Das Penalidades *Art. 121. O atraso no pagamento de qualquer parcela da contribuição de melhoria sujeitará o infrator à multa de cinquenta por cento sobre o valor do tributo devido e juros de mora definidos no art. 131 desta Lei. *(Redação determinada pela Lei nº 4.148, de 28/04/2023).
 
-**Art. 121.** O atraso no pagamento de qualquer parcela da contribuição de melhoria sujeitará o infrator a juros de mora de um por cento ao mês e multa de cinqüenta por cento sobre o valor do tributo devido. TÍTULO II Da Administração Tributária
+~~**Art. 121.** O atraso no pagamento de qualquer parcela da contribuição de melhoria sujeitará o infrator a juros de mora de um por cento ao mês e multa de cinqüenta por cento sobre o valor do tributo devido.~~ TÍTULO II Da Administração Tributária
 
 CAPÍTULO I Da Repartição da Receita
 
@@ -4494,17 +4496,17 @@ II - não apresentação de livros, documentos fiscais, equipamentos e software 
 
 **Parágrafo único.** Quando o cálculo do tributo tenha por base, ou tome em consideração, o valor ou o preço de mercadorias, bens, serviços ou direitos, a autoridade lançadora, mediante processo regular, arbitrará aquele valor ou preço, sempre que as declarações ou os esclarecimentos prestados, ou os documentos expedidos pelo sujeito passivo ou pelo terceiro legalmente obrigado, sejam omissos ou não mereçam fé, ressalvada, em caso de contestação, avaliação contraditória, administrativa ou judicial. *Art. 128. A responsabilidade pelo pagamento de multa é excluída pela denúncia espontânea da infração, acompanhada, se for o caso, do pagamento ou do parcelamento do imposto devido ou do depósito da importância arbitrada pelo Secretário da Fazenda, quando o montante do tributo depender de apuração. *Art. 128 com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-**Art. 128.** A responsabilidade pelo pagamento de multa é excluída pela denúncia espontânea da infração, acompanhada, se for o caso, do pagamento do imposto devido ou do depósito da importância arbitrada pelo Secretário da Fazenda, quando o montante do tributo depender de apuração.
+~~**Art. 128.** A responsabilidade pelo pagamento de multa é excluída pela denúncia espontânea da infração, acompanhada, se for o caso, do pagamento do imposto devido ou do depósito da importância arbitrada pelo Secretário da Fazenda, quando o montante do tributo depender de apuração.~~
 
 **§ 1º.** Não se considera espontânea a denuncia apresentada após o início de qualquer procedimento administrativo ou medida de fiscalização, relacionada com a infração denunciada. *§ 2º. Nas hipóteses de pagamento ou parcelamento a que se refere este artigo, o imposto devido é acrescido de multa moratória de dez por cento e juros de mora na forma prevista no art. 131 desta Lei. *§2º com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-**§ 2º.** Nas hipóteses de pagamento a que se refere este artigo, o imposto devido será acrescido de multa moratória de dez por cento e juros de mora na forma prevista no art. 131.
+~~**§ 2º.** Nas hipóteses de pagamento a que se refere este artigo, o imposto devido será acrescido de multa moratória de dez por cento e juros de mora na forma prevista no art. 131.~~
 
 133
 
 *§ 3º. A multa prevista no parágrafo anterior é reduzida, do primeiro ao trigésimo dia seguinte ao do vencimento do prazo para pagamento ou parcelamento, a 0,2% do valor do imposto declarado por dia de atraso. *§3º com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-**§ 3º.** A multa prevista no parágrafo anterior será reduzida, do primeiro ao trigésimo dia seguinte ao do vencimento do prazo para pagamento, a 0,2% do valor do imposto declarado por dia de atraso.
+~~**§ 3º.** A multa prevista no parágrafo anterior será reduzida, do primeiro ao trigésimo dia seguinte ao do vencimento do prazo para pagamento, a 0,2% do valor do imposto declarado por dia de atraso.~~
 
 **§ 4º.** As disposições deste artigo só se aplicam aos casos de inutilização, perda ou extravio de livros ou documentos fiscais quando:
 
@@ -4512,49 +4514,49 @@ I - houver possibilidade de reconstituição ou, tratando-se apenas de documento
 
 II - a inutilização ou o extravio referir-se a documentos fiscais comprovadamente registrados em livros próprios ou tenham sua inidoneidade declarada por autoridade competente. *§ 5º. A apresentação do documento de arrecadação quitado ou do Termo de Acordo de Parcelamento, induz a espontaneidade de que trata este artigo. *§5º com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-**§ 5º.** A apresentação do documento de arrecadação devidamente quitado induz a espontaneidade de que trata este artigo. Lei.
+~~**§ 5º.** A apresentação do documento de arrecadação devidamente quitado induz a espontaneidade de que trata este artigo.~~ Lei.
 
-**Art. 129.** As reduções previstas no art. 52 aplicam-se aos demais tributos previstos nesta
+~~**Art. 129.** As reduções previstas no art. 52 aplicam-se aos demais tributos previstos nesta~~
 
 *(Art. 129 revogado pela Lei nº 2.253, de 16/12/2009).
 
 CAPÍTULO III Da Atualização Monetária dos Créditos Tributários e dos Juros de Mora Seção I Da Atualização Monetária
 
-**Art. 130.** O crédito tributário, inclusive o decorrente de multa, terá o seu valor atualizado monetariamente segundo a variação do Índice Geral de Preços – Disponibilidade Interna, IGP-DI, exceto quando garantido por depósito judicial ou administrativo, do seu montante integral, na conformidade do regulamento. (Revogado pela Lei nº 4.148, de 28/04/2023).
+~~**Art. 130.** O crédito tributário, inclusive o decorrente de multa, terá o seu valor atualizado monetariamente segundo a variação do Índice Geral de Preços – Disponibilidade Interna, IGP-DI, exceto quando garantido por depósito judicial ou administrativo, do seu montante integral, na conformidade do regulamento.~~ (Revogado pela Lei nº 4.148, de 28/04/2023).
 
-**§ 1º.** As multas proporcionais e juros de mora incidirão sobre o valor originário do tributo em sua expressão monetária devidamente atualizada. (Revogado pela Lei nº 4.148, de 28/04/2023
+~~**§ 1º.** As multas proporcionais e juros de mora incidirão sobre o valor originário do tributo em sua expressão monetária devidamente atualizada.~~ (Revogado pela Lei nº 4.148, de 28/04/2023
 
-**§ 2º.** Nos casos de parcelamento, a atualização monetária será calculada até o mês de elaboração do respectivo termo de acordo e, a partir deste, até o efetivo pagamento de cada parcela. (Revogado pela Lei nº 1.304, de 06/03/2002.)
+~~**§ 2º.** Nos casos de parcelamento, a atualização monetária será calculada até o mês de elaboração do respectivo termo de acordo e, a partir deste, até o efetivo pagamento de cada parcela.~~ (Revogado pela Lei nº 1.304, de 06/03/2002.)
 
-**§ 3º.** Na impossibilidade de aplicação dos critérios previstos neste artigo, serão utilizados os estabelecidos pela União na cobrança dos tributos federais. (Revogado pela Lei nº 4.148, de 28/04/2023)
+~~**§ 3º.** Na impossibilidade de aplicação dos critérios previstos neste artigo, serão utilizados os estabelecidos pela União na cobrança dos tributos federais.~~ (Revogado pela Lei nº 4.148, de 28/04/2023)
 
-*§4º O disposto neste artigo é aplicado também ao crédito não tributário inscrito em dívida ativa. . *(Acrescentado pela Lei nº 3019, de 30/09/2015 e revogado pela Lei nº 4.148, de 28/04/2023)
+~~*§4º O disposto neste artigo é aplicado também ao crédito não tributário inscrito em dívida ativa.~~ . *(Acrescentado pela Lei nº 3019, de 30/09/2015 e revogado pela Lei nº 4.148, de 28/04/2023)
 
 134
 
-*§5º Na hipótese de crédito em execução judicial é facultada a aplicação dos mesmos critérios de atualização monetária utilizados pelo Poder Judiciário. *(Acrescentado pela Lei nº 3.019, de 30/09/2015 e revogado pela Lei nº 4.148, de 28/04/2023).
+~~*§5º Na hipótese de crédito em execução judicial é facultada a aplicação dos mesmos critérios de atualização monetária utilizados pelo Poder Judiciário.~~ *(Acrescentado pela Lei nº 3.019, de 30/09/2015 e revogado pela Lei nº 4.148, de 28/04/2023).
 
 Seção II Dos Juros de Mora *Art. 131. Ao crédito tributário, inclusive o decorrente das penalidades previstas nos termos desta Lei, passam a incidir juros de mora equivalentes a variação da taxa referencial do Sistema Especial de Liquidação e Custódia - SELIC acumulada mensalmente, exceto quando garantido por depósito judicial ou administrativo do seu montante integral, na conformidade do regulamento. *(Caput do art. 131 com redação determinada ´pela Lei nº 4.148, de 28/04/2023).
 
-**Art. 131.** Sobre o valor dos tributos não pagos até a data do vencimento incidirão juros de mora de um por cento ao mês ou fração. *§1º Também são devidos juros de mora nos casos de: *I - cobrança executiva de dívidas; *II - consulta, a partir do momento em que o imposto for devido, se for o caso; *III - crédito não tributário inscrito em dívida ativa. * §1º e incisos I, II e III acrescentados pela Lei nº 3.019, de 30/09/2015.
+~~**Art. 131.** Sobre o valor dos tributos não pagos até a data do vencimento incidirão juros de mora de um por cento ao mês ou fração.~~ *§1º Também são devidos juros de mora nos casos de: *I - cobrança executiva de dívidas; *II - consulta, a partir do momento em que o imposto for devido, se for o caso; *III - crédito não tributário inscrito em dívida ativa. * §1º e incisos I, II e III acrescentados pela Lei nº 3.019, de 30/09/2015.
 
 *§2º Na hipótese de crédito em execução judicial é facultada a aplicação dos índices de juros cobrados pelo Poder Judiciário. *§2º acrescentado pela Lei nº 3.019, de 30/09/2015.
 
 *§3º Na impossibilidade de aplicação dos critérios previstos neste artigo, serão utilizados os estabelecidos pela União na cobrança dos tributos federais. (Acrescentado pela Lei nº 4.148, de 28/04/2023).
 
-**Parágrafo único.** Também serão devidos juros de mora nos casos de: *(Revogado pela Lei nº 3.019, de 30/09/2015)
+~~**Parágrafo único.** Também serão devidos juros de mora nos casos de:~~ *(Revogado pela Lei nº 3.019, de 30/09/2015)
 
-I -parcelamento, até a data do acordo; a partir daí, nova contagem até o mês do pagamento das sucessivas parcelas; (Revogado pela Lei nº 1.304, de 06/03/2002.)
+~~I -parcelamento, até a data do acordo; a partir daí, nova contagem até o mês do pagamento das sucessivas parcelas;~~ (Revogado pela Lei nº 1.304, de 06/03/2002.)
 
 for o caso.
 
-II -
+~~II~~ -
 
-cobrança executiva de dívidas; (Revogado pela Lei nº 3.019, de 30/09/2015)
+~~cobrança executiva de dívidas;~~ (Revogado pela Lei nº 3.019, de 30/09/2015)
 
-III -
+~~III~~ -
 
-nos casos de consulta, a partir do momento em que o imposto for devido, se
+~~nos casos de consulta, a partir do momento em que o imposto for devido, se~~
 
 *(Revogado pela Lei nº 3.019, de 30/09/2015)
 
@@ -4574,15 +4576,15 @@ II - médio do período, se o número de meses for ímpar, ou do primeiro mês d
 
 **Art. 134.** A restituição do indébito tributário far-se-á conforme procedimentos previstos no Código de Procedimentos Administrativo-Tributário. *Parágrafo único. A restituição das taxas a seguir relacionadas, somente é processada após a manifestação prévia do órgão ou entidade respectiva: *Parágrafo único com redação determinada pela Lei nº 2.253, de 16/12/2009.
 
-**Parágrafo único.** A restituição da Taxa de Segurança Preventiva – TSP somente será concedida após a manifestação do Comandante Geral da Polícia Militar. *I - taxa do Anexo VIII, Instituto Natureza do Tocantins – NATURATINS; *Inciso I com redação determinada pela Lei nº 3.019, de 30/09/2015.
+~~**Parágrafo único.** A restituição da Taxa de Segurança Preventiva – TSP somente será concedida após a manifestação do Comandante Geral da Polícia Militar.~~ *I - taxa do Anexo VIII, Instituto Natureza do Tocantins – NATURATINS; *Inciso I com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-*I -taxa dos Anexos V e VIII, Instituto Natureza do Tocantins - NATURATINS; *Inciso I acrescentado pela Lei nº 2.253, de 16/12/2009.
+~~*I -taxa dos Anexos V e VIII, Instituto Natureza do Tocantins - NATURATINS;~~ *Inciso I acrescentado pela Lei nº 2.253, de 16/12/2009.
 
 *II -taxa do Anexo VI, Comando-Geral da Polícia Militar; *Inciso II acrescentado pela Lei nº 2.253, de 16/12/2009.
 
 *III – taxa dos Anexos VII e VII-A, Comando-Geral do Corpo de Bombeiros Militar; *Inciso III com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-*III -taxa do Anexo VII, Comando-Geral do Corpo de Bombeiros Militar; *Inciso III acrescentado pela Lei nº 2.253, de 16/12/2009.
+~~*III -taxa do Anexo VII, Comando-Geral do Corpo de Bombeiros Militar; *Inciso III acrescentado pela Lei nº 2.253, de 16/12/2009.~~
 
 *IV -taxas do Anexo IV desta Lei, relativas aos atos previstos no: *Inciso IV acrescentado pela Lei nº 2.253, de 16/12/2009.
 
@@ -4612,9 +4614,9 @@ II - médio do período, se o número de meses for ímpar, ou do primeiro mês d
 
 *Art. 135. Os produtos classificados nos códigos da Nomenclatura Brasileira de Mercadorias - NBM/SH, constantes dos segmentos do Anexo I a esta Lei, correspondem para os efeitos da legislação tributária estadual às suas respectivas classificações na Nomenclatura Comum do Mercosul – NCM/SH. *Art. 135 com redação determinada pela Lei nº 3.019, de 30/09/2015.
 
-**Art. 135.** Os produtos classificados nos códigos da Nomenclatura Brasileira de Mercadorias – NBM/SH, constantes do anexo I a esta Lei, correspondem para os efeitos da legislação tributária estadual às suas respectivas classificações na Nomenclatura Comum do eras UL – NCM/SH. *Art. 136. Os créditos tributários vencidos antes da vigência desta Lei continuam sendo atualizados monetariamente, segundo a variação da UFIR, até 31 de dezembro de 2000, pelo Índice Geral de Preços - Disponibilidade Interna - IGP-DI, de 1º de janeiro de 2001, até a entrada em vigor do Sistema Especial de Liquidação e Custódia - SELIC. *(Redação determinada pela Lei nº 4.148, de 28/04/2023).
+~~**Art. 135.** Os produtos classificados nos códigos da Nomenclatura Brasileira de Mercadorias – NBM/SH, constantes do anexo I a esta Lei, correspondem para os efeitos da legislação tributária estadual às suas respectivas classificações na Nomenclatura Comum do eras UL – NCM/SH.~~ *Art. 136. Os créditos tributários vencidos antes da vigência desta Lei continuam sendo atualizados monetariamente, segundo a variação da UFIR, até 31 de dezembro de 2000, pelo Índice Geral de Preços - Disponibilidade Interna - IGP-DI, de 1º de janeiro de 2001, até a entrada em vigor do Sistema Especial de Liquidação e Custódia - SELIC. *(Redação determinada pela Lei nº 4.148, de 28/04/2023).
 
-**Art. 136.** Os créditos tributários vencidos antes da vigência desta Lei continuam sendo atualizados monetariamente segundo a variação da UFIR até 31 de dezembro de 2.000, e, a partir desta data pelo IGP-DI.
+~~**Art. 136.** Os créditos tributários vencidos antes da vigência desta Lei continuam sendo atualizados monetariamente segundo a variação da UFIR até 31 de dezembro de 2.000, e, a partir desta data pelo IGP-DI.~~
 
 **Art. 137.** Fica o Poder Executivo autorizado a desenvolver campanhas educativas sobre matéria tributária, inclusive com a participação da rede estadual de ensino em todos os seus níveis.
 
@@ -4632,15 +4634,15 @@ II - médio do período, se o número de meses for ímpar, ou do primeiro mês d
 
 *Art. 138-C. No caso de operações ou prestações que destinarem bens e serviços a não contribuinte localizado em outra unidade da federação, cabe a este Estado, além do imposto calculado mediante utilização da alíquota interestadual, parte do valor correspondente à diferença entre esta e a alíquota interna da unidade da federação destinatária, na seguinte proporção: *I -para o ano de 2016: 60%; *II -para o ano de 2017: 40%; *III -para o ano de 2018: 20%. *Art. 138-C e incisos acrescentados pela Lei nº 3.019, de 30/09/2015.
 
-*Art. 139. Enquanto não for regulamentado o art. 67, inciso I, os tabelionatos de notas informarão à Secretaria da Fazenda, nos dez primeiros dias de cada mês, os atos praticados em suas presenças, no mês anterior, relativos a doação de quaisquer bens ou direitos, evidenciando os interessados, os bens ou direitos doados e as suas respectivas avaliações. *(Art. 139 revogado pela Lei nº 2.253, de 16/12/2009).
+~~*Art. 139. Enquanto não for regulamentado o art. 67, inciso I, os tabelionatos de notas informarão à Secretaria da Fazenda, nos dez primeiros dias de cada mês, os atos praticados em suas presenças, no mês anterior, relativos a doação de quaisquer bens ou direitos, evidenciando os interessados, os bens ou direitos doados e as suas respectivas avaliações.~~ *(Art. 139 revogado pela Lei nº 2.253, de 16/12/2009).
 
-**Art. 140.** No prazo de sessenta dias, contado a partir da publicação desta Lei, os titulares das escrivanias judiciais informarão à Secretaria da Fazenda os atos praticados em suas presenças, a partir de 1º de janeiro de 1997, na forma a seguir:
+~~**Art. 140.** No prazo de sessenta dias, contado a partir da publicação desta Lei, os titulares das escrivanias judiciais informarão à Secretaria da Fazenda os atos praticados em suas presenças, a partir de 1º de janeiro de 1997, na forma a seguir:~~
 
-I - os tabelionatos de notas, em relação aos instrumentos de transferência da propriedade em razão de doação de quaisquer bens ou direitos, evidenciando os bens ou direitos doados e as suas respectivas avaliações;
+~~I - os tabelionatos de notas, em relação aos instrumentos de transferência da propriedade em razão de doação de quaisquer bens ou direitos, evidenciando os bens ou direitos doados e as suas respectivas avaliações;~~
 
-II - as escrivanias de família, órfãos e sucessões, em relação aos processos de arrolamento e de adjudicação de que trata o Código de Processo Civil, evidenciando nome e endereço dos herdeiros e cessionários, relação dos bens a partilhar e as respectivas avaliações;
+~~II - as escrivanias de família, órfãos e sucessões, em relação aos processos de arrolamento e de adjudicação de que trata o Código de Processo Civil, evidenciando nome e endereço dos herdeiros e cessionários, relação dos bens a partilhar e as respectivas avaliações;~~
 
-III - os cartórios de registro civil de pessoas naturais, em relação aos óbitos registrados, evidenciando a existência de bens a inventariar e o nome dos herdeiros.
+~~III - os cartórios de registro civil de pessoas naturais, em relação aos óbitos registrados, evidenciando a existência de bens a inventariar e o nome dos herdeiros.~~
 
 *(Art. 140 revogado pela Lei nº 2.253, de 16/12/2009).
 
@@ -4688,38 +4690,38 @@ III - os cartórios de registro civil de pessoas naturais, em relação aos óbi
 
 139
 
-ANEXO II À LEI Nº 1.287, DE 28 DE DEZEMBRO DE 2001
+~~ANEXO II À LEI Nº 1.287, DE 28 DE DEZEMBRO DE 2001~~
 
-MERCADORIAS SUJEITAS À ANTECIPAÇÃO DO IMPOSTO (Art. 28, V)
+~~MERCADORIAS SUJEITAS À ANTECIPAÇÃO DO IMPOSTO (Art. 28, V)~~
 
-| ITEM | DISCRIMINAÇÃO |
+| ~~ITEM~~ | ~~DISCRIMINAÇÃO~~ |
 | --- | --- |
-| 1 | Brinquedos; |
-| 2 | Café em grãos, café solúvel, mistura tipo “capuccino” e derivados do café e chás; |
-| 3 | Calçados, bolsas, cintos e outros derivados de couro; |
-| 4 | Cremes e demais preparados alimentícios; |
-| 5 | Embutidos, charques e outros derivados e conservados em qualquer estado; |
-| 6 | Esquadrias de metal; |
-| 7 | Ferramentas, ferros, vergalhões, chapas, perfis, arames lisos e farpados; |
-| 8 | Gases para uso industrial; |
-| 9 | Jogos eletroeletrônicos e acessórios; |
-| 10 | Materiais hidráulicos: tubos, conexões e outros; |
-| 11 | Materiais para vidraçaria em geral; |
-| 12 | Móveis de madeira, vime, junco, metais, plásticos e consorciados, vidros, fibra de vidro, |
-|  | acrílico; |
-| 13 | Móveis e eletrodomésticos; |
-| 14 | Peças e acessórios para veículos; |
-| 15 | Pisos, azulejos, louças e materiais para acabamento e revestimento; |
-| 16 | Plásticos, adesivos, colas, selantes e substâncias afins; |
-| 17 | Produtos de madeira, tábuas, ripas, caibros, prensados, compensados, chapas ou placas |
-|  | (prensadas); |
-| 18 | Produtos de panificação, massas alimentícias, biscoitos e bolachas e derivados da farinha de |
-|  | trigo; |
-| 19 | Produtos químicos, exceto fertilizantes e adubos; |
-| 20 | Produtos veterinários para uso doméstico; |
-| 21 | Sabões, sabonetes, detergentes e demais produtos de limpeza; |
-| 22 | Tecidos, confecções, cama, mesa e banho; |
-| 23 | Vidros de qualquer espécie. |
+| ~~1~~ | ~~Brinquedos;~~ |
+| ~~2~~ | ~~Café em grãos, café solúvel, mistura tipo “capuccino” e derivados do café e chás;~~ |
+| ~~3~~ | ~~Calçados, bolsas, cintos e outros derivados de couro;~~ |
+| ~~4~~ | ~~Cremes e demais preparados alimentícios;~~ |
+| ~~5~~ | ~~Embutidos, charques e outros derivados e conservados em qualquer estado;~~ |
+| ~~6~~ | ~~Esquadrias de metal;~~ |
+| ~~7~~ | ~~Ferramentas, ferros, vergalhões, chapas, perfis, arames lisos e farpados;~~ |
+| ~~8~~ | ~~Gases para uso industrial;~~ |
+| ~~9~~ | ~~Jogos eletroeletrônicos e acessórios;~~ |
+| ~~10~~ | ~~Materiais hidráulicos: tubos, conexões e outros;~~ |
+| ~~11~~ | ~~Materiais para vidraçaria em geral;~~ |
+| ~~12~~ | ~~Móveis de madeira, vime, junco, metais, plásticos e consorciados, vidros, fibra de vidro,~~ |
+|  | ~~acrílico;~~ |
+| ~~13~~ | ~~Móveis e eletrodomésticos;~~ |
+| ~~14~~ | ~~Peças e acessórios para veículos;~~ |
+| ~~15~~ | ~~Pisos, azulejos, louças e materiais para acabamento e revestimento;~~ |
+| ~~16~~ | ~~Plásticos, adesivos, colas, selantes e substâncias afins;~~ |
+| ~~17~~ | ~~Produtos de madeira, tábuas, ripas, caibros, prensados, compensados, chapas ou placas~~ |
+|  | ~~(prensadas);~~ |
+| ~~18~~ | ~~Produtos de panificação, massas alimentícias, biscoitos e bolachas e derivados da farinha de~~ |
+|  | ~~trigo;~~ |
+| ~~19~~ | ~~Produtos químicos, exceto fertilizantes e adubos;~~ |
+| ~~20~~ | ~~Produtos veterinários para uso doméstico;~~ |
+| ~~21~~ | ~~Sabões, sabonetes, detergentes e demais produtos de limpeza;~~ |
+| ~~22~~ | ~~Tecidos, confecções, cama, mesa e banho;~~ |
+| ~~23~~ | ~~Vidros de qualquer espécie.~~ |
 
 *Anexo II revogado pela Lei nº 1.754, de 28/12/2006
 
@@ -4758,7 +4760,7 @@ T S E – TAXA DE SERVIÇOS ESTADUAIS (Art. 92)
 | 1.1 | ATOS DE POLÍCIA TÉCNICA: |  |
 | 1.1.1 | Identificação: |  |
 | 1.1.1.a | Segunda via de cédula de identidade. | 25,00 |
-| 1.1.1.b | Atestado de antecedentes. | 10,00 |
+| ~~1.1.1.b~~ | ~~Atestado de antecedentes.~~ | 10,00 |
 | 1.1.2 | Cópia fotográfica: |  |
 | 1.1.2.a | Dimensões de até 13cm x 18cm, por unidade. | 15,00 |
 | 1.1.2.b | Dimensões superiores a 13cm x 18cm, por unidade. | 17,00 |
@@ -4780,55 +4782,55 @@ T S E – TAXA DE SERVIÇOS ESTADUAIS (Art. 92)
 | 1.2.6 | Vistoria em pedreira, caieira, fábrica de cimento, depósito de fogos de artifícios ou pirotécnicos. | 80,00 |
 | 1.2.7 | Artesanato de Blaster – encarregado de fogo. | 65,00 |
 | 1.2.8 | Termo de devolução de arma apreendida. | 120,00 |
-| 1.2.9 | Hotel, por mês: |  |
-| 1.2.9.a | Cinco estrelas - luxo e superluxo. | 350,00 |
-| 1.2.9.b | Quatro estrelas – superior. | 300,00 |
-| 1.2.9.c | Três estrelas – turístico. | 250,00 |
-| 1.2.9.d | Duas estrelas – econômico. | 200,00 |
-| 1.2.9.e | Uma estrela – simples. | 150,00 |
-| 1.2.9.f | Sem classificação. | 100,00 |
-| 1.2.10 | Motel, por mês: |  |
-| 1.2.10.a | Com até 10 apartamentos. | 100,00 |
-| 1.2.10.b | De 11 a 20 apartamentos. | 150,00 |
-| 1.2.10.c | De 21 a 30 apartamentos. | 200,00 |
-| 1.2.10.d | De 31 a 40 apartamentos. | 250,00 |
-| 1.2.10.e | De 41 a 50 apartamentos. | 300,00 |
-| 1.2.10.f | Superior a 50 apartamentos. | 350,00 |
-| 1.2.11 | Pensão, pousada e similares, por mês: |  |
-| 1.2.11.a | Com até 5 quartos. | 100,00 |
-| 1.2.11.b | De 6 a 10 quartos. | 150,00 |
-| 1.2.11.c | Superior a 10 quartos. | 200,00 |
-| 1.2.12 | Boate, restaurante dançante e similares, por mês: | 200,00 |
-| 1.2.13 | Cinema, por mês: | 260,00 |
-| 1.2.14 | Clube sócio–recreativo e similar, por mês. | 85,00 |
+| ~~1.2.9~~ | ~~Hotel, por mês:~~ |  |
+| ~~1.2.9.a~~ | ~~Cinco estrelas - luxo e superluxo.~~ | 350,00 |
+| ~~1.2.9.b~~ | ~~Quatro estrelas – superior.~~ | 300,00 |
+| ~~1.2.9.c~~ | ~~Três estrelas – turístico.~~ | 250,00 |
+| ~~1.2.9.d~~ | ~~Duas estrelas – econômico.~~ | 200,00 |
+| ~~1.2.9.e~~ | ~~Uma estrela – simples.~~ | 150,00 |
+| ~~1.2.9.f~~ | ~~Sem classificação.~~ | 100,00 |
+| ~~1.2.10~~ | ~~Motel, por mês:~~ |  |
+| ~~1.2.10.a~~ | ~~Com até 10 apartamentos.~~ | 100,00 |
+| ~~1.2.10.b~~ | ~~De 11 a 20 apartamentos.~~ | 150,00 |
+| ~~1.2.10.c~~ | ~~De 21 a 30 apartamentos.~~ | 200,00 |
+| ~~1.2.10.d~~ | ~~De 31 a 40 apartamentos.~~ | 250,00 |
+| ~~1.2.10.e~~ | ~~De 41 a 50 apartamentos.~~ | 300,00 |
+| ~~1.2.10.f~~ | ~~Superior a 50 apartamentos.~~ | 350,00 |
+| ~~1.2.11~~ | ~~Pensão, pousada e similares, por mês:~~ |  |
+| ~~1.2.11.a~~ | ~~Com até 5 quartos.~~ | 100,00 |
+| ~~1.2.11.b~~ | ~~De 6 a 10 quartos.~~ | 150,00 |
+| ~~1.2.11.c~~ | ~~Superior a 10 quartos.~~ | 200,00 |
+| ~~1.2.12~~ | ~~Boate, restaurante dançante e similares, por mês:~~ | 200,00 |
+| ~~1.2.13~~ | ~~Cinema, por mês:~~ | 260,00 |
+| ~~1.2.14~~ | ~~Clube sócio–recreativo e similar, por mês.~~ | 85,00 |
 
 142
 
-| 1.2.15 | Boliche, por pista, por mês. | 50,00 |
+| ~~1.2.15~~ | ~~Boliche, por pista, por mês.~~ | 50,00 |
 | --- | --- | --- |
-| 1.2.16 | Garagem e pátio de estacionamento particular com cobrança de permanência, por |  |
-|  | mês: |  |
-| 1.2.16.a | Com capacidade para até 20 veículos. | 150,00 |
-| 1.2.16.b | Com capacidade superior a 20 veículos. | 210,00 |
-| 1.2.17 | Mesa de bilhar, de jogo eletrônico e similares, por mês, por unidade. | 30,00 |
-| *1.2.18 1.2.18 | Serviço de alto-falante em estabelecimentos comerciais, por mês. Serviço de alto–falante, por mês. | 50,00 50,00 |
-| 1.2.19 | Depósito de produtos sujeitos a fiscalização, por mês. | 50,00 |
-| 1.2.20 | Licença, registro e outros: |  |
-| 1.2.20.a | Shows, festas e bailes públicos, por evento: |  |
-| 1.2.20.a.1 | Sem cobrança de ingresso, realizado na zona urbana. | 30,00 |
-| 1.2.20.a.2 | Com cobrança de ingresso, realizado na zona urbana. | 50,00 |
-| 1.2.20.a.3 | Sem cobrança de ingresso, na zona rural. | 10,00 |
-| 1.2.20.a.4 | Com cobrança de ingresso, na zona rural. | 15,00 |
-| 1.2.20.b | Barraca em eventos, feiras, festas populares, praças e outros, por dia: |  |
+| ~~1.2.16~~ | ~~Garagem e pátio de estacionamento particular com cobrança de permanência, por~~ |  |
+|  | ~~mês:~~ |  |
+| ~~1.2.16.a~~ | ~~Com capacidade para até 20 veículos.~~ | 150,00 |
+| ~~1.2.16.b~~ | ~~Com capacidade superior a 20 veículos.~~ | 210,00 |
+| ~~1.2.17~~ | ~~Mesa de bilhar, de jogo eletrônico e similares, por mês, por unidade.~~ | 30,00 |
+| ~~*1.2.18 1.2.18~~ | ~~Serviço de alto-falante em estabelecimentos comerciais, por mês. Serviço de alto–falante, por mês.~~ | 50,00 ~~50,00~~ |
+| ~~1.2.19~~ | ~~Depósito de produtos sujeitos a fiscalização, por mês.~~ | 50,00 |
+| ~~1.2.20~~ | ~~Licença, registro e outros:~~ |  |
+| ~~1.2.20.a~~ | ~~Shows, festas e bailes públicos, por evento:~~ |  |
+| ~~1.2.20.a.1~~ | ~~Sem cobrança de ingresso, realizado na zona urbana.~~ | 30,00 |
+| ~~1.2.20.a.2~~ | ~~Com cobrança de ingresso, realizado na zona urbana.~~ | 50,00 |
+| ~~1.2.20.a.3~~ | ~~Sem cobrança de ingresso, na zona rural.~~ | 10,00 |
+| ~~1.2.20.a.4~~ | ~~Com cobrança de ingresso, na zona rural.~~ | 15,00 |
+| ~~1.2.20.b~~ | ~~Barraca em eventos, feiras, festas populares, praças e outros, por dia:~~ |  |
 | 1.2.20.b.1 | Para venda de artigos pirotécnicos. | 10,00 |
-| 1.2.20.b.2 | Para jogos diversos - de bilheteria ou técnicos, tiro ao alvo e outros. | 5,00 |
-| 1.2.20.b.3 | Para venda de alimentos, bebidas alcoólicas e outros. | 15,00 |
-| 1.2.20.c | Parque de diversões e similares, por mês: |  |
-| 1.2.20.c.1 | Dotado de 1 até 10 equipamentos. | 50,00 |
-| 1.2.20.c.2 | Dotado de 11 a 20 equipamentos. | 80,00 |
-| 1.2.20.c.3 | Dotado de mais de 20 equipamentos. | 100,00 |
-| 1.2.20.c.4 | Circo, por mês ou fração. | 150,00 |
-| 1.2.20.d | Empresa fornecedora, locadora e ou instaladora de sistema de alarme e | 420,00 |
+| ~~1.2.20.b.2~~ | ~~Para jogos diversos - de bilheteria ou técnicos, tiro ao alvo e outros.~~ | 5,00 |
+| ~~1.2.20.b.3~~ | ~~Para venda de alimentos, bebidas alcoólicas e outros.~~ | 15,00 |
+| ~~1.2.20.c~~ | ~~Parque de diversões e similares, por mês:~~ |  |
+| ~~1.2.20.c.1~~ | ~~Dotado de 1 até 10 equipamentos.~~ | 50,00 |
+| ~~1.2.20.c.2~~ | ~~Dotado de 11 a 20 equipamentos.~~ | 80,00 |
+| ~~1.2.20.c.3~~ | ~~Dotado de mais de 20 equipamentos.~~ | 100,00 |
+| ~~1.2.20.c.4~~ | ~~Circo, por mês ou fração.~~ | 150,00 |
+| ~~1.2.20.d~~ | ~~Empresa fornecedora, locadora e ou instaladora de sistema de alarme e~~ | 420,00 |
 |  | monitoramento. |  |
 
 *Itens com redação determinada pela Lei nº 3.019, de 30/09/2015. *Itens 1.2.9 ao 1.2.20.d declarados inconstitucional pela ADI nº 0014821-21.2019.8.27.0000/TO. *Exceto o ítem nº 1.2.20.b.1. *Ítem 1.2.18 com redação determinada pela Lei 3.420,, de 9/1/2019. *Subitem 1.1.1.b revogado pela Lei 4.761, de 11/07/2025.
@@ -4915,8 +4917,8 @@ T S E – TAXA DE SERVIÇOS ESTADUAIS (Art. 92)
 | 4.4 | Emissão, renovação e segunda via de cartão de inscrição estadual - FIC. | 30,00 |
 | 4.5 | Pedido de autorização para impressão de documentos fiscais - AIDF. | 15,00 |
 | 4.6 | Pedido de autorização para escrituração de livros fiscais. | 15,00 |
-| *4.7 | *Expedição de Documento de Arrecadação de Receitas Estaduais não tributárias quando emitidos nas unidades físicas da Secretaria da Fazenda e dos demais órgãos públicos estaduais. (Redação determinada pela Lei nº 4.093. de 28/12/2022). Expedição de Documento Fiscal de Arrecadação de Receitas Estaduais – DARE. | 15,00 |
-| *4.8 | *Fornecimento de cópia ou extrato, de forma física ou em arquivo eletrônico, de documento fiscal pelo sistema tributário, de livro, documento, e/ ou processo, por folha. (Redação determinada pela Lei nº 4.093. de 28/12/2022). Fornecimento de cópia ou extrato de documento fiscal pelo sistema tributário, de livro, documento, e ou processo, por folha. | 1,00 |
+| *4.7 | *Expedição de Documento de Arrecadação de Receitas Estaduais não tributárias quando emitidos nas unidades físicas da Secretaria da Fazenda e dos demais órgãos públicos estaduais. (Redação determinada pela Lei nº 4.093. de 28/12/2022). ~~Expedição de Documento Fiscal de Arrecadação de Receitas Estaduais – DARE.~~ | 15,00 |
+| *4.8 | *Fornecimento de cópia ou extrato, de forma física ou em arquivo eletrônico, de documento fiscal pelo sistema tributário, de livro, documento, e/ ou processo, por folha. (Redação determinada pela Lei nº 4.093. de 28/12/2022). ~~Fornecimento de cópia ou extrato de documento fiscal pelo sistema tributário, de livro, documento, e ou processo, por folha.~~ | 1,00 |
 | 4.9 | Fornecimento de edital para participação em processo licitatório de material e serviço: |  |
 | 4.9.1 | Tomada de preço. | 77,00 |
 | 4.9.2 | Concorrência pública. | 125,00 |
@@ -5044,23 +5046,23 @@ T S E – TAXA DE SERVIÇOS ESTADUAIS (Art. 92)
 
 *Ítem 10 com redação determinada pela Lei nº 3.619, de 18/12/2019. *Ítem 10 acrescentado pela Lei nº 1.418, de 28/11/2003.
 
-|  | TSE – TAXA DE SERVIÇOS ESTADUAIS (Art. 92) |  |
+|  | ~~TSE – TAXA DE SERVIÇOS ESTADUAIS (Art. 92)~~ |  |
 | --- | --- | --- |
-| 10 | *ATOS RELACIONADOS AO DIÁRIO OFICIAL |  |
-| 10.1 | Assinatura semestral | 364,00 |
-| 10.2 | Assinatura semestral com remessa postal | 520,00 |
-| 10.3 | Assinatura anual | 728,00 |
-| 10.4 | Assinatura anual com remessa postal | 1.105,00 |
-| 10.5 | Publicação de matérias em coluna do jornal com 6,3 cm de largura | 8,50 por cm de altura |
-| 10.6 | Publicação de matérias em coluna do jornal com 10,2 cm de largura | 10,00 por cm de altura |
-| 10.7 | Venda de exemplar avulso | 3,60 |
-| 10.8 | Venda de exemplar avulso com remessa postal | 4,90 |
+| ~~10~~ | ~~*ATOS RELACIONADOS AO DIÁRIO OFICIAL~~ |  |
+| ~~10.1~~ | ~~Assinatura semestral~~ | ~~364,00~~ |
+| ~~10.2~~ | ~~Assinatura semestral com remessa postal~~ | ~~520,00~~ |
+| ~~10.3~~ | ~~Assinatura anual~~ | ~~728,00~~ |
+| ~~10.4~~ | ~~Assinatura anual com remessa postal~~ | ~~1.105,00~~ |
+| ~~10.5~~ | ~~Publicação de matérias em coluna do jornal com 6,3 cm de largura~~ | ~~8,50 por cm de altura~~ |
+| ~~10.6~~ | ~~Publicação de matérias em coluna do jornal com 10,2 cm de largura~~ | ~~10,00 por cm de altura~~ |
+| ~~10.7~~ | ~~Venda de exemplar avulso~~ | ~~3,60~~ |
+| ~~10.8~~ | ~~Venda de exemplar avulso com remessa postal~~ | ~~4,90~~ |
 | *Item 10 com redação determinada pela Lei nº 1.754, de 28/12/2006 *(Subitens 10.6, 10.7, 10.8 revogados pela Lei nº 3.619, de 18/12/2019). |  |  |
 
-| *11 | *ATOS RELACIONADOS A SERVIÇOS PRESTADOS A TERCEIROS PELA AGÊNCIA TOCANTINENSE DE TRANSPORTES E OBRAS – AGETO ATOS RELACIONADOS A SERVIÇOS PRESTADOS A TERCEIROS PELA SECRETARIA DA INFRAESTRUTURA |  |  |
+| *11 | *ATOS RELACIONADOS A SERVIÇOS PRESTADOS A TERCEIROS PELA AGÊNCIA TOCANTINENSE DE TRANSPORTES E OBRAS – AGETO ~~ATOS RELACIONADOS A SERVIÇOS PRESTADOS A TERCEIROS PELA SECRETARIA DA INFRAESTRUTURA~~ |  |  |
 | --- | --- | --- | --- |
 |  | Serviço | Unidade | Valor |
-| *11.1 | *Estadia de veículo apreendido e recolhido ao pátio da Agência Tocantinense de Transportes e Obras - AGETO, exceto quando pendente de liberação por parte da Polícia Judiciária: Estadia de veículo apreendido e recolhido ao pátio da Secretaria da Infraestrutura, exceto quando pendente de liberação por parte da Polícia Judiciária: |  |  |
+| *11.1 | *Estadia de veículo apreendido e recolhido ao pátio da Agência Tocantinense de Transportes e Obras - AGETO, exceto quando pendente de liberação por parte da Polícia Judiciária: ~~Estadia de veículo apreendido e recolhido ao pátio da Secretaria da Infraestrutura, exceto quando pendente de liberação por parte da Polícia Judiciária:~~ |  |  |
 
 147
 
@@ -5158,9 +5160,9 @@ T S E – TAXA DE SERVIÇOS ESTADUAIS (Art. 92)
 | Até 60 km/h |  |  |  |  |  | 3,74 |  |  | (***) |  |  |  |
 | Acima de 60 km/h |  |  |  |  |  | 2,80 |  |  | (***) |  |  |  |
 | Nota: - A TUV é exigida para o transporte de carga indivisível &gt; 57 t. - A DT é medida em quilômetro, da origem até o destino da carga. - IGP-DI - Índice Geral de Preços-Disponibilidade Interna. - (**) TUV = fator 1 x (PBTC – 57t) x IGP-DI. - (***) SE = fator 1 x fator 2 x IGP-DI x 2 (considera-se ida e volta). |  |  |  |  |  |  |  |  |  |  |  |  |
-| 11.17 |  | Taxa de Ocupação de Faixa de Domínio de Rodovias (Revogado pela Lei nº 3.835, de 15/12/2021). |  |  |  |  |  |  |  |  |  |  |
+| ~~11.17~~ |  | ~~Taxa de Ocupação de Faixa de Domínio de Rodovias~~ (Revogado pela Lei nº 3.835, de 15/12/2021). |  |  |  |  |  |  |  |  |  |  |
 |  |  | Tipo de Ocupação |  |  |  | Unidade |  | Valor |  |  | Cobrança |  |
-| 11.17.1 |  | Ocupações ligadas diretamente à pista de rolamento: (Revogado pela Lei nº 3.835, de 15/12/2021). |  |  |  |  |  |  |  |  |  |  |
+| ~~11.17.1~~ |  | ~~Ocupações ligadas diretamente à pista de rolamento:~~ (Revogado pela Lei nº 3.835, de 15/12/2021). |  |  |  |  |  |  |  |  |  |  |
 | 11.17.1.1 |  | Acesso a propriedade unifamiliar |  |  |  | um | 0,00 |  |  |  | - |  |
 | 11.17.1.2 |  | Acesso a propriedade multifamiliar |  |  |  | um | 1.359,72 |  |  |  | única |  |
 
@@ -5195,7 +5197,7 @@ T S E – TAXA DE SERVIÇOS ESTADUAIS (Art. 92)
 | 11.17.6.1.3 |  | Rede de distribuição de energia, telefone, televisão a cabo ou similar |  | um | 2.720,83 |  | anual |
 | 11.17.6.2 |  | Aérea/suspensa por: |  |  |  |  |  |
 | 11.17.6.2.1 |  | Rede de distribuição de energia, telefone, televisão a cabo ou similar |  | um | 2.991,96 |  | anual |
-| 11.17.6.2.2 |  | Rede de transmissão de energia ou similar (Revogado pela Lei nº 3.835, de 15/12/2021). |  | um | 2.991,96 |  | anual |
+| ~~11.17.6.2.2~~ |  | ~~Rede de transmissão de energia ou similar~~ (Revogado pela Lei nº 3.835, de 15/12/2021). |  | ~~um~~ | ~~2.991,96~~ |  | ~~anual~~ |
 | Nota: - A ocupação que não conste nesta tabela tem análise individualizada. - O preço para cada travessia é de 50% do valor de uma unidade de ocupação do mesmo tipo, sendo no sentido longitudinal. |  |  |  |  |  |  |  |
 | 11.18 | Vistoria na faixa de domínio: |  |  |  |  |  |  |
 |  | Valor Anual |  | Valor Básico - VB |  |  | Valor da Vistoria - VT |  |
@@ -5476,103 +5478,103 @@ T S E – TAXA DE SERVIÇOS ESTADUAIS (Art. 92)
 
 *Ítem 14 com redação determinada pela Lei nº 3.619, de 18/12/2019. *Ítem 14 acrescentado pela Lei nº 2006, de 17/12/2008. *Ítem 14 com redação determinada pela Lei nº 2.244, de 04/12/2009.
 
-| 14 | ATOS RELACIONADOS AO DEPARTAMENTO ESTADUAL DE TRÂNSITO – DETRAN | VALOR (R$) |
+| ~~14~~ | ~~ATOS RELACIONADOS AO DEPARTAMENTO ESTADUAL DE TRÂNSITO – DETRAN~~ | ~~VALOR (R~~$) |
 | --- | --- | --- |
-| ITEM |  |  |
-| 14.1 | VEÍCULOS |  |
-| 14.1.1 | Atraso de licenciamento | 29,71 |
-| 14.1.2 | Baixa de veículo | 46,35 |
-| 14.1.3 | Baixa/inclusão de reserva e alienação | 69,88 |
-| 14.1.4 | Bloqueio administrativo | 21,39 |
-| 14.1.5 | Certidão sobre veículos | 14,26 |
-| 14.1.6 | Comunicação de venda de veículo | 14,26 |
-| 14.1.7 | Exame técnico pericial veicular | 213,93 |
-| 14.1.8 | Gravação de motor (procura por cadastramento sem ônus) | 40,29 |
-| 14.1.9 | Inclusão no RENAVAM | 59,43 |
-| 14.1.10 | Inspeção veicular (aferição de gases, poluentes e ruídos em motonetas e motocicletas, triciclos e quadriciclos) *Declarado Inconstitucional pela Ação Direta de Inconstitucionalidade nº 0015524-88.2015.827.0000 | 142,62 |
-| 14.1.11 | Inspeção veicular (aferição de gases, poluentes e ruídos em veículos de passeio e utilitários) *Declarado Inconstitucional pela Ação Direta de Inconstitucionalidade nº 0015524-88.2015.827.0000 | 206,80 |
-| 14.1.12 | Inspeção veicular (aferição de gases, poluentes e ruídos em veículos pesados, compreendidas as caçambas, caminhões, carretas, ônibus, micro-ônibus e similares) *Declarado Inconstitucional pela Ação Direta de Inconstitucionalidade nº 0015524-88.2015.827.0000 | 237,70 |
-| 14.1.13 | Inspeção veicular de segurança em motonetas e motocicletas, triciclos e quadriciclos | 71,31 |
-| 14.1.14 | Inspeção veicular de segurança em veículos de passeio e utilitários | 112,91 |
-| 14.1.15 | Inspeção veicular de segurança em veículos pesados | 237,70 |
-| 14.1.16 | Lacração de veículo | 35,66 |
-| 14.1.17 | Licenciamento anual | 64,18 |
-| 14.1.18 | Mudança de característica | 89,14 |
-| 14.1.19 | Mudança de categoria (veículos) | 62,16 |
+| ~~ITEM~~ |  |  |
+| ~~14.1~~ | ~~VEÍCULOS~~ |  |
+| ~~14.1.1~~ | ~~Atraso de licenciamento~~ | ~~29,71~~ |
+| ~~14.1.2~~ | ~~Baixa de veículo~~ | ~~46,35~~ |
+| ~~14.1.3~~ | ~~Baixa/inclusão de reserva e alienação~~ | ~~69,88~~ |
+| ~~14.1.4~~ | ~~Bloqueio administrativo~~ | ~~21,39~~ |
+| ~~14.1.5~~ | ~~Certidão sobre veículos~~ | ~~14,26~~ |
+| ~~14.1.6~~ | ~~Comunicação de venda de veículo~~ | ~~14,26~~ |
+| ~~14.1.7~~ | ~~Exame técnico pericial veicular~~ | ~~213,93~~ |
+| ~~14.1.8~~ | ~~Gravação de motor (procura por cadastramento sem ônus)~~ | ~~40,29~~ |
+| ~~14.1.9~~ | ~~Inclusão no RENAVAM~~ | ~~59,43~~ |
+| ~~14.1.10~~ | ~~Inspeção veicular (aferição de gases, poluentes e ruídos em motonetas e motocicletas, triciclos e quadriciclos) *Declarado Inconstitucional pela Ação Direta de Inconstitucionalidade nº 0015524-88.2015.827.0000~~ | ~~142,62~~ |
+| ~~14.1.11~~ | ~~Inspeção veicular (aferição de gases, poluentes e ruídos em veículos de passeio e utilitários) *Declarado Inconstitucional pela Ação Direta de Inconstitucionalidade nº 0015524-88.2015.827.0000~~ | ~~206,80~~ |
+| ~~14.1.12~~ | ~~Inspeção veicular (aferição de gases, poluentes e ruídos em veículos pesados, compreendidas as caçambas, caminhões, carretas, ônibus, micro-ônibus e similares) *Declarado Inconstitucional pela Ação Direta de Inconstitucionalidade nº 0015524-88.2015.827.0000~~ | ~~237,70~~ |
+| ~~14.1.13~~ | ~~Inspeção veicular de segurança em motonetas e motocicletas, triciclos e quadriciclos~~ | ~~71,31~~ |
+| ~~14.1.14~~ | ~~Inspeção veicular de segurança em veículos de passeio e utilitários~~ | ~~112,91~~ |
+| ~~14.1.15~~ | ~~Inspeção veicular de segurança em veículos pesados~~ | ~~237,70~~ |
+| ~~14.1.16~~ | ~~Lacração de veículo~~ | ~~35,66~~ |
+| ~~14.1.17~~ | ~~Licenciamento anual~~ | ~~64,18~~ |
+| ~~14.1.18~~ | ~~Mudança de característica~~ | ~~89,14~~ |
+| ~~14.1.19~~ | ~~Mudança de categoria (veículos)~~ | ~~62,16~~ |
 
 156
 
-| 14.1.20 | Multa de Certificado de Registro de Veículo - CRV | 151,76 |
+| ~~14.1.20~~ | ~~Multa de Certificado de Registro de Veículo - CRV~~ | ~~151,76~~ |
 | --- | --- | --- |
-| 14.1.21 | Multa por alteração não autorizada | 151,76 |
-| 14.1.22 | Multa de inspeção veicular em motocicletas | 106,97 |
-| 14.1.23 | Multa de inspeção veicular em veículos leves | 163,42 |
-| 14.1.24 | Multa de inspeção veicular em veículos pesados | 356,55 |
-| 14.1.25 | Placa especial (escolha dentre as placas livres) | 142,62 |
-| 14.1.26 | Primeiro emplacamento | 70,83 |
-| 14.1.27 | Regravação de chassi | 74,40 |
-| 14.1.28 | Segunda via de Certificado de Registro de Veículo - CRV | 136,68 |
-| 14.1.29 | Segunda via de Certificado de Registro de Licenciamento de Veículo - CRLV | 29,71 |
-| 14.1.30 | Transferência de jurisdição de veículo | 23,77 |
-| 14.1.31 | Transferência de propriedade | 89,14 |
-| 14.1.32 | Vistoria domiciliar | 142,62 |
-| 14.1.33 | Vistorias de regularização e transferência | 106,97 |
-| 14.1.34 | Vistoria lacrada em veículo | 142,62 |
-| 14.2 | CARTEIRA NACIONAL DE HABILITAÇÃO (CNH) |  |
-| 14.2.1 | Avaliação para fins pedagógicos | 71,31 |
-| 14.2.2 | Certidão sobre condutores | 14,26 |
-| 14.2.3 | Expedição de permissão internacional para dirigir | 106,97 |
-| 14.2.4 | Inclusão de curso de capacitação de condutor em CNH | 41,60 |
-| 14.2.5 | Mudança de categoria (CNH) | 178,28 |
-| 14.2.6 | Primeira habilitação | 178,28 |
-| 14.2.7 | Prova de atualização | 21,39 |
-| 14.2.8 | Reconstituição de processo de CNH | 95,08 |
-| 14.2.9 | Renovação de CNH | 85,57 |
-| 14.2.10 | Reteste de CNH (prova de Legislação de Trânsito - LG e Prova de Direção - PD) | 35,66 |
-| 14.2.11 | Segunda via de CNH | 35,66 |
-| 14.2.12 | Transferência de jurisdição de candidato a CNH | 178,28 |
-| 14.2.13 | Transferência de jurisdição de condutor | 41,60 |
-| 14.3 | CREDENCIAMENTO/CONTRATAÇÃO DE SERVIÇOS |  |
-| 14.3.1 | Anual de autoescola | 213,93 |
-| 14.3.2 | Anual de despachante | 213,93 |
-| 14.3.3 | Anual de empregado de despachante, de autoescola e de clínicas | 47,54 |
-| 14.3.4 | Anual de instituição financeira | 1426,20 |
-| 14.3.5 | Anual de médico e psicólogo para realização de exame de sanidade física e mental e exame psicotécnico | 213,93 |
-| 14.3.6 | Anual para clínicas médicas e psicológicas | 250,00 |
-| 14.3.7 | Anual para funcionamento de Centro de Formação de Condutores - categorias “A”, “B” e “AB” | 213,93 |
-| 14.3.8 | Anual para instrutor de autoescola | 47,54 |
-| 14.3.9 | Anual para oficinas | 213,93 |
-| 14.3.10 | Anual para oficinas de desmanche | 213,93 |
-| 14.3.11 | Anual para empresa prestadora de serviço de remoção, depósito e guarda de veículos. | 1426,20 |
-| 14.3.12 | Anual para empresa prestadora de serviço de vistoria eletrônica | 1426,20 |
-| 14.3.13 | Anual para empresa prestadora de serviço em inspeção veicular ambiental | 1426,20 |
-| 14.3.14 | Anual para empresa prestadora de serviço de remarcação, gravação e regravação de chassis e motores | 213,93 |
-| 14.3.15 | Anual para empresa prestadora de serviço em sucatas e reciclagem | 213,93 |
-| 14.3.16 | Anual para empresa prestadora de serviço de ferro velho | 213,93 |
-| 14.3.17 | Anual para empresa do ramo de comércio de peças usadas | 213,93 |
-| 14.4 | ATIVIDADE DE REBOQUE, REMOÇÃO, DEPÓSITO E GUARDA DE VEÍCULOS |  |
-| 14.4.1 | Remoção de motos, motonetas, triciclos e quadriciclos | 121,23 |
-| 14.4.2 | Remoção de veículos de passeio e utilitários | 175,30 |
-| 14.4.3 | Remoção de veículos pesados, compreendidas as caçambas, caminhões, carretas, ônibus, micro-ônibus e simulares | 320,90 |
-| 14.4.4 | Quilômetro excedente rodado para motos, motonetas, triciclos e quadriciclos | 4,16 |
+| ~~14.1.21~~ | ~~Multa por alteração não autorizada~~ | ~~151,76~~ |
+| ~~14.1.22~~ | ~~Multa de inspeção veicular em motocicletas~~ | ~~106,97~~ |
+| ~~14.1.23~~ | ~~Multa de inspeção veicular em veículos leves~~ | ~~163,42~~ |
+| ~~14.1.24~~ | ~~Multa de inspeção veicular em veículos pesados~~ | ~~356,55~~ |
+| ~~14.1.25~~ | ~~Placa especial (escolha dentre as placas livres)~~ | ~~142,62~~ |
+| ~~14.1.26~~ | ~~Primeiro emplacamento~~ | ~~70,83~~ |
+| ~~14.1.27~~ | ~~Regravação de chassi~~ | ~~74,40~~ |
+| ~~14.1.28~~ | ~~Segunda via de Certificado de Registro de Veículo - CRV~~ | ~~136,68~~ |
+| ~~14.1.29~~ | ~~Segunda via de Certificado de Registro de Licenciamento de Veículo - CRLV~~ | ~~29,71~~ |
+| ~~14.1.30~~ | ~~Transferência de jurisdição de veículo~~ | ~~23,77~~ |
+| ~~14.1.31~~ | ~~Transferência de propriedade~~ | ~~89,14~~ |
+| ~~14.1.32~~ | ~~Vistoria domiciliar~~ | ~~142,62~~ |
+| ~~14.1.33~~ | ~~Vistorias de regularização e transferência~~ | ~~106,97~~ |
+| ~~14.1.34~~ | ~~Vistoria lacrada em veículo~~ | ~~142,62~~ |
+| ~~14.2~~ | ~~CARTEIRA NACIONAL DE HABILITAÇÃO (CNH)~~ |  |
+| ~~14.2.1~~ | ~~Avaliação para fins pedagógicos~~ | ~~71,31~~ |
+| ~~14.2.2~~ | ~~Certidão sobre condutores~~ | ~~14,26~~ |
+| ~~14.2.3~~ | ~~Expedição de permissão internacional para dirigir~~ | ~~106,97~~ |
+| ~~14.2.4~~ | ~~Inclusão de curso de capacitação de condutor em CNH~~ | ~~41,60~~ |
+| ~~14.2.5~~ | ~~Mudança de categoria (CNH)~~ | ~~178,28~~ |
+| ~~14.2.6~~ | ~~Primeira habilitação~~ | ~~178,28~~ |
+| ~~14.2.7~~ | ~~Prova de atualização~~ | ~~21,39~~ |
+| ~~14.2.8~~ | ~~Reconstituição de processo de CNH~~ | ~~95,08~~ |
+| ~~14.2.9~~ | ~~Renovação de CNH~~ | ~~85,57~~ |
+| ~~14.2.10~~ | ~~Reteste de CNH (prova de Legislação de Trânsito - LG e Prova de Direção - PD)~~ | ~~35,66~~ |
+| ~~14.2.11~~ | ~~Segunda via de CNH~~ | ~~35,66~~ |
+| ~~14.2.12~~ | ~~Transferência de jurisdição de candidato a CNH~~ | ~~178,28~~ |
+| ~~14.2.13~~ | ~~Transferência de jurisdição de condutor~~ | ~~41,60~~ |
+| ~~14.3~~ | ~~CREDENCIAMENTO/CONTRATAÇÃO DE SERVIÇOS~~ |  |
+| ~~14.3.1~~ | ~~Anual de autoescola~~ | ~~213,93~~ |
+| ~~14.3.2~~ | ~~Anual de despachante~~ | ~~213,93~~ |
+| ~~14.3.3~~ | ~~Anual de empregado de despachante, de autoescola e de clínicas~~ | ~~47,54~~ |
+| ~~14.3.4~~ | ~~Anual de instituição financeira~~ | ~~1426,20~~ |
+| ~~14.3.5~~ | ~~Anual de médico e psicólogo para realização de exame de sanidade física e mental e exame psicotécnico~~ | ~~213,93~~ |
+| ~~14.3.6~~ | ~~Anual para clínicas médicas e psicológicas~~ | ~~250,00~~ |
+| ~~14.3.7~~ | ~~Anual para funcionamento de Centro de Formação de Condutores - categorias “A”, “B” e “AB”~~ | ~~213,93~~ |
+| ~~14.3.8~~ | ~~Anual para instrutor de autoescola~~ | ~~47,54~~ |
+| ~~14.3.9~~ | ~~Anual para oficinas~~ | ~~213,93~~ |
+| ~~14.3.10~~ | ~~Anual para oficinas de desmanche~~ | ~~213,93~~ |
+| ~~14.3.11~~ | ~~Anual para empresa prestadora de serviço de remoção, depósito e guarda de veículos.~~ | ~~1426,20~~ |
+| ~~14.3.12~~ | ~~Anual para empresa prestadora de serviço de vistoria eletrônica~~ | ~~1426,20~~ |
+| ~~14.3.13~~ | ~~Anual para empresa prestadora de serviço em inspeção veicular ambiental~~ | ~~1426,20~~ |
+| ~~14.3.14~~ | ~~Anual para empresa prestadora de serviço de remarcação, gravação e regravação de chassis e motores~~ | ~~213,93~~ |
+| ~~14.3.15~~ | ~~Anual para empresa prestadora de serviço em sucatas e reciclagem~~ | ~~213,93~~ |
+| ~~14.3.16~~ | ~~Anual para empresa prestadora de serviço de ferro velho~~ | ~~213,93~~ |
+| ~~14.3.17~~ | ~~Anual para empresa do ramo de comércio de peças usadas~~ | ~~213,93~~ |
+| ~~14.4~~ | ~~ATIVIDADE DE REBOQUE, REMOÇÃO, DEPÓSITO E GUARDA DE VEÍCULOS~~ |  |
+| ~~14.4.1~~ | ~~Remoção de motos, motonetas, triciclos e quadriciclos~~ | ~~121,23~~ |
+| ~~14.4.2~~ | ~~Remoção de veículos de passeio e utilitários~~ | ~~175,30~~ |
+| ~~14.4.3~~ | ~~Remoção de veículos pesados, compreendidas as caçambas, caminhões, carretas, ônibus, micro-ônibus e simulares~~ | ~~320,90~~ |
+| ~~14.4.4~~ | ~~Quilômetro excedente rodado para motos, motonetas, triciclos e quadriciclos~~ | ~~4,16~~ |
 
 157
 
-|  | (quando a remoção for superior à 25 Km do pátio) |  |
+|  | ~~(quando a remoção for superior à 25 Km do pátio)~~ |  |
 | --- | --- | --- |
-| 14.4.5 | Quilometro excedente rodado para veículos de passeio e utilitários (quando a remoção for superior à 25 km do pátio) | 4,16 |
-| 14.4.6 | Quilômetro excedente rodado para veículos pesados, compreendidas as caçambas, caminhões, carretas, ônibus, micro-ônibus e similares (quando a remoção for superior à 25 km do pátio) | 4,16 |
-| 14.4.7 | Diária de estadia para guarda de motos, motonetas, triciclos e quadriciclos | 38,03 |
-| 14.4.8 | Diária de estadia para guarda de veículos de passeio e utilitários | 55,86 |
-| 14.4.9 | Diária de estadia pana guarda de veículos pesados, compreendidas as caçambas, caminhões, carretas, ónibus, micro-ônibus e similares | 142,62 |
-| 14.5 | DIVERSOS |  |
-| 14.5.1 | Alteração no registro de entidades | 213,93 |
-| 14.5.2 | Autorização para Placa de Experiência | 71,31 |
-| 14.5.3 | Busca de documento no arquivo | 14,26 |
-| 14.5.4 | Certidão negativa de multas | 14,26 |
-| 14.5.5 | Correção de documento | 35,66 |
-| 14.5.6 | Reemissão de Guias | 5,94 |
-| 14.5.6 | Emissão de Nada Consta | 5,94 |
+| ~~14.4.5~~ | ~~Quilometro excedente rodado para veículos de passeio e utilitários (quando a remoção for superior à 25 km do pátio)~~ | ~~4,16~~ |
+| ~~14.4.6~~ | ~~Quilômetro excedente rodado para veículos pesados, compreendidas as caçambas, caminhões, carretas, ônibus, micro-ônibus e similares (quando a remoção for superior à 25 km do pátio)~~ | ~~4,16~~ |
+| ~~14.4.7~~ | ~~Diária de estadia para guarda de motos, motonetas, triciclos e quadriciclos~~ | ~~38,03~~ |
+| ~~14.4.8~~ | ~~Diária de estadia para guarda de veículos de passeio e utilitários~~ | ~~55,86~~ |
+| ~~14.4.9~~ | ~~Diária de estadia pana guarda de veículos pesados, compreendidas as caçambas, caminhões, carretas, ónibus, micro-ônibus e similares~~ | ~~142,62~~ |
+| ~~14.5~~ | ~~DIVERSOS~~ |  |
+| ~~14.5.1~~ | ~~Alteração no registro de entidades~~ | ~~213,93~~ |
+| ~~14.5.2~~ | ~~Autorização para Placa de Experiência~~ | ~~71,31~~ |
+| ~~14.5.3~~ | ~~Busca de documento no arquivo~~ | ~~14,26~~ |
+| ~~14.5.4~~ | ~~Certidão negativa de multas~~ | ~~14,26~~ |
+| ~~14.5.5~~ | ~~Correção de documento~~ | ~~35,66~~ |
+| ~~14.5.6~~ | ~~Reemissão de Guias~~ | ~~5,94~~ |
+| ~~14.5.6~~ | ~~Emissão de Nada Consta~~ | ~~5,94~~ |
 
 | 15 | ATOS RELACIONADOS AO INSTITUTO DE DESENVOLVIMENTO RURAL – RURALTINS |  |  |
 | --- | --- | --- | --- |
@@ -5766,90 +5768,90 @@ T S E – TAXA DE SERVIÇOS ESTADUAIS (Art. 92)
 
 161
 
-ANEXO V À LEI Nº 1.287, DE 28 DEZEMBRO DE 2001
+~~ANEXO V À LEI Nº 1.287, DE 28 DEZEMBRO DE 2001~~
 
-TAXA FLORESTAL (art. 95)
+~~TAXA FLORESTAL (art. 95)~~
 
-| ITEM | ESPECIFICAÇÃO | UNIDADE | VALOR (R$) |
+| ~~ITEM~~ | ~~ESPECIFICAÇÃO~~ | ~~UNIDADE~~ | ~~VALOR (R~~$) |
 | --- | --- | --- | --- |
-| 1 | PRODUTOS E SUBPRODUTOS FLORESTAIS: |  |  |
-| 1.1 | Carvão vegetal de floresta plantada. | m³ | 0,10 |
-| 1.2 | Carvão vegetal de floresta nativa sob manejo sustentado. | m³ | 0,10 |
-| 1.3 | Carvão vegetal de floresta nativa. | m³ | 0,30 |
-| 1.4 | Carvão vegetal ativado. | kg | 0,06 |
-| 1.5 | Lenha ou “torete” de floresta plantado. | m³ | 0,04 |
-| 1.6 | Lenha ou “torete” de floresta nativa sob manejo sustentado. | m³ | 0,04 |
-| 1.7 | Lenha ou “torete” de floresta nativa. | m³ | 0,10 |
-| 2 | MADEIRA EM TORAS: |  |  |
-| 2.1 | Amburana. | m³ | 1,80 |
-| 2.2 | Amesclado ou mangue. | m³ | 1,70 |
-| 2.3 | Angelim. | m³ | 2,00 |
-| 2.4 | Angico. | m³ | 1,70 |
-| 2.5 | Bacuri. | m³ | 1,70 |
-| 2.6 | Braúna. | m³ | 1,70 |
-| 2.7 | Caju de janeiro. | m³ | 1,60 |
-| 2.8 | Camaraçari. | m³ | 1,60 |
-| 2.9 | Cambará. | m³ | 1,70 |
-| 2.10 | Canjerana. | m³ | 1.60 |
-| 2.11 | Cascudo. | m³ | 1.70 |
-| 2.12 | Cedro rosado. | m³ | 5.00 |
-| 2.13 | Cerejeira. | m³ | 5.00 |
-| 2.14 | Eucalipto. | m³ | 1.70 |
-| 2.15 | Garapa. | m³ | 1.70 |
-| 2.16 | Gonçalo Alves. | m³ | 1.70 |
-| 2.17 | Ipê. | m³ | 2.40 |
-| 2.18 | Itaúba. | m³ | 1.70 |
-| 2.19 | Jacarandá. | m³ | 2.40 |
-| 2.20 | Jatobá. | m³ | 2.40 |
-| 2.21 | Louro amarelo ou vermelho. | m³ | 1.70 |
-| 2.22 | Maçaranduba. | m³ | 1.70 |
-| 2.23 | Madeira de lei não especificada. | m³ | 1.70 |
-| 2.24 | Mandiocão. | m³ | 1.60 |
-| 2.25 | Maria preta. | m³ | 1.60 |
-| 2.26 | Marinheiro. | m³ | 1.60 |
-| 2.27 | Marupá. | m³ | 1.60 |
-| 2.28 | Mogno. | m³ | 5.00 |
-| 2.29 | Óleo ou Pau-d'óleo. | m³ | 1.60 |
-| 2.30 | Pau-ferro. | m³ | 1.60 |
-| 2.31 | Peroba rosa. | m³ | 1.60 |
-| 2.32 | Pompo. | m³ | 1.60 |
-| 2.33 | Sucupira. | m³ | 1.60 |
-| 2.34 | Tamboril. | m³ | 1.70 |
-| 2.35 | Vazante. | m³ | 1.00 |
-| 2.36 | Outras madeiras. | m³ | 1.60 |
-| 3 | ACHAS OU MOURÕES: |  |  |
-| 3.1 | De aroeira lavrada. | Dz | 3.40 |
-| 3.2 | De candeia estacada. | Dz | 1.70 |
+| ~~1~~ | ~~PRODUTOS E SUBPRODUTOS FLORESTAIS:~~ |  |  |
+| ~~1.1~~ | ~~Carvão vegetal de floresta plantada.~~ | ~~m³~~ | ~~0,10~~ |
+| ~~1.2~~ | ~~Carvão vegetal de floresta nativa sob manejo sustentado.~~ | ~~m³~~ | ~~0,10~~ |
+| ~~1.3~~ | ~~Carvão vegetal de floresta nativa.~~ | ~~m³~~ | ~~0,30~~ |
+| ~~1.4~~ | ~~Carvão vegetal ativado.~~ | ~~kg~~ | ~~0,06~~ |
+| ~~1.5~~ | ~~Lenha ou “torete” de floresta plantado.~~ | ~~m³~~ | ~~0,04~~ |
+| ~~1.6~~ | ~~Lenha ou “torete” de floresta nativa sob manejo sustentado.~~ | ~~m³~~ | ~~0,04~~ |
+| ~~1.7~~ | ~~Lenha ou “torete” de floresta nativa.~~ | ~~m³~~ | ~~0,10~~ |
+| ~~2~~ | ~~MADEIRA EM TORAS:~~ |  |  |
+| ~~2.1~~ | ~~Amburana.~~ | ~~m³~~ | ~~1,80~~ |
+| ~~2.2~~ | ~~Amesclado ou mangue.~~ | ~~m³~~ | ~~1,70~~ |
+| ~~2.3~~ | ~~Angelim.~~ | ~~m³~~ | ~~2,00~~ |
+| ~~2.4~~ | ~~Angico.~~ | ~~m³~~ | ~~1,70~~ |
+| ~~2.5~~ | ~~Bacuri.~~ | ~~m³~~ | ~~1,70~~ |
+| ~~2.6~~ | ~~Braúna.~~ | ~~m³~~ | ~~1,70~~ |
+| ~~2.7~~ | ~~Caju de janeiro.~~ | ~~m³~~ | ~~1,60~~ |
+| ~~2.8~~ | ~~Camaraçari.~~ | ~~m³~~ | ~~1,60~~ |
+| ~~2.9~~ | ~~Cambará.~~ | ~~m³~~ | ~~1,70~~ |
+| ~~2.10~~ | ~~Canjerana.~~ | ~~m³~~ | ~~1.60~~ |
+| ~~2.11~~ | ~~Cascudo.~~ | ~~m³~~ | ~~1.70~~ |
+| ~~2.12~~ | ~~Cedro rosado.~~ | ~~m³~~ | ~~5.00~~ |
+| ~~2.13~~ | ~~Cerejeira.~~ | ~~m³~~ | ~~5.00~~ |
+| ~~2.14~~ | ~~Eucalipto.~~ | ~~m³~~ | ~~1.70~~ |
+| ~~2.15~~ | ~~Garapa.~~ | ~~m³~~ | ~~1.70~~ |
+| ~~2.16~~ | ~~Gonçalo Alves.~~ | ~~m³~~ | ~~1.70~~ |
+| ~~2.17~~ | ~~Ipê.~~ | ~~m³~~ | ~~2.40~~ |
+| ~~2.18~~ | ~~Itaúba.~~ | ~~m³~~ | ~~1.70~~ |
+| ~~2.19~~ | ~~Jacarandá.~~ | ~~m³~~ | ~~2.40~~ |
+| ~~2.20~~ | ~~Jatobá.~~ | ~~m³~~ | ~~2.40~~ |
+| ~~2.21~~ | ~~Louro amarelo ou vermelho.~~ | ~~m³~~ | ~~1.70~~ |
+| ~~2.22~~ | ~~Maçaranduba.~~ | ~~m³~~ | ~~1.70~~ |
+| ~~2.23~~ | ~~Madeira de lei não especificada.~~ | ~~m³~~ | ~~1.70~~ |
+| ~~2.24~~ | ~~Mandiocão.~~ | ~~m³~~ | ~~1.60~~ |
+| ~~2.25~~ | ~~Maria preta.~~ | ~~m³~~ | ~~1.60~~ |
+| ~~2.26~~ | ~~Marinheiro.~~ | ~~m³~~ | ~~1.60~~ |
+| ~~2.27~~ | ~~Marupá.~~ | ~~m³~~ | ~~1.60~~ |
+| ~~2.28~~ | ~~Mogno.~~ | ~~m³~~ | ~~5.00~~ |
+| ~~2.29~~ | ~~Óleo ou Pau-d'óleo.~~ | ~~m³~~ | ~~1.60~~ |
+| ~~2.30~~ | ~~Pau-ferro.~~ | ~~m³~~ | ~~1.60~~ |
+| ~~2.31~~ | ~~Peroba rosa.~~ | ~~m³~~ | ~~1.60~~ |
+| ~~2.32~~ | ~~Pompo.~~ | ~~m³~~ | ~~1.60~~ |
+| ~~2.33~~ | ~~Sucupira.~~ | ~~m³~~ | ~~1.60~~ |
+| ~~2.34~~ | ~~Tamboril.~~ | ~~m³~~ | ~~1.70~~ |
+| ~~2.35~~ | ~~Vazante.~~ | ~~m³~~ | ~~1.00~~ |
+| ~~2.36~~ | ~~Outras madeiras.~~ | ~~m³~~ | ~~1.60~~ |
+| ~~3~~ | ~~ACHAS OU MOURÕES:~~ |  |  |
+| ~~3.1~~ | ~~De aroeira lavrada.~~ | ~~Dz~~ | ~~3.40~~ |
+| ~~3.2~~ | ~~De candeia estacada.~~ | ~~Dz~~ | ~~1.70~~ |
 
 162
 
-| 3.3 | De Gonçalo Alves. | Dz | 3.40 |
+| ~~3.3~~ | ~~De Gonçalo Alves.~~ | ~~Dz~~ | ~~3.40~~ |
 | --- | --- | --- | --- |
-| 3.4 | De maçaranduba lavrada. | Dz | 3.40 |
-| 3.5 | Outras madeiras lavradas. | Dz | 3.40 |
-| 3.6 | Outras espécies nativas. | Dz | 1.40 |
-| 3.7 | Madeiras para escoramento. | Dz | 1.40 |
-| 3.8 | Madeiras para andaime. | Dz | 1.40 |
-| 4 | POSTES (METRO LINEAR): |  |  |
-| 4.1 | De aroeira, até 9m. | Un | 2,70 |
-| 4.2 | De aroeira, acima de 9m. | Un | 4,00 |
-| 4.3 | De outras espécies, até 9m. | Un | 1,35 |
-| 4.4 | De outras espécies, acima de 9m. | Un | 2,00 |
-| 4.5 | Dormentes. | Dz | 6,80 |
-| 5 | OUTRAS ESPÉCIES: |  |  |
-| 5.1 | Bambu. | T | 1.70 |
-| 5.2 | Cascas em geral. | @ | 0.06 |
-| 5.3 | Fava d’anta. | @ | 0,80 |
-| 5.4 | Palmito. | kg | 0.10 |
-| 5.5 | Pequi. | T | 6.00 |
-| 5.6 | Óleo de essências nativas. | T | 30.00 |
-| 6 | FOLHAS: |  |  |
-| 6.1 | Folhas de essências florestais. | T | 0.40 |
-| 7 | DERIVADOS DE BABAÇU: |  |  |
-| 7.1 | Óleo. | T | 30.00 |
-| 7.2 | Carvão. | m³ | 0.40 |
-| 7.3 | Palmitos. | kg | 0.10 |
-| 7.4 | Torta. | T | 4.00 |
+| ~~3.4~~ | ~~De maçaranduba lavrada.~~ | ~~Dz~~ | ~~3.40~~ |
+| ~~3.5~~ | ~~Outras madeiras lavradas.~~ | ~~Dz~~ | ~~3.40~~ |
+| ~~3.6~~ | ~~Outras espécies nativas.~~ | ~~Dz~~ | ~~1.40~~ |
+| ~~3.7~~ | ~~Madeiras para escoramento.~~ | ~~Dz~~ | ~~1.40~~ |
+| ~~3.8~~ | ~~Madeiras para andaime.~~ | ~~Dz~~ | ~~1.40~~ |
+| ~~4~~ | ~~POSTES (METRO LINEAR):~~ |  |  |
+| ~~4.1~~ | ~~De aroeira, até 9m.~~ | ~~Un~~ | ~~2,70~~ |
+| ~~4.2~~ | ~~De aroeira, acima de 9m.~~ | ~~Un~~ | ~~4,00~~ |
+| ~~4.3~~ | ~~De outras espécies, até 9m.~~ | ~~Un~~ | ~~1,35~~ |
+| ~~4.4~~ | ~~De outras espécies, acima de 9m.~~ | ~~Un~~ | ~~2,00~~ |
+| ~~4.5~~ | ~~Dormentes.~~ | ~~Dz~~ | ~~6,80~~ |
+| ~~5~~ | ~~OUTRAS ESPÉCIES:~~ |  |  |
+| ~~5.1~~ | ~~Bambu.~~ | ~~T~~ | ~~1.70~~ |
+| ~~5.2~~ | ~~Cascas em geral.~~ | @ | ~~0.06~~ |
+| ~~5.3~~ | ~~Fava d’anta.~~ | @ | ~~0,80~~ |
+| ~~5.4~~ | ~~Palmito.~~ | ~~kg~~ | ~~0.10~~ |
+| ~~5.5~~ | ~~Pequi.~~ | ~~T~~ | ~~6.00~~ |
+| ~~5.6~~ | ~~Óleo de essências nativas.~~ | ~~T~~ | ~~30.00~~ |
+| ~~6~~ | ~~FOLHAS:~~ |  |  |
+| ~~6.1~~ | ~~Folhas de essências florestais.~~ | ~~T~~ | ~~0.40~~ |
+| ~~7~~ | ~~DERIVADOS DE BABAÇU:~~ |  |  |
+| ~~7.1~~ | ~~Óleo.~~ | ~~T~~ | ~~30.00~~ |
+| ~~7.2~~ | ~~Carvão.~~ | ~~m³~~ | ~~0.40~~ |
+| ~~7.3~~ | ~~Palmitos.~~ | ~~kg~~ | ~~0.10~~ |
+| ~~7.4~~ | ~~Torta.~~ | ~~T~~ | ~~4.00~~ |
 
 *Anexo V revogado pela Lei nº 3.019, de 30/09/2015.
 
@@ -5900,35 +5902,35 @@ TABELA DE SERVIÇOS DE ATOS SUJEITOS À TAXA DE SEGURANÇA PREVENTIVA – TSP (A
 
 164
 
-| 4. SERVIÇOS/ATOS PRESTADOS PELO CORPO DE BOMBEIROS DA PM-TO: |  |  |  |  |
+| ~~4. SERVIÇOS/ATOS PRESTADOS PELO CORPO DE BOMBEIROS DA PM-TO:~~ |  |  |  |  |
 | --- | --- | --- | --- | --- |
-| 4.1 vistoria em edificação com concessão de certificado de conformidade: |  |  |  |  |
-| 4.1.1 vistoria em edificação de classe de risco “a” e “b” conforme Instituto de Resseguros do Brasil – IRB: |  |  |  |  |
-| 4.1.1.1 com área construída de até 750 m2 ou até três pavimentos |  |  |  | 20,00 |
-| 4.1.1.2 acréscimo por m2 de edificação com área superior a 750 m2 ou acima de três pavimentos |  |  |  | 0,05 |
-| 4.1.2 vistoria em edificação de classe de risco “c” conforme IRB: |  |  |  |  |
-| 4.1.2.1 com área construída de até 750 m2 ou até três pavimentos |  |  |  | 40,00 |
-| 4.1.2.2 acréscimo por m2 de edificação com área superior a 750 m2 ou acima de três pavimentos |  |  |  | 0,05 |
-| 4.1.3 vistoria em posto de revenda de GLP, edificação de classe de risco especial, conforme classificação da Agência Nacional de Petróleo – ANP: |  |  |  |  |
-| 4.1.3.1 classe I ......................................................... 4.1.3.2 classe II ........................................................ 4.1.3.3 classe III ....................................................... 4.1.3.4 classe IV ...................................................... |  |  |  | 20,00 30,00 40,00 50,00 |
-| 4.2 emissão de laudo pericial de incêndio e de sinistro |  |  |  | 10,00 |
-| 4.3 emissão de certificado de credenciamento |  |  |  | 80,00 |
-| 4.4 renovação de certificado de credenciamento |  |  |  | 80,00 |
-| 4.5 aprovação de projeto de edificação de classe de risco “a”, “b” e “c”, conforme IRB |  |  |  |  |
-| 4.5.1 com área construída de até 750 m2 ou até três pavimentos |  |  |  | 10,00 |
-| 4.5.2 acréscimo por m2 de edificação com área superior a 750 m2 ou acima de três pavimentos |  |  |  | 0,05 |
-| 4.5.3 aprovação de projeto de edificação de classe de risco especial |  |  |  |  |
-| 4.5.3.1 classe I e II .................................................. 4.5.3.2 classe III e IV ............................................... |  |  |  | 10,00 20,00 |
-| 4.6 realização de serviço especial |  |  |  |  |
-| 4.6.1 corte de árvore que esteja oferecendo risco ou perigo iminente à segurança pública |  |  |  | 10,00 |
-| 4.6.2 içamento, arriamento ou deslocamento de objeto, semovente, equipamento ou bem de uso particular |  |  |  | 10,00 |
-| 4.7 custo do quilômetro rodado de embarcação empregada em evento de natureza privada |  |  |  | 0,05 |
-| 4.8 custo do quilômetro rodado de viatura empregada em evento de natureza privada |  |  |  | 0,20 |
+| ~~4.1 vistoria em edificação com concessão de certificado de conformidade:~~ |  |  |  |  |
+| ~~4.1.1 vistoria em edificação de classe de risco “a” e “b” conforme Instituto de Resseguros do Brasil – IRB:~~ |  |  |  |  |
+| ~~4.1.1.1 com área construída de até 750 m2 ou até três pavimentos~~ |  |  |  | ~~20,00~~ |
+| ~~4.1.1.2 acréscimo por m2 de edificação com área superior a 750 m2 ou acima de três pavimentos~~ |  |  |  | ~~0,05~~ |
+| ~~4.1.2 vistoria em edificação de classe de risco “c” conforme IRB:~~ |  |  |  |  |
+| ~~4.1.2.1 com área construída de até 750 m2 ou até três pavimentos~~ |  |  |  | ~~40,00~~ |
+| ~~4.1.2.2 acréscimo por m2 de edificação com área superior a 750 m2 ou acima de três pavimentos~~ |  |  |  | ~~0,05~~ |
+| ~~4.1.3 vistoria em posto de revenda de GLP, edificação de classe de risco especial, conforme classificação da Agência Nacional de Petróleo – ANP:~~ |  |  |  |  |
+| ~~4.1.3.1 classe I ......................................................... 4.1.3.2 classe II ........................................................ 4.1.3.3 classe III ....................................................... 4.1.3.4 classe IV~~ ...................................................... |  |  |  | ~~20,00 30,00 40,00 50,00~~ |
+| ~~4.2 emissão de laudo pericial de incêndio e de sinistro~~ |  |  |  | ~~10,00~~ |
+| ~~4.3 emissão de certificado de credenciamento~~ |  |  |  | ~~80,00~~ |
+| ~~4.4 renovação de certificado de credenciamento~~ |  |  |  | ~~80,00~~ |
+| ~~4.5 aprovação de projeto de edificação de classe de risco “a”, “b” e “c”, conforme IRB~~ |  |  |  |  |
+| ~~4.5.1 com área construída de até 750 m2 ou até três pavimentos~~ |  |  |  | ~~10,00~~ |
+| ~~4.5.2 acréscimo por m2 de edificação com área superior a 750 m2 ou acima de três pavimentos~~ |  |  |  | ~~0,05~~ |
+| ~~4.5.3 aprovação de projeto de edificação de classe de risco especial~~ |  |  |  |  |
+| ~~4.5.3.1 classe I e II .................................................. 4.5.3.2 classe III e IV~~ ............................................... |  |  |  | ~~10,00 20,00~~ |
+| ~~4.6 realização de serviço especial~~ |  |  |  |  |
+| ~~4.6.1 corte de árvore que esteja oferecendo risco ou perigo iminente à segurança pública~~ |  |  |  | ~~10,00~~ |
+| ~~4.6.2 içamento, arriamento ou deslocamento de objeto, semovente, equipamento ou bem de uso particular~~ |  |  |  | ~~10,00~~ |
+| ~~4.7 custo do quilômetro rodado de embarcação empregada em evento de natureza privada~~ |  |  |  | ~~0,05~~ |
+| ~~4.8 custo do quilômetro rodado de viatura empregada em evento de natureza privada~~ |  |  |  | ~~0,20~~ |
 | FATO GERADOR | PERÍODO | VALOR R$ |  |  |
 | *5. RECEITAS DE ALUGUÉIS |  |  |  |  |
 | 5.1 Aluguel do auditório com som (por dia) | Até 6 horas | 500,00 |  |  |
 | *5.2 Aluguel do auditório com som (por dia) | Acima de 6 horas | 1.000,00 (NR) |  |  |
-| 5.2 Aluguel do auditório com som (por dia) | Acima de 6 horas |  |  |  |
+| ~~5.2 Aluguel do auditório com som (por dia)~~ | ~~Acima de 6 horas~~ |  |  |  |
 | 5.3 Aluguel do auditório com som e com data-show (por dia) | Até 6 horas | 650,00 |  |  |
 | 5.4 Aluguel do auditório com som e com data-show (por dia) | Acima de 6 horas | 1.150,00 |  |  |
 | 5.5 Aluguel de cantina | 30 dias | 600,00 |  |  |
@@ -6185,3 +6187,23 @@ CDO: coeficiente calculado como 1,5 diária de técnico de nível superior acres
 | LV | - |  | 6 x VSA |
 
 *Anexo VIII modificado pela Lei nº 3.019, de 30/09/2015
+
+## Texto riscado no PDF e não localizado acima
+
+- página 29: postal
+- página 44: rompido
+- página 48: seguir
+- página 54: alínea h
+- página 56: tributária
+- página 69: i
+- página 69: imóvel
+- página 80: lei
+- página 82: seguintes penalidades
+- página 84: tributária
+- página 104: trânsito
+- página 115: estado
+- página 122: dca
+- página 123: lei
+- página 134: lei
+- página 135: for o caso
+- página 143: monitoramento

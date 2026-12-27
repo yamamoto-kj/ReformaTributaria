@@ -20,6 +20,8 @@ palavras_chave:
 
 # Lei (processo administrativo tributario) nº 72, de 1994-06-30 (RR)
 
+> **Texto riscado.** O que o PDF original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 27/12/2026 comparando com o PDF.
+
 LEI Nº 072 DE 30/06/94 Dispõe sobre a organização, estrutura e competência do Contencioso Administrativo Fiscal, sobre os respectivos processos 1
 
 LEI Nº 072 DE 30 DE JUNHO DE 1994 Publicado no D.O.E, N.º 856 de 30/06/94 Regulamentado pelo Dec. 856-E/94. Alterada pela Lei nº 218 de 30.12.98 Alterada pela Lei nº 390 de 14.08.03 Alterada pela Lei nº 692 de 31.12.08 Alterada pela Lei nº 1254 de 19.02.18 Alterada pela Lei nº 1489 de 23.07.21 Alterada pela Lei nº 2.262 de 14.10.25
@@ -38,7 +40,7 @@ I - Processo Administrativo Fiscal;
 
 II - Processo Especial de Restituição de ICMS; (redação dada pela Lei nº 1.489/2021) Redação anteiror
 
-II - Processo Especial de Restituição;
+~~II - Processo Especial de Restituição;~~
 
 III - Processo Especial de Consulta;
 
@@ -46,9 +48,9 @@ IV - Processo Simples de Restituição de ICMS. (acrescentado pela Lei nº 1.489
 
 **§ 2º** O julgamento dos processos mencionados nos incisos I e II compete: (redação dada pela Lei nº 1.489/2021) Redação anterior
 
-**§ 2º.** O julgamento dos processos mencionados no parágrafo anterior compete:
+~~**§ 2º.** O julgamento dos processos mencionados no parágrafo anterior compete:~~
 
-I - em 1ª instância, aos servidores fiscais lotados na Divisão de Procedimentos Administrativos Fiscais; (redação dada pela Lei nº 1.489/2021) Redação anteiror I em 1ª instância, aos servidores fiscais lotados na Divisão de Procedimentos Administrativos Fiscais. (Nova redação dada ao inciso I pela Lei 218 de 30.12.98) Redação original: I Em 1ª instância, ao Chefe da Divisão de Procedimentos Administrativos Fiscais:
+I - em 1ª instância, aos servidores fiscais lotados na Divisão de Procedimentos Administrativos Fiscais; (redação dada pela Lei nº 1.489/2021) Redação anteiror ~~I em 1ª instância, aos servidores fiscais lotados na Divisão de Procedimentos Administrativos Fiscais. (Nova redação dada ao inciso I pela Lei 218 de 30.12.98)~~ Redação original: ~~I Em 1ª instância, ao Chefe da Divisão de Procedimentos Administrativos Fiscais:~~
 
 IIEm 2ª instância, ao Conselho de Recursos Fiscais.
 
@@ -82,7 +84,7 @@ SEÇÃO II Da Presidência do Contencioso Administrativo Fiscal
 
 **Art. 6°** O Contencioso Administrativo Fiscal será dirigido por um Presidente e um VicePresidente, nomeados pelo Chefe do Poder Executivo por indicação do Secretário da Fazenda, escolhidos dentre funcionários fiscais do Estado de reconhecida experiência em assuntos tributários e notória idoneidade moral, para cumprirem mandato de 2 (dois) anos, admitida a recondução, uma vez, por igual período. (Redação dada pela Lei nº 692 de 31.12.08) Redação anterior
 
-**Art. 6º.** O Contencioso Administrativo Fiscal será dirigido por um Presidente e um VicePresidente, nomeados pelo Chefe do Poder Executivo por indicação do Secretário da Fazenda, escolhidos dentre funcionários fiscais do Estado, de reconhecida experiência em assuntos tributários e notória idoneidade moral, para cumprirem mandato de 02 (dois) anos, admitida a recondução.
+~~**Art. 6º.** O Contencioso Administrativo Fiscal será dirigido por um Presidente e um VicePresidente, nomeados pelo Chefe do Poder Executivo por indicação do Secretário da Fazenda, escolhidos dentre funcionários fiscais do Estado, de reconhecida experiência em assuntos tributários e notória idoneidade moral, para cumprirem mandato de 02 (dois) anos, admitida a recondução.~~
 
 **Parágrafo único.** O Presidente e o Vice-Presidente do Contencioso Administrativo Fiscal investem-se, automaticamente, nas funções, respectivamente, de Presidente e Vice-Presidente, do Conselho de Recursos Fiscais, quando da realização de sessão do Conselho.
 
@@ -142,7 +144,7 @@ Do Conselho de Recursos Fiscais
 
 **Art. 13.** O Conselho de Recursos Fiscais, órgão de instância superior do Contencioso Administrativo Fiscal, compõe-se de 8 (oito) conselheiros e igual número de suplentes, escolhidos dentre pessoas de reputação ilibada e reconhecida experiência em assuntos tributários, sendo três representantes da administração fazendária, dois parlamentares indicados pela Assembleia Legislativa do Estado de Roraima e três contribuintes, observado o critério de representação paritária, e o que estabelece o art. 17 desta Lei. (Redação dada pela Lei nº 1254/18) Redação anterior
 
-**Art. 13.** O Conselho de Recursos Fiscais, Órgão de instância superior do Contencioso Administrativo Fiscal, compõe-se de 6 (seis) Conselheiros e igual número de Suplentes, escolhidos dentre pessoas de reputação ilibada e reconhecida experiência em assuntos tributários, sendo três representantes da Administração Fazendária e três dos contribuintes, observado o critério de representação paritária, e o que estabelece o Art. 17 desta Lei
+~~**Art. 13.** O Conselho de Recursos Fiscais, Órgão de instância superior do Contencioso Administrativo Fiscal, compõe-se de 6 (seis) Conselheiros e igual número de Suplentes, escolhidos dentre pessoas de reputação ilibada e reconhecida experiência em assuntos tributários, sendo três representantes da Administração Fazendária e três dos contribuintes, observado o critério de representação paritária, e o que estabelece o Art. 17 desta Lei~~
 
 **Parágrafo único.** Os Conselheiros e respectivos Suplentes terão mandatos iguais aos do Presidente e Vice-Presidente do Contencioso Administrativo Fiscal.
 
@@ -158,13 +160,13 @@ IV - propor alteração ou reforma do Regimento do Conselho de Recursos Fiscais.
 
 **Art. 15.** O Conselho de Recursos Fiscais compõe-se de uma Câmara de Julgamento, integrada por 8 (oito) conselheiros titulares e igual número de suplentes, observado o critério da representação paritária e decidirá por maioria de votos. (Redação dada pela Lei nº 1254/18) Redação anterior
 
-**Art. 15.** O Conselho de Recursos Fiscais compõe-se de uma Câmara de Julgamento, integrada por 6 (seis) Conselheiros Titulares e igual número de Suplentes, observado o critério da representação paritária e decidirá por maioria de votos.
+~~**Art. 15.** O Conselho de Recursos Fiscais compõe-se de uma Câmara de Julgamento, integrada por 6 (seis) Conselheiros Titulares e igual número de Suplentes, observado o critério da representação paritária e decidirá por maioria de votos.~~
 
 **Parágrafo único.** O Plenário da Câmara de Julgamento denominar-se-á Rubssilander de Souza Salva. (acrescentado pela Lei nº 2.262 de 14.10.25)
 
 **Art. 16.** A Câmara de Julgamento funcionará com a presença de 5 (cinco) conselheiros, no mínimo, observando o disposto no final do art. 15. (Redação dada pela Lei nº 1254/18) Redação anterior
 
-**Art. 16.** A Câmara de Julgamento funcionará com a presença de 4 (quatro) Conselheiros, no mínimo, observando-se o disposto no final do artigo 15.
+~~**Art. 16.** A Câmara de Julgamento funcionará com a presença de 4 (quatro) Conselheiros, no mínimo, observando-se o disposto no final do artigo 15.~~
 
 **Art. 17.** Os Conselheiros Representantes dos contribuintes e seus Suplentes serão indicados pelas Federações do Comércio, da Indústria e da Agricultura do Estado de Roraima.
 
@@ -178,9 +180,9 @@ IV - propor alteração ou reforma do Regimento do Conselho de Recursos Fiscais.
 
 **Parágrafo único.** No caso de perda de mandato, renúncia ou morte do Conselheiro Titular, assumirá seu Suplente, devendo o Secretário da Fazenda providenciar nova indicação para o Chefe do Poder Executivo nomear o novo Suplente, segundo os critérios e a forma indicadas na presente Lei e em seu Regulamento.
 
-**Art. 20.** O Presidente e os Conselheiros perceberão “jeton” equivalente a 50% (cinqüenta por cento) da UFERR do mês em curso, por participação em cada sessão do Conselho a que comparecer, até o máximo de 15 (quinze) por mês.
+~~**Art. 20.** O Presidente e os Conselheiros perceberão “jeton” equivalente a 50% (cinqüenta por cento) da UFERR do mês em curso, por participação em cada sessão do Conselho a que comparecer, até o máximo de 15 (quinze) por mês.~~
 
-**Parágrafo único.** O Vice-Presidente e o Suplente terão direito à percepção do “jeton” previsto no “caput” deste artigo quando participarem das sessões para os quais forem convocados. Revogado pela Lei nº 390/03
+~~**Parágrafo único.** O Vice-Presidente e o Suplente terão direito à percepção do “jeton” previsto no “caput” deste artigo quando participarem das sessões para os quais forem convocados.~~ Revogado pela Lei nº 390/03
 
 SEÇÃO V Da Câmara de Julgamento
 
@@ -192,7 +194,7 @@ IIrecursos de ofício interpostos por julgadores de primeira instância;
 
 III - Pedidos Especiais de Restituição de ICMS pagos indevidamente. (redação dada pela Lei nº 1.489/2021) Redação anterior
 
-III - pedidos de restituição de tributos pagos indevidamente.
+~~III - pedidos de restituição de tributos pagos indevidamente.~~
 
 **Art. 22.** Junto à Câmara de Julgamento funcionará um Procurador do Estado, designado pelo Procurador Geral do Estado, competindo-lhe:
 
@@ -208,7 +210,7 @@ IV - sugerir às autoridades competentes, através da Presidência do Contencios
 
 **§ 2º.** A juízo do Procurador Geral do Estado, poderá ser dispensado de outras atribuições inerentes a seu cargo o Procurador que represente os interesses do Estado junto ao Contencioso Administrativo Fiscal.
 
-**§ 3º.** O Procurador do Estado designado para participar das sessões do Conselho terá direito a “jeton” equivalente a 50% (cinqüenta por cento) da UFERR por sessão a que comparecer, até o máximo de 15 (quinze) por mês. Revogado pela Lei nº 390/03
+~~**§ 3º.** O Procurador do Estado designado para participar das sessões do Conselho terá direito a “jeton” equivalente a 50% (cinqüenta por cento) da UFERR por sessão a que comparecer, até o máximo de 15 (quinze) por mês.~~ Revogado pela Lei nº 390/03
 
 SEÇÃO VI Da Secretaria Geral
 
@@ -268,7 +270,7 @@ XXIII - cumprir e fazer cumprir, no âmbito de sua competência, as determinaç�
 
 **§ 2º.** O Secretário Geral, mediante circunstância da exposição de motivos, solicitará ao Presidente do Contencioso Administrativo Fiscal providências para designação de novos servidores para o perfeito funcionamento da Secretaria.
 
-**§ 3º.** O servidor designado para desenvolver os trabalhos dispostos no inciso XIII do artigo 23, terá direito à percepção de 50% (cinqüenta por cento) do “jeton” estabelecido para o Procurador do Estado junto ao Conselho de Recursos Fiscais, por sessão a que comparecer, até o máximo de 15 (quinze) por mês. Revogado pela Lei nº 390/03
+~~**§ 3º.** O servidor designado para desenvolver os trabalhos dispostos no inciso XIII do artigo 23, terá direito à percepção de 50% (cinqüenta por cento) do “jeton” estabelecido para o Procurador do Estado junto ao Conselho de Recursos Fiscais, por sessão a que comparecer, até o máximo de 15 (quinze) por mês.~~ Revogado pela Lei nº 390/03
 
 **Art. 26.** A organização e demais atribuições da Secretaria Geral e dos seus servidores designados na forma desta Lei serão definidos em Regulamento. TÍTULO II DOS PROCESSOS
 
@@ -350,27 +352,27 @@ II – o endereço eletrônico a ele atribuído pela administração tributária
 
 **§8°** Tratando-se de sociedade empresarial ou empresário individual cuja inscrição estadual esteja suspensa ou cancelada de ofício ou cujo estabelecimento encontre-se inativo, a intimação deverá ser efetuada na pessoa do titular ou de um de seus sócios, no endereço de sua residência, domicílio eventual, por qualquer um dos meios previstos neste artigo, sem prejuízo das vias eleitas pela legislação tributária. Redação anterior
 
-Art. 35.A intimação far-se-á sempre na pessoa do contribuinte ou responsável, consulente ou requerente, ou quando for o caso, podendo ser firmada por mandatário, preposto ou advogado regularmente constituído nos autos do processo, pela seguinte forma:
+~~Art. 35.A intimação far-se-á sempre na pessoa do contribuinte ou responsável, consulente ou requerente, ou quando for o caso, podendo ser firmada por mandatário, preposto ou advogado regularmente constituído nos autos do processo, pela seguinte forma:~~
 
-I - por funcionário fazendário, mediante entrega de comunicação subscrita por autoridade competente;
+~~I - por funcionário fazendário, mediante entrega de comunicação subscrita por autoridade competente;~~
 
-II - por via postal, com aviso de recepção (AR);
+~~II - por via postal, com aviso de recepção (AR);~~
 
-III - por edital.
+~~III - por edital.~~
 
-§ 1º.Quando feita pela forma estabelecida no inciso I deste artigo, a intimação será comprovada pela assinatura do intimado na via do documento que se destinar ao Fisco.
+~~§ 1º.Quando feita pela forma estabelecida no inciso I deste artigo, a intimação será comprovada pela assinatura do intimado na via do documento que se destinar ao Fisco.~~
 
-**§ 2º.** Recusando-se o intimado a apor sua assinatura, o funcionário intimante declarará essa circunstância na via do documento destinado ao Fisco, devendo a intimação, neste caso, ser feita na forma do inciso II, do “caput” deste artigo.
+~~**§ 2º.** Recusando-se o intimado a apor sua assinatura, o funcionário intimante declarará essa circunstância na via do documento destinado ao Fisco, devendo a intimação, neste caso, ser feita na forma do inciso II, do “caput” deste artigo.~~
 
-**§ 3º.** Far-se-á obrigatoriamente a intimação por carta, com Aviso de Recepção (AR), quando o contribuinte não for localizado em seu domicílio tributário.
+~~**§ 3º.** Far-se-á obrigatoriamente a intimação por carta, com Aviso de Recepção (AR), quando o contribuinte não for localizado em seu domicílio tributário.~~
 
-**§ 4º.** Far-se-á a intimação por edital no caso de encontrar-se a parte em lugar incerto e não sabido, ou quando não surtir efeito a forma indicada no inciso II, do “caput” deste artigo.
+~~**§ 4º.** Far-se-á a intimação por edital no caso de encontrar-se a parte em lugar incerto e não sabido, ou quando não surtir efeito a forma indicada no inciso II, do “caput” deste artigo.~~
 
-**§ 5º.** A intimação por edital far-se-á, na Capital, por publicação no Diário Oficial do Estado e, no interior, por a fixação em local acessível ao público, no período em que funcionar o Órgão intimador.
+~~**§ 5º.** A intimação por edital far-se-á, na Capital, por publicação no Diário Oficial do Estado e, no interior, por a fixação em local acessível ao público, no período em que funcionar o Órgão intimador.~~
 
-**§ 6º.** Considera-se feita a intimação: I se por funcionário fazendário, na data da ciência do intimado no documento destinado ao Fisco; II se por carta, na data da juntada ao processo administrativo do aviso de recepção (AR), omitida esta data, 15 (quinze) dias após a entrega da intimação à agência postal; III se por edital, 10 (dez) dias após a data da sua publicação ou afixação, salvo se outro não se fixar no próprio edital.
+~~**§ 6º.** Considera-se feita a intimação: I se por funcionário fazendário, na data da ciência do intimado no documento destinado ao Fisco; II se por carta, na data da juntada ao processo administrativo do aviso de recepção (AR), omitida esta data, 15 (quinze) dias após a entrega da intimação à agência postal; III se por edital, 10 (dez) dias após a data da sua publicação ou afixação, salvo se outro não se fixar no próprio edital.~~
 
-**§ 7º.** A intimação válida deve conter: I a identificação do contribuinte ou responsável juntamente com a do seu advogado, quando for o caso; II a indicação do número do processo administrativo tributário e sua localização; III a indicação do prazo e da autoridade a quem deve ser dirigida a impugnação ou o recurso e o endereço da repartição; e IV o resultado do julgamento e, quando for o caso, a exigência tributária e o recurso cabível.
+~~**§ 7º.** A intimação válida deve conter: I a identificação do contribuinte ou responsável juntamente com a do seu advogado, quando for o caso; II a indicação do número do processo administrativo tributário e sua localização; III a indicação do prazo e da autoridade a quem deve ser dirigida a impugnação ou o recurso e o endereço da repartição; e IV o resultado do julgamento e, quando for o caso, a exigência tributária e o recurso cabível.~~
 
 10
 
@@ -620,7 +622,7 @@ II - processo que o julgamento tenha versado somente sobre preliminar.
 
 **Parágrafo único.** O pedido de reconsideração será apreciado uma única vez. Redação anterior
 
-**Art. 61.** Das decisões do Conselho de Recursos Fiscais não cabe pedido de reconsideração.
+~~**Art. 61.** Das decisões do Conselho de Recursos Fiscais não cabe pedido de reconsideração.~~
 
 SEÇÃO VIII Dos Recursos
 
@@ -632,9 +634,9 @@ SEÇÃO VIII Dos Recursos
 
 CAPÍTULO V DA EFICÁCIA DAS DECISÕES
 
-**Art. 64.** São definitivas as decisões administrativas de que não caiba mais recurso. (Redação dada pela Lei nº 692 de 31.12.08) Redação anterior
+**Art. 64.** São definitivas as decisões administrativas de que não caiba mais recurso. (Redação dada pela Lei nº 692 de 31.12.08) ~~Redação anterior~~
 
-**Art. 64.** São definitivas as decisões de que não mais caiba recurso.
+~~**Art. 64.** São definitivas as decisões de que não mais caiba recurso.~~
 
 CAPÍTULO VI DO REGIME PROCESSUAL
 
@@ -740,7 +742,7 @@ V - versar sobre matéria já objeto de resposta, com efeito normativo, adotado 
 
 **Art. 78.** Nenhum procedimento fiscal será promovido, em relação à matéria consultada contra sujeito passivo, que proceda em estrita conformidade com a resposta dada à consulta formulada por qualquer contribuinte, nem durante a tramitação inicial desta ou enquanto a solução não for reformulada, sob pena de nulidade do procedimento fiscal. (redação dada pela Lei nº 2.262/2025) Redação anterior
 
-**Art. 78.** Nenhum procedimento fiscal será promovido, em relação a matéria consultada, contra o sujeito passivo que proceda em estrita conformidade com a resposta dada à consulta por ele formulada, nem durante a tramitação inicial desta ou enquanto a solução não for reformulada.
+~~**Art. 78.** Nenhum procedimento fiscal será promovido, em relação a matéria consultada, contra o sujeito passivo que proceda em estrita conformidade com a resposta dada à consulta por ele formulada, nem durante a tramitação inicial desta ou enquanto a solução não for reformulada.~~
 
 19
 
@@ -876,9 +878,9 @@ LEI Nº 390 DE 14 DE AGOSTO DE 2003 Alterado pela Lei nº 405/03 Dispõe sobre a
 
 **§ 2º** O disposto no “caput” deste artigo não se aplica aos Conselhos cuja lei de criação não estabeleça participação remunerada.
 
-**§ 3º** Somente serão remunerados os Conselhos cuja lei de regência estabeleça tal situação. Redação anterior
+**§ 3º** Somente serão remunerados os Conselhos cuja lei de regência estabeleça tal situação. ~~Redação anterior~~
 
-**Art. 2º** A remuneração constituída de “jeton” pela participação nos órgãos de que trata o art. 1º somente será devida pela participação efetiva nas reuniões, no percentual equivalente a 50% (cinqüenta por cento) da Unidade Fiscal do Estado de Roraima – UFERR.
+~~**Art. 2º** A remuneração constituída de “jeton” pela participação nos órgãos de que trata o art. 1º somente será devida pela participação efetiva nas reuniões, no percentual equivalente a 50% (cinqüenta por cento) da Unidade Fiscal do Estado de Roraima – UFERR.~~
 
 **Art. 3º** As atividades de Secretário dos órgãos de deliberação de que trata o art. 1º serão retribuídas mediante gratificação, por reunião, equivalente à metade da importância a que se fizerem jus os respectivos membros.
 
@@ -1102,7 +1104,7 @@ III – Processo Especial de Consulta.
 
 **§ 2º.** O julgamento dos processos mencionados no parágrafo anterior compete:
 
-I - em primeira instancia, aos servidores fiscais lotados na Divisão de Procedimentos Administrativos Fiscais. (redação dada pelo Decreto nº 10.316, de 23/07/09) Redação anterior I em primeira instância, ao chefe da Divisão de Procedimentos Administrativos Fiscais;
+I - em primeira instancia, aos servidores fiscais lotados na Divisão de Procedimentos Administrativos Fiscais. (redação dada pelo Decreto nº 10.316, de 23/07/09) ~~Redação anterior I em primeira instância, ao chefe da Divisão de Procedimentos Administrativos Fiscais;~~
 
 II – em segunda instância, ao Conselho de Recursos Fiscais.
 
@@ -1134,9 +1136,9 @@ CAPÍTULO III DA ORGANIZAÇÃO E DAS ATRIBUIÇÕES
 
 SEÇÃO I DA PRESIDÊNCIA DO CONTENCIOSO ADMINISTRATIVO FISCAL
 
-**Art. 5.** O Contencioso Administrativo Fiscal será dirigido por um Presidente e um VicePresidente, nomeados pelo Chefe do Poder Executivo por indicação do Secretário da Fazenda, escolhidos dentre funcionários fiscais do Estado de reconhecida experiência em assuntos tributários e notória idoneidade moral, para cumprirem mandato de 2 (dois) anos, admitida a recondução, uma vez, por igual período. (redação dada pelo Decreto nº 10.316, de 23/07/09) Redação anterior
+**Art. 5.** O Contencioso Administrativo Fiscal será dirigido por um Presidente e um VicePresidente, nomeados pelo Chefe do Poder Executivo por indicação do Secretário da Fazenda, escolhidos dentre funcionários fiscais do Estado de reconhecida experiência em assuntos tributários e notória idoneidade moral, para cumprirem mandato de 2 (dois) anos, admitida a recondução, uma vez, por igual período. (redação dada pelo Decreto nº 10.316, de 23/07/09) ~~Redação anterior~~
 
-**Art. 5º** O Contencioso Administrativo Fiscal será dirigido por um Presidente e um Vice - Presidente, nomeado pelo Chefe do Poder Executivo por indicação do Secretário da Fazenda, escolhidos dentre funcionários fiscais do Estado, de reconhecida experiência em assuntos tributário e notória idoneidade moral e terão mandato de dois anos.
+~~**Art. 5º** O Contencioso Administrativo Fiscal será dirigido por um Presidente e um Vice - Presidente, nomeado pelo Chefe do Poder Executivo por indicação do Secretário da Fazenda, escolhidos dentre funcionários fiscais do Estado, de reconhecida experiência em assuntos tributário e notória idoneidade moral e terão mandato de dois anos.~~
 
 **§ 1°.** O Presidente e o Vice – Presidente do Contencioso Administrativo Fiscal investem – se, automaticamente, nas funções respectivamente de Presidente e Vice – Presidente, do Conselho de Recursos Fiscais, quando da realização de sessão do Conselho, tendo o Presidente, apenas, o voto de qualidade. (o parágrafo único do art. 5° fica renumerado para § 1° dada pelo Decreto nº 10.316, de 23/07/09)
 
@@ -1502,17 +1504,17 @@ III – por meio eletrônico, com prova de recebimento, mediante:
 
 a) envio ao domicílio tributário do sujeito passivo; ou
 
-b) registro em meio magnético ou equivalente, utilizado pelo sujeito passivo redação anterior
+b) registro em meio magnético ou equivalente, utilizado pelo sujeito passivo ~~redação anterior~~
 
-**Art. 47** A intimação será feita:
+~~**Art. 47** A intimação será feita:~~
 
-I – pessoalmente, pelo autor do procedimento ou outro servidor a quem for conferida a atribuição, comprovando-se pelo “ciente” do intimado, de sua mandatário ou preposto, ou no caso de recusa de aposição da assinatura, pela declaração expressa de quem proceder a intimação.
+~~I – pessoalmente, pelo autor do procedimento ou outro servidor a quem for conferida a atribuição, comprovando-se pelo “ciente” do intimado, de sua mandatário ou preposto, ou no caso de recusa de aposição da assinatura, pela declaração expressa de quem proceder a intimação.~~
 
-II – pela ciência dada na repartição ao interessado ou seu representante legal, em razão de comparecimento espontâneo ou chamado do órgão onde se encontre o processo;
+~~II – pela ciência dada na repartição ao interessado ou seu representante legal, em razão de comparecimento espontâneo ou chamado do órgão onde se encontre o processo;~~
 
-III – por via postal ou telegráfica, comprovando-se pelo aviso de recebimento (AR); assinado pelo intimado, seu representante legal ou por quem o fizer em seu nome;
+~~III – por via postal ou telegráfica, comprovando-se pelo aviso de recebimento (AR); assinado pelo intimado, seu representante legal ou por quem o fizer em seu nome;~~
 
-IV – por edital publicado uma única vez no Diário Oficial do Estado . (os §§ 1° ao 5° foram alterados pelo Decreto nº 10.316, de 23/07/09)
+~~IV – por edital publicado uma única vez no Diário Oficial do Estado~~ . (os §§ 1° ao 5° foram alterados pelo Decreto nº 10.316, de 23/07/09)
 
 **§1°** Quando resultar improfícuo um dos meios previstos no caput deste artigo, a intimação poderá ser feita por edital publicado:
 
@@ -1540,17 +1542,17 @@ II – o endereço eletrônico a ele atribuído pela administração tributária
 
 **§8°** Tratando-se de sociedade empresarial ou empresário individual cuja inscrição estadual esteja suspensa ou cancelada de ofício ou cujo estabelecimento encontre-se inativo, a intimação deverá ser efetuada na pessoa do titular ou de um de seus sócios, no endereço de sua residência, domicílio eventual, por qualquer um dos meios previstos neste artigo, sem prejuízo das vias eleitas pela legislação tributária. (acrescentado pelo Decreto nº 10.316, de 23/07/09) 48
 
-Redação anterior
+~~Redação anterior~~
 
-**§ 1º** Na impossibilidade de se proceder á intimação pessoal ou por via postal, será a mesma feita por edital, anexando uma via ao processo e certificando-se nos autos a sua publicação com indicação da página e da data do Diário Oficial do Estado.
+~~**§ 1º** Na impossibilidade de se proceder á intimação pessoal ou por via postal, será a mesma feita por edital, anexando uma via ao processo e certificando-se nos autos a sua publicação com indicação da página e da data do Diário Oficial do Estado.~~
 
-**§ 2º** Se no local o Domicílio do intimado não circular, regularmente, o Diário Oficial, o edital será afixado no setor de atendimento externo da repartição, de livre acesso ao público, onde deverá permanecer durante dez dias.
+~~**§ 2º** Se no local o Domicílio do intimado não circular, regularmente, o Diário Oficial, o edital será afixado no setor de atendimento externo da repartição, de livre acesso ao público, onde deverá permanecer durante dez dias.~~
 
-**§ 3º.** No caso do parágrafo anterior, certificar-se-á nos autos a data e o local onde foi afixado o edital.
+~~**§ 3º.** No caso do parágrafo anterior, certificar-se-á nos autos a data e o local onde foi afixado o edital.~~
 
-**§ 4º.** Far-se-á a intimação por via postal, com Aviso de Recebimento (AR), quando o intimado não for localizado em seu domicílio tributário.
+~~**§ 4º.** Far-se-á a intimação por via postal, com Aviso de Recebimento (AR), quando o intimado não for localizado em seu domicílio tributário.~~
 
-**§ 5º.** Atendendo ao princípio da economia processual, a repartição optará, em cada caso, por uma das formas de intimação previstas nos incisos I a III deste artigo, fazendo-se por edital, no caso de encontrar-se a parte em lugar incerto e não sabido ou quando não surtir efeito as demais formas.
+~~**§ 5º.** Atendendo ao princípio da economia processual, a repartição optará, em cada caso, por uma das formas de intimação previstas nos incisos I a III deste artigo, fazendo-se por edital, no caso de encontrar-se a parte em lugar incerto e não sabido ou quando não surtir efeito as demais formas.~~
 
 **Art. 48.** Considera-se feita a intimação: (o Art. 48 foi alterado pelo Decreto nº 10.316, de 23/07/09)
 
@@ -1564,17 +1566,17 @@ a) no comprovante de entrega no domicílio tributário do sujeito passivo;
 
 b) no meio magnético ou equivalente utilizado pelo sujeito passivo;
 
-IV – 10 (dez) dias após a publicação do edital, se este for o meio utilizado Redação anterior
+IV – 10 (dez) dias após a publicação do edital, se este for o meio utilizado ~~Redação anterior~~
 
-**Art. 48** Considera-se feita a intimação:
+~~**Art. 48** Considera-se feita a intimação:~~
 
-I – se pessoal, na data da ciência do intimado ou da declaração de quem fizer a intimação;
+~~I – se pessoal, na data da ciência do intimado ou da declaração de quem fizer a intimação;~~
 
-II – se por via postal, na data da juntada ao processo do aviso de recebimento (AR), ou se esta for omitida, quinze dias após a entrega da intimação à agência postal;
+~~II – se por via postal, na data da juntada ao processo do aviso de recebimento (AR), ou se esta for omitida, quinze dias após a entrega da intimação à agência postal;~~
 
-III – se por edital, dez dias após sua publicação ou afixação, se este for o meio utilizado.
+~~III – se por edital, dez dias após sua publicação ou afixação, se este for o meio utilizado.~~
 
-IV – se o interessado comparecer para praticar o ato ou justificar a omissão, a partir dessa data.
+~~IV – se o interessado comparecer para praticar o ato ou justificar a omissão, a partir dessa data.~~
 
 **Art. 49** A aposição do “ciente” ou sua recusa não implica em reconhecimento ou agravamento da exigência reclamada.
 
@@ -1988,9 +1990,9 @@ III – se existe alguma irregularidade formal na instrução do feito, que exij
 
 **§ 2º** Estando os processos devidamente instruídos e saneados, o Serviço de Instrução Processual providenciará os registros na ficha de controle de tramitação de processos e os encaminhará ao Serviço de Julgamento de Processos. SUBSEÇÃO I DO JULGAMENTO EM PRIMEIRA INSTÂNCIA
 
-**Art. 86** Compete ao Chefe da Divisão de Procedimentos Administrativos Fiscais ou funcionário fiscal legalmente investido na função de julgador, conhecer, decidir e responder em primeira instancia administrativa as consultas formuladas na forma estabelecida neste Regulamento. (redação dada pelo Decreto nº 10.316, de 23/07/09) Redação anterior
+**Art. 86** Compete ao Chefe da Divisão de Procedimentos Administrativos Fiscais ou funcionário fiscal legalmente investido na função de julgador, conhecer, decidir e responder em primeira instancia administrativa as consultas formuladas na forma estabelecida neste Regulamento. (redação dada pelo Decreto nº 10.316, de 23/07/09) ~~Redação anterior~~
 
-**Art. 86** Complete ao Chefe da Divisão de Procedimentos Administrativos Fiscais, aplicar, conhecer e decidir em primeira instância administrativa o Processo Administrativo Fiscal e o Processo Especial de Consulta, na forma estabelecida neste Regulamento.
+~~**Art. 86** Complete ao Chefe da Divisão de Procedimentos Administrativos Fiscais, aplicar, conhecer e decidir em primeira instância administrativa o Processo Administrativo Fiscal e o Processo Especial de Consulta, na forma estabelecida neste Regulamento.~~
 
 60
 
@@ -1998,7 +2000,7 @@ III – se existe alguma irregularidade formal na instrução do feito, que exij
 
 **§ 1º.** A autoridade julgadora fará a análise das questões suscitadas, com fundamentos na Constituição Federal, na Constituição Estadual, nas leis, nos regulamentos e nas demais normas internas, observando o grau de hierarquia das mesmas.
 
-**§ 2º.** O julgamento deverá ser realizado em duas vias, no mínimo, datilografadas ou através de processamento de dados, devendo sua decisão atender nos fatos e circunstância extraídas dos autos processuais. (Revogado pelo Decreto nº 10.316, de 23/07/09)
+~~**§ 2º.** O julgamento deverá ser realizado em duas vias, no mínimo, datilografadas ou através de processamento de dados, devendo sua decisão atender nos fatos e circunstância extraídas dos autos processuais.~~ (Revogado pelo Decreto nº 10.316, de 23/07/09)
 
 **§ 3º.** A decisão de Primeira Instância deverá conter:
 
@@ -2158,9 +2160,9 @@ IV – decisão.
 
 CAPÍTULO VII DA EFICÁCIA DAS DECISÕES
 
-**Art. 115.** São definitivas as decisões administrativas de que não caiba mais recurso. (redação dada pelo Decreto nº 10.316, de 23/07/09) Redação anterior
+**Art. 115.** São definitivas as decisões administrativas de que não caiba mais recurso. (redação dada pelo Decreto nº 10.316, de 23/07/09) ~~Redação anterior~~
 
-**Art. 115** São definitivas as decisões de que mais caiba recursos.
+~~**Art. 115** São definitivas as decisões de que mais caiba recursos.~~
 
 CAPÍTULO VIII DO REGIME PROCESSUAL
 

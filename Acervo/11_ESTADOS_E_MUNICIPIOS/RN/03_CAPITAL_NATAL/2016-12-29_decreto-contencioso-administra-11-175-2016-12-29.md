@@ -20,6 +20,8 @@ palavras_chave:
 
 # Decreto (Contencioso Administrativo Tributario) nº 11.175, de 2016-12-29 (natal-rn)
 
+> **Texto riscado.** O que o PDF original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 27/12/2026 comparando com o PDF.
+
 DECRETO N.º 11.175 DE 29 DE DEZEMBRO DE 2016 (Publicado no DOM Nº3452 de 30 de Dezembro de 2016) Dispõe sobre a organização, estrutura e competência do Contencioso Administrativo Tributário (CAT) do Município de Natal, sobre o respectivo processo que nele tramita e dá outras providências. Alterado pelo Decreto Nº 11.299/17, de 06/07/2017, publicado no DOM de 07/07/2017. Alterado pelo Decreto Nº 11.519/18, de 22/05/2018, publicado no DOM de 25/05/2018. Alterado pelo Decreto Nº 11.619/18, DE 08/11/2018, publicado no DOM de 09/11/2018. Alterado pelo Decreto Nº 12.122/20, DE 11/12/2020, publicado no DOM de 14/12/2020. Alterado pelo Decreto Nº 12.724/23, DE 23/01/2023, publicado no DOM de 24/01/2023, Alterado pelo Decreto Nº 12.768/23, de 14/04/2023, publicado no DOM de 17/04/2023, Alterado pelo Decreto Nº 12.784/23, de 19/04/2023, publicado no DOM de 20/04/2023. O PREFEITO DO MUNICÍPIO DE NATAL, no uso das atribuições que lhe são conferidas pelo art. 185 da Lei 3.882, de 11 de dezembro de 1989 e o art. 55 da Lei Orgânica do Município de Natal; RESOLVE:
 
 **Art. 1º.** Aprovar o Regulamento do Contencioso Administrativo Tributário da Secretaria Municipal de Tributação (SEMUT) na forma do anexo único deste Decreto.
@@ -64,7 +66,7 @@ I – decisões do Supremo Tribunal Federal em controle concentrado de constituc
 
 II – enunciados de súmula vinculante;
 
-III – acórdãos em julgamento de recursos extraordinário com repercussão geral e especial repetitivos;
+III – ~~acórdãos em julgamento de recursos extraordinário com repercussão geral e especial repetitivos;~~
 
 III – acórdãos em julgamento de recursos extraordinário e especial repetitivos; (Redação dada pelo Decreto Nº 11.299/17, de 06/07/2017)
 
@@ -186,11 +188,11 @@ V – outras atribuições que lhe forem conferidas no Regimento Interno do Trib
 
 **§ 2º** – Os conselheiros representantes dos contribuintes são indicados, em lista tríplice, pela Ordem dos Advogados do Brasil, Secção do Rio Grande do Norte, Federação das Indústrias do Rio Grande do Norte e Federação do Comércio do Rio Grande do Norte, na razão de um titular e um suplente para cada entidade, com as mesmas exigências contidas na última parte do § 1º deste artigo.
 
-**§ 3º** – A cada nomeação deverá ocorrer a renovação de pelo menos 3 (três) dos conselheiros titulares.
+**§ 3º** – ~~A cada nomeação deverá ocorrer a renovação de pelo menos 3 (três) dos conselheiros titulares.~~
 
 **§ 3º** – REVOGADO. (Redação dada pelo Decreto Nº 11.299/17, de 06/07/2017)
 
-**§ 4º** – Nenhum conselheiro titular poderá exercer mais de 2 (dois) mandatos consecutivos no Tribunal.
+**§ 4º** – ~~Nenhum conselheiro titular poderá exercer mais de 2 (dois) mandatos consecutivos no Tribunal.~~
 
 **§ 4º** – REVOGADO. (Redação dada pelo Decreto Nº 11.299/17, de 06/07/2017)
 
@@ -296,7 +298,7 @@ CAPÍTULO I Da Instauração e Duração do Processo Administrativo Tributário
 
 **Art. 31** – O Processo Administrativo Tributário se instaura a partir da petição pelo interessado manifestando discordância no lançamento de crédito tributário de ofício; no pedido de restituição de crédito tributário; na consulta sobre a interpretação e aplicação da legislação tributária municipal; ou na impugnação da exigência de crédito tributário por Auto de infração.
 
-**Parágrafo único** – Compõem o crédito tributário o valor do tributo, da multa por infração, dos juros e multa de mora e os demais acréscimos legais.
+~~**Parágrafo único** – Compõem o crédito tributário o valor do tributo, da multa por infração, dos juros e multa de mora e os demais acréscimos legais.~~
 
 **§1º** – Compõem o crédito tributário o valor do tributo, da multa por infração, dos juros e multa de mora e os demais acréscimos legais (Renumerado do parágrafo único, redação dada pelo Decreto Nº 11.299/17, de 06/07/2017)
 
@@ -320,9 +322,9 @@ V – com a propositura, pelo contribuinte, de ação judicial envolvendo credit
 
 VI – a pedido do contribuinte.
 
-**Parágrafo único** – Em obediência ao disposto no art. 15 e no art. 25, X, da Lei Complementar nº
+~~**Parágrafo único** – Em obediência ao disposto no art. 15 e no art. 25, X, da Lei Complementar nº~~
 
-141/2014, tratando-se de julgamento concessivo de restituição, o Contencioso Administrativo Tributário se encerra nas hipóteses previstas no caput deste artigo, mas a efetivação da restituição depende da posterior análise e ratificação pelo gestor ordenador da despesa, em observância à sua responsabilidade pessoal. Páragrafo único – REVOGADO (Redação dada pelo Decreto Nº 12.784/23, de 19/04/2023)
+~~141/2014, tratando-se de julgamento concessivo de restituição, o Contencioso Administrativo Tributário se encerra nas hipóteses previstas no caput deste artigo, mas a efetivação da restituição depende da posterior análise e ratificação pelo gestor ordenador da despesa, em observância à sua responsabilidade pessoal.~~ Páragrafo único – REVOGADO (Redação dada pelo Decreto Nº 12.784/23, de 19/04/2023)
 
 **Art. 34** – Não haverá a instauração de Contencioso Administrativo Tributário se transcorrido o prazo de trinta (30) dias da intimação para cumprimento de obrigação principal relativa a crédito tributário lançado por auto de infração sem que haja manifestação formal do contribuinte na forma regulamentar.
 
@@ -360,7 +362,7 @@ SEÇÃO III Da Diligência e Perícia
 
 **Art. 43** – A diligência ou a perícia podem ser solicitadas pelo contribuinte ou determinada de ofício pela autoridade julgadora.
 
-**§ 1º** – Quando solicitada pelo contribuinte, este deve indicar desde logo e, se for do seu interesse, nome, profissão e endereço da pessoa que acompanhará a diligência ou perícia.
+~~**§ 1º** – Quando solicitada pelo contribuinte, este deve indicar desde logo e, se for do seu interesse, nome, profissão e endereço da pessoa que acompanhará a diligência ou perícia.~~
 
 **§ 1º** – Tratando-se de perícia solicitada pelo contribuinte, este deve indicar desde logo e, se for do seu interesse, nome, profissão e endereço da pessoa que a acompanhará. (Incluído pelo Decreto Nº 12.724/23, de 23/01/2023)
 

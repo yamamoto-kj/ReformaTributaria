@@ -23,6 +23,8 @@ palavras_chave:
 
 # COMUNICADO SEFIN Nº 06/2026 – Reforma Tributária sobre o Consumo (RTC) – Migração para o Emissor Nacional da NFS-e
 
+> **Texto riscado.** O que o PDF original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 27/12/2026 comparando com o PDF.
+
 <!-- página 1 -->
 SECRETARIA MUNICIPAL DAS FINANÇAS 
 RUA GENERAL BEZERRIL, 755 • CENTRO • 60055-100 • FORTALEZA - CEARÁ, BRASIL. 
@@ -74,8 +76,8 @@ https://www.producaorestrita.nfse.gov.br/EmissorNacional/Login
 O Emissor Nacional da NFS-e - ambiente de produção - pode ser acessado pelo 
 seguinte endereço: 
 https://www.nfse.gov.br/emissornacional 
-O acesso ao sistema poderá ser realizado por qualquer uma das seguintes modalidades 
-de autenticação disponibilizadas no Emissor Nacional. (Removido na republicação de 28/10/2026) 
+~~O acesso ao sistema poderá ser realizado por qualquer uma das seguintes modalidades~~ 
+~~de autenticação disponibilizadas no Emissor Nacional.~~ (Removido na republicação de 28/10/2026) 
 O acesso ao sistema poderá ser realizado por qualquer uma das modalidades de 
 autenticação disponibilizadas no Emissor Nacional. (Inserido na republicação de 28/10/2026) 
 Ressalta-se que as NFS-e emitidas no ambiente de produção restrita destinam-se 
@@ -86,7 +88,7 @@ A SEFIN esclarece que a migração para o Emissor Nacional não implicará a
 descontinuidade integral do emissor próprio do Município, disponibilizado no Portal ISS 
 Fortaleza. 
 O emissor próprio do Município permanecerá disponível para: 
-• emissão de NFS-e relativas a competências anteriores a abril de 2023; (Removido 
+• ~~emissão de NFS-e relativas a competências anteriores a abril de 2023;~~ (Removido 
 na republicação de 28/10/2026) 
 • emissão de NFS-e relativas a competências anteriores a novembro de 2026 (até 
 10/2026, portanto), para os contribuintes optantes pelo Simples Nacional; (Inserido na 
@@ -96,7 +98,7 @@ republicação de 28/10/2026)
 (Inserido na republicação de 28/10/2026) 
 • cancelamento de NFS-e emitidas no próprio emissor municipal; 
 • substituição de NFS-e emitidas no próprio emissor municipal; e 
-• aceite ou recusa de NFS-e emitidas no próprio emissor municipal. (Removido na 
+• ~~aceite ou recusa de NFS-e emitidas no próprio emissor municipal.~~ (Removido na 
 republicação de 28/10/2026)
 
 <!-- página 3 -->

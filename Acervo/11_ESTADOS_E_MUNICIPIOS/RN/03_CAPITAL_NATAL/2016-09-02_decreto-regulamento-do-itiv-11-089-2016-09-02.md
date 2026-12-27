@@ -20,6 +20,8 @@ palavras_chave:
 
 # Decreto (Regulamento do ITIV) nº 11.089, de 2016-09-02 (natal-rn)
 
+> **Texto riscado.** O que o PDF original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 27/12/2026 comparando com o PDF.
+
 DECRETO Nº 11.089, DE 02 DE SETEMBRO DE 2016 (publicado no DOM 3.373 de 05 de setembro de 2016) Dá nova redação ao anexo único do Decreto nº 9.795 de 14 de setembro de 2012 que aprovou o Regulamento do Imposto sobre a Transmissão Inter Vivos de Bens Imóveis – ITIV. Alterado pelo Decreto nº 12.167 de 11/02/2021, publicado no DOM 4544 de 12/02/2021. Alterado pelo Decreto 13.309 de 14/09/2021, publicado no DOM 4710 de 15/09/2021. Alterado pelo Decreto nº 12.393 de 13/12/2021, publicado no DOM 4782 de 14/12/2021. Alterado pelo Decreto nº 12.761 de 05/04/2023, publicado no DOM 5137 de 06/04/2023. O PREFEITO DO MUNICÍPIO DE NATAL, ESTADO DO RIO GRANDE DO NORTE, no uso de suas atribuições que lhe são conferidas pelo artigo 55, IV da Lei Orgânica do Município do Natal e em especial pelos artigos 56 e 185 da Lei nº 3.882 de 11 de dezembro de 1989 e artigo 5º da Lei Complementar nº 24 de 28 de junho de 2000. DECRETA:
 
 **Art. 1º** – O anexo único do Decreto nº 9.795 de 14 de setembro de 2012 passa a vigorar com a seguinte redação: “ Regulamento do Imposto sobre Transmissão Inter Vivos de Bens Imóveis – ITIV Do Fato Gerador
@@ -40,7 +42,7 @@ III – instituição e cessão do direito real do promitente comprador do imóv
 
 IV – dação em pagamento; 1
 
-V – arrematação em hasta pública administrativa ou judicial;
+~~V – arrematação em hasta pública administrativa ou judicial;~~
 
 V – arrematação em leilão judicial ou extrajudicial; (Redação dada pelo Decreto nº 12.309 de 14/09/2021)
 
@@ -88,7 +90,7 @@ IV – deliberação social que decidiu pela transmissão do imóvel.
 
 V – documentos comprobatórios do montante total do capital social da empresa, bem como do montante integralizado e a integralizar, por sócio. Da Base de Cálculo
 
-**Art. 3º** – A base de cálculo do imposto é o valor de mercado do bem, ou dos direitos transmitidos ou cedidos, apurados no momento da transmissão ou cessão, desde que este valor não seja inferior ao consignado pela Secretaria Municipal de Tributação – SEMUT para obtenção do valor do Imposto sobre a Propriedade Predial e Territorial Urbana – IPTU.
+~~**Art. 3º** – A base de cálculo do imposto é o valor de mercado do bem, ou dos direitos transmitidos ou cedidos, apurados no momento da transmissão ou cessão, desde que este valor não seja inferior ao consignado pela Secretaria Municipal de Tributação – SEMUT para obtenção do valor do Imposto sobre a Propriedade Predial e Territorial Urbana – IPTU.~~
 
 **Art. 3º** - A base de cálculo do imposto é o valor de mercado do bem, ou dos direitos transmitidos ou cedidos, apurados no momento da transmissão ou cessão. (redação dada pelo Decreto nº 12.762 de 05/04/2023)
 
@@ -124,9 +126,9 @@ II – a fração ideal transferida, não se incluindo a parcela em que o transm
 
 **§8º** – Na hipótese do inciso II do parágrafo anterior, a construção das unidades imobiliárias autônomas e respectivas áreas comuns, às mesmas integradas, está sujeita à incidência do ISS.
 
-**Art. 4º** – A base de cálculo do imposto, nos casos de arrematação em hasta pública é o valor da arrematação, atualizado, anualmente, com base no IPCA-E, apurado pelo IBGE, de conformidade com o Artigo 172 da Lei 3.882/1989, desde que não seja inferior ao consignado para a obtenção do valor do Imposto sobre a Propriedade Predial e Territorial Urbana IPTU, no momento da transmissão.
+~~**Art. 4º** – A base de cálculo do imposto, nos casos de arrematação em hasta pública é o valor da arrematação, atualizado, anualmente, com base no IPCA-E, apurado pelo IBGE, de conformidade com o Artigo 172 da Lei 3.882/1989, desde que não seja inferior ao consignado para a obtenção do valor do Imposto sobre a Propriedade Predial e Territorial Urbana IPTU, no momento da transmissão.~~
 
-**Art. 4º** - A base de cálculo do imposto, nos casos de arrematação em leilão judicial ou extrajudicial é o valor da arrematação, atualizado, anualmente, com base no IPCA-E, apurado pelo IBGE, de conformidade com o Artigo 172 da Lei 3.882/1989, desde que não seja inferior ao consignado para a obtenção do valor do Imposto sobre a Propriedade Predial e Territorial Urbana IPTU, no momento da transmissão. (Redação dada pelo Decreto nº 12.309 de 14/09/2021)
+~~**Art. 4º** - A base de cálculo do imposto, nos casos de arrematação em leilão judicial ou extrajudicial é o valor da arrematação, atualizado, anualmente, com base no IPCA-E, apurado pelo IBGE, de conformidade com o Artigo 172 da Lei 3.882/1989, desde que não seja inferior ao consignado para a obtenção do valor do Imposto sobre a Propriedade Predial e Territorial Urbana IPTU, no momento da transmissão. (Redação dada pelo Decreto nº 12.309 de 14/09/2021)~~
 
 **Art. 4º** - A base de cá lculo do imposto, nos casos de arremataçã o em leilã o judicial ou extrajudicial é o valor da arremataçã o, atualizado, anualmente, com base no IPCA-E, apurado pelo IBGE, de conformidade com o Artigo 172 da Lei 3.882/1989, no momento da transmissã o. (redação dada pelo Decreto nº 12.762 de 05/04/2023)
 
@@ -232,29 +234,29 @@ III – e-mail do interessado para envio de informações referentes ao andament
 
 **Art. 14** – A determinação da base de cálculo do ITIV deverá ser feita a partir das seguintes informações:
 
-I – valor venal do imóvel utilizado para lançamento do Imposto sobre a Propriedade Predial e Territorial Urbana – IPTU, constante do Cadastro Imobiliário de Contribuintes;
+~~I – valor venal do imóvel utilizado para lançamento do Imposto sobre a Propriedade Predial e Territorial Urbana – IPTU, constante do Cadastro Imobiliário de Contribuintes;~~
 
-I – REVOGADO (Redação dada pelo Decreto nº 12.762 de 05/04/2023) II – características construtivas e localização do imóvel; III – condições de acabamento e conservação da construção;
+I – REVOGADO (Redação dada pelo Decreto nº 12.762 de 05/04/2023) ~~II~~ – características construtivas e localização do imóvel; ~~III~~ – condições de acabamento e conservação da construção;
 
-IV – valor de mercado das operações sujeitas ao ITIV de imóveis com localização e características semelhantes, constante do Banco de Dados da SEMUT;
+~~IV~~ – valor de mercado das operações sujeitas ao ITIV de imóveis com localização e características semelhantes, constante do Banco de Dados da SEMUT;
 
-V - preços praticados pelo mercado ou divulgados pelos órgãos de imprensa;
+~~V~~ - preços praticados pelo mercado ou divulgados pelos órgãos de imprensa;
 
-VI – valor de avaliação do imóvel fornecido por instituição financeira que destinou recursos para a aquisição do mesmo;
+~~VI~~ – valor de avaliação do imóvel fornecido por instituição financeira que destinou recursos para a aquisição do mesmo;
 
-VII - Custos Unitários Básicos de Construção (CUB/m²) divulgado mensalmente pelo SINDUSCON/RN – Sindicato da Indústria da Construção Civil do Rio Grande do Norte;
+~~VII~~ - Custos Unitários Básicos de Construção (CUB/m²) divulgado mensalmente pelo SINDUSCON/RN – Sindicato da Indústria da Construção Civil do Rio Grande do Norte;
 
-VIII - declaração ou esclarecimento prestado pelo contribuinte, observado o §2º do artigo 14;
+~~VIII~~ - declaração ou esclarecimento prestado pelo contribuinte, observado o §2º do artigo 14;
 
-IX – informações obtidas com outros órgãos administrativos de quaisquer dos entes da federação.
+~~IX~~ – informações obtidas com outros órgãos administrativos de quaisquer dos entes da federação.
 
-**§1º** – A determinação da base de cálculo do tributo é de competência exclusiva dos Auditores do Tesouro Municipal, considerando-se o maior dentre:
+~~**§1º** – A determinação da base de cálculo do tributo é de competência exclusiva dos Auditores do Tesouro Municipal, considerando-se o maior dentre:~~
 
 § 1º– A determinação da base de cálculo do tributo é de competência exclusiva dos Auditores do Tesouro Municipal, devendo o avaliador fundamentar o acolhimento ou não dos seguintes valores, caso existentes: (Redação dada pelo Decreto nº 12.762 de 05/04/2023)
 
 I – a avaliação realizada pela própria Administração Tributária;
 
-II – o valor venal do imóvel considerado para fins de IPTU;
+~~II – o valor venal do imóvel considerado para fins de IPTU;~~
 
 II – REVOGADO (Redação dada pelo Decreto nº 12.762 de 05/04/2023)
 
@@ -268,7 +270,7 @@ V – a avaliação para fins de financiamento.
 
 **§3º** – O auditor terá o prazo máximo de 5 (cinco) dias úteis para determinação da base de cálculo de que trata este artigo, contados do dia seguinte à distribuição do processo, suspendendo-se em caso de pendência.
 
-**§4º** – A determinação da base de cálculo realizada nos termos deste artigo terá validade de 30 (trinta) dias, contados do dia seguinte à disponibilização da avaliação para ciência.
+~~**§4º** – A determinação da base de cálculo realizada nos termos deste artigo terá validade de 30 (trinta) dias, contados do dia seguinte à disponibilização da avaliação para ciência.~~
 
 **§ 4º** – Após a disponibilização da avaliação, o contribuinte terá o prazo de 30 (trinta) dias para dar-se por ciente do lançamento na forma prevista no §6º do artigo 15 deste Regulamento. (Redação dada pelo Decreto nº 12.167 de 11/02/2021)
 
@@ -286,7 +288,7 @@ II – aumentar tributo, será admissível a qualquer momento, hipótese em que 
 
 III – alterar outras informações declaradas, somente será admissível mediante comprovação do erro em que se funde, e antes da ciência de que trata o §6º deste artigo, cabendo o lançamento complementar de eventual diferença apurada.
 
-**§2º** – A retificação de que trata o parágrafo anterior será realizada mediante comparecimento a qualquer cartório habilitado.
+~~**§2º** – A retificação de que trata o parágrafo anterior será realizada mediante comparecimento a qualquer cartório habilitado.~~
 
 **§ 2º** – A retificação de que trata o parágrafo anterior será realizada mediante comparecimento a qualquer cartório habilitado e, em ocorrendo aumento de tributo, o lançamento complementar será realizado de forma vinculada ao processo original de ITIV, não sendo necessária a abertura de um novo processo. (Incluído pelo Decreto nº 12.167 de 11/02/2021)
 
@@ -294,7 +296,7 @@ III – alterar outras informações declaradas, somente será admissível media
 
 **§4º** – Os erros contidos na declaração e apuráveis pelo seu exame serão retificados de ofício pela autoridade administrativa a que competir a revisão daquela.
 
-**§5º** – O prazo para pagamento do tributo será de 30 (trinta) dias a contar do dia subsequente ao da ciência do lançamento, não incidindo a atualização prevista no artigo 172 da Lei 3.882/1989 no curso desse prazo.
+~~**§5º** – O prazo para pagamento do tributo será de 30 (trinta) dias a contar do dia subsequente ao da ciência do lançamento, não incidindo a atualização prevista no artigo 172 da Lei 3.882/1989 no curso desse prazo.~~
 
 **§ 5º** – O prazo para pagamento do tributo será de 30 (trinta) dias a contar do dia subsequente ao da ciência do lançamento definitivo, não incidindo a atualização prevista no artigo 172 da Lei 3.882/1989 no curso desse prazo. (Redação dada pelo Decreto nº 12.762 de 05/04/2023)
 
@@ -304,7 +306,7 @@ III – alterar outras informações declaradas, somente será admissível media
 
 no § 4º do artigo 14 da Lei nº 3.882/89 e demais disposições legais referentes a mora e atualização monetária.
 
-**Art. 16** – No caso de inadimplência do tributo lançado, aplica-se a correção monetária, juros e multa de mora na forma da Lei 3.882/1989.
+~~**Art. 16** – No caso de inadimplência do tributo lançado, aplica-se a correção monetária, juros e multa de mora na forma da Lei 3.882/1989.~~
 
 **Art. 16** – Havendo ciência do lançamento, a base de cálculo apurada nos termos do artigo 14 terá validade de um ano, após o qual o contribuinte deverá solicitar abertura de novo processo nos seguintes casos: (Redação dada pelo Decreto nº 12.167 de 11/02/2021)
 
@@ -312,7 +314,7 @@ I – quando não realizado o pagamento à vista; (Redação dada pelo Decreto n
 
 II – quando, optando pelo pagamento parcelado, exista mais de uma parcela em atraso; (Redação dada pelo Decreto nº 12.167 de 11/02/2021)
 
-**§1º** – O crédito tributário apenas será inscrito em Dívida Ativa ou ajuizado após a comprovação da ocorrência do fato gerador presumido.
+~~**§1º** – O crédito tributário apenas será inscrito em Dívida Ativa ou ajuizado após a comprovação da ocorrência do fato gerador presumido.~~
 
 **§ 1º** - O termo inicial da validade de que trata o caput deste artigo é o dia seguinte à ciência do lançamento. (Redação dada pelo Decreto nº 12.167 de 11/02/2021)
 
@@ -320,13 +322,13 @@ II – quando, optando pelo pagamento parcelado, exista mais de uma parcela em a
 
 **§ 3º** - REVOGADO. (Redação dada pelo Decreto nº 12.167 de 11/02/2021)
 
-**Art. 17** – Confirmada ou presumida a não ocorrência do fato gerador, o direito à eventual restituição, compensação ou aproveitamento, na forma do artigo 18 deste Regulamento, extingue-se em 5 (cinco) anos, na forma do artigo 168 da Lei 5.172/1966 (Código Tributário Nacional).
+~~**Art. 17** – Confirmada ou presumida a não ocorrência do fato gerador, o direito à eventual restituição, compensação ou aproveitamento, na forma do artigo 18 deste Regulamento, extingue-se em 5 (cinco) anos, na forma do artigo 168 da Lei 5.172/1966 (Código Tributário Nacional).~~
 
 **Art. 17** – Confirmada a não ocorrência do fato gerador, o direito à eventual restituição, compensação ou aproveitamento, na forma do artigo 18 deste Regulamento, extingue-se em 5 (cinco) anos, na forma do artigo 168 da Lei 5.172/1966 (Código Tributário Nacional). (Redação dada pelo Decreto nº 12.167 de 11/02/2021)
 
 **Parágrafo único** – É assegurada a imediata e preferencial restituição ou aproveitamento, na forma do artigo 18 deste Regulamento, caso se comprove a não ocorrência do fato gerador, respeitando-se o prazo previsto no caput. Do Aproveitamento do Valor Pago
 
-**Art. 18** – Exclusivamente quando ocorrer erro na abertura do processo por parte do cartório, o valor pago poderá ser aproveitado em um novo processo vinculado ao anterior.
+~~**Art. 18** – Exclusivamente quando ocorrer erro na abertura do processo por parte do cartório, o valor pago poderá ser aproveitado em um novo processo vinculado ao anterior.~~
 
 **Art. 18** - Exclusivamente quando ocorrer erro na abertura do processo por parte do cartório, o valor pago poderá ser aproveitado em um novo processo vinculado ao anterior, desde que respeitado o prazo legal aplicável à restituição. (Redação dada pelo Decreto nº 12.167 de 11/02/2021) 10
 
@@ -346,7 +348,7 @@ II – quando, optando pelo pagamento parcelado, exista mais de uma parcela em a
 
 **§4º** - A Certidão de que trata o caput deste artigo terá o prazo de validade de 5 (cinco) anos a contar da data do integral recolhimento do tributo e do Laudêmio, se for o caso. (Incluído pelo Decreto nº 12.167 de 11/02/2021)
 
-**§5º** - Expirado o prazo previsto no parágrafo anterior, o contribuinte deverá solicitar nova avaliação, hipótese em que deverá ser realizado lançamento complementar, nos termos da legislação em vigor, caso se identifique que a valorização da base de cálculo superou a correção monetária do tributo pago originalmente. (Incluído pelo Decreto nº 12.167 de 11/02/2021)
+~~**§5º** - Expirado o prazo previsto no parágrafo anterior, o contribuinte deverá solicitar nova avaliação, hipótese em que deverá ser realizado lançamento complementar, nos termos da legislação em vigor, caso se identifique que a valorização da base de cálculo superou a correção monetária do tributo pago originalmente. (Incluído pelo Decreto nº 12.167 de 11/02/2021)~~
 
 **§5º** - Expirado o prazo de validade da certidão, o contribuinte deverá solicitar nova avaliação do imóvel através de processo eletrônico no respectivo cartório, utilizando a opção de ITIV e/ ou Laudêmio pago e inserindo obrigatoriamente o número do processo original, hipótese em que será apurada eventual diferença a ser recolhida, acaso se verifique que os valores dos tributos calculados nos termos da legislação em vigor, resultantes da atual avaliação, superam os tributos efetivamente recolhidos anteriormente e devidamente atualizados. (Redação dada pelo Decreto nº 12.393 de 13/12/2021)
 
@@ -358,7 +360,7 @@ II – quando, optando pelo pagamento parcelado, exista mais de uma parcela em a
 
 **§1º** – O contribuinte poderá anexar virtualmente quaisquer documentos comprobatórios de suas alegações, inclusive comprovantes de pagamento ou transferência de valores relativos à aquisição do bem ou dos direitos transmitidos ou cedidos.
 
-**§2º** – O pedido de reconsideração será analisado, no prazo de 5 (cinco) dias úteis, pelo Diretor do Departamento de Tributos Imobiliários ou por um de seus superiores hierárquicos, consultando pelo menos 3 (três) Auditores do Tesouro Municipal, lotados no Setor de Fiscalização do ITIV, incluindo, preferencialmente, o responsável pela avaliação original.
+~~**§2º** – O pedido de reconsideração será analisado, no prazo de 5 (cinco) dias úteis, pelo Diretor do Departamento de Tributos Imobiliários ou por um de seus superiores hierárquicos, consultando pelo menos 3 (três) Auditores do Tesouro Municipal, lotados no Setor de Fiscalização do ITIV, incluindo, preferencialmente, o responsável pela avaliação original.~~
 
 **§2º** - O pedido de reconsideração será analisado, no prazo de 5 (cinco) dias úteis, pelo Diretor do Departamento de Tributos Imobiliários ou por um de seus superiores hierárquicos, consultando pelo menos 3 (três) Auditores do Tesouro Municipal, incluindo, preferencialmente, o responsável pela avaliação original. (Redação dada pelo Decreto nº 12.167 de 11/02/2021)
 
@@ -366,7 +368,7 @@ II – quando, optando pelo pagamento parcelado, exista mais de uma parcela em a
 
 **§4º** – A nova avaliação realizada pode resultar em uma base de cálculo superior à inicialmente apurada.
 
-**§5º** – A ciência do resultado do pedido de reconsideração se dará pela internet, no prazo de 10 (dez) dias, contados do dia seguinte à disponibilização da nova avaliação, com a utilização dos dados a que se refere o §3º do artigo 11 deste Regulamento, abrindo-se novo prazo para pagamento.
+~~**§5º** – A ciência do resultado do pedido de reconsideração se dará pela internet, no prazo de 10 (dez) dias, contados do dia seguinte à disponibilização da nova avaliação, com a utilização dos dados a que se refere o §3º do artigo 11 deste Regulamento, abrindo-se novo prazo para pagamento.~~
 
 **§ 5º** – A ciência do resultado do pedido de reconsideração se dará pela internet, no prazo de 30 (trinta) dias, contados do dia seguinte à disponibilização da nova avaliação, com a utilização dos dados a que se refere o §3º do artigo 11 deste Regulamento, abrindo-se novo prazo para pagamento, ou para oferecimento da reclamação contra lançamento prevista no artigo 21. (Redação dada pelo Decreto nº 12.762 de 05/04/2023)
 
@@ -398,7 +400,7 @@ I – pela quitação integral do tributo devido e do Laudêmio, se for o caso; 
 
 III – pelo decurso do prazo previsto no §4º do artigo 14 deste Regulamento sem que tenha havido ciência;
 
-IV – no caso previsto no §2º do artigo 16;
+~~IV – no caso previsto no §2º do artigo 16;~~
 
 IV – nos casos previstos no artigo 16. (Redação dada pelo Decreto nº 12.167 de 11/02/2021)
 
@@ -406,17 +408,17 @@ V – pela comprovação da não ocorrência do fato gerador.
 
 13
 
-**Parágrafo único** – para efeitos do inciso V, a comprovação deve ser realizada através de declaração fornecida pelo cartório de registro de imóveis, bem como pelo distrato realizado entre as partes.
+~~**Parágrafo único** – para efeitos do inciso V, a comprovação deve ser realizada através de declaração fornecida pelo cartório de registro de imóveis, bem como pelo distrato realizado entre as partes.~~
 
 **Parágrafo único** – para efeitos do inciso V, a comprovação deve ser realizada através de declaração fornecida pelo cartório de registro de imóveis. (Redação dada pelo Decreto nº 12.167 de 11/02/2021) Das Disposições Finais
 
-**Art. 24** – A SEMUT poderá realizar estudo para levantamento e atualização de valores de mercado dos imóveis, com a finalidade de determinação do valor da base de cálculo de forma global.
+~~**Art. 24** – A SEMUT poderá realizar estudo para levantamento e atualização de valores de mercado dos imóveis, com a finalidade de determinação do valor da base de cálculo de forma global.~~
 
-**§1º** – O estudo abrangerá todas as regiões do Município, separada e gradativamente e, em especial, as unidades habitacionais em condomínio.
+~~**§1º** – O estudo abrangerá todas as regiões do Município, separada e gradativamente e, em especial, as unidades habitacionais em condomínio.~~
 
-**§2º** – Os valores obtidos através do estudo a que se refere o caput poderão ser utilizados como forma de avaliação automática realizada pelo sistema tributário da SEMUT, com possibilidade de posterior validação por Auditor do Tesouro Municipal, e serão disponibilizados para consulta pública através do sítio eletrônico da SEMUT.
+~~**§2º** – Os valores obtidos através do estudo a que se refere o caput poderão ser utilizados como forma de avaliação automática realizada pelo sistema tributário da SEMUT, com possibilidade de posterior validação por Auditor do Tesouro Municipal, e serão disponibilizados para consulta pública através do sítio eletrônico da SEMUT.~~
 
-**§3º** – A SEMUT regulamentará a forma como ocorrerá a avaliação automática de que trata o parágrafo anterior.
+~~**§3º** – A SEMUT regulamentará a forma como ocorrerá a avaliação automática de que trata o parágrafo anterior.~~
 
 **Art. 24** – REVOGADO (Redação dada pelo Decreto nº 12.762 de 05/04/2023)
 

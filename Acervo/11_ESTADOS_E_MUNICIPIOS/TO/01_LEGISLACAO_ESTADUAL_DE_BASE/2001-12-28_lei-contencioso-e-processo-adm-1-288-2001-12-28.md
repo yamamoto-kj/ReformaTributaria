@@ -20,6 +20,8 @@ palavras_chave:
 
 # Lei (contencioso e processo administrativo tributario) nº 1.288, de 2001-12-28 (TO)
 
+> **Texto riscado.** O que o PDF original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 27/12/2026 comparando com o PDF.
+
 LEI Nº 1.288, DE 28 DE DEZEMBRO DE 2001. Publicado no Diário Oficial nº 1120
 
 Dispõe sobre o Contencioso AdministrativoTributário e os Procedimentos AdministrativoTributários. Regulamentada pelo Decreto nº 1.662, de 20/12/2002, D.O nº 1.344 pag. 32436.
@@ -32,17 +34,17 @@ CAPÍTULO I DISPOSIÇÕES PRELIMINARES
 
 **Art.1°** com redação dada pela Lei n° 4.668, de 08/05/2025.
 
-**Art. 1º.** É instituído o Contencioso Administrativo-Tributário do Estado do Tocantins - CAT, vinculado à Secretaria da Fazenda, com sede na Capital do Estado, dirigido pelo Chefe do Contencioso Administrativo-Tributário.
+~~**Art. 1º.** É instituído o Contencioso Administrativo-Tributário do Estado do Tocantins - CAT, vinculado à Secretaria da Fazenda, com sede na Capital do Estado, dirigido pelo Chefe do Contencioso Administrativo-Tributário.~~
 
 **Parágrafo único.** O Presidente do Contencioso Administrativo Tributário é escolhido e nomeado pelo Chefe do Poder Executivo dentre os ocupantes efetivos e estáveis do cargo de Auditor Fiscal da Receita Estadual - 4ª Classe.
 
 **Parágrafo único** com redação dada pela Lei n° 4.668, de 08/05/2025.
 
-**Parágrafo único.** O Chefe do Contencioso Administrativo-Tributário é escolhido e nomeado pelo Chefe do Poder Executivo dentre os ocupantes efetivos e estáveis do cargo de Auditor Fiscal da Receita Estadual – 4ª Classe.
+~~**Parágrafo único.** O Chefe do Contencioso Administrativo-Tributário é escolhido e nomeado pelo Chefe do Poder Executivo dentre os ocupantes efetivos e estáveis do cargo de Auditor Fiscal da Receita Estadual – 4ª Classe.~~
 
 **Parágrafo único** com redação determinada pela Lei nº 2.521, de 10/11/2011.
 
-**Parágrafo único.** O Chefe do Contencioso Administrativo-Tributário é escolhido e nomeado pelo Chefe do Poder Executivo dentre os ocupantes efetivos e estáveis do cargo de Auditor de Rendas.
+~~**Parágrafo único.** O Chefe do Contencioso Administrativo-Tributário é escolhido e nomeado pelo Chefe do Poder Executivo dentre os ocupantes efetivos e estáveis do cargo de Auditor de Rendas.~~
 
 **Art. 2º** Compõe o CAT:
 
@@ -52,7 +54,7 @@ II - o Conselho de Contribuintes e Recursos Fiscais - COCRE;
 
 III – a Secretaria Executiva; Inciso III com redação determinada pela Lei nº 1.807, de 05/07/2007.
 
-III - a Secretaria Geral;
+~~III - a Secretaria Geral;~~
 
 IV – a Representação Fazendária;
 
@@ -70,17 +72,17 @@ Seção I Dos Julgadores de Primeira Instância
 
 I - cinco conselheiros e até cinco suplentes, representantes dos contribuintes, com nível de escolaridade superior, notável conhecimento jurídico e contábil, conduta ilibada, escolhidos dentre os indicados em cada lista tríplice, encaminhada ao Secretário de Estado da Fazenda, pelas seguintes entidades: Inciso I com redação dada pela Lei n° 4.668, de 08/05/2025.
 
-I -
+~~I~~ -
 
-três conselheiros e até seis suplentes, representantes dos contribuintes, com nível de escolaridade superior, notável conhecimento jurídico e contábil, conduta ilibada, escolhidos dentre os indicados em cada lista tríplice, encaminhada ao Secretário de Estado da Fazenda, pelas seguintes Federações:
+~~três conselheiros e até seis suplentes, representantes dos contribuintes, com nível de escolaridade superior, notável conhecimento jurídico e contábil, conduta ilibada, escolhidos dentre os indicados em cada lista tríplice, encaminhada ao Secretário de Estado da Fazenda, pelas seguintes Federações:~~
 
-Inciso I com redação determinada pela Lei 2.764, de 5/9/2013.
+~~Inciso I com redação determinada pela Lei 2.764, de 5/9/2013.~~
 
-I – dois conselheiros e até quatro suplentes, representantes dos contribuintes, com nível de escolaridade superior, notável conhecimento jurídico e contábil, conduta ilibada, escolhidos dentre os indicados em cada lista dupla, encaminhada ao Secretário de Estado da Fazenda, pelas seguintes Federações: Inciso I com redação determinada pela Lei nº 2.521, de 10/11/2011.
+~~I – dois conselheiros e até quatro suplentes, representantes dos contribuintes, com nível de escolaridade superior, notável conhecimento jurídico e contábil, conduta ilibada, escolhidos dentre os indicados em cada lista dupla, encaminhada ao Secretário de Estado da Fazenda, pelas seguintes Federações: Inciso I com redação determinada pela Lei nº 2.521, de 10/11/2011.~~
 
-I - dois conselheiros, e até quatro suplentes, representantes dos contribuintes, escolhidos dentre os indicados em listas duplas, encaminhadas ao Secretário de Estado da Fazenda pela Federação: Inciso I com redação determinada pela Lei nº 1.350, de 16/12/2002.
+~~I - dois conselheiros, e até quatro suplentes, representantes dos contribuintes, escolhidos dentre os indicados em listas duplas, encaminhadas ao Secretário de Estado da Fazenda pela Federação: Inciso I com redação determinada pela Lei nº 1.350, de 16/12/2002.~~
 
-I – dois conselheiros, e até quatro suplentes, representantes dos contribuintes, escolhidos dentre os indicados em listas tríplices, encaminhadas ao Secretário da Fazenda pela Federação:
+~~I – dois conselheiros, e até quatro suplentes, representantes dos contribuintes, escolhidos dentre os indicados em listas tríplices, encaminhadas ao Secretário da Fazenda pela Federação:~~
 
 a) das Indústrias do Estado do Tocantins - FIETO;
 
@@ -92,15 +94,15 @@ e) da Ordem dos Advogados do Brasil – Seccional Tocantins - OAB-TO; Alínea �
 
 II - sete conselheiros, dentre eles o Presidente do CAT, e até sete suplentes, representando o Fisco Estadual. Inciso II com redação dada pela Lei n° 4.668, de 08/05/2025.
 
-IIquatro conselheiros, dentre eles o Chefe do CAT, e até seis suplentes, representando o Fisco Estadual. Inciso II com redação determinada pela Lei 2.764, de 5/9/2013.
+~~IIquatro conselheiros, dentre eles o Chefe do CAT, e até seis suplentes, representando o Fisco Estadual. Inciso II com redação determinada pela Lei 2.764, de 5/9/2013.~~
 
-II - três conselheiros, dentre eles o Chefe do CAT, e até seis suplentes, representando o Fisco Estadual.
+~~II - três conselheiros, dentre eles o Chefe do CAT, e até seis suplentes, representando o Fisco Estadual.~~
 
 **§1º** O Presidente do Contencioso Administrativo Tributário é o Presidente do COCRE.
 
 **§ 1°** com redação dada pela Lei n° 4.668, de 08/05/2025.
 
-**§ 1º** O Chefe do Contencioso Administrativo-Tributário é o Presidente do COCRE.
+~~**§ 1º** O Chefe do Contencioso Administrativo-Tributário é o Presidente do COCRE.~~
 
 **§2º** O Vice-Presidente do COCRE é nomeado pelo Chefe do Poder Executivo, por indicação do Secretário da Fazenda, dentre os representantes do Fisco.
 
@@ -108,11 +110,11 @@ II - três conselheiros, dentre eles o Chefe do CAT, e até seis suplentes, repr
 
 **§3°** com redação dada pela Lei n° 4.668, de 08/05/2025.
 
-**§3º** Conselheiros e Suplentes têm mandato de dois anos, com termo inicial no primeiro dia do mês de março de ano ímpar, permitida uma recondução.
+~~**§3º** Conselheiros e Suplentes têm mandato de dois anos, com termo inicial no primeiro dia do mês de março de ano ímpar, permitida uma recondução.~~
 
-**§3º** com redação determinada pela Lei nº 2.521, de 10/11/2011.
+~~**§3º** com redação determinada pela Lei nº 2.521, de 10/11/2011.~~
 
-**§3º** O mandato dos conselheiros e dos suplentes é de dois anos, com termo inicial na data da posse, permitida uma recondução.
+~~**§3º** O mandato dos conselheiros e dos suplentes é de dois anos, com termo inicial na data da posse, permitida uma recondução.~~
 
 **§4º** Os conselheiros e os suplentes perdem o mandato em caso de:
 
@@ -124,7 +126,7 @@ faltas não justificadas às sessões de julgamento, na conformidade do Regiment
 
 **§ 5º.** Findo o mandato o conselheiro permanece no exercício de suas funções até a posse do sucessor.
 
-**§ 6º.** As competências, o funcionamento e as atribuições dos conselheiros e dirigentes do COCRE são definidas em Regimento Interno, homologado por ato do Chefe do Poder Executivo. *Subseção I *Subseção I criada pela Lei 2.832, de 27/03/2014 e revogada pela Lei nº 3.018, de 30/09/2015.
+**§ 6º.** As competências, o funcionamento e as atribuições dos conselheiros e dirigentes do COCRE são definidas em Regimento Interno, homologado por ato do Chefe do Poder Executivo. ~~*Subseção I~~ *Subseção I criada pela Lei 2.832, de 27/03/2014 e revogada pela Lei nº 3.018, de 30/09/2015.
 
 Subseção Única Subseção Única restaurada pela Lei nº 3.018, de 30/09/2015.
 
@@ -132,15 +134,15 @@ Da Representação Fazendária
 
 **Art. 5º** Compete à Representação Fazendária: Caput do art. 5º com redação determinada pela Lei nº 1.807, de 05/07/2007.
 
-**Art. 5º.** A Representação Fazendária funcionará junto ao COCRE, especialmente para:
+~~**Art. 5º.** A Representação Fazendária funcionará junto ao COCRE, especialmente para:~~
 
 I - acompanhar os processos em julgamento; *II – contra-arrazoar recursos voluntários e impugnações que se opuserem ao COCRE; *Inciso II com redação determinada pela Lei nº 2.521, de 10/11/2011.
 
-II - contra-arrazoar recursos voluntários; *III – manifestar-se: *Inciso III com redação determinada pela Lei nº 2.521, de 10/11/2011.
+~~II - contra-arrazoar recursos voluntários;~~ *III – manifestar-se: *Inciso III com redação determinada pela Lei nº 2.521, de 10/11/2011.
 
 *a) pela confirmação ou reforma das decisões recorridas; *b) nos pedidos de restituição do indébito tributário de competência originária do COCRE; *Alíneas “a” e “b” acrescentadas pela Lei nº 2.521, de 10/11/2011.
 
-III - manifestar-se pela confirmação ou reforma das decisões recorridas;
+~~III - manifestar-se pela confirmação ou reforma das decisões recorridas;~~
 
 IV - propor diligências ao COCRE em processos administrativo-tributários;
 
@@ -148,25 +150,25 @@ V - produzir sustentação oral das legítimas pretensões fazendárias em sess�
 
 **§ 1º.** A Representação Fazendária requisitará às repartições estaduais os documentos necessários à instrução dos procedimentos de que obtenha vista. *§ 2º O Secretário de Estado da Fazenda define o número de Auditores Fiscais da Receita Estadual – 4ª Classe que devem compor a Representação Fazendária. (NR) *§2º com redação determinada pela Lei nº 1.845, de 8/11/2007.
 
-**§ 2º.** O Secretário da Fazenda definirá o número de Auditores de Rendas que irão compor a Representação Fazendária.
+~~**§ 2º.** O Secretário da Fazenda definirá o número de Auditores de Rendas que irão compor a Representação Fazendária.~~
 
-**§ 3º.** O regulamento disporá sobre o funcionamento da Representação Fazendária. *Subseção II Da Procuradoria-Geral do Estado *Subseção II acrescentada pela Lei 2.832, de 27/03/2014. (Subseção II revogada pela Lei nº 3.018, de 30/09/2015)
+**§ 3º.** O regulamento disporá sobre o funcionamento da Representação Fazendária. ~~*Subseção II Da Procuradoria-Geral do Estado *Subseção II acrescentada pela Lei 2.832, de 27/03/2014.~~ (Subseção II revogada pela Lei nº 3.018, de 30/09/2015)
 
-*Art. 5º-A. À Procuradoria-Geral do Estado compete representar o Estado do Tocantins junto ao Conselho de Contribuintes e Recursos Fiscais - COCRE, por intermédio de Procurador do Estado designado, no julgamento dos respectivos processos. *Art. 5º-B. Ao Procurador do Estado designado compete, além de outras atribuições previstas em Lei e no Regimento Interno do COCRE: *I - a defesa do interesse público, da legalidade e da preservação da ordem jurídica; *II - acompanhar, sem distinção, os processos em julgamento; *III - fazer-se presente às sessões de julgamento, ordinárias ou extraordinárias, fazer sustentação oral e emitir parecer pela confirmação ou reforma das decisões recorridas; *IV - ter vista dos autos pelo prazo de 15 dias, após manifestação das partes, e exarar parecer fundamentado sobre as postulações recursais, documentos, razões e contrarrazões das partes; *V - opinar, quando entender necessário, nos casos de revisão, recursos voluntários e reexames-necessários; *VI -representar ao Procurador-Geral do Estado e ao Secretário de Estado da Fazenda sobre qualquer irregularidade verificada nos processos, em detrimento do Estado ou dos contribuintes; *VII -apresentar sugestões de medidas legislativas e providências administrativas em matéria de exação fiscal; *VIII -arguir preliminares e propor diligências ou perícias ao Presidente do COCRE; *IX -sugerir nova auditoria quando declarada a nulidade do lançamento por vício formal;
+~~*Art. 5º-A. À Procuradoria-Geral do Estado compete representar o Estado do Tocantins junto ao Conselho de Contribuintes e Recursos Fiscais - COCRE, por intermédio de Procurador do Estado designado, no julgamento dos respectivos processos. *Art. 5º-B. Ao Procurador do Estado designado compete, além de outras atribuições previstas em Lei e no Regimento Interno do COCRE: *I - a defesa do interesse público, da legalidade e da preservação da ordem jurídica; *II - acompanhar, sem distinção, os processos em julgamento; *III - fazer-se presente às sessões de julgamento, ordinárias ou extraordinárias, fazer sustentação oral e emitir parecer pela confirmação ou reforma das decisões recorridas; *IV - ter vista dos autos pelo prazo de 15 dias, após manifestação das partes, e exarar parecer fundamentado sobre as postulações recursais, documentos, razões e contrarrazões das partes; *V - opinar, quando entender necessário, nos casos de revisão, recursos voluntários e reexames-necessários; *VI -representar ao Procurador-Geral do Estado e ao Secretário de Estado da Fazenda sobre qualquer irregularidade verificada nos processos, em detrimento do Estado ou dos contribuintes; *VII -apresentar sugestões de medidas legislativas e providências administrativas em matéria de exação fiscal; *VIII -arguir preliminares e propor diligências ou perícias ao Presidente do COCRE; *IX -sugerir nova auditoria quando declarada a nulidade do lançamento por vício formal;~~
 
-*X - requisitar documentos e esclarecimentos às repartições da Fazenda Estadual que julgar necessários à instrução do processo. *Art. 5º-C É indispensável a presença do Procurador do Estado designado em qualquer sessão de julgamento. *§1º A presença mencionada neste artigo induz ciência direta dos atos e intimação antecedente da pauta de julgamentos e das decisões adotadas. *§2º Intima-se o Procurador do Estado através dos meios de intimação dos membros do COCRE, inclusive o eletrônico. *§3º Cabe ao Procurador do Estado designado, em caso justificado de extrema necessidade, fazer-se substituir por outro membro da carreira nas sessões de julgamento, hipótese em que o substituto faz jus à ajuda de custo devida ao substituído. *Arts. 5º-A, 5º-B e 5º-C, acrescentados pela Lei 2.832, de 27/03/2014.
+~~*X - requisitar documentos e esclarecimentos às repartições da Fazenda Estadual que julgar necessários à instrução do processo. *Art. 5º-C É indispensável a presença do Procurador do Estado designado em qualquer sessão de julgamento. *§1º A presença mencionada neste artigo induz ciência direta dos atos e intimação antecedente da pauta de julgamentos e das decisões adotadas. *§2º Intima-se o Procurador do Estado através dos meios de intimação dos membros do COCRE, inclusive o eletrônico. *§3º Cabe ao Procurador do Estado designado, em caso justificado de extrema necessidade, fazer-se substituir por outro membro da carreira nas sessões de julgamento, hipótese em que o substituto faz jus à ajuda de custo devida ao substituído. *Arts. 5º-A, 5º-B e 5º-C, acrescentados pela Lei 2.832, de 27/03/2014.~~
 
-Seção III *Da Secretaria Executiva Da Secretaria Geral *Seção III com redação determinada pela Lei nº 1.807, de 5/07/2007
+Seção III *Da Secretaria Executiva ~~Da Secretaria Geral~~ *Seção III com redação determinada pela Lei nº 1.807, de 5/07/2007
 
 *Art. 6º Cabe à Secretaria Executiva prover o CAT dos serviços administrativos próprios. *Art. 6º com redação determinada pela Lei nº 1.807, de 5/07/2007
 
-**Art. 6º.** Cabe à Secretaria Geral prover o CAT dos serviços administrativos próprios. *Art. 7º Ato do Chefe do Poder Executivo nomeia o Secretário Executivo. *Art. 7º com redação determinada pela Lei nº 2.521, de 10/11/2011. *Art. 7º com redação determinada pela Lei nº 1.807, de 5/07/2007
+~~**Art. 6º.** Cabe à Secretaria Geral prover o CAT dos serviços administrativos próprios.~~ *Art. 7º Ato do Chefe do Poder Executivo nomeia o Secretário Executivo. *Art. 7º com redação determinada pela Lei nº 2.521, de 10/11/2011. *Art. 7º com redação determinada pela Lei nº 1.807, de 5/07/2007
 
-**Art. 7º.** A Secretaria Geral é dirigida pelo Secretário-Geral designado pelo Secretário da Fazenda.
+~~**Art. 7º.** A Secretaria Geral é dirigida pelo Secretário-Geral designado pelo Secretário da Fazenda.~~
 
 CAPÍTULO II DAS DISPOSIÇÕES COMUNS ÀS UNIDADES COMPONENTES DO CAT *Art. 8º. São escolhidos dentre os Auditores Fiscais da Receita Estadual – 4ª Classe, com mais de cinco anos de efetivo exercício, notável saber jurídico-tributário e reputação ilibada, os: *Art. 8º com redação determinada pela Lei nº 2.521, de 10/11/2011. *Art. 8º com redação determinada pela Lei nº 1.845, de 8/11/2007.
 
-**Art. 8º.** São escolhidos entre os Auditores de Rendas, com mais de cinco anos de efetivo exercício, dotados de notável saber jurídico-tributário e reputação ilibada, os:
+~~**Art. 8º.** São escolhidos entre os Auditores de Rendas, com mais de cinco anos de efetivo exercício, dotados de notável saber jurídico-tributário e reputação ilibada, os:~~
 
 I - conselheiros e os suplentes representantes do Fisco no COCRE;
 
@@ -174,11 +176,11 @@ II - julgadores de primeira instância;
 
 III - representantes fazendários. *Art. 9º. Os conselheiros e seu suplentes poderão afastar-se para o exercício de funções na administração estadual sem perda do mandato. *Caput do art 9º com redação determinada pela Lei nº 1.304, de 06/03/2002.
 
-**Art. 9º.** Os conselheiros e os julgadores de primeira instância poderão afastar-se para o exercício de funções na administração estadual sem perda do mandato.
+~~**Art. 9º.** Os conselheiros e os julgadores de primeira instância poderão afastar-se para o exercício de funções na administração estadual sem perda do mandato.~~
 
 **Parágrafo único.** Cessados os motivos do afastamento efetiva-se o retorno mediante comunicado ao Presidente do COCRE.
 
-**Art. 10.** São impedidos de servir no CAT os parentes entre si, consangüíneos ou afins até o terceiro grau, os cônjuges e os sócios ou diretores de uma mesma sociedade. (Revogado pela Lei nº 2.521, de 10/11/2011)
+~~**Art. 10.** São impedidos de servir no CAT os parentes entre si, consangüíneos ou afins até o terceiro grau, os cônjuges e os sócios ou diretores de uma mesma sociedade.~~ (Revogado pela Lei nº 2.521, de 10/11/2011)
 
 TÍTULO II DOS PROCEDIMENTOS ADMINISTRATIVO-TRIBUTÁRIOS
 
@@ -194,9 +196,9 @@ a) restituição do indébito tributário;
 
 b) consulta; *c) apreensão de mercadoria, documento ou equipamento como meio de prova ilícito fiscal; *Alínea “c” com redação determinada pela Lei nº 2.598, de 20/06/2012.
 
-c) apreensão de mercadorias abandonadas ou em situação fiscal irregular; *d) exclusão de ofício da Microempresa – ME ou Empresa de Pequeno Porte – EPP do Simples Nacional. *Alínea “d” com redação determinada pela Lei nº 3.018, de 30/09/2015.
+~~c) apreensão de mercadorias abandonadas ou em situação fiscal irregular;~~ *d) exclusão de ofício da Microempresa – ME ou Empresa de Pequeno Porte – EPP do Simples Nacional. *Alínea “d” com redação determinada pela Lei nº 3.018, de 30/09/2015.
 
-*d) exclusão do Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte – Simples Nacional. *Alínea “d” acrescentada pela Lei nº 1.845, de 8/11/2007.
+~~*d) exclusão do Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte – Simples Nacional.~~ *Alínea “d” acrescentada pela Lei nº 1.845, de 8/11/2007.
 
 **Parágrafo único.** São objetivos do PAT:
 
@@ -212,13 +214,13 @@ V - restituir o indébito tributário, após apuração do pagamento indevido; *
 
 *Art. 11-A. São impedidos de atuar no PAT: *I - o interessado direto ou indireto na matéria; *II - os parentes entre si, consanguíneos ou afins, até o terceiro grau, e os cônjuges; *III - os sócios ou diretores de uma mesma sociedade; *IV – o conselheiro, o julgador de primeira instância e o representante fazendário que participe de sociedade, ainda que na condição de sócio cotista. *Inciso IV com redação determinada pela Lei 3.018, de 30/09/2015. *Inciso IV com redação determinada pela Lei 2.832, de 27/03/2014.
 
-*IV - o conselheiro, o julgador de primeira instância e o representante fazendário que participe de sociedade, ainda que na condição de sócio cotista; *Art.11-A acrescentado pela Lei nº 2.521, de 10/11/2011.
+~~*IV - o conselheiro, o julgador de primeira instância e o representante fazendário que participe de sociedade, ainda que na condição de sócio cotista;~~ *Art.11-A acrescentado pela Lei nº 2.521, de 10/11/2011.
 
 *Art. 12. O PAT formaliza-se na Agência de Atendimento do domicílio do contribuinte, mediante autuação dos documentos necessários à apuração dos fatos alegados. (NR) *Art. 12 com redação determinada pela Lei nº 1.845, de 8/11/2007.
 
-**Art. 12.** O PAT formaliza-se na Coletoria Estadual do domicílio do contribuinte, mediante autuação dos documentos necessários à apuração dos fatos alegados. *Parágrafo único. No caso de fiscalização de mercadorias, o PAT é formalizado na repartição fazendária do local da ocorrência do fato que deu origem à ação fiscal, atendido o inciso III do art. 35 desta Lei. *Parágrafo único com redação determinada pela Lei nº 2.598, de 20/06/2012.
+~~**Art. 12.** O PAT formaliza-se na Coletoria Estadual do domicílio do contribuinte, mediante autuação dos documentos necessários à apuração dos fatos alegados.~~ *Parágrafo único. No caso de fiscalização de mercadorias, o PAT é formalizado na repartição fazendária do local da ocorrência do fato que deu origem à ação fiscal, atendido o inciso III do art. 35 desta Lei. *Parágrafo único com redação determinada pela Lei nº 2.598, de 20/06/2012.
 
-**Parágrafo único.** Na apreensão de mercadorias o PAT é formalizado na repartição fazendária do lugar da ocorrência dos fatos que deram origem à ação fiscal.
+~~**Parágrafo único.** Na apreensão de mercadorias o PAT é formalizado na repartição fazendária do lugar da ocorrência dos fatos que deram origem à ação fiscal.~~
 
 **Art. 13.** Todos os atos processuais no âmbito do PAT são públicos, exceto quando o sigilo se impuser por motivo de ordem pública.
 
@@ -274,11 +276,11 @@ CAPÍTULO III DAS PARTES E DA CAPACIDADE PROCESSUAL
 
 *Art. 20. Todo sujeito passivo tem capacidade para estar no processo, em qualquer fase, postulando em causa própria ou representado por advogado. *Art.20 com redação determinada pela Lei nº 2.521, de 10/11/2011.
 
-**Art. 20.** Todo contribuinte ou responsável tributário tem capacidade para estar no PAT, aceita a representação por advogado. *§ 1º. Quando se tratar de pessoa jurídica, pode ainda postular por intermédio de procurador por ele constituído, com poderes de administração. *§1º acrescentado pela Lei nº 2.521, de 10/11/2011.
+~~**Art. 20.** Todo contribuinte ou responsável tributário tem capacidade para estar no PAT, aceita a representação por advogado.~~ *§ 1º. Quando se tratar de pessoa jurídica, pode ainda postular por intermédio de procurador por ele constituído, com poderes de administração. *§1º acrescentado pela Lei nº 2.521, de 10/11/2011.
 
 *§2º Nas sessões de julgamento do COCRE, o sujeito passivo pode fazer-se acompanhar de assistente, para prestar esclarecimento de ordem técnica, contábil ou administrativa. *Parágrafo único transformado em §2º pela Lei nº 2.521, de 10/11/2011.
 
-**Parágrafo único.** Nas sessões de julgamento do Conselho de Contribuintes e Recursos Fiscais, o contribuinte ou seu representante poderá fazer-se acompanhar de assistente, para prestar esclarecimento de ordem técnica, contábil ou administrativa. *Art. 20-A. A Fazenda Pública Estadual é representada pela Representação Fazendária. *Art. 20-A acrescentado pela Lei nº 2.521, de 10/11/2011.
+~~**Parágrafo único.** Nas sessões de julgamento do Conselho de Contribuintes e Recursos Fiscais, o contribuinte ou seu representante poderá fazer-se acompanhar de assistente, para prestar esclarecimento de ordem técnica, contábil ou administrativa.~~ *Art. 20-A. A Fazenda Pública Estadual é representada pela Representação Fazendária. *Art. 20-A acrescentado pela Lei nº 2.521, de 10/11/2011.
 
 **Art. 21.** Verificada a incapacidade processual ou a irregularidade da representação é de quinze dias o prazo para saneamento, sob pena de preclusão e nulidade dos atos praticados e dos que lhes forem conseqüentes.
 
@@ -290,13 +292,13 @@ CAPÍTULO IV DAS INTIMAÇÕES E NOTIFICAÇÕES
 
 I – comunicação eletrônica ao contribuinte cadastrado no Domicílio Eletrônico, por meio do aplicativo Domicílio Eletrônico do Contribuinte, conforme os procedimentos estabelecidos em regulamento específico da Secretaria da Fazenda; Inciso I com redação dada pela Lei n° 4.668, de 08/05/2025.
 
-I - via postal; Inciso I com redação determinada pela Lei nº 1.304, de 06/03/2002.
+~~I - via postal; Inciso I com redação determinada pela Lei nº 1.304, de 06/03/2002.~~
 
-I – via postal ou telegráfica;
+~~I – via postal ou telegráfica;~~
 
 II – via postal; Inciso II com redação dada pela Lei n° 4.668, de 08/05/2025.
 
-II - meios eletrônicos conforme estabelecido em ato do Secretário da Fazenda;
+~~II - meios eletrônicos conforme estabelecido em ato do Secretário da Fazenda;~~
 
 III - ciência direta ao contribuinte ou a seu representante legal;
 
@@ -306,25 +308,25 @@ a) quando esgotadas as possibilidades descritas nos incisos I, II e III do caput
 
 c) na hipótese de cobrança administrativa amigável do imposto sobre a propriedade de veículo automotor aéreo, aquático ou terrestre. *Inciso IV,alíneas e ítens com redação determinadas pela Lei 2.832, de 27/03/2014.
 
-IV -edital, na impossibilidade da prática do ato na conformidade dos incisos anteriores. *§ 1º O edital é publicado no Diário Oficial do Estado, facultado, nas cidades do interior, sua publicação por afixação em local acessível ao público, na Agência de Atendimento do domicílio fiscal do sujeito passivo. *§1ºcom redação determinada pela Lei nº 1.807, de 05/07/2007.
+~~IV -edital, na impossibilidade da prática do ato na conformidade dos incisos anteriores.~~ *§ 1º O edital é publicado no Diário Oficial do Estado, facultado, nas cidades do interior, sua publicação por afixação em local acessível ao público, na Agência de Atendimento do domicílio fiscal do sujeito passivo. *§1ºcom redação determinada pela Lei nº 1.807, de 05/07/2007.
 
-**§ 1º.** O edital é:
+~~**§ 1º.** O edital é:~~
 
-I - publicado no Diário Oficial do Estado;
+~~I - publicado no Diário Oficial do Estado;~~
 
-II - afixado em local acessível ao público no órgão processante.
+~~II - afixado em local acessível ao público no órgão processante.~~
 
 **§ 2º.** Considera-se feita a intimação ou a notificação:
 
 I – pelo Domicílio Eletrônico do Contribuinte, na data e hora em que o sujeito passivo realizar a leitura do comunicado disponível na Caixa Postal do DEC; Inciso I com redação dada pela Lei n° 4.668, de 08/05/2025.
 
-I - por via postal na data de entrega no endereço do sujeito passivo; Inciso I com redação determinada pela Lei nº 1.304, de 06/03/2002.
+~~I - por via postal na data de entrega no endereço do sujeito passivo; Inciso I com redação determinada pela Lei nº 1.304, de 06/03/2002.~~
 
-I – por via postal ou telegráfica na data do recebimento pelo sujeito passivo;
+~~I – por via postal ou telegráfica na data do recebimento pelo sujeito passivo;~~
 
 II – por via postal na data de entrega no endereço do sujeito passivo; Inciso II com redação dada pela Lei n° 4.668, de 08/05/2025.
 
-II - pelos meios eletrônicos, na data de sua redução a termo nos autos;
+~~II - pelos meios eletrônicos, na data de sua redução a termo nos autos;~~
 
 III - pela ciência direta ao contribuinte, na data da assinatura deste ou de seu representante legal;
 
@@ -372,7 +374,7 @@ CAPÍTULO V DOS PRAZOS
 
 *Art. 25. Eventual excesso no prazo de lançamento do crédito tributário, na instrução, tramitação, movimentação e julgamento do processo não anula o procedimento. (NR) *Art. 25 com redação determinada pela Lei nº 1.744, de 15/12/2006.
 
-**Art. 25.** Eventual excesso no prazo de instrução, tramitação, movimentação e julgamento do processo não anula o procedimento.
+~~**Art. 25.** Eventual excesso no prazo de instrução, tramitação, movimentação e julgamento do processo não anula o procedimento.~~
 
 **Art. 26.** Os atos realizar-se-ão nos seguintes prazos:
 
@@ -394,57 +396,57 @@ b) a remessa da certidão de inscrição na dívida ativa à Procuradoria Geral 
 
 c) o julgador singular proferir decisão em procedimento de constituição de crédito tributário; *d) o Delegado Regional ou o Superintendente de Gestão Tributária proferir decisão em procedimento de apreensão de mercadoria ou equipamento; *Alínea “d” com redação determinada pela Lei nº 1.845, de 8/11/2007.
 
-*d) o Delegado Regional ou o Superintendente de Gestão AdministrativaTributária proferir decisão em procedimento de apreensão de mercadoria ou equipamento; (NR)
+~~*d) o Delegado Regional ou o Superintendente de Gestão AdministrativaTributária proferir decisão em procedimento de apreensão de mercadoria ou equipamento; (NR)~~
 
 *Alínea “d” com redação determinada pela Lei nº 1.744, de 15/12/2006.
 
-d) o Delegado da Receita Estadual ou o Diretor da Receita proferir decisão em procedimento de apreensão de mercadoria ou equipamento; *e) o Delegado Regional proferir decisão em procedimento de exclusão de ofício da ME ou EPP do Simples Nacional; *Alínea “e”acrescentada pela Lei nº 2.549, de 22/12/2011.
+~~d) o Delegado da Receita Estadual ou o Diretor da Receita proferir decisão em procedimento de apreensão de mercadoria ou equipamento;~~ *e) o Delegado Regional proferir decisão em procedimento de exclusão de ofício da ME ou EPP do Simples Nacional; *Alínea “e”acrescentada pela Lei nº 2.549, de 22/12/2011.
 
-III - vinte dias para: (Revogado pela Lei nº 2.598 de 20/06/2012)
+~~III - vinte dias para:~~ (Revogado pela Lei nº 2.598 de 20/06/2012)
 
-a) cobrança administrativa amigável; (Revogado pela Lei nº 2.598 de 20/06/2012)
+~~a) cobrança administrativa amigável;~~ (Revogado pela Lei nº 2.598 de 20/06/2012)
 
-b) regularização de mercadoria apreendida, documento ou equipamento; (Revogado pela Lei nº 2.598 de 20/06/2012)
+~~b) regularização de mercadoria apreendida, documento ou equipamento;~~ (Revogado pela Lei nº 2.598 de 20/06/2012)
 
-c) pagamento da exigência em procedimento de constituição do crédito tributário e de mercadoria apreendida; (Revogado pela Lei nº 2.549, de 22/12/2011)
+~~c) pagamento da exigência em procedimento de constituição do crédito tributário e de mercadoria apreendida;~~ (Revogado pela Lei nº 2.549, de 22/12/2011)
 
-d) apresentação de: (Revogado pela Lei nº 2.598 de 20/06/2012) 1. contestação à apreensão de mercadoria ou equipamento; *2. impugnação, em primeira e segunda instância, do procedimento de constituição de crédito tributário; (Item 2 com redação determinada pela Lei nº 2.521, de 10/11/2011 e revogado pela Lei nº 2.549, de 22/12/2011)
+~~d) apresentação de:~~ (Revogado pela Lei nº 2.598 de 20/06/2012) ~~1. contestação à apreensão de mercadoria ou equipamento; *2. impugnação, em primeira e segunda instância, do procedimento de constituição de crédito tributário;~~ (Item 2 com redação determinada pela Lei nº 2.521, de 10/11/2011 e revogado pela Lei nº 2.549, de 22/12/2011)
 
-2. impugnação, em primeira instância, do procedimento de constituição de crédito tributário; (Revogado pela Lei nº 2.598 de 20/06/2012) 3. recurso voluntário em procedimento de apreensão de mercadoria ou equipamento; (Revogado pela Lei nº 2.598 de 20/06/2012) 4. recurso voluntário ao COCRE das decisões de primeira instância; (Revogado pela Lei nº 2.549, de 22/12/2011)
+~~2. impugnação, em primeira instância, do procedimento de constituição de crédito tributário;~~ (Revogado pela Lei nº 2.598 de 20/06/2012) ~~3. recurso voluntário em procedimento de apreensão de mercadoria ou equipamento;~~ (Revogado pela Lei nº 2.598 de 20/06/2012) ~~4. recurso voluntário ao COCRE das decisões de primeira instância;~~ (Revogado pela Lei nº 2.549, de 22/12/2011)
 
-*5. recurso voluntário em procedimento de exclusão de ofício da ME e EPP do Simples Nacional; (*Item 5 acrescentado pela Lei nº 2.521, de 10/11/2011 e revogado pela Lei nº 2.598 de 20/06/2012
+~~*5. recurso voluntário em procedimento de exclusão de ofício da ME e EPP do Simples Nacional;~~ (*Item 5 acrescentado pela Lei nº 2.521, de 10/11/2011 e revogado pela Lei nº 2.598 de 20/06/2012
 
-*6. manifestação sobre o reexame da decisão de primeira instância quando deste resultar a sua reforma; (*Item 6 acrescentado pela Lei nº 2.521, de 10/11/2011 e revogado pela Lei nº 2.598 de 20/06/2012).
+~~*6. manifestação sobre o reexame da decisão de primeira instância quando deste resultar a sua reforma;~~ (*Item 6 acrescentado pela Lei nº 2.521, de 10/11/2011 e revogado pela Lei nº 2.598 de 20/06/2012).
 
 *IV – trinta dias para: *Inciso IV com redação determinada pela Lei nº 2.598, de 20/06/2012.
 
-IV -trinta dias para o:
+~~IV -trinta dias para o:~~
 
 *a) o consulente adotar a solução proferida em procedimento de consulta ou interpor recurso voluntário; *Alínea “a” com redação determinada pela Lei nº 2.598, de 20/06/2012.
 
-a) consulente adotar a solução proferida em procedimento de consulta ou interpor recurso voluntário; *b) Superintendente de Gestão Tributária proferir decisão em primeira instância nos procedimentos de consulta; (Alínea “b” com redação determinada pela Lei nº 1.845, de 8/11/2007 e revogado pela Lei nº 2.549, de 22/12/2011)
+~~a) consulente adotar a solução proferida em procedimento de consulta ou interpor recurso voluntário; *b) Superintendente de Gestão Tributária proferir decisão em primeira instância nos procedimentos de consulta;~~ (Alínea “b” com redação determinada pela Lei nº 1.845, de 8/11/2007 e revogado pela Lei nº 2.549, de 22/12/2011)
 
-*b) Superintendente de Gestão Administrativa-Tributária proferir decisão em primeira instância nos procedimentos de consulta; (NR) *Alínea “b” com redação determinada pela Lei nº 1.744, de 15/12/2006.
+~~*b) Superintendente de Gestão Administrativa-Tributária proferir decisão em primeira instância nos procedimentos de consulta; (NR)~~ *Alínea “b” com redação determinada pela Lei nº 1.744, de 15/12/2006.
 
-b) Delegado da Receita Estadual proferir decisão em primeira instância nos procedimentos de consulta; *c) Secretário de Estado da Fazenda decidir o recurso interposto em procedimento de consulta; (NR) (Alínea “c” com redação determinada pela Lei nº 1.744, de 15/12/2006 e revogado pela Lei nº 2.549, de 22/12/2011)
+~~b) Delegado da Receita Estadual proferir decisão em primeira instância nos procedimentos de consulta; *c) Secretário de Estado da Fazenda decidir o recurso interposto em procedimento de consulta; (NR)~~ (Alínea “c” com redação determinada pela Lei nº 1.744, de 15/12/2006 e revogado pela Lei nº 2.549, de 22/12/2011)
 
-c) Diretor da Receita decidir o recurso interposto em procedimento de consulta; *d) o Diretor da Receita proferir decisão em procedimento de exclusão da ME ou EPP do Simples Nacional; *Alínea “d”com redação determinada pela Lei 3.018, de 30/09/2015. *Alínea “d” com redação determinada pela Lei nº 2.598, de 20/06/2012. *Alínea “d” com redação determinada pela Lei nº 2.549, de 22/12/2011.
+~~c) Diretor da Receita decidir o recurso interposto em procedimento de consulta;~~ *d) o Diretor da Receita proferir decisão em procedimento de exclusão da ME ou EPP do Simples Nacional; *Alínea “d”com redação determinada pela Lei 3.018, de 30/09/2015. *Alínea “d” com redação determinada pela Lei nº 2.598, de 20/06/2012. *Alínea “d” com redação determinada pela Lei nº 2.549, de 22/12/2011.
 
-*d) o Superintendente de Gestão Tributária proferir decisão em procedimento de exclusão da ME e EPP do Simples Nacional; *Alínea “d” acrescentada pela Lei nº 1.845, de 8/11/2007.
+~~*d) o Superintendente de Gestão Tributária proferir decisão em procedimento de exclusão da ME e EPP do Simples Nacional;~~ *Alínea “d” acrescentada pela Lei nº 1.845, de 8/11/2007.
 
 *e) pagamento da exigência em procedimento de: *Alínea “e” com redação determinada pela Lei nº 2.598, de 20/06/2012.
 
 *1. constituição do crédito tributário; *2. apreensão de mercadoria, documento ou equipamento; *Itens 1 e 2 acrescentados pela Lei nº 2.598, de 20/06/2012.
 
-*e) pagamento da exigência em procedimento de constituição do crédito tributário e de mercadoria apreendida; *Alínea “e” acrescentada pela Lei nº 2.549, de 22/12/2011.
+~~*e) pagamento da exigência em procedimento de constituição do crédito tributário e de mercadoria apreendida;~~ *Alínea “e” acrescentada pela Lei nº 2.549, de 22/12/2011.
 
 *f) apresentação de: *Alínea “f” com redação determinada pela Lei nº 2.598, de 20/06/2012.
 
-*f) oferecimento de: * 1. Impugnação;
+~~*f) oferecimento de:~~ * 1. Impugnação;
 
 *Item 1 com redação determinada pela Lei nº 3.018, de 30/09/2015. *Item 1 com redação determinada pela Lei nº 2.598, de 20/06/2012.
 
-*1.impugnação, em primeira instância, do procedimento de constituição de crédito tributário; *1.1. em primeira e segunda instância, do procedimento de constituição de crédito tributário; *Item 1.1 acrescentado pela Lei nº 3.018, de 30/09/2015.
+~~*1.impugnação, em primeira instância, do procedimento de constituição de crédito tributário;~~ *1.1. em primeira e segunda instância, do procedimento de constituição de crédito tributário; *Item 1.1 acrescentado pela Lei nº 3.018, de 30/09/2015.
 
 *1.2. em procedimento de exclusão d ME ou EPP do Simples Nacional; *Item 1.2 acrescentado pela Lei nº 3.018, de 30/09/2015.
 
@@ -458,11 +460,11 @@ c) Diretor da Receita decidir o recurso interposto em procedimento de consulta; 
 
 *a) CAT processar e julgar as impugnações, os recursos voluntários e os pedidos de confirmação da decisão de primeira instância; *b) Superintendente de Gestão Tributária proferir decisão em primeira instância nos procedimentos de consulta; *c) Secretário de Estado da Fazenda decidir o recurso interposto em procedimento de consulta. *Alíneas “a”, “b” e “c” acrescentadas pela Lei nº 2.549, de 22/12/2011.
 
-V -sessenta dias para o CAT processar e julgar as impugnações, os recursos voluntários e os pedidos de confirmação da decisão de primeira instância.
+~~V -sessenta dias para o CAT processar e julgar as impugnações, os recursos voluntários e os pedidos de confirmação da decisão de primeira instância.~~
 
 **§ 1º.** Não havendo prazo assinalado o ato é praticado em quarenta e oito horas ou naquele que for fixado pela instância administrativa. *§2º. O Regimento Interno do CAT fixa os prazos dos atos praticados pelo Presidente do COCRE, pelos conselheiros e pela Representação Fazendária. *§2º com redação determinada pela Lei nº 2.521, de 10/11/2011.
 
-**§ 2º.** O Regimento Interno do COCRE fixará os prazos dos atos praticados pelo Presidente e demais conselheiros.
+~~**§ 2º.** O Regimento Interno do COCRE fixará os prazos dos atos praticados pelo Presidente e demais conselheiros.~~
 
 **Art. 27.** Os órgãos da administração pública darão prioridade para a prática dos atos que se destinem à instrução dos procedimentos administrativo-tributários.
 
@@ -506,7 +508,7 @@ d) remetidas ou destinadas a estabelecimento situado no Tocantins, não inscrito
 
 II - os livros e documentos com indícios de fraude ou de sonegação fiscal; *III - os equipamentos emissores de cupom fiscal ou ouros mantidos ou utilizados de forma irregular; *Inciso III com redação determinada pela Lei nº 2.006, de 17/12/2008.
 
-III - os equipamentos emissores de cupom fiscal ou outros utilizados de forma irregular. *IV - os documentos eletrônicos ou arquivos magnéticos, observado o disposto em regulamento. *Inciso IV acrescentado pela Lei nº 1.350, de 16/12/2002.
+~~III - os equipamentos emissores de cupom fiscal ou outros utilizados de forma irregular.~~ *IV - os documentos eletrônicos ou arquivos magnéticos, observado o disposto em regulamento. *Inciso IV acrescentado pela Lei nº 1.350, de 16/12/2002.
 
 **§ 1º.** A apreensão de mercadorias implica a apreensão da documentação que a acompanhe ou acoberte.
 
@@ -520,15 +522,15 @@ III - os equipamentos emissores de cupom fiscal ou outros utilizados de forma ir
 
 **Art. 31.** Não sendo possível a remoção da mercadoria apreendida firmar-se-á contrato de depósito voluntário com contribuinte regularmente cadastrado. *§1º. É competente para firmar o contrato de depósito voluntário: *I – o Agente do Fisco; *II – o funcionário responsável pela Agência de Atendimento. *Inciso II com redação determinada pela Lei nº 1.845, de 8/11/2007.
 
-*II – o funcionário responsável pela Coletoria Estadual. *§ 1º com redação determinada pela Lei nº 1.443, de 25/03/2004.
+~~*II – o funcionário responsável pela Coletoria Estadual.~~ *§ 1º com redação determinada pela Lei nº 1.443, de 25/03/2004.
 
-**§ 1º.** O Agente do Fisco autor da apreensão ou o funcionário responsável pela repartição fiscal do local de verificação dos fatos é competente para firmar o contrato de depósito voluntário.
+~~**§ 1º.** O Agente do Fisco autor da apreensão ou o funcionário responsável pela repartição fiscal do local de verificação dos fatos é competente para firmar o contrato de depósito voluntário.~~
 
 **§2º.** A mercadoria apreendida, submetida a depósito voluntário em estabelecimento que se torne concordatário ou tenha falência decretada será removida para outro local, por iniciativa do comissário, do síndico ou da administração fazendária, denunciando-se o contrato. * Art. 32. As mercadorias abandonadas são: *I - vendidas em leilão; *II - incorporadas ao patrimônio de órgãos ou entidades da administração tributária; *III - doadas a entidade assistência social ou filantrópica; *IV - inutilizadas ou destruídas. *Art. 32 e incisos com redação determinada pela Lei 2.832, de 27/03/2014.
 
-**Art. 32.** As mercadorias abandonadas poderão ser vendidas em leilão ou doadas a entidade assistencial ou filantrópica na conformidade do regulamento.
+~~**Art. 32.** As mercadorias abandonadas poderão ser vendidas em leilão ou doadas a entidade assistencial ou filantrópica na conformidade do regulamento.~~
 
-**Parágrafo único.** São consideradas abandonadas as mercadorias apreendidas não regularizadas no prazo estabelecido. *CAPÍTULO VIII DA CONSTITUIÇÃO DO CRÉDITO TRIBUTÁRIO *Seção I Da Constituição e Instrução *Seção I com redação determinada pela Lei nº 1.744, de 15/12/2006
+~~**Parágrafo único.** São consideradas abandonadas as mercadorias apreendidas não regularizadas no prazo estabelecido.~~ *CAPÍTULO VIII DA CONSTITUIÇÃO DO CRÉDITO TRIBUTÁRIO *Seção I Da Constituição e Instrução *Seção I com redação determinada pela Lei nº 1.744, de 15/12/2006
 
 *Art. 32-A. O PAT, para lançamento de crédito tributário, encerra-se em 90 dias, contados da intimação inicial feita ao contribuinte, podendo ser prorrogado, apenas uma vez e, no máximo, por igual período, mediante termo escrito, lavrado pela autoridade que houver determinado o procedimento, acerca do qual o contribuinte deve ser notificado. *Parágrafo único. Não encerrado o lançamento, no prazo previsto no caput deste artigo, o contribuinte readquire os direitos da espontaneidade, a partir de seu término, perdurando até a notificação de prorrogação, se vier a ocorrer. (NR) *Art. 32-A acrescentado pela Lei nº 1.744, de 15/12/2006.
 
@@ -542,7 +544,7 @@ II - a apreensão de mercadorias, livros, documentos ou equipamentos.
 
 **§ 1º.** O pagamento do tributo, após o início do procedimento, não exime o contribuinte da penalidade aplicável.
 
-**§ 2º.** O PAT para lançamento de crédito tributário encerrar-se-á em sessenta dias, podendo ser prorrogado mediante termo escrito lavrado pelo Delegado da Receita Estadual ou pelo Coordenador de Fiscalização. (Revogado pela Lei nº 1.744, de 15/12/2006).
+~~**§ 2º.** O PAT para lançamento de crédito tributário encerrar-se-á em sessenta dias, podendo ser prorrogado mediante termo escrito lavrado pelo Delegado da Receita Estadual ou pelo Coordenador de Fiscalização.~~ (Revogado pela Lei nº 1.744, de 15/12/2006).
 
 **Art. 35.** O Auto de Infração:
 
@@ -558,7 +560,7 @@ d) o dispositivo legal infringido;
 
 e) a sugestão da penalidade aplicável; *f) o valor originário do crédito tributário; *Alínea “f” com redação determinada pela Lei nº 2.521, de 10/11/2011.
 
-f) a base de cálculo, alíquota aplicável e o valor originário da obrigação;
+~~f) a base de cálculo, alíquota aplicável e o valor originário da obrigação;~~
 
 g) a intimação para o pagamento ou impugnação e a indicação da unidade fazendária onde deva ser cumprida a exigência;
 
@@ -572,7 +574,7 @@ IV - contém em anexo todos os demonstrativos do crédito tributário e os docum
 
 **§ 1º.** Na formalização do crédito tributário por sistema de processamento de dados é dispensada a assinatura do autor do procedimento. *§ 2º. Quando mais de uma infração for atribuída ao mesmo sujeito passivo ou responsável, as exigências podem ser formuladas em um só instrumento, desde que alcance e individualize todos os tributos, as infrações e os exercícios, apurados pelo mesmo tipo de levantamento fiscal. *§2º com redação determinada pela Lei nº 2.521, de 10/11/2011.
 
-**§ 2º.** Quando mais de uma infração for atribuída ao mesmo sujeito passivo ou responsável, as exigências poderão ser formuladas em um só instrumento, desde que alcance e individualize todas as infrações, tributos e exercícios.
+~~**§ 2º.** Quando mais de uma infração for atribuída ao mesmo sujeito passivo ou responsável, as exigências poderão ser formuladas em um só instrumento, desde que alcance e individualize todas as infrações, tributos e exercícios.~~
 
 **§ 3º.** As incorreções ou omissões do auto de infração podem ser saneadas e não acarretam nulidade.
 
@@ -602,7 +604,7 @@ b) modificação da base de cálculo e alíquota aplicável de modo a tornar a o
 
 Seção II Da Autuação *Art. 37. O PAT é autuado na Agência de Atendimento do domicílio do contribuinte, exceto quando feito na conformidade do inciso III do art. 35 desta Lei. *Art. 37 com redação determinada pela Lei nº 2.598, de 20/06/2012. *Art. 37 com redação determinada pela Lei nº 1.845, de 8/11/2007.
 
-**Art. 37.** O PAT é autuado na Coletoria Estadual do domicílio do contribuinte.
+~~**Art. 37.** O PAT é autuado na Coletoria Estadual do domicílio do contribuinte.~~
 
 **Art. 38.** Cabe ao responsável pela autuação do PAT:
 
@@ -614,17 +616,17 @@ III - juntar as impugnações, recursos e documentos;
 
 IV -conceder vista ao autor do lançamento e ao sujeito passivo, na própria repartição, quando um ou outro deva manifestar-se nos autos, inclusive sobre documento ou levantamento fiscal juntado; *Vlavrar termo de: *Inciso V com redação determinada pela Lei nº 2.521, de 10/11/2011.
 
-V - lavrar *a) juntada, quando apresentados impugnação, recurso ou documentos; *Alínea “a” com redação determinada pela Lei nº 2.521, de 10/11/2011.
+~~V - lavrar~~ *a) juntada, quando apresentados impugnação, recurso ou documentos; *Alínea “a” com redação determinada pela Lei nº 2.521, de 10/11/2011.
 
-a) decurso de prazo para impugnação ou recurso;
+~~a) decurso de prazo para impugnação ou recurso;~~
 
 b) exibição ordenada pelas instâncias administrativas; *c) inocorrência de manifestação quando não contestado: *Alínea “c” com redação determinada pela Lei nº 2.521, de 10/11/2011.
 
 *1. o aditamento ao auto de infração; *2. a manifestação da Representação Fazendária sobre o reexame; *Itens 1 e 2 acrescentados pela Lei nº 2.521, de 10/11/2011.
 
-c) inocorrência de impugnação ou de recurso; *d) revelia, quando não apresentada impugnação; *Alínea “d” com redação determinada pela Lei nº 2.521, de 10/11/2011.
+~~c) inocorrência de impugnação ou de recurso;~~ *d) revelia, quando não apresentada impugnação; *Alínea “d” com redação determinada pela Lei nº 2.521, de 10/11/2011.
 
-d) ocorrência da revelia ou da perempção;
+~~d) ocorrência da revelia ou da perempção;~~
 
 *e) perempção, nas hipóteses previstas no art. 49 desta Lei. *Alínea “e” acrescentada pela Lei nº 2.521, de 10/11/2011.
 
@@ -632,15 +634,15 @@ d) ocorrência da revelia ou da perempção;
 
 Seção III Do Procedimento Não Contencioso *Art. 39. Os procedimentos de autolançamento e lançamentos de ofício ou por homologação do crédito tributário obedecerão às normas estabelecidas nesta Seção, desde que provenientes de: *Caput do art 39 com redação determinada pela Lei nº 1.350, de 16/12/2002.
 
-**Art. 39.** Os procedimentos de constituição do crédito tributário, declarado ou reconhecido pelo sujeito passivo da obrigação, obedecerão às normas estabelecidas nesta Seção, desde que provenientes de: *I – tributo declarado, não recolhido e informado por meio de: *Inciso I com redação determinada pela Lei nº 2.598, de 20/06/2012.
+~~**Art. 39.** Os procedimentos de constituição do crédito tributário, declarado ou reconhecido pelo sujeito passivo da obrigação, obedecerão às normas estabelecidas nesta Seção, desde que provenientes de:~~ *I – tributo declarado, não recolhido e informado por meio de: *Inciso I com redação determinada pela Lei nº 2.598, de 20/06/2012.
 
 *a) guia de informação e apuração; *b) escrituração fiscal digital; *Alíneas “a” e “b” acrescentadas pela Lei nº 2.598, de 20/06/2012.
 
-I -
+~~I~~ -
 
-tributo declarado, não recolhido e informado em guia de informação e
+~~tributo declarado, não recolhido e informado em guia de informação e~~
 
-apuração; II tributo apurado pelo contribuinte em livro fiscal próprio, não declarado em guia de informação e apuração e não recolhido no prazo legal;
+~~apuração;~~ II tributo apurado pelo contribuinte em livro fiscal próprio, não declarado em guia de informação e apuração e não recolhido no prazo legal;
 
 III -
 
@@ -654,21 +656,21 @@ IV parte de débito fiscal reconhecido pelo contribuinte em impugnação a lanç
 
 *Art. 40. O procedimento de que trata esta Seção formaliza-se na: *Art 40 com redação determinada pela Lei nº 1.350, de 16/12/2002.
 
-**Art. 40.** O procedimento de que trata esta Seção forma-se na Coletoria Estadual do domicílio do sujeito passivo e é instruído com: *I – Agência de Atendimento do domicílio do sujeito passivo ou Delegacia Regional de sua circunscrição, instruído com: *Inciso I com redação determinada pela Lei nº 3.018, de 30/09/2015. *Inciso I com redação determinada pela Lei nº 1.845, de 8/11/2007. *Inciso I com redação determinada pela Lei nº 1.350, de 16/12/2002.
+~~**Art. 40.** O procedimento de que trata esta Seção forma-se na Coletoria Estadual do domicílio do sujeito passivo e é instruído com:~~ *I – Agência de Atendimento do domicílio do sujeito passivo ou Delegacia Regional de sua circunscrição, instruído com: *Inciso I com redação determinada pela Lei nº 3.018, de 30/09/2015. *Inciso I com redação determinada pela Lei nº 1.845, de 8/11/2007. *Inciso I com redação determinada pela Lei nº 1.350, de 16/12/2002.
 
-I – documento de informação ou apuração referido no inciso I do artigo anterior e prova da autenticidade da declaração; *a) documento: *Alínea “a” com redação determinada pela Lei nº 2.598, de 20/06/2012.
+~~I – documento de informação ou apuração referido no inciso I do artigo anterior e prova da autenticidade da declaração;~~ *a) documento: *Alínea “a” com redação determinada pela Lei nº 2.598, de 20/06/2012.
 
 *1. de informação ou apuração referido na alínea “a” do inciso I do art. 39 desta Lei, acompanhado de comprovante de autenticidade da declaração; *2. comprobatório da declaração e informação na situação prevista na alínea “b” do inciso I do art. 39 desta Lei; *Itens 1 e 2 acrescentados pela Lei nº 2.598, de 20/06/2012.
 
-a) documento de informação ou apuração referido no inciso I do art. 39, acompanhado de comprovante de autenticidade da declaração; *b) cópia do livro de apuração do imposto na situação prevista no inciso II do art. 39; *c) termo de acordo de parcelamento do crédito tributário, acompanhado de comprovante da inadimplência do contribuinte; *d) cópia do documento de formalização da exigência do crédito tributário e da impugnação apresentada pelo contribuinte, na hipótese prevista no inciso IV do art. 39; *II – Diretoria de Arrecadação da Secretaria da Fazenda, mediante demonstrativo de débitos em formulário plano ou arquivo magnético; (NR) *Inciso II com redação determinada pela Lei nº 1.845, de 8/11/2007. *Inciso II com redação determinada pela Lei nº 1.350, de 16/12/2002.
+~~a) documento de informação ou apuração referido no inciso I do art. 39, acompanhado de comprovante de autenticidade da declaração;~~ *b) cópia do livro de apuração do imposto na situação prevista no inciso II do art. 39; *c) termo de acordo de parcelamento do crédito tributário, acompanhado de comprovante da inadimplência do contribuinte; *d) cópia do documento de formalização da exigência do crédito tributário e da impugnação apresentada pelo contribuinte, na hipótese prevista no inciso IV do art. 39; *II – Diretoria de Arrecadação da Secretaria da Fazenda, mediante demonstrativo de débitos em formulário plano ou arquivo magnético; (NR) *Inciso II com redação determinada pela Lei nº 1.845, de 8/11/2007. *Inciso II com redação determinada pela Lei nº 1.350, de 16/12/2002.
 
-II – cópia do livro de apuração do imposto na situação prevista no inciso II do artigo anterior;
+~~II – cópia do livro de apuração do imposto na situação prevista no inciso II do artigo anterior;~~
 
-III – termo de acordo de parcelamento do crédito tributário e prova da inadimplência do contribuinte;
+~~III – termo de acordo de parcelamento do crédito tributário e prova da inadimplência do contribuinte;~~
 
-IV – cópia do documento de formalização da exigência do crédito tributário e da impugnação apresentada pelo contribuinte, na hipótese prevista no inciso IV do artigo anterior. *Parágrafo único. Presume-se autêntica a declaração do contribuinte quando efetuada por meios eletrônicos com a utilização de senha. *Parágrafo único com redação determinada pela Lei nº 1.350, de 16/12/2002.
+~~IV – cópia do documento de formalização da exigência do crédito tributário e da impugnação apresentada pelo contribuinte, na hipótese prevista no inciso IV do artigo anterior.~~ *Parágrafo único. Presume-se autêntica a declaração do contribuinte quando efetuada por meios eletrônicos com a utilização de senha. *Parágrafo único com redação determinada pela Lei nº 1.350, de 16/12/2002.
 
-**Parágrafo único.** Presume-se autêntica a declaração do contribuinte quando efetuada por meios eletrônicos, com a utilização de senha individual. Seção IV Do Procedimento Contencioso Subseção I Disposições Preliminares
+~~**Parágrafo único.** Presume-se autêntica a declaração do contribuinte quando efetuada por meios eletrônicos, com a utilização de senha individual.~~ Seção IV Do Procedimento Contencioso Subseção I Disposições Preliminares
 
 **Art. 41.** A fase contenciosa do procedimento de que trata este Capítulo inicia-se com a apresentação de impugnação ao lançamento formalizado por auto de infração.
 
@@ -714,21 +716,21 @@ os quesitos referentes aos exames desejados.
 
 * §1º. Na impugnação ao lançamento de ofício é lícito ao contribuinte desistir do julgamento de primeira instância requerendo o julgamento pelo COCRE. *Parágrafo único transformado em §1º pela Lei nº 2.521, de 10/11/2011.
 
-**Parágrafo único.** Na impugnação ao lançamento de ofício é lícito ao contribuinte desistir do julgamento de primeira instância requerendo o julgamento pelo COCRE. * §2º. Da impugnação apresentada ao COCRE é concedida vista à Representação Fazendária para se manifestar sobre as razões apresentadas. *§2º acrescentado pela Lei nº 2.521, de 10/11/2011.
+~~**Parágrafo único.** Na impugnação ao lançamento de ofício é lícito ao contribuinte desistir do julgamento de primeira instância requerendo o julgamento pelo COCRE.~~ * §2º. Da impugnação apresentada ao COCRE é concedida vista à Representação Fazendária para se manifestar sobre as razões apresentadas. *§2º acrescentado pela Lei nº 2.521, de 10/11/2011.
 
 **Art. 46.** Apresentada a impugnação serão os autos encaminhados para julgamento em primeira instância. Subseção III Da Revelia e da Perempção *Art. 47. O sujeito passivo é considerado revel, presumindo-se verdadeira a matéria fática alegada pelo autor, quando, nos prazos legais, o crédito tributário lançado não for impugnado ou parcelado ou pago. *Art. 47 com redação determinada pela Lei nº 2.521, de 10/11/2011.
 
-**Art. 47.** Não sendo impugnado o auto de infração nem efetuado o pagamento do crédito tributário lançado, nos prazos legais, o sujeito passivo é considerado revel, presumindo-se verdadeira a matéria fática alegada pelo autor, remetendo-se os autos do processo ao CAT. *§1º A revelia do autuado importa no reconhecimento da obrigação tributária e produz efeito de decisão final do processo administrativo. *§1º acrescentado pela Lei nº 3.341, de 28/12/2017.
+~~**Art. 47.** Não sendo impugnado o auto de infração nem efetuado o pagamento do crédito tributário lançado, nos prazos legais, o sujeito passivo é considerado revel, presumindo-se verdadeira a matéria fática alegada pelo autor, remetendo-se os autos do processo ao CAT.~~ *§1º A revelia do autuado importa no reconhecimento da obrigação tributária e produz efeito de decisão final do processo administrativo. *§1º acrescentado pela Lei nº 3.341, de 28/12/2017.
 
 **§2º** Ocorrida a revelia, o processo é remetido à Diretoria da Cobrança e Recuperação de Créditos Fiscais. *Parágrafo único transformado em §2º pela Lei nº 3.341, de 28/12/2017.
 
-* Parágrafo único. Ocorrida a revelia, o processo é remetido ao CAT. (Parágrafo único acrescentado pela Lei nº 2.521, de 10/11/2011 e revogado pela Lei nº 3.341, de 28/12/2017).
+* ~~Parágrafo único. Ocorrida a revelia, o processo é remetido ao CAT.~~ (Parágrafo único acrescentado pela Lei nº 2.521, de 10/11/2011 e revogado pela Lei nº 3.341, de 28/12/2017).
 
 **Art. 48.** Contra o revel correrão todos os prazos independentemente de intimação ou de notificação.
 
 **Parágrafo único.** O revel poderá intervir no processo em qualquer fase, recebendo-o no estado em que se encontrar. *Art. 49. Ocorre a perempção quando o recurso voluntário ou a impugnação em segunda instância: *Art. 49 com redação determinada pela Lei nº 2.521, de 10/11/2011. *Caput do art. 49 com redação determinada pela Lei nº 1.443, de 25/03/2004.
 
-**Art. 49.** Ocorre a preclusão quando o recurso voluntário:
+~~**Art. 49.** Ocorre a preclusão quando o recurso voluntário:~~
 
 I - não for apresentado no prazo legal;
 
@@ -744,15 +746,15 @@ III - for entregue em local diferente do indicado no ato da intimação.
 
 *II – Secretário de Estado da Fazenda nos procedimentos especiais de consulta; (NR) *Inciso II com redação determinada pela Lei nº 1.744, de 15/12/2006.
 
-II - Diretor da Receita nos procedimentos especiais de consulta e de apreensão de mercadorias. *III – Superintendente de Gestão Tributária nos procedimentos de apreensão de mercadorias. (NR) *Inciso III com redação determinada pela Lei nº 1.845, de 8/11/2007.
+~~II - Diretor da Receita nos procedimentos especiais de consulta e de apreensão de mercadorias.~~ *III – Superintendente de Gestão Tributária nos procedimentos de apreensão de mercadorias. (NR) *Inciso III com redação determinada pela Lei nº 1.845, de 8/11/2007.
 
-*III – Superintendente de Gestão Administrativa-Tributária nos procedimentos de apreensão de mercadorias. *Inciso III acrescentado pela Lei nº 1.744, de 15/12/2006.
+~~*III – Superintendente de Gestão Administrativa-Tributária nos procedimentos de apreensão de mercadorias.~~ *Inciso III acrescentado pela Lei nº 1.744, de 15/12/2006.
 
 **Parágrafo único.** Do recurso voluntário apresentado ao COCRE é concedida vista à Representação Fazendária para manifestar-se sobre as razões apresentadas.
 
 CAPÍTULO IX DO JULGAMENTO Seção I Disposições Preliminares *Art. 51. O julgamento do PAT nos procedimentos contenciosos de constituição de crédito tributário compete em: (NR) *Caput do art. 51 com redação determinada pela Lei nº 1.744, de 15/12/2006.
 
-**Art. 51.** O julgamento do PAT compete, em:
+~~**Art. 51.** O julgamento do PAT compete, em:~~
 
 I - primeira instância, aos Julgadores designados por ato do Secretário da Fazenda;
 
@@ -814,37 +816,37 @@ e) a ordem de: 1. intimação, nas decisões desfavoráveis ao contribuinte; 2. 
 
 f) remessa de ofício ao COCRE, quando a decisão for desfavorável à Fazenda Pública, em relação ao crédito tributário cujo valor originário seja superior a R$ 5.000,00 (cinco mil reais). Alínea “f” com redação dada pela Lei n° 4.668, de 08/05/2025.
 
-f) remessa de ofício ao COCRE, quando a decisão for desfavorável à Fazenda Pública, em relação ao crédito tributário cujo valor atualizado monetariamente seja superior a um mil reais. Alínea “f” com redação determinada pela Lei nº 2.521, de 10/11/2011.
+~~f) remessa de ofício ao COCRE, quando a decisão for desfavorável à Fazenda Pública, em relação ao crédito tributário cujo valor atualizado monetariamente seja superior a um mil reais. Alínea “f” com redação determinada pela Lei nº 2.521, de 10/11/2011.~~
 
-f) remessa de ofício ao COCRE, quando da decisão desfavorável à Fazenda Pública, em relação ao crédito tributário superior a R$ 1.000,00. *Art. 57. Na hipótese de revelia, são analisadas e decididas as matérias de direito, quanto a: (Art. 57 com redação determinada pela Lei nº 2.521, de 10/11/2011e revogado pela Lei nº 3.341, de 28/12/2017)
+~~f) remessa de ofício ao COCRE, quando da decisão desfavorável à Fazenda Pública, em relação ao crédito tributário superior a R$ 1.000,00. *Art. 57. Na hipótese de revelia, são analisadas e decididas as matérias de direito, quanto a:~~ (Art. 57 com redação determinada pela Lei nº 2.521, de 10/11/2011e revogado pela Lei nº 3.341, de 28/12/2017)
 
-**Art. 57.** Na hipótese de revelia serão analisadas e julgadas as matérias de direito quanto a:
+~~**Art. 57.** Na hipótese de revelia serão analisadas e julgadas as matérias de direito quanto a:~~
 
-I -perfeita identificação do contribuinte; (Revogado pela Lei nº 3.341, de 28/12/2017) II
+~~I -perfeita identificação do contribuinte;~~ (Revogado pela Lei nº 3.341, de 28/12/2017) ~~II~~
 
--legitimidade da intimação do sujeito passivo e aos prazos processuais;
+-~~legitimidade da intimação do sujeito passivo e aos prazos processuais;~~
 
 (Revogado pela Lei nº 3.341, de 28/12/2017)
 
-III -descrição da infração e ao seu enquadramento legal; (Revogado pela Lei nº 3.341, de 28/12/2017)
+~~III -descrição da infração e ao seu enquadramento legal;~~ (Revogado pela Lei nº 3.341, de 28/12/2017)
 
-*IV - penalidade sugerida;(Inciso IV com redação determinada pela Lei nº 2.521, de 10/11/2011e revogado pela Lei nº 3.341, de 28/12/2017)
+~~*IV - penalidade sugerida;~~(Inciso IV com redação determinada pela Lei nº 2.521, de 10/11/2011e revogado pela Lei nº 3.341, de 28/12/2017)
 
-IV - proposição da penalidade;
+~~IV - proposição da penalidade;~~
 
-V -elementos informativos do crédito tributário, principalmente quanto ao fato gerador, a base de cálculo e a alíquota; (Revogado pela Lei nº 3.341, de 28/12/2017)
+~~V -elementos informativos do crédito tributário, principalmente quanto ao fato gerador, a base de cálculo e a alíquota;~~ (Revogado pela Lei nº 3.341, de 28/12/2017)
 
-VI -outros dados que possam tornar ineficaz a exigência fiscal. (Revogado pela Lei nº 3.341, de 28/12/2017)
+~~VI -outros dados que possam tornar ineficaz a exigência fiscal.~~ (Revogado pela Lei nº 3.341, de 28/12/2017)
 
-*Parágrafo único. A revelia do autuado importa o reconhecimento da obrigação tributária e produz efeito de decisão final do processo administrativo.(Parágrafo único acrescentado pela Lei nº 2.521, de 10/11/2011 e Revogado pela Lei nº 3.341, de 28/12/2017)
+~~*Parágrafo único. A revelia do autuado importa o reconhecimento da obrigação tributária e produz efeito de decisão final do processo administrativo.~~(Parágrafo único acrescentado pela Lei nº 2.521, de 10/11/2011 e Revogado pela Lei nº 3.341, de 28/12/2017)
 
 Seção III *Seção III com redação determinada pela Lei nº 2..521 de 10/11/2011.
 
-Subseção Única Do Julgamento em Segunda Instância
+~~Subseção Única~~ Do Julgamento em Segunda Instância
 
 **Art. 58.** O julgamento no COCRE atenderá às disposições desta Lei e do regimento interno. *Parágrafo único. É sujeita ao duplo grau de jurisdição administrativa, produzindo efeito somente depois de confirmada pelo COCRE, a decisão de primeira instância desfavorável à Fazenda Pública, em relação ao crédito tributário cujo valor originário seja superior a R$ 5.000,00. *Parágrafo único com redação determinada pela Lei nº 3.018, de 30/09/2015. *Parágrafo único com redação determinada pela Lei nº 2.521, de 10/11/2011.
 
-**Parágrafo único.** É sujeita ao duplo grau de jurisdição administrativa, produzindo efeito somente depois de confirmada pelo COCRE, a decisão de primeira instância desfavorável à Fazenda Pública, relativa a crédito tributário de valor superior a R$ 1.000,00.
+~~**Parágrafo único.** É sujeita ao duplo grau de jurisdição administrativa, produzindo efeito somente depois de confirmada pelo COCRE, a decisão de primeira instância desfavorável à Fazenda Pública, relativa a crédito tributário de valor superior a R$ 1.000,00.~~
 
 CAPÍTULO X DA EFICÁCIA E EXECUÇÃO DAS DECISÕES Seção I Da Eficácia das Decisões
 
@@ -858,7 +860,7 @@ I - o crédito tributário: *a) declarado, não recolhido e informado por meio d
 
 *2. escrituração fiscal digital; *Itens 1 e 2 acrescentados pela Lei nº 2.598, de 20/06/2012.
 
-a) declarado, não recolhido e informado em guia de informação e apuração;
+~~a) declarado, não recolhido e informado em guia de informação e apuração;~~
 
 b) apurado pelo contribuinte em livro fiscal próprio, não declarado em guia de informação eapuração e não recolhido no prazo legal;
 
@@ -884,7 +886,7 @@ III - a decisão condenatória do COCRE; *IVo imposto sobre a propriedade de ve�
 
 **Parágrafo único** com redação dada pela Lei n° 4.668, de 08/05/2025.
 
-**Parágrafo único.** Na hipótese do inciso III, o Chefe do CAT encaminhará o processo à Coletoria Estadual do domicílio do sujeito passivo para fins de cobrança. Seção II Da Execução das Decisões
+~~**Parágrafo único.** Na hipótese do inciso III, o Chefe do CAT encaminhará o processo à Coletoria Estadual do domicílio do sujeito passivo para fins de cobrança.~~ Seção II Da Execução das Decisões
 
 **Art. 61.** Tornando-se definitiva a exigência tributária, o órgão preparador notificará o sujeito passivo, em cobrança administrativa amigável, para efetuar o recolhimento.
 
@@ -908,7 +910,7 @@ II - provenientes de quaisquer outras obrigações legais.
 
 **§ 1º.** A inscrição em dívida ativa é efetuada em registros especiais, com individualização e clareza, devendo conter obrigatoriamente: *I – o nome do devedor e se for o caso, dos corresponsáveis, com seus respectivos números de Cadastro Nacional de Pessoa Jurídica – CNPJ ou de Cadastro Nacional de Pessoa Física – CPF, conforme o caso, bem assim o endereço de seus domicílios ou residências; *Inciso I com redação determinada pela Lei nº 3.018, de 30/09/2015.
 
-I - o nome do devedor e se for o caso, dos co-responsáveis, bem como o endereço de seus domicílios ou residências;
+~~I - o nome do devedor e se for o caso, dos co-responsáveis, bem como o endereço de seus domicílios ou residências;~~
 
 II - o crédito, pelo seu montante, no momento da inscrição;
 
@@ -928,7 +930,7 @@ VII - o número da inscrição, do arquivo magnético ou a indicação do livro 
 
 **§ 4º.** Inscrito o débito em dívida ativa, a ocorrência é informada às instituições de proteção ao crédito, para inscrição em cadastro de inadimplentes, na conformidade de norma expedida pelo Secretário da Fazenda. *§ 5º. Será ajuizado o débito inscrito em dívida ativa cujo valor da Certidão de Dívida Ativa seja superior a R$ 10.000,00. *§5º com redação determinada pela Lei nº 3.018, de 30/09/2015.
 
-**§ 5º.** Será ajuizado o débito inscrito em dívida ativa de valor superior a R$ 1.000,00. *§5º acrescentado pela Lei nº 1.443, de 24/03/2004.
+~~**§ 5º.** Será ajuizado o débito inscrito em dívida ativa de valor superior a R$ 1.000,00.~~ *§5º acrescentado pela Lei nº 1.443, de 24/03/2004.
 
 *§ 6º. Na hipótese de crédito não tributário, o valor a ser inscrito deve ser superior a R$1.000,00. *§ 6º acrescentado pela Lei nº 3.018, de 30/09/2015.
 
@@ -976,7 +978,7 @@ I - a qualquer momento os tributos não lançados até a data de sua expedição
 
 II - a aplicação das penalidades pecuniárias correspondentes. *Art. 67. Tem os mesmos efeitos previstos nos arts. 65 e 66 a certidão de que conste a exigência de créditos: *I – não inscritos em dívida ativa; *II – no curso de execução com penhora efetivada; *III – cuja exigibilidade esteja suspensa. *Art. 67 com redação determinada pela Lei nº 1.443, de 25/03/2004.
 
-**Art. 67.** Tem os mesmos efeitos previstos nos arts. 65 e 66 a certidão de que conste a existência de créditos não vencidos, em curso de cobrança executiva em que tenha sido efetivada a penhora, ou cuja exigibilidade esteja suspensa.
+~~**Art. 67.** Tem os mesmos efeitos previstos nos arts. 65 e 66 a certidão de que conste a existência de créditos não vencidos, em curso de cobrança executiva em que tenha sido efetivada a penhora, ou cuja exigibilidade esteja suspensa.~~
 
 **Art. 68.** O prazo para expedição da certidão é de um dia contado da data da entrega do requerimento na repartição, se não forem necessários esclarecimentos ou diligências para a sua expedição.
 
@@ -986,13 +988,13 @@ II - a aplicação das penalidades pecuniárias correspondentes. *Art. 67. Tem o
 
 *I - restituição do indébito tributário; *Inciso I com redação determinada pela Lei nº 2.598, de 20/06/2012.
 
-I - à restituição do indébito tributário; *II - consulta; *Inciso II com redação determinada pela Lei nº 2.598, de 20/06/2012.
+~~I - à restituição do indébito tributário;~~ *II - consulta; *Inciso II com redação determinada pela Lei nº 2.598, de 20/06/2012.
 
-II - a consulta; *III - apreensão de mercadoria, documento ou equipamento; *Inciso III com redação determinada pela Lei nº 2.598, de 20/06/2012.
+~~II - a consulta;~~ *III - apreensão de mercadoria, documento ou equipamento; *Inciso III com redação determinada pela Lei nº 2.598, de 20/06/2012.
 
-III - ao procedimento de regularização de mercadoria em situação fiscal irregular; *IV – exclusão do ofício do ME ou EPP do Simples Nacional. *Inciso IV com redação determinada pela Lei nº 3.341, de 28/12/2017. *Inciso IV com redação determinada pela Lei nº 2.598, de 20/06/2012.
+~~III - ao procedimento de regularização de mercadoria em situação fiscal irregular;~~ *IV – exclusão do ofício do ME ou EPP do Simples Nacional. *Inciso IV com redação determinada pela Lei nº 3.341, de 28/12/2017. *Inciso IV com redação determinada pela Lei nº 2.598, de 20/06/2012.
 
-*IV – à exclusão de ofício da ME e EPP do Simples Nacional. (NR) *Inciso IV acrescentado pela Lei nº 1.845, de 8/11/2007.
+~~*IV – à exclusão de ofício da ME e EPP do Simples Nacional. (NR)~~ *Inciso IV acrescentado pela Lei nº 1.845, de 8/11/2007.
 
 CAPÍTULO ÚNICO DA RESTITUIÇÃO DO INDÉBITO TRIBUTÁRIO
 
@@ -1002,25 +1004,25 @@ I - COCRE quando o tributo, objeto do pedido, provenha de lançamento de ofício
 
 II - Secretário da Fazenda, nas hipóteses de restituição em moeda corrente; *III – Superintendente de Gestão Tributária, nos demais casos. (NR) *Inciso III com redação determinada pela Lei nº 1.845, de 8/11/2007.
 
-*III – Superintendente de Gestão Administrativa-Tributária, nos demais casos. *Inciso III com redação determinada pela Lei nº 1.744, de 15/12/2006.
+~~*III – Superintendente de Gestão Administrativa-Tributária, nos demais casos.~~ *Inciso III com redação determinada pela Lei nº 1.744, de 15/12/2006.
 
-III - Diretor da Receita, nos demais casos.
+~~III - Diretor da Receita, nos demais casos.~~
 
 **§ 1º.** Inicia-se o procedimento de restituição do indébito tributário com o pedido formulado pelo sujeito passivo que é instruído com: *I - o documento de arrecadação ou outro documento comprobatório do pagamento efetivado; (NR) *Inciso I com redação determinada pela Lei nº 1.744, de 15/12/2006.
 
-I - o comprovante original do pagamento;
+~~I - o comprovante original do pagamento;~~
 
 II - a prova de que o pagamento foi efetuado indevidamente e de que o ônus tributário foi suportado pelo requerente.
 
 **§ 2º.** Compete à repartição do domicílio fiscal do requerente a autuação do pedido de restituição do indébito tributário.
 
-*§ 3º. Sobre o pedido de restituição do indébito, previsto nos incisos II e III do caput deste artigo, o Delegado Regional, após diligências, e o Diretor de Tributação manifestam-se obrigatoriamente.(§3º com redação determinada pela Lei nº 1.744, de 15/12/2006 e revogado pela Lei nº 3.018, de 30/09/2015).
+~~*§ 3º. Sobre o pedido de restituição do indébito, previsto nos incisos II e III do caput deste artigo, o Delegado Regional, após diligências, e o Diretor de Tributação manifestam-se obrigatoriamente.~~(§3º com redação determinada pela Lei nº 1.744, de 15/12/2006 e revogado pela Lei nº 3.018, de 30/09/2015).
 
-**§ 3º.** Sobre o pedido de restituição do indébito, o Delegado da Receita Estadual, após diligências, manifestar-se-á obrigatoriamente. *§ 4º. A restituição de tributos, que comportem, por sua natureza, transferência do respectivo encargo financeiro, somente deve ser feita a quem prove haver assumido o referido encargo ou, no caso de tê-lo recebido por transferência de terceiros, estar por este expressamente autorizado a recebê-la. (NR) *§4º com redação determinada pela Lei nº 1.744, de 15/12/2006.
+~~**§ 3º.** Sobre o pedido de restituição do indébito, o Delegado da Receita Estadual, após diligências, manifestar-se-á obrigatoriamente.~~ *§ 4º. A restituição de tributos, que comportem, por sua natureza, transferência do respectivo encargo financeiro, somente deve ser feita a quem prove haver assumido o referido encargo ou, no caso de tê-lo recebido por transferência de terceiros, estar por este expressamente autorizado a recebê-la. (NR) *§4º com redação determinada pela Lei nº 1.744, de 15/12/2006.
 
-**§ 4º.** O contribuinte ou o responsável a quem o encargo relativo ao tributo tenha sido transferido poderá pleitear a restituição do tributo indevidamente pago, desde que expressamente autorizado. *§ 5º. Na restituição do indébito tributário, salvo as referentes a infrações de caráter formal não prejudicadas pela própria restituição, são acrescidos os mesmos juros de mora e correção monetária previstos na legislação tributária para pagamento de tributos em atraso, a partir da data do pagamento indevido. (NR) *§5º com redação determinada pela Lei nº 1.744, de 15/12/2006.
+~~**§ 4º.** O contribuinte ou o responsável a quem o encargo relativo ao tributo tenha sido transferido poderá pleitear a restituição do tributo indevidamente pago, desde que expressamente autorizado.~~ *§ 5º. Na restituição do indébito tributário, salvo as referentes a infrações de caráter formal não prejudicadas pela própria restituição, são acrescidos os mesmos juros de mora e correção monetária previstos na legislação tributária para pagamento de tributos em atraso, a partir da data do pagamento indevido. (NR) *§5º com redação determinada pela Lei nº 1.744, de 15/12/2006.
 
-**§ 5º.** Na restituição do indébito tributário incidirão juros de mora, não capitalizáveis, à razão de um por cento ao mês ou fração. *§ 6º. A restituição de indébito tributário, oriundo de pagamento do ICMS, pode ser efetivada sob a forma de aproveitamento de crédito, observado o Regulamento. *§ 6º acrescentado pela Lei nº 1.744, de 15/12/2006.
+~~**§ 5º.** Na restituição do indébito tributário incidirão juros de mora, não capitalizáveis, à razão de um por cento ao mês ou fração.~~ *§ 6º. A restituição de indébito tributário, oriundo de pagamento do ICMS, pode ser efetivada sob a forma de aproveitamento de crédito, observado o Regulamento. *§ 6º acrescentado pela Lei nº 1.744, de 15/12/2006.
 
 *§7º. Na restituição do indébito não tributário de responsabilidade da Secretaria da Fazenda, aplica-se, no que couber, as disposições deste artigo, inclusive as previstas no
 
@@ -1034,27 +1036,27 @@ I - os contribuintes de tributos estaduais;
 
 II - os órgãos da administração pública direta e indireta;
 
-III - as pessoas jurídicas de direito privado; (Revogado pela Lei nº 2.006, de 17/12/2008).
+~~III - as pessoas jurídicas de direito privado;~~ (Revogado pela Lei nº 2.006, de 17/12/2008).
 
 IV - as entidades representativas de atividades econômicas e profissionais. *Art. 75. A consulta deve ser formulada por petição escrita, dirigida ao Superintendente de Gestão Tributária, e apresentada na repartição fiscal de circunscrição do consulente. (NR) *Ar. 75 com redação determinada pela Lei nº 1.845, de 8/11/2007.
 
-*Art. 75. A consulta deve ser formulada por petição escrita, dirigida ao Superintendente de Gestão Administrativa-Tributária, e apresentada na repartição fiscal de circunscrição do consulente. *Art. 75 com redação determinada pela Lei nº 1.744, de 15/12/2006.
+~~*Art. 75. A consulta deve ser formulada por petição escrita, dirigida ao Superintendente de Gestão Administrativa-Tributária, e apresentada na repartição fiscal de circunscrição do consulente.~~ *Art. 75 com redação determinada pela Lei nº 1.744, de 15/12/2006.
 
-**Art. 75.** A consulta é formulada por petição escrita dirigida ao Delegado da Receita Estadual do domicílio fiscal do consulente e protocolada na respectiva Coletoria Estadual. Subseção I Da Solução da Consulta
+~~**Art. 75.** A consulta é formulada por petição escrita dirigida ao Delegado da Receita Estadual do domicílio fiscal do consulente e protocolada na respectiva Coletoria Estadual.~~ Subseção I Da Solução da Consulta
 
 **Art. 76.** As consultas são solucionadas: *I – em primeira instância, pelo Superintendente de Gestão Tributária; (NR) *Inciso I com redação determinada pela Lei nº 1.845, de 8/11/2007.
 
-*I – em primeira instância, pelo Superintendente de Gestão AdministrativaTributária; *Inciso I com redação determinada pela Lei nº 1.744, de 15/12/2006.
+~~*I – em primeira instância, pelo Superintendente de Gestão AdministrativaTributária;~~ *Inciso I com redação determinada pela Lei nº 1.744, de 15/12/2006.
 
-I - em primeira instância pelo Delegado da Receita Estadual de cuja decisão será intimado o consulente se esta lhe for desfavorável; *II – em segunda instância, pelo Secretário de Estado da Fazenda. (NR) *Inciso II com redação determinada pela Lei nº 1.744, de 15/12/2006.
+~~I - em primeira instância pelo Delegado da Receita Estadual de cuja decisão será intimado o consulente se esta lhe for desfavorável;~~ *II – em segunda instância, pelo Secretário de Estado da Fazenda. (NR) *Inciso II com redação determinada pela Lei nº 1.744, de 15/12/2006.
 
-II - pelo Diretor da Receita em segunda instância. *§ 1º. As consultas formuladas para esclarecimentos de dúvidas relativas ao entendimento e à aplicação do Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte – Simples Nacional – devem ser apresentadas à Secretaria da Receita Federal do Brasil – RFB. *§ 1º acrescentado pela Lei nº 1.845, de 8/11/2007.
+~~II - pelo Diretor da Receita em segunda instância.~~ *§ 1º. As consultas formuladas para esclarecimentos de dúvidas relativas ao entendimento e à aplicação do Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte – Simples Nacional – devem ser apresentadas à Secretaria da Receita Federal do Brasil – RFB. *§ 1º acrescentado pela Lei nº 1.845, de 8/11/2007.
 
 *§ 2º. Em se tratando de consulta formulada por ME ou EPP optantes do Simples Nacional, relativa estritamente à legislação do ICMS, a mesma deve ser solucionada pelo Superintendente de Gestão Tributária, em instância única, não cabendo recurso nem pedido de reconsideração, ressalvado o recurso de divergência, quando previsto na legislação tributária estadual. (NR) *§ 2º acrescentado pela Lei nº 1.845, de 8/11/2007.
 
-**Parágrafo único.** A solução favorável ao consulente não produz efeito senão depois de confirmada pelo Diretor da Receita. (Revogado pela Lei nº 1.744, de 15/12/2006). *Art. 77. A solução definitiva dada à consulta produz efeito normativo, desde que a mesma seja publicada no Diário Oficial do Estado. (NR) *Art. 77 com redação determinada pela Lei nº 1.744, de 15/12/2006.
+~~**Parágrafo único.** A solução favorável ao consulente não produz efeito senão depois de confirmada pelo Diretor da Receita.~~ (Revogado pela Lei nº 1.744, de 15/12/2006). *Art. 77. A solução definitiva dada à consulta produz efeito normativo, desde que a mesma seja publicada no Diário Oficial do Estado. (NR) *Art. 77 com redação determinada pela Lei nº 1.744, de 15/12/2006.
 
-**Art. 77.** A solução dada à consulta terá efeito normativo e é publicada no Diário Oficial do Estado. Subseção II Da Garantia e dos Efeitos da Consulta
+~~**Art. 77.** A solução dada à consulta terá efeito normativo e é publicada no Diário Oficial do Estado.~~ Subseção II Da Garantia e dos Efeitos da Consulta
 
 **Art. 78.** A consulta formaliza a espontaneidade do contribuinte, em relação à espécie consultada, exceto quando:
 
@@ -1076,13 +1078,13 @@ I -
 
 durante o curso do procedimento da consulta;
 
-II - contra aquele que proceder em estrita conformidade com a solução dada à consulta que houver formulado. *Seção II *Do Procedimento de Regularização de Apreensão de Mercadoria, Documento ou Equipamento *Seção II com redação determinada pela Lei nº 2.598 de 20/06/2012. Seção II Do Procedimento de Regularização de Mercadorias Apreendidas *Art. 81. Os procedimentos para regularização de apreensão de mercadoria, documento ou equipamento são decididos: *Art. 81 com redação determinada pela Lei nº 2.598 de 20/06/2012.
+II - contra aquele que proceder em estrita conformidade com a solução dada à consulta que houver formulado. *Seção II *Do Procedimento de Regularização de Apreensão de Mercadoria, Documento ou Equipamento *Seção II com redação determinada pela Lei nº 2.598 de 20/06/2012. ~~Seção II Do Procedimento de Regularização de Mercadorias Apreendidas~~ *Art. 81. Os procedimentos para regularização de apreensão de mercadoria, documento ou equipamento são decididos: *Art. 81 com redação determinada pela Lei nº 2.598 de 20/06/2012.
 
-**Art. 81.** Os procedimentos para regularização de mercadorias apreendidas serão decididos: *I – em primeira instância, pelo Delegado Regional; (NR) *Inciso I com redação determinada pela Lei nº 1.744, de 15/12/2006.
+~~**Art. 81.** Os procedimentos para regularização de mercadorias apreendidas serão decididos:~~ *I – em primeira instância, pelo Delegado Regional; (NR) *Inciso I com redação determinada pela Lei nº 1.744, de 15/12/2006.
 
-I - em primeira instância, pelo Delegado da Receita Estadual; *II – em segunda instância, pelo Superintendente de Gestão Tributária. (NR) *Inciso II com redação determinada pela Lei nº 1.845, de 8/11/2007. *II – em segunda instância, pelo Superintendente de Gestão Administrativa-Tributária. *Inciso II com redação determinada pela Lei nº 1.744, de 15/12/2006.
+~~I - em primeira instância, pelo Delegado da Receita Estadual;~~ *II – em segunda instância, pelo Superintendente de Gestão Tributária. (NR) *Inciso II com redação determinada pela Lei nº 1.845, de 8/11/2007. ~~*II – em segunda instância, pelo Superintendente de Gestão Administrativa-Tributária.~~ *Inciso II com redação determinada pela Lei nº 1.744, de 15/12/2006.
 
-II - em segunda instância, pelo Diretor da Receita.
+~~II - em segunda instância, pelo Diretor da Receita.~~
 
 **§ 1º.** O sujeito passivo é intimado ou notificado da decisão de primeira ou de segunda instância, conforme esta lhe seja, respectivamente, desfavorável ou favorável.
 
@@ -1092,23 +1094,23 @@ II - em segunda instância, pelo Diretor da Receita.
 
 dezembro de 2006, obedecidas as disposições do Comitê Gestor do Simples Nacional – CGSN. *Art. 81-A com redação determinada pela Lei nº 3.018, de 30/09/2015.
 
-**Art. 81-A.** A exclusão de ofício da ME ou EPP optante pelo Simples Nacional dáse quando ocorrer qualquer uma das hipóteses previstas no art. 5º da Resolução 15, de 23 de julho de 2007, do Comitê Gestor do Simples Nacional – CGSN. *Art. 81-B. Compete ao Diretor da Receita excluir de ofício a ME ou EPP do Simples Nacional. *Art. 81-B com redação determinada pela Lei nº 3.018, de 30/09/2015. *Art. 81-B com redação determinada pela Lei nº 2.598 de 20/06/2012.
+~~**Art. 81-A.** A exclusão de ofício da ME ou EPP optante pelo Simples Nacional dáse quando ocorrer qualquer uma das hipóteses previstas no art. 5º da Resolução 15, de 23 de julho de 2007, do Comitê Gestor do Simples Nacional – CGSN.~~ *Art. 81-B. Compete ao Diretor da Receita excluir de ofício a ME ou EPP do Simples Nacional. *Art. 81-B com redação determinada pela Lei nº 3.018, de 30/09/2015. *Art. 81-B com redação determinada pela Lei nº 2.598 de 20/06/2012.
 
-**Art. 81-B.** A competência para excluir de ofício a ME ou EPP do Simples Nacional é do Diretor de Fiscalização. * Parágrafo único. O início dos procedimentos de exclusão de ofício da ME ou EPP do Simples Nacional ocorre com a emissão por Agente do Fisco do Termo de Exclusão. *Parágrafo único com redação determinada pela Lei nº 2.598 de 20/06/2012.
+~~**Art. 81-B.** A competência para excluir de ofício a ME ou EPP do Simples Nacional é do Diretor de Fiscalização.~~ * Parágrafo único. O início dos procedimentos de exclusão de ofício da ME ou EPP do Simples Nacional ocorre com a emissão por Agente do Fisco do Termo de Exclusão. *Parágrafo único com redação determinada pela Lei nº 2.598 de 20/06/2012.
 
-*Parágrafo único. O início dos procedimentos de exclusão de ofício da ME ou EPP do Simples Nacional ocorre com a emissão do Termo de Exclusão por Agente do Fisco. *Parágrafo único acrescentado pela Lei nº 2.549, de 22/12/2011.
+~~*Parágrafo único. O início dos procedimentos de exclusão de ofício da ME ou EPP do Simples Nacional ocorre com a emissão do Termo de Exclusão por Agente do Fisco.~~ *Parágrafo único acrescentado pela Lei nº 2.549, de 22/12/2011.
 
-**§ 1º** O contribuinte tem o prazo de 20 dias da ciência do Termo de Exclusão para apresentar recurso ao Superintendente de Gestão Tributária. (Revogado pela Lei nº 2.598 de 20/06/2012).
+~~**§ 1º** O contribuinte tem o prazo de 20 dias da ciência do Termo de Exclusão para apresentar recurso ao Superintendente de Gestão Tributária.~~ (Revogado pela Lei nº 2.598 de 20/06/2012).
 
-**§ 2º** A exclusão de ofício deve ser registrada no Portal do Simples Nacional na internet, pelo Diretor de Fiscalização, ficando os efeitos dessa exclusão condicionados a esse registro.(Revogado pela Lei nº 2.549, de 22/12/2011) *Art. 81-C Os procedimentos de exclusão de ofício da ME ou EPP do Simples Nacional são decididos: *I -em primeira instância, pelo Delegado Regional; *II – em segunda instância, pelo Diretor da Receita; *Inciso II com redação determinada pela Lei nº 3.018, de 30/09/2015.
+~~**§ 2º** A exclusão de ofício deve ser registrada no Portal do Simples Nacional na internet, pelo Diretor de Fiscalização, ficando os efeitos dessa exclusão condicionados a esse registro.~~(Revogado pela Lei nº 2.549, de 22/12/2011) *Art. 81-C Os procedimentos de exclusão de ofício da ME ou EPP do Simples Nacional são decididos: *I -em primeira instância, pelo Delegado Regional; *II – em segunda instância, pelo Diretor da Receita; *Inciso II com redação determinada pela Lei nº 3.018, de 30/09/2015.
 
-*II -em segunda instância, pelo Superintendente de Gestão Tributária. *Art. 81-C acrescentado pela Lei nº 2.549, de 22/12/2011.
+~~*II -em segunda instância, pelo Superintendente de Gestão Tributária.~~ *Art. 81-C acrescentado pela Lei nº 2.549, de 22/12/2011.
 
 *§ 1º Da decisão de segunda instância não cabe pedido de reconsideração. *§1º acrescentado pela Lei nº 2.549, de 22/12/2011.
 
 *§ 2º. A exclusão de ofício é registrada, pelo Diretor da Receita, no Portal Simples Nacional, na internet. *§2º com redação determinada pela Lei nº 3.018, de 30/09/2015.
 
-*§ 2º A exclusão de ofício é registrada, pelo Diretor de Fiscalização, no Portal Simples Nacional, na Internet, operando-se os efeitos a partir do registro. *§2º acrescentado pela Lei nº 2.549, de 22/12/2011.
+~~*§ 2º A exclusão de ofício é registrada, pelo Diretor de Fiscalização, no Portal Simples Nacional, na Internet, operando-se os efeitos a partir do registro.~~ *§2º acrescentado pela Lei nº 2.549, de 22/12/2011.
 
 *§ 3º. Os efeitos da exclusão de ofício são condicionados ao registro de que trata o §2º deste artigo. *§3º acrescentado pela Lei nº 3.018, de 30/09/2015.
 
@@ -1130,13 +1132,13 @@ TÍTULO IV DISPOSIÇÕES GERAIS, TRANSITÓRIAS E FINAIS *Art. 82. O Chefe do Pod
 
 *III - ao Secretário Executivo; *Inciso III acrescentado pela Lei 2.764, de 5/9/2013.
 
-*IV -ao Procurador do Estado.(Inciso IV acrescentado pela Lei 2.832, de 27/03/2014e revogado pela Lei nº 3.018, de 30/09/2015)
+~~*IV -ao Procurador do Estado.~~(Inciso IV acrescentado pela Lei 2.832, de 27/03/2014e revogado pela Lei nº 3.018, de 30/09/2015)
 
-**Art. 82.** Aos representantes dos contribuintes no COCRE, poderá ser pago, por sessão de julgamento de que participarem, mediante custeio, ajuda de custo em valor fixado em ato do Chefe do Poder Executivo.
+~~**Art. 82.** Aos representantes dos contribuintes no COCRE, poderá ser pago, por sessão de julgamento de que participarem, mediante custeio, ajuda de custo em valor fixado em ato do Chefe do Poder Executivo.~~
 
 **Art. 83.** As normas processuais estabelecidas nesta Lei aplicam-se a todos os procedimentos administrativo-tributários, inclusive àqueles cujo fato gerador do crédito tributário reclamado tenha ocorrido antes de sua vigência. *Art. 84. Os atuais conselheiros do COCRE e seus suplentes permanecerão no exercício de suas atribuições até o término dos mandatos. *Art. 84 com redação determinada pela Lei nº 1.304, de 06/03/2002.
 
-**Art. 84.** Os atuais conselheiros do COCRE e seus suplentes representantes permanecerão no exercício de suas atribuições até o término dos mandatos.
+~~**Art. 84.** Os atuais conselheiros do COCRE e seus suplentes representantes permanecerão no exercício de suas atribuições até o término dos mandatos.~~
 
 **Art. 85.** O Chefe do Poder Executivo expedirá o regulamento desta Lei.
 

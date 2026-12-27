@@ -24,6 +24,8 @@ palavras_chave:
 
 # Anexo do Regulamento do ICMS (Decreto 31.825/2022) nº 31.825 / Anexo 04, de 2022-08-18 (RN)
 
+> **Texto riscado.** O que o PDF original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 27/12/2026 comparando com o PDF.
+
 ANEXO 004 DO DECRETO Nº 31.825, DE 18 DE AGOSTO DE 2022
 
 REDUÇÃO DE BASE DE CÁLCULO
@@ -91,7 +93,7 @@ Atualizado até o Decreto nº 35.865, de 02/09/2026
 |  |  | Comercialização de Mercadorias Usadas |  |  |  |  |  |  |  |  |  |  |
 | 28 |  | Da Redução de Base de Cálculo na Importação de Embalagens |  |  |  |  |  |  |  |  |  |  |
 | 29 |  | Da Redução de Base de Cálculo com Produtos Regionais |  |  |  |  |  |  |  |  |  |  |
-| 30 |  | Da Redução de Base de Cálculo com Sal Marinho |  |  |  | (Revogada pelo Decreto nº |  |  |  |  |  |  |
+| 30 |  | ~~Da Redução de Base de Cálculo com Sal Marinho~~ |  |  |  | (Revogada pelo Decreto nº |  |  |  |  |  |  |
 |  |  | 34.857, de 2025, | com vigência |  | a partir de 1º de outubro de 2025) |  |  |  |  |  |  |  |
 | 34-A |  | Da Redução de Base de Cálculo nas Prestações de Serviço de Transporte de Sal |  |  |  |  |  |  |  |  |  |  |
 |  |  | Marinho (Conv. 103/19) |  | (Incluída pelo Decreto nº 34.857, de 2025, |  |  |  | com vigência |  | a |  |  |
@@ -115,29 +117,29 @@ CAPÍTULO I DA REDUÇÃO DE BASE DE CÁLCULO NAS OPERAÇÕES COM PRODUTOS DA CES
 
 BÁSICA
 
-**Art. 1º** Nas operações internas e de importação com os produtos que compõem a cesta básica, a base de cálculo do ICMS será reduzida de forma que a carga tributária corresponda a um percentual de 12% (doze por cento). (Conv. ICMS 128/94) (Revogado pelo Decreto nº 32.542, de 2023, com efeitos a partir de 01/04/2023)
+~~**Art. 1º** Nas operações internas e de importação com os produtos que compõem a cesta básica, a base de cálculo do ICMS será reduzida de forma que a carga tributária corresponda a um percentual de 12% (doze por cento). (Conv. ICMS 128/94)~~ (Revogado pelo Decreto nº 32.542, de 2023, com efeitos a partir de 01/04/2023)
 
-**§ 1º** Não será exigida a anulação proporcional do crédito prevista no inciso III, do caput do art. 44 deste Decreto, nas operações de que trata este artigo.
+~~**§ 1º** Não será exigida a anulação proporcional do crédito prevista no inciso III, do caput do art. 44 deste Decreto, nas operações de que trata este artigo.~~
 
-**§ 2º** Excluem-se deste benefício, as operações de remessa à venda, realizadas por pessoas físicas ou jurídicas não inscritas no Cadastro de Contribuinte do Estado.
+~~**§ 2º** Excluem-se deste benefício, as operações de remessa à venda, realizadas por pessoas físicas ou jurídicas não inscritas no Cadastro de Contribuinte do Estado.~~
 
-**§ 3º** O benefício de que trata este artigo aplica-se aos seguintes produtos:
+~~**§ 3º** O benefício de que trata este artigo aplica-se aos seguintes produtos:~~
 
-I - arroz;
+~~I - arroz;~~
 
-II - feijão e fava;
+~~II - feijão e fava;~~
 
-III - café torrado e moído, observado o disposto no § 4º deste artigo; (Retificado no DOE nº 15.315, de 01/12/2022)
+~~III - café torrado e moído, observado o disposto no § 4º deste artigo; (Retificado no DOE nº 15.315, de 01/12/2022)~~
 
-IV - flocos e fubá de milho; e
+~~IV - flocos e fubá de milho; e~~
 
-V - óleo de soja e de algodão.
+~~V - óleo de soja e de algodão.~~
 
-**§ 4º** O disposto no inciso III do § 3º deste artigo não se aplica aos cafés acondicionados em cápsulas, sachês e outros tipos de embalagens, prontos para consumo. (Retificado no DOE nº 15.315, de 01/12/2022)
+~~**§ 4º** O disposto no inciso III do § 3º deste artigo não se aplica aos cafés acondicionados em cápsulas, sachês e outros tipos de embalagens, prontos para consumo. (Retificado no DOE nº 15.315, de 01/12/2022)~~
 
 CAPÍTULO II DA REDUÇÃO DE BASE DE CÁLCULO NAS OPERAÇÕES COM PRODUTOS DE ORIGEM ANIMAL
 
-**Art. 2º** Nas saídas de carne e demais produtos comestíveis frescos, resfriados, congelados, salgados, secos ou temperados, resultantes do abate de aves, leporídeos e gado bovino, bufalino, caprino, ovino e suíno, a base de cálculo será reduzida de forma que a carga tributária seja equivalente a:
+~~**Art. 2º** Nas saídas de carne e demais produtos comestíveis frescos, resfriados, congelados, salgados, secos ou temperados, resultantes do abate de aves, leporídeos e gado bovino, bufalino, caprino, ovino e suíno, a base de cálculo será reduzida de forma que a carga tributária seja equivalente a:~~
 
 **Art. 2º** Até 31 de março de 2024, nas saídas de carne e demais produtos comestíveis frescos, resfriados, congelados, salgados, secos ou temperados, resultantes do abate de aves, leporídeos e gado bovino, bufalino, caprino, ovino e suíno, a base de cálculo será reduzida de forma que a carga tributária seja equivalente a: (Conv. ICMS nº 89/05) (Redação dada pelo Decreto nº 33.293, de 2023)
 
@@ -145,7 +147,7 @@ I - 7% (sete por cento) do valor da operação, nas saídas interestaduais (Conv
 
 II - 12% (doze por cento) do valor da operação nas saídas internas (Conv. ICMS 89/05);
 
-**§ 1º** O benefício previsto neste artigo não se aplica à carne em conserva, linguiça, mortadela, salsicha e embutidos em geral, quando derivados de carne de aves, leporídeos, gado bovino, bufalino, caprino, ovino e suíno.
+~~**§ 1º** O benefício previsto neste artigo não se aplica à carne em conserva, linguiça, mortadela, salsicha e embutidos em geral, quando derivados de carne de aves, leporídeos, gado bovino, bufalino, caprino, ovino e suíno.~~
 
 **§ 1º** O benefício previsto neste artigo não se aplica a quaisquer outras formas de apresentação, inclusive defumados, bem como à carne em conserva, linguiça, mortadela, salsicha e embutidos em geral, ainda que resultantes da carne de aves, leporídeos, gado bovino, bufalino, caprino, ovino e suínos. (Conv. ICMS 89/05) (Redação dada pelo Decreto nº 32.235, de 2022, com efeitos a partir de 25/11/2022)
 
@@ -165,11 +167,11 @@ II - 12% (doze por cento) do valor da operação nas saídas internas (Conv. ICM
 
 **§ 3º** Não se aplica a redução prevista no inciso II deste artigo às operações com frango inteiro natural, congelado ou resfriado, o qual está disciplinado no item 8, alínea “f” do inciso I do art. 29 deste Decreto.
 
-**Art. 2º-B** A partir de 1º de abril de 2024, nas saídas de carne e demais produtos comestíveis frescos, resfriados, congelados, salgados, secos ou temperados, resultantes do abate de leporídeos e gado bovino, bufalino, caprino, ovino e suíno, a base de cálculo será reduzida de forma que a carga tributária seja equivalente a: (Incluído pelo Decreto nº 33.293, de 2023)
+~~**Art. 2º-B** A partir de 1º de abril de 2024, nas saídas de carne e demais produtos comestíveis frescos, resfriados, congelados, salgados, secos ou temperados, resultantes do abate de leporídeos e gado bovino, bufalino, caprino, ovino e suíno, a base de cálculo será reduzida de forma que a carga tributária seja equivalente a: (Incluído pelo Decreto nº 33.293, de 2023)~~
 
-I - 7% (sete por cento) do valor da operação, nas saídas interestaduais (Conv. ICMS 89/05);
+~~I - 7% (sete por cento) do valor da operação, nas saídas interestaduais (Conv. ICMS 89/05);~~
 
-II - 15% (quinze por cento) do valor da operação nas saídas internas (Conv. ICMS 89/05);
+~~II - 15% (quinze por cento) do valor da operação nas saídas internas (Conv. ICMS 89/05);~~
 
 **Art. 2º-B** A partir de 1º de abril de 2024, a base de cálculo será reduzida de forma que a carga tributária seja equivalente a: (Redação dada pelo Decreto nº 33.535, de 2024)
 
@@ -245,13 +247,13 @@ b) não esteja inscrito na dívida ativa deste Estado.
 
 **§ 11.** O inadimplemento das condições previstas neste artigo tornará exigível o ICMS com os acréscimos legais estabelecidos na legislação deste Estado, calculados a partir da data do respectivo desembaraço aduaneiro.
 
-**§ 12** Os benefícios previstos neste artigo vigorarão até 30 de abril de 2024. (Conv. ICMS 130/07 e 178/21)
+~~**§ 12** Os benefícios previstos neste artigo vigorarão até 30 de abril de 2024. (Conv. ICMS 130/07 e 178/21)~~
 
-**§ 12.** Os benefícios previstos neste artigo vigorarão até 30 de abril de 2026. (Convs. ICMS 130/07 e 226/23) (Prorrogado pelo Decreto nº 33.328, de 2024)
+~~**§ 12.** Os benefícios previstos neste artigo vigorarão até 30 de abril de 2026. (Convs. ICMS 130/07 e 226/23) (Prorrogado pelo Decreto nº 33.328, de 2024)~~
 
 **§ 12.** Os benefícios previstos neste artigo vigorarão até 31 de dezembro de 2026. (Convs. ICMS 130/07 e 21/26) (Prorrogado pelo Decreto nº 35.408, de 2026) Seção I-A Da Redução de Base de Cálculo nas Operações de Importação Realizadas por Remessas Postais ou Expressas (Conv. ICMS 81/23) (Incluído pelo Decreto nº 33.005, de 2023)
 
-**Art. 4º-A** Fica concedida redução da base de cálculo do ICMS nas operações de importações realizadas por remessas postais ou expressas, de forma que a carga tributária seja equivalente a 17% (dezessete por cento), independentemente da classificação tributária do produto importado. (Conv. ICMS 81/23) (Incluído pelo Decreto nº 33.005, de 2023) *Art. 4º-A A partir de 1º de abril de 2025, fica concedida redução da base de cálculo do ICMS nas operações de importações realizadas por remessas postais ou expressas, de forma que a carga tributária seja equivalente a 20% (vinte por cento), independentemente da classificação tributária do produto importado, para as seguintes situações: (Convs. ICMS 81/23 e 135/24) (Redação dada pelo Decreto nº 34.410, de 2025, retificado no DOE nº 15.876, de 22/03/2025)
+~~**Art. 4º-A** Fica concedida redução da base de cálculo do ICMS nas operações de importações realizadas por remessas postais ou expressas, de forma que a carga tributária seja equivalente a 17% (dezessete por cento), independentemente da classificação tributária do produto importado. (Conv. ICMS 81/23) (Incluído pelo Decreto nº 33.005, de 2023)~~ *Art. 4º-A A partir de 1º de abril de 2025, fica concedida redução da base de cálculo do ICMS nas operações de importações realizadas por remessas postais ou expressas, de forma que a carga tributária seja equivalente a 20% (vinte por cento), independentemente da classificação tributária do produto importado, para as seguintes situações: (Convs. ICMS 81/23 e 135/24) (Redação dada pelo Decreto nº 34.410, de 2025, retificado no DOE nº 15.876, de 22/03/2025)
 
 I - produtos sujeitos à alíquota prevista no art. 29, inciso, I, alínea “a”, do Decreto Estadual nº 31.825, de 2022, que estejam submetidos ao adicional do FECOP; e (Incluído pelo Decreto nº 34.410, de 2025)
 
@@ -339,9 +341,9 @@ III - a mercadoria destine-se a integrar o ativo imobilizado da empresa industri
 
 **Parágrafo único.** Nas aquisições, no mercado interno, das mercadorias de que trata o caput deste artigo, quando as mesmas puderem ser importadas com a redução da base de cálculo nele prevista, esta será reduzida em idêntico percentual. (Conv. ICMS 130/94 e 23/95) Seção IV Da Redução de Base de Cálculo em Operações Importação Amparadas pelo Regime Especial Aduaneiro de Admissão Temporária
 
-**Art. 10.** Nas operações de importação amparadas pelo Regime Especial Aduaneiro de Admissão Temporária, previsto na legislação federal específica, de tal forma que a carga tributária seja equivalente à cobrança proporcional dos impostos federais no desembaraço aduaneiro, nos termos da referida legislação. (Conv. ICMS 58/99)
+~~**Art. 10.** Nas operações de importação amparadas pelo Regime Especial Aduaneiro de Admissão Temporária, previsto na legislação federal específica, de tal forma que a carga tributária seja equivalente à cobrança proporcional dos impostos federais no desembaraço aduaneiro, nos termos da referida legislação. (Conv. ICMS 58/99)~~
 
-**Parágrafo único.** O disposto no caput deste artigo não se aplica às operações com mercadorias abrangidas pelo Regime Aduaneiro Especial de Exportação e de Importação de Bens Destinados às Atividades de Pesquisa e de Lavra das Jazidas de Petróleo e de Gás (REPETRO), disciplinado no Capítulo XI do Decreto federal nº 4.543, de 26 de dezembro de 2002. (Conv. ICMS 130/07) (Revogado pelo Decreto nº 34.834, 2025)
+~~**Parágrafo único.** O disposto no caput deste artigo não se aplica às operações com mercadorias abrangidas pelo Regime Aduaneiro Especial de Exportação e de Importação de Bens Destinados às Atividades de Pesquisa e de Lavra das Jazidas de Petróleo e de Gás (REPETRO), disciplinado no Capítulo XI do Decreto federal nº 4.543, de 26 de dezembro de 2002. (Conv. ICMS 130/07)~~ (Revogado pelo Decreto nº 34.834, 2025)
 
 **Art. 10.** Na hipótese de bem importado sob o amparo de Regime Aduaneiro Especial de Admissão Temporária para utilização econômica, será reduzida a base de cálculo do ICMS, de tal forma que a carga tributária seja equivalente àquela cobrança proporcional dos tributos federais. (Conv. ICMS nºs 58/99 e 89/25) (Redação dada pelo Decreto nº 34.834, 2025)
 
@@ -369,11 +371,11 @@ I - classificados nos códigos da NCM-SH relacionados no Anexo 032 deste Decreto
 
 **§ 1º** Não será exigido o estorno do crédito do ICMS, na forma do inciso III do caput do art. 44 deste Decreto, relativo à parcela do imposto correspondente às entradas das mercadorias de que trata o caput deste artigo.
 
-**§ 2º** A redução prevista no caput deste artigo aplica-se somente às operações com os veículos cuja entrada no estabelecimento do adquirente localizado neste Estado decorra de:
+~~**§ 2º** A redução prevista no caput deste artigo aplica-se somente às operações com os veículos cuja entrada no estabelecimento do adquirente localizado neste Estado decorra de:~~
 
 **§ 2º** A redução prevista no caput deste artigo aplica-se somente às operações com os veículos cuja aquisição decorra de: (Redação dada pelo Decreto nº 32.137, de 2022, com vigência a partir de 07/11/2022)
 
-I - operação interestadual tributada a 7% (sete por cento);
+~~I - operação interestadual tributada a 7% (sete por cento);~~
 
 I - operação interestadual: (Redação dada pelo Decreto nº 32.137, de 2022, com vigência a partir de 07/11/2022)
 
@@ -391,9 +393,9 @@ IV - operação interestadual com alíquota de 4% (quatro por cento), com veícu
 
 **§ 4º** O benefício de que trata o inciso II do caput deste artigo, deverá ser observado, inclusive, para fins de compensação de perdas referentes a diferenças decorrentes de eventuais vendas abaixo do valor estipulado ou sugerido para efeito de cálculo do imposto devido por substituição, quando for o caso. Seção II Da Redução de Base de Cálculo em Operações com Máquinas, Aparelhos, Equipamentos Agrícolas ou Industriais
 
-**Art. 12.** Até 30 de abril de 2024, fica reduzida a base de cálculo do ICMS: (Convs. ICMS 52/91 e 178/21)
+~~**Art. 12.** Até 30 de abril de 2024, fica reduzida a base de cálculo do ICMS: (Convs. ICMS 52/91 e 178/21)~~
 
-**Art. 12.** Até 30 de abril de 2026, fica reduzida a base de cálculo do ICMS: (Convs. ICMS 52/91 e 226/23) (Prorrogado pelo Decreto nº 33.328, de 2024)
+~~**Art. 12.** Até 30 de abril de 2026, fica reduzida a base de cálculo do ICMS: (Convs. ICMS 52/91 e 226/23) (Prorrogado pelo Decreto nº 33.328, de 2024)~~
 
 **Art. 12.** Até 31 de dezembro de 2026, fica reduzida a base de cálculo do ICMS: (Convs. ICMS 52/91 e 10/26) (Prorrogado pelo Decreto nº 35.408, de 2026)
 
@@ -421,11 +423,11 @@ I - nas operações de saídas dos Estados das Regiões Sul e Sudeste, exclusive
 
 II - nas demais operações interestaduais, 7,0% (sete por cento). (Convs. ICMS 52/91 e 154/15) Seção III Da Redução de Base de Cálculo em Operações com Veículos Automotores Rodoviários, Máquinas, Aparelhos, Equipamentos Agrícolas ou Industriais
 
-**Art. 13.** Até 30 de abril de 2024, nas operações interestaduais efetuadas por estabelecimento fabricante ou importador das mercadorias relacionadas nos Anexos I, II ou III do Convênio ICMS n.º 133, de 21 de outubro de 2002, em que a receita bruta decorrente da venda dessas mercadorias esteja sujeita ao pagamento das contribuições para o PIS/PASEP e da COFINS, considerando as alíquotas de 1,47% (um inteiro e quarenta e sete centésimos por cento) e 6,79% (seis inteiros e setenta e nove centésimos por cento), respectivamente, nos termos da Lei Federal n.º 10.485, de 3 de julho de 2002, a base de cálculo do ICMS, relativamente à mercadoria: (Convs. ICMS 133/02 e 178/21)
+~~**Art. 13.** Até 30 de abril de 2024, nas operações interestaduais efetuadas por estabelecimento fabricante ou importador das mercadorias relacionadas nos Anexos I, II ou III do Convênio ICMS n.º 133, de 21 de outubro de 2002, em que a receita bruta decorrente da venda dessas mercadorias esteja sujeita ao pagamento das contribuições para o PIS/PASEP e da COFINS, considerando as alíquotas de 1,47% (um inteiro e quarenta e sete centésimos por cento) e 6,79% (seis inteiros e setenta e nove centésimos por cento), respectivamente, nos termos da Lei Federal n.º 10.485, de 3 de julho de 2002, a base de cálculo do ICMS, relativamente à mercadoria: (Convs. ICMS 133/02 e 178/21)~~
 
-**Art. 13.** Até 30 de abril de 2024, nas operações interestaduais efetuadas por estabelecimento fabricante ou importador das mercadorias relacionadas nos Anexos I, II ou III do Convênio ICMS nº 133, de 21 de outubro de 2002, em que a receita bruta decorrente da venda dessas mercadorias esteja sujeita ao pagamento das contribuições para os Programas de Integração Social e de Formação do Patrimônio do Servidor Público (PIS/PASEP) e da Contribuição para o Financiamento da Seguridade Social (COFINS), nos termos do art. 1º da Lei Federal nº 10.485, de 3 de julho de 2002, a base de cálculo do ICMS, relativamente à mercadoria: (Convs. ICMS 133/02, 178/21 e 44/23) (Redação dada pelo Decreto nº 32.691, de 2023)
+~~**Art. 13.** Até 30 de abril de 2024, nas operações interestaduais efetuadas por estabelecimento fabricante ou importador das mercadorias relacionadas nos Anexos I, II ou III do Convênio ICMS nº 133, de 21 de outubro de 2002, em que a receita bruta decorrente da venda dessas mercadorias esteja sujeita ao pagamento das contribuições para os Programas de Integração Social e de Formação do Patrimônio do Servidor Público (PIS/PASEP) e da Contribuição para o Financiamento da Seguridade Social (COFINS), nos termos do art. 1º da Lei Federal nº 10.485, de 3 de julho de 2002, a base de cálculo do ICMS, relativamente à mercadoria: (Convs. ICMS 133/02, 178/21 e 44/23) (Redação dada pelo Decreto nº 32.691, de 2023)~~
 
-**Art. 13.** Até 30 de abril de 2026, nas operações interestaduais efetuadas por estabelecimento fabricante ou importador das mercadorias relacionadas nos Anexos I, II ou III do Convênio ICMS 133, de 21 de outubro de 2002, em que a receita bruta decorrente da venda dessas mercadorias esteja sujeita ao pagamento das contribuições para os Programas de Integração Social e de Formação do Patrimônio do Servidor Público (PIS/PASEP) e da Contribuição para o Financiamento da Seguridade Social (COFINS), nos termos do art. 1º da Lei Federal nº 10.485, de 3 de julho de 2002, a base de cálculo do ICMS, relativamente à mercadoria: (Convs. ICMS 133/02, 226/23 e 44/23) (Prorrogado pelo Decreto nº 33.328, de 2024)
+~~**Art. 13.** Até 30 de abril de 2026, nas operações interestaduais efetuadas por estabelecimento fabricante ou importador das mercadorias relacionadas nos Anexos I, II ou III do Convênio ICMS 133, de 21 de outubro de 2002, em que a receita bruta decorrente da venda dessas mercadorias esteja sujeita ao pagamento das contribuições para os Programas de Integração Social e de Formação do Patrimônio do Servidor Público (PIS/PASEP) e da Contribuição para o Financiamento da Seguridade Social (COFINS), nos termos do art. 1º da Lei Federal nº 10.485, de 3 de julho de 2002, a base de cálculo do ICMS, relativamente à mercadoria: (Convs. ICMS 133/02, 226/23 e 44/23) (Prorrogado pelo Decreto nº 33.328, de 2024)~~
 
 **Art. 13.** Até 31 de dezembro de 2026, nas operações interestaduais efetuadas por estabelecimento fabricante ou importador das mercadorias relacionadas nos Anexos I, II ou III do Convênio ICMS nº 133, de 21 de outubro de 2002, em que a receita bruta decorrente da venda dessas mercadorias esteja sujeita ao pagamento das contribuições para os Programas de Integração Social e de Formação do Patrimônio do Servidor Público – PIS/PASEP e da Contribuição para o Financiamento da Seguridade Social – COFINS, nos termos do art. 1º da Lei Federal nº 10.485, de 3 de julho de 2002, a base de cálculo do ICMS, relativamente à mercadoria: (Convs. ICMS 133/02, 44/23 e 21/26) (Prorrogado pelo Decreto nº 35.408, de 2026)
 
@@ -451,7 +453,7 @@ III - constante no Anexo III do Convênio ICMS 133, de21 de outubro de 2002, obs
 
 a) 0,7129% (sete mil, cento e vinte e nove décimos de milésimo por cento), na hipótese de mercadoria saída das Regiões Sul e Sudeste, exclusive do Estado do Espírito Santo, para as Regiões Norte, Nordeste e Centro-Oeste e o Estado do Espírito Santo;
 
-b) 0,7551% (sete mil, quinhentos e cinquenta e um décimos de milésimo por cento), na hipótese de mercadoria saída das Regiões Norte, Nordeste e Centro-Oeste ou do Estado do Espírito Santo para quaisquer unidades federadas, bem como mercadoria saída das regiões Sul e Sudeste para essas mesmas regiões, exceto para o Estado do Espírito Santo; e (Convs. ICMS 133/02 e 27/11)
+~~b) 0,7551% (sete mil, quinhentos e cinquenta e um décimos de milésimo por cento), na hipótese de mercadoria saída das Regiões Norte, Nordeste e Centro-Oeste ou do Estado do Espírito Santo para quaisquer unidades federadas, bem como mercadoria saída das regiões Sul e Sudeste para essas mesmas regiões, exceto para o Estado do Espírito Santo; e (Convs. ICMS 133/02 e 27/11)~~
 
 b) 0,7551% (sete mil, quinhentos e cinquenta e um décimos de milésimo por cento), na hipótese de mercadoria saída das Regiões Norte, Nordeste e Centro-Oeste ou do Estado do Espírito Santo para quaisquer unidades federadas, bem como mercadoria saída das regiões Sul e Sudeste para essas mesmas regiões, exceto para o Estado do Espírito Santo; e (Convs. ICMS 133/02 e 166/02) (Redação dada pelo Decreto nº 32.691, de 2023)
 
@@ -467,23 +469,23 @@ III - à remessa em que a mercadoria deva retornar ao estabelecimento remetente;
 
 IV - à operação de venda ou faturamento direto ao consumidor final.
 
-**§ 2º** A redução da base de cálculo do ICMS, prevista no caput deste artigo não deverá resultar diminuição da base de cálculo da operação subsequente, quando esta corresponder ao preço de venda a consumidor constante de tabela estabelecida ou sugerida ao público por órgão competente ou sugerida pelo fabricante. (Convs. ICMS 133/02 e 27/11)
+~~**§ 2º** A redução da base de cálculo do ICMS, prevista no caput deste artigo não deverá resultar diminuição da base de cálculo da operação subsequente, quando esta corresponder ao preço de venda a consumidor constante de tabela estabelecida ou sugerida ao público por órgão competente ou sugerida pelo fabricante. (Convs. ICMS 133/02 e 27/11)~~
 
 **§ 2º** A redução da base de cálculo do ICMS, prevista no caput deste artigo não deverá resultar diminuição da base de cálculo da operação subsequente, quando esta corresponder ao preço de venda a consumidor constante de tabela estabelecida ou sugerida ao público por órgão competente ou
 
 sugerida pelo fabricante. (Convs. ICMS 133/02 e 166/02) (Redação dada pelo Decreto nº 32.691, de 2023)
 
-**§ 3º** Nas hipóteses em que a base de cálculo da substituição tributária não corresponder ao preço de venda a consumidor constante de tabela estabelecida ou sugerida ao público por órgão competente ou sugerida pelo fabricante, a margem de valor agregado deverá incidir sobre o valor resultante da aplicação da redução prevista no caput deste artigo. (Convs. ICMS 133/02 e 27/11)
+~~**§ 3º** Nas hipóteses em que a base de cálculo da substituição tributária não corresponder ao preço de venda a consumidor constante de tabela estabelecida ou sugerida ao público por órgão competente ou sugerida pelo fabricante, a margem de valor agregado deverá incidir sobre o valor resultante da aplicação da redução prevista no caput deste artigo. (Convs. ICMS 133/02 e 27/11)~~
 
 **§ 3º** Nas hipóteses em que a base de cálculo da substituição tributária não corresponder ao preço de venda a consumidor constante de tabela estabelecida ou sugerida ao público por órgão competente ou sugerida pelo fabricante, a margem de valor agregado deverá incidir sobre o valor resultante da aplicação da redução prevista no caput deste artigo. (Convs. ICMS 133/02 e 166/02) (Redação dada pelo Decreto nº 32.691, de 2023)
 
-**§ 4º** O documento fiscal que acobertar as operações indicadas no caput deste artigo deverá além das demais indicações previstas na legislação tributária. (Convs. ICMS 133/02 e 27/11)
+~~**§ 4º** O documento fiscal que acobertar as operações indicadas no caput deste artigo deverá além das demais indicações previstas na legislação tributária. (Convs. ICMS 133/02 e 27/11)~~
 
 **§ 4º** O documento fiscal que acobertar as operações indicadas no caput deste artigo deverá além das demais indicações previstas na legislação tributária: (Conv. ICMS 133/02) (Redação dada pelo Decreto nº 32.691, de 2023)
 
 I - conter a identificação das mercadorias pelos respectivos códigos constantes nos Anexos I a III do Convênio ICMS 133, de 21 de outubro de 2002, deste Decreto; e
 
-II - constar no campo ‘Informações Complementares’ a expressão Base de Cálculo reduzida nos termos do Convênio ICMS 133/02. (Convs. ICMS 133/02 e 27/11)
+~~II - constar no campo ‘Informações Complementares’ a expressão Base de Cálculo reduzida nos termos do Convênio ICMS 133/02. (Convs. ICMS 133/02 e 27/11)~~
 
 II - constar no campo “Informações Complementares” a expressão Base de Cálculo reduzida nos termos do Convênio ICMS 133/02. (Conv. ICMS 133/02) (Redação dada pelo Decreto nº 32.691, de 2023)
 
@@ -493,11 +495,11 @@ II - constar no campo “Informações Complementares” a expressão Base de C�
 
 **§ 7º** O disposto neste artigo não confere qualquer direito à restituição ou compensação de importâncias já pagas ou compensadas anteriormente. (Convs. ICMS 133/02 e 44/23) (Incluído pelo Decreto nº 32.691, de 2023) Seção IV Da Redução de Base de Cálculo em Operações com Veículos Automotores, Inclusive Tratores e com Outros Equipamentos, quando Destinados ao Exército Brasileiro
 
-**Art. 14.** Até 30 de abril de 2024, nas operações realizadas pelo estabelecimento industrial fabricante com destino ao Ministério da Defesa e seus órgãos, com as seguintes mercadorias, de forma
+~~**Art. 14.** Até 30 de abril de 2024, nas operações realizadas pelo estabelecimento industrial fabricante com destino ao Ministério da Defesa e seus órgãos, com as seguintes mercadorias, de forma~~
 
-que a carga tributária seja equivalente a 4% (quatro por cento) sobre o valor da operação: (Convs. ICMS 95/12, 20/15 e 178/21)
+~~que a carga tributária seja equivalente a 4% (quatro por cento) sobre o valor da operação: (Convs. ICMS 95/12, 20/15 e 178/21)~~
 
-**Art. 14.** Até 30 de abril de 2026, nas operações realizadas pelo estabelecimento industrial fabricante com destino ao Ministério da Defesa e seus órgãos, com as seguintes mercadorias, de forma que a carga tributária seja equivalente a 4% (quatro por cento) sobre o valor da operação: (Convs. ICMS 95/12, 20/15 e 226/23) (Prorrogado pelo Decreto nº 33.328, de 2024)
+~~**Art. 14.** Até 30 de abril de 2026, nas operações realizadas pelo estabelecimento industrial fabricante com destino ao Ministério da Defesa e seus órgãos, com as seguintes mercadorias, de forma que a carga tributária seja equivalente a 4% (quatro por cento) sobre o valor da operação: (Convs. ICMS 95/12, 20/15 e 226/23) (Prorrogado pelo Decreto nº 33.328, de 2024)~~
 
 **Art. 14.** Até 31 de dezembro de 2026, nas operações realizadas pelo estabelecimento industrial fabricante com destino ao Ministério da Defesa e seus órgãos, com as seguintes mercadorias, de forma que a carga tributária seja equivalente a 4% (quatro por cento) sobre o valor da operação: (Convs. ICMS 95/12, 20/15 e 21/26) (Prorrogado pelo Decreto nº 35.408, de 2026)
 
@@ -561,9 +563,9 @@ I - com isenção ou tributação com alíquota zero pelo Imposto de Importaçã
 
 II - com desoneração das contribuições para os Programas de Integração Social e de Formação do Patrimônio do Servidor Público - PIS/PASEP e da Contribuição para o Financiamento da Seguridade Social – COFINS. (Conv. ICMS 95/12)
 
-**§ 6º** A descrição da mercadoria no Ato do Comando do Ministério da Defesa a que se refere o § 3º deste artigo, não autoriza a extensão do benefício para produtos que não estejam relacionados nos incisos I a VI do caput deste artigo. (Convs. ICMS 95/12 e 144/20)
+~~**§ 6º** A descrição da mercadoria no Ato do Comando do Ministério da Defesa a que se refere o § 3º deste artigo, não autoriza a extensão do benefício para produtos que não estejam relacionados nos incisos I a VI do caput deste artigo. (Convs. ICMS 95/12 e 144/20)~~
 
-**§ 6º** A descrição da mercadoria no Ato do Comando do Ministério da Defesa a que se refere o § 3º deste artigo, não autoriza a extensão do benefício para produtos que não estejam relacionados aos incisos I a X do caput deste artigo, observado o disposto no § 7º deste artigo. (Convs. ICMS 95/12 e 45/23) (Redação dada pelo Decreto nº 32.691, de 2023)
+~~**§ 6º** A descrição da mercadoria no Ato do Comando do Ministério da Defesa a que se refere o § 3º deste artigo, não autoriza a extensão do benefício para produtos que não estejam relacionados aos incisos I a X do caput deste artigo, observado o disposto no § 7º deste artigo. (Convs. ICMS 95/12 e 45/23) (Redação dada pelo Decreto nº 32.691, de 2023)~~
 
 **§ 6º** A partir de 1º de janeiro de 2026, a descrição da mercadoria no Ato do Comando do Ministério da Defesa a que se refere o § 3º não autoriza a extensão do benefício para produtos que não estejam relacionados aos incisos I a XI do caput. (Convs. ICMS 95/12 e 170/25) (Redação dada pelo Decreto nº 35.256, de 2026)
 
@@ -571,11 +573,11 @@ II - com desoneração das contribuições para os Programas de Integração Soc
 
 CAPÍTULO VI DA REDUÇÃO DE BASE DE CÁLCULO EM OPERAÇÕES COM AERONAVES, PEÇAS, ACESSÓRIOS E OUTRAS MERCADORIAS QUE ESPECIFICA
 
-**Art. 15.** Até 30 de abril de 2024, nas operações com os produtos relacionados nos incisos da cláusula primeira do Convênio ICMS n.º 75, de 05 de dezembro de 1991, a base de cálculo do imposto
+~~**Art. 15.** Até 30 de abril de 2024, nas operações com os produtos relacionados nos incisos da cláusula primeira do Convênio ICMS n.º 75, de 05 de dezembro de 1991, a base de cálculo do imposto~~
 
-fica reduzida de forma que a carga tributária aplicada sobre o valor da operação seja equivalente a 4% (quatro por cento). (Convs. ICMS 75/91 e 178/21)
+~~fica reduzida de forma que a carga tributária aplicada sobre o valor da operação seja equivalente a 4% (quatro por cento). (Convs. ICMS 75/91 e 178/21)~~
 
-**Art. 15.** Até 30 de abril de 2026, nas operações com os produtos relacionados nos incisos da cláusula primeira do Convênio ICMS 75, de 5 de dezembro de 1991, a base de cálculo do imposto fica reduzida de forma que a carga tributária aplicada sobre o valor da operação seja equivalente a 4% (quatro por cento). (Convs. ICMS 75/91 e 226/23) (Prorrogado pelo Decreto nº 33.328, de 2024)
+~~**Art. 15.** Até 30 de abril de 2026, nas operações com os produtos relacionados nos incisos da cláusula primeira do Convênio ICMS 75, de 5 de dezembro de 1991, a base de cálculo do imposto fica reduzida de forma que a carga tributária aplicada sobre o valor da operação seja equivalente a 4% (quatro por cento). (Convs. ICMS 75/91 e 226/23) (Prorrogado pelo Decreto nº 33.328, de 2024)~~
 
 **Art. 15.** Até 31 de dezembro de 2026, nas operações com os produtos relacionados nos incisos da cláusula primeira do Convênio ICMS 75/91, de 05 de dezembro de 1991, a base de cálculo do imposto fica reduzida de forma que a carga tributária aplicada sobre o valor da operação seja equivalente a 4% (quatro por cento). (Convs. ICMS 75/91 e 21/26) (Prorrogado pelo Decreto nº 35.408, de 2026)
 
@@ -631,7 +633,7 @@ IV - proprietários ou arrendatários de aeronaves identificados como tais pela 
 
 CAPÍTULO VII DA REDUÇÃO DE BASE DE CÁLCULO NAS OPERAÇÕES COM INSUMOS AGROPECUÁRIOS EM GERAL
 
-**Art. 16.** Até 31 de dezembro de 2025, a base de cálculo do imposto fica reduzida em 60% (sessenta por cento) nas operações interestaduais com: (Convs. ICMS 100/97 e 26/21)
+~~**Art. 16.** Até 31 de dezembro de 2025, a base de cálculo do imposto fica reduzida em 60% (sessenta por cento) nas operações interestaduais com: (Convs. ICMS 100/97 e 26/21)~~
 
 **Art. 16.** Até 31 de dezembro de 2027, a base de cálculo do imposto fica reduzida em 60% (sessenta por cento) nas operações interestaduais com: (Convs. ICMS 100/97 e 79/25) (Prorrogado pelo Decreto nº 34.834, de 2025)
 
@@ -713,7 +715,7 @@ V - ranicultura; e,
 
 VI - sericultura.
 
-**Art. 17.** Até 31 de dezembro de 2025, a base de cálculo do ICMS fica reduzida em 30% (trinta por cento) nas operações interestaduais com os seguintes produtos: (Convs. ICMS 100/97 e 26/21)
+~~**Art. 17.** Até 31 de dezembro de 2025, a base de cálculo do ICMS fica reduzida em 30% (trinta por cento) nas operações interestaduais com os seguintes produtos: (Convs. ICMS 100/97 e 26/21)~~
 
 **Art. 17.** Até 31 de dezembro de 2027, a base de cálculo do ICMS fica reduzida em 30% (trinta por cento) nas operações interestaduais com os seguintes produtos: (Convs. ICMS 100/97 e 79/25) (Prorrogado pelo Decreto nº 34.834, de 2025)
 
@@ -761,15 +763,15 @@ a) com os produtos relacionados no inciso I: 1. interestadual, caso a alíquota 
 
 b) com os produtos relacionados no inciso II: 1. interestadual, caso a alíquota aplicável seja: 1.1. 4% (quatro por cento), a carga tributária será equivalente ao percentual de 3,70% (três inteiros e setenta centésimos por cento); 1.2. 7% (sete por cento), a carga tributária será equivalente ao percentual de 4,23% (quatro inteiros e vinte e três centésimos por cento); 1.3. 12% (doze por cento), a carga tributária será equivalente ao percentual de 5,10% (cinco inteiros e dez centésimos por cento); 2. interna e de importação, a carga tributária será equivalente ao percentual de 3% (três por cento).
 
-**§ 3º** A produção de efeitos relativamente a cada um dos insumos relacionados no caput deste artigo fica condicionada, ao aumento de 35% (trinta e cinco por cento) da produção nacional destinada ao mercado nacional do respectivo segmento econômico até 31 de dezembro de 2025. (Revogado pelo Decreto nº 34.834, de 2025)
+~~**§ 3º** A produção de efeitos relativamente a cada um dos insumos relacionados no caput deste artigo fica condicionada, ao aumento de 35% (trinta e cinco por cento) da produção nacional destinada ao mercado nacional do respectivo segmento econômico até 31 de dezembro de 2025.~~ (Revogado pelo Decreto nº 34.834, de 2025)
 
-**§ 4º** Na hipótese de não ser alcançado o percentual definido no § 3º deste artigo, a carga tributária dos insumos do respectivo segmento econômico retornará ao patamar definido na data da publicação do Convênio ICMS 26/21. (Convs. ICMS 100/97 e 26/21)
+~~**§ 4º** Na hipótese de não ser alcançado o percentual definido no § 3º deste artigo, a carga tributária dos insumos do respectivo segmento econômico retornará ao patamar definido na data da publicação do Convênio ICMS 26/21. (Convs. ICMS 100/97 e 26/21)~~
 
-**§ 5º** O benefício previsto no inciso I do caput deste artigo estende-se:
+~~**§ 5º** O benefício previsto no inciso I do caput deste artigo estende-se:~~
 
-I - às saídas promovidas, entre si, pelos estabelecimentos referidos em suas alíneas;
+~~I - às saídas promovidas, entre si, pelos estabelecimentos referidos em suas alíneas;~~
 
-II - às saídas, a título de retorno, real ou simbólico, da mercadoria remetida para fins de armazenagem. (Convs. ICMS 100/97 e 104/21) (Revogado pelo Decreto nº 34.834, de 2025)
+~~II - às saídas, a título de retorno, real ou simbólico, da mercadoria remetida para fins de armazenagem. (Convs. ICMS 100/97 e 104/21)~~ (Revogado pelo Decreto nº 34.834, de 2025)
 
 CAPÍTULO VIII DA REDUÇÃO DE BASE DE CÁLCULO NAS OPERAÇÕES COM OUTRAS MERCADORIAS Seção I Da Redução de Base de Cálculo nas Operações com Combustíveis
 
@@ -825,7 +827,7 @@ I - pedra britada, toda rocha resultante de processo de cominuição com utiliza
 
 II - pedra de mão, toda rocha gerada a partir de desmonte realizado em jazida caracterizada tecnologicamente para aproveitamento em aplicações diversas na construção civil, tais como pedra baldame, pedra bruta, pedra marroada, rachão, pedra aparelhada, bloco, rocha “tout-venant”, raspagem de pedreira, raspa de pedreira, expurgo de pedreira, pedra de cantaria, macadame, dentre outras denominações. (Convs. ICMS 100/12 e 92/16) Seção III Da Redução de Base de Cálculo em Operações com Pneumáticos
 
-**Art. 23.** Nas operações interestaduais efetuadas por estabelecimento fabricante ou importador com os produtos classificados nas posições 40.11 - PNEUMÁTICOS NOVOS DE BORRACHA e 40.13 - CÂMARAS-DE-AR DE BORRACHA, da TIPI, em que a receita bruta decorrente da venda dessas mercadorias esteja sujeita ao pagamento das contribuições para os Programas de Integração Social e de Formação do Patrimônio do Servidor Público (PIS/PASEP) e da Contribuição para o Financiamento da Seguridade Social (COFINS), nos termos da Lei nº 10.485, de 3 de julho de 2002, a base de cálculo do ICMS fica reduzida do valor resultante da aplicação dos seguintes percentuais: (Conv. ICMS 06/09)
+~~**Art. 23.** Nas operações interestaduais efetuadas por estabelecimento fabricante ou importador com os produtos classificados nas posições 40.11 - PNEUMÁTICOS NOVOS DE BORRACHA e 40.13 - CÂMARAS-DE-AR DE BORRACHA, da TIPI, em que a receita bruta decorrente da venda dessas mercadorias esteja sujeita ao pagamento das contribuições para os Programas de Integração Social e de Formação do Patrimônio do Servidor Público (PIS/PASEP) e da Contribuição para o Financiamento da Seguridade Social (COFINS), nos termos da Lei nº 10.485, de 3 de julho de 2002, a base de cálculo do ICMS fica reduzida do valor resultante da aplicação dos seguintes percentuais: (Conv. ICMS 06/09)~~
 
 **Art. 23.** Até 31 de dezembro de 2026, nas operações interestaduais efetuadas por estabelecimento fabricante ou importador com os produtos classificados nas posições 40.11 – PNEUMÁTICOS NOVOS DE BORRACHA e 40.13 – CÂMARAS-DE-AR DE BORRACHA, da TIPI, em que a receita bruta decorrente da venda dessas mercadorias esteja sujeita ao pagamento das contribuições para os Programas de Integração Social e de Formação do Patrimônio do Servidor Público – PIS/PASEP e da Contribuição para o Financiamento da Seguridade Social – COFINS, nos termos da Lei Federal nº 10.485, de 3 de julho de 2002, a base de cálculo do ICMS fica reduzida do valor resultante da aplicação dos seguintes percentuais: (Convs. ICMS 06/09 e 87/26) (Redação dada pelo Decreto nº 35.865, de 2026)
 
@@ -883,244 +885,244 @@ I - adquiridos diretamente de associações ou cooperativas legalmente constitu�
 
 II - produzidos por associado ou cooperado detentor da carteira do artesão, emitida pelo Programa Estadual do Artesanato – PROART/RN;
 
-III - acobertados por nota fiscal emitida pela cooperativa ou nota fiscal avulsa emitida em nome da associação.
+~~III - acobertados por nota fiscal emitida pela cooperativa ou nota fiscal avulsa emitida em nome da associação.~~
 
-III - acobertados por Nota Fiscal emitida pela cooperativa ou Nota Fiscal Avulsa Eletrônica – NFA-e, emitida por meio da Unidade Virtual de Tributação – UVT em nome da associação.(Redação dada pelo Decreto nº 35.258, de 2026) Seção VII Da Redução de Base de Cálculo com Sal Marinho (Revogada pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
+III - acobertados por Nota Fiscal emitida pela cooperativa ou Nota Fiscal Avulsa Eletrônica – NFA-e, emitida por meio da Unidade Virtual de Tributação – UVT em nome da associação.(Redação dada pelo Decreto nº 35.258, de 2026) ~~Seção VII Da Redução de Base de Cálculo com Sal Marinho~~ (Revogada pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
 
-**Art. 30.** Nas operações e prestações realizadas com sal marinho produzido no Rio Grande do Norte, a base de cálculo do imposto fica reduzida da seguinte forma: (Revogado pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
+~~**Art. 30.** Nas operações e prestações realizadas com sal marinho produzido no Rio Grande do Norte, a base de cálculo do imposto fica reduzida da seguinte forma:~~ (Revogado pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
 
-I - até 31 de março de 2023, nas operações internas destinadas a consumidor final, em 40% (quarenta por cento);
+~~I - até 31 de março de 2023, nas operações internas destinadas a consumidor final, em 40% (quarenta por cento);~~
 
-I - até 31 de março de 2024, nas operações internas destinadas a consumidor final, em 40% (quarenta por cento); (Redação dada pelo Decreto nº 32.497, de 2023, com produção de efeitos a partir de 01/04/2023)
+~~I - até 31 de março de 2024, nas operações internas destinadas a consumidor final, em 40% (quarenta por cento); (Redação dada pelo Decreto nº 32.497, de 2023, com produção de efeitos a partir de 01/04/2023)~~
 
-I - até 31 de dezembro de 2024, nas operações internas destinadas a consumidor final, em 40% (quarenta por cento); (Redação dada pelo Decreto nº 33.456, de 2024)
+~~I - até 31 de dezembro de 2024, nas operações internas destinadas a consumidor final, em 40% (quarenta por cento); (Redação dada pelo Decreto nº 33.456, de 2024)~~
 
-I - até 30 de junho de 2025, nas operações internas destinadas a consumidor final, em 40% (quarenta por cento); (Redação dada pelo Decreto nº 34.281, de 2024)
+~~I - até 30 de junho de 2025, nas operações internas destinadas a consumidor final, em 40% (quarenta por cento); (Redação dada pelo Decreto nº 34.281, de 2024)~~
 
-I - até 31 de julho de 2025, nas operações internas destinadas a consumidor final, em 40% (quarenta por cento); (Redação dada pelo Decreto nº 34.675, de 2025)
+~~I - até 31 de julho de 2025, nas operações internas destinadas a consumidor final, em 40% (quarenta por cento); (Redação dada pelo Decreto nº 34.675, de 2025)~~
 
-I - até 31 de agosto de 2025, nas operações internas destinadas a consumidor final, em 40% (quarenta por cento); (Redação dada pelo Decreto nº 34.768, de 2025, produzindo efeitos a partir de 01/08/2025)
+~~I - até 31 de agosto de 2025, nas operações internas destinadas a consumidor final, em 40% (quarenta por cento); (Redação dada pelo Decreto nº 34.768, de 2025, produzindo efeitos a partir de 01/08/2025)~~
 
-I - até 30 de setembro de 2025, nas operações internas destinadas a consumidor final, em 40% (quarenta por cento); (Redação dada pelo Decreto nº 34.857, de 2025, produzindo efeitos a partir de 01/09/2025)
+~~I - até 30 de setembro de 2025, nas operações internas destinadas a consumidor final, em 40% (quarenta por cento); (Redação dada pelo Decreto nº 34.857, de 2025, produzindo efeitos a partir de 01/09/2025)~~
 
-II - até 31 de março de 2023, nas operações interestaduais em:
+~~II - até 31 de março de 2023, nas operações interestaduais em:~~
 
-a) 50% (cinquenta por cento), quando tratar-se de sal marinho, exceto em relação às mercadorias de que trata a alínea "b", deste inciso;
+~~a) 50% (cinquenta por cento), quando tratar-se de sal marinho, exceto em relação às mercadorias de que trata a alínea "b", deste inciso;~~
 
-b) 20% (vinte por cento), quando tratar-se de sal marinho bruto ou grosso a granel;
+~~b) 20% (vinte por cento), quando tratar-se de sal marinho bruto ou grosso a granel;~~
 
-II - até 31 de março de 2024, nas operações interestaduais em: (Redação dada pelo Decreto nº 32.497, de 2023, com produção de efeitos a partir de 01/04/2023)
+~~II - até 31 de março de 2024, nas operações interestaduais em: (Redação dada pelo Decreto nº 32.497, de 2023, com produção de efeitos a partir de 01/04/2023)~~
 
-a) 50% (cinquenta por cento), quando se tratar de sal marinho, exceto em relação às mercadorias de que trata a alínea "b", deste inciso; (Redação dada pelo Decreto nº 32.497, de 2023, com produção de efeitos a partir de 01/04/2023)
+~~a) 50% (cinquenta por cento), quando se tratar de sal marinho, exceto em relação às mercadorias de que trata a alínea "b", deste inciso; (Redação dada pelo Decreto nº 32.497, de 2023, com produção de efeitos a partir de 01/04/2023)~~
 
-b) 20% (vinte por cento), quando se tratar de sal marinho bruto ou grosso a granel; (Redação dada pelo Decreto nº 32.497, de 2023, com produção de efeitos a partir de 01/04/2023)
+~~b) 20% (vinte por cento), quando se tratar de sal marinho bruto ou grosso a granel; (Redação dada pelo Decreto nº 32.497, de 2023, com produção de efeitos a partir de 01/04/2023)~~
 
-II - até 31 de dezembro de 2024, nas operações interestaduais em: (Redação dada pelo Decreto nº 33.456, de 2024)
+~~II - até 31 de dezembro de 2024, nas operações interestaduais em: (Redação dada pelo Decreto nº 33.456, de 2024)~~
 
-II - até 30 de junho de 2025, nas operações interestaduais em: (Redação dada pelo Decreto nº 34.281, de 2024)
+~~II - até 30 de junho de 2025, nas operações interestaduais em: (Redação dada pelo Decreto nº 34.281, de 2024)~~
 
-II - até 31 de julho de 2025, nas operações interestaduais em: (Redação dada pelo Decreto nº 34.675, de 2025)
+~~II - até 31 de julho de 2025, nas operações interestaduais em: (Redação dada pelo Decreto nº 34.675, de 2025)~~
 
-II - até 31 de agosto de 2025, nas operações interestaduais em: (Redação dada pelo Decreto nº 34.768, de 2025, produzindo efeitos a partir de 01/08/2025)
+~~II - até 31 de agosto de 2025, nas operações interestaduais em: (Redação dada pelo Decreto nº 34.768, de 2025, produzindo efeitos a partir de 01/08/2025)~~
 
-II - até 30 de setembro de 2025, nas operações interestaduais em: (Redação dada pelo Decreto nº 34.857, de 2025, produzindo efeitos a partir de 01/09/2025)
+~~II - até 30 de setembro de 2025, nas operações interestaduais em: (Redação dada pelo Decreto nº 34.857, de 2025, produzindo efeitos a partir de 01/09/2025)~~
 
-a) 50% (cinquenta por cento), quando se tratar de sal marinho, exceto em relação às mercadorias de que trata a alínea "b", deste inciso; (Redação dada pelo Decreto nº 32.497, de 2023, com produção de efeitos a partir de 01/04/2023)
+~~a) 50% (cinquenta por cento), quando se tratar de sal marinho, exceto em relação às mercadorias de que trata a alínea "b", deste inciso; (Redação dada pelo Decreto nº 32.497, de 2023, com produção de efeitos a partir de 01/04/2023)~~
 
-b) 20% (vinte por cento), quando se tratar de sal marinho bruto ou grosso a granel; (Redação dada pelo Decreto nº 32.497, de 2023, com produção de efeitos a partir de 01/04/2023)
+~~b) 20% (vinte por cento), quando se tratar de sal marinho bruto ou grosso a granel; (Redação dada pelo Decreto nº 32.497, de 2023, com produção de efeitos a partir de 01/04/2023)~~
 
-III - até 30 de abril de 2024, nas prestações interestaduais de serviço de transporte, em 50% (cinquenta por cento), vedada a utilização de quaisquer créditos, pelo prestador do serviço, inclusive o crédito presumido. (Conv. ICMS 103/19 e 178/21)
+~~III - até 30 de abril de 2024, nas prestações interestaduais de serviço de transporte, em 50% (cinquenta por cento), vedada a utilização de quaisquer créditos, pelo prestador do serviço, inclusive o crédito presumido. (Conv. ICMS 103/19 e 178/21)~~
 
-III - até 31 de dezembro de 2024, nas prestações interestaduais de serviço de transporte, em 50% (cinquenta por cento), vedada a utilização de quaisquer créditos, pelo prestador do serviço, inclusive o crédito presumido. (Convs. ICMS 103/19 e 226/23) (Redação dada pelo Decreto nº 33.535, de 2024)
+~~III - até 31 de dezembro de 2024, nas prestações interestaduais de serviço de transporte, em 50% (cinquenta por cento), vedada a utilização de quaisquer créditos, pelo prestador do serviço, inclusive o crédito presumido. (Convs. ICMS 103/19 e 226/23) (Redação dada pelo Decreto nº 33.535, de 2024)~~
 
-| III - até 30 de junho de 2025, nas prestações interestaduais de serviço de transporte, em |  |
+| ~~III - até 30 de junho de 2025, nas prestações interestaduais de serviço de transporte, em~~ |  |
 | --- | --- |
-| 50% (cinquenta por cento), vedada a utilização de quaisquer créditos, pelo prestador do serviço, inclusive |  |
-| o crédito presumido. (Convs. ICMS 103/19 e 226/23) | (Redação dada pelo Decreto nº 34.281, de 2024) |
+| ~~50% (cinquenta por cento), vedada a utilização de quaisquer créditos, pelo prestador do serviço, inclusive~~ |  |
+| ~~o crédito presumido. (Convs. ICMS 103/19 e 226/23)~~ | ~~(Redação dada pelo Decreto nº 34.281, de 2024)~~ |
 
-| III - até 31 de dezembro de 2025, nas prestações interestaduais de serviço de transporte, em |  |
+| ~~III - até 31 de dezembro de 2025, nas prestações interestaduais de serviço de transporte, em~~ |  |
 | --- | --- |
-| 50% (cinquenta por cento), vedada a utilização de quaisquer créditos, pelo prestador do serviço, inclusive |  |
-| o crédito presumido. (Convs. ICMS 103/19 e 226/23) | (Redação dada pelo Decreto nº 34.675, de 2025) |
+| ~~50% (cinquenta por cento), vedada a utilização de quaisquer créditos, pelo prestador do serviço, inclusive~~ |  |
+| ~~o crédito presumido. (Convs. ICMS 103/19 e 226/23)~~ | ~~(Redação dada pelo Decreto nº 34.675, de 2025)~~ |
 | (Revogado pelo Decreto nº 34.857, de 2025, |  |
 
 com vigência a partir de 1º de outubro de 2025)
 
-| § 1º Para efeito de cálculo do ICMS devido, deverá ser utilizado o valor da operação |  |  |  |  |  |  |  |
+| ~~§ 1º Para efeito de cálculo do ICMS devido, deverá ser utilizado o valor da operação~~ |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| previsto no art. 10 deste Decreto, que não poderá ser inferior ao valor mínimo de referência fixado em ato |  |  |  |  |  |  |  |
-| do Secretário de Estado da Tributação. |  |  | (Incluído pelo Decreto nº 34.857, de 2025, |  | com vigência |  | a partir |
-| de 1º de outubro de 2025) |  | (Revogado pelo Decreto nº 34.857, de 2025, |  | com vigência a |  | partir de 1º de |  |
+| ~~previsto no art. 10 deste Decreto, que não poderá ser inferior ao valor mínimo de referência fixado em ato~~ |  |  |  |  |  |  |  |
+| ~~do Secretário de Estado da Tributação.~~ |  |  | ~~(Incluído pelo Decreto nº 34.857, de 2025,~~ |  | ~~com vigência~~ |  | ~~a partir~~ |
+| ~~de 1º de outubro de 2025~~) |  | (Revogado pelo Decreto nº 34.857, de 2025, |  | com vigência a |  | partir de 1º de |  |
 | outubro de 2025) |  |  |  |  |  |  |  |
 
-| § 2º Para as saídas na condição CIF, o somatório dos valores do produto e do frete deverá |  |
+| ~~§ 2º Para as saídas na condição CIF, o somatório dos valores do produto e do frete deverá~~ |  |
 | --- | --- |
-| corresponder, no mínimo, à soma dos valores individuais de referência de cada um desses itens, hipótese |  |
-| em que o conhecimento de transporte deverá ser emitido sem destaque do ICMS. | (Revogado pelo Decreto |
+| ~~corresponder, no mínimo, à soma dos valores individuais de referência de cada um desses itens, hipótese~~ |  |
+| ~~em que o conhecimento de transporte deverá ser emitido sem destaque do ICMS.~~ | (Revogado pelo Decreto |
 | nº 34.857, de 2025, |  |
 
 com vigência a partir de 1º de outubro de 2025)
 
-| § 3º O benefício previsto no caput deste artigo é opcional, devendo ser requerido pelos |  |
+| ~~§ 3º O benefício previsto no caput deste artigo é opcional, devendo ser requerido pelos~~ |  |
 | --- | --- |
-| interessados na Unidade Regional de Tributação através da lavratura de termo, declarando a opção, |  |
-| conforme procedimentos disciplinados em ato do Secretário de Estado da Tributação. | (Revogado pelo |
+| ~~interessados na Unidade Regional de Tributação através da lavratura de termo, declarando a opção,~~ |  |
+| ~~conforme procedimentos disciplinados em ato do Secretário de Estado da Tributação.~~ | (Revogado pelo |
 | Decreto nº 34.857, de 2025, |  |
 
 com vigência a partir de 1º de outubro de 2025)
 
-| § 4º O deferimento do pedido de que trata o § 3º fica condicionado a regularidade das |  |  |  |
+| ~~§ 4º O deferimento do pedido de que trata o § 3º fica condicionado a regularidade das~~ |  |  |  |
 | --- | --- | --- | --- |
-| obrigações tributárias principal e acessórias, bem como dos sócios ou titulares, inclusive quanto à Dívida |  |  |  |
-| Ativa do Estado. | (Revogado pelo Decreto nº 34.857, de 2025, | com vigência | a partir de 1º de outubro de |
+| ~~obrigações tributárias principal e acessórias, bem como dos sócios ou titulares, inclusive quanto à Dívida~~ |  |  |  |
+| ~~Ativa do Estado.~~ | (Revogado pelo Decreto nº 34.857, de 2025, | com vigência | a partir de 1º de outubro de |
 | 2025) |  |  |  |
 
-§ 5º Deferido o pedido, o contribuinte deverá proceder ao estorno do saldo credor porventura existente em sua escrita fiscal, no mês de competência em que ingressar nesta sistemática. (Revogado pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
+~~§ 5º Deferido o pedido, o contribuinte deverá proceder ao estorno do saldo credor porventura existente em sua escrita fiscal, no mês de competência em que ingressar nesta sistemática.~~ (Revogado pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025)
 
-| § 6º As transportadoras optantes pelo crédito presumido previsto no art. 17 do Anexo 003 |  |  |  |
+| ~~§ 6º As transportadoras optantes pelo crédito presumido previsto no art. 17 do Anexo 003~~ |  |  |  |
 | --- | --- | --- | --- |
-| deste Decreto, poderão, exclusivamente no transporte de sal marinho, utilizar a redução de base de |  |  |  |
-| cálculo prevista no inciso III do caput deste artigo, vedada a aplicação simultânea dos dois benefícios |  |  |  |
-| para a mesma prestação. | (Revogado pelo Decreto nº 34.857, de 2025, | com vigência a | partir de 1º de |
+| ~~deste Decreto, poderão, exclusivamente no transporte de sal marinho, utilizar a redução de base de~~ |  |  |  |
+| ~~cálculo prevista no inciso III do caput deste artigo, vedada a aplicação simultânea dos dois benefícios~~ |  |  |  |
+| ~~para a mesma prestação.~~ | (Revogado pelo Decreto nº 34.857, de 2025, | com vigência a | partir de 1º de |
 | outubro de 2025) |  |  |  |
 
-| § 7º Ficam dispensadas da formalização da opção de que trata o § 3º deste artigo, as |  |
+| ~~§ 7º Ficam dispensadas da formalização da opção de que trata o § 3º deste artigo, as~~ |  |
 | --- | --- |
-| transportadoras enquadradas na situação prevista no § 6º deste artigo. | (Revogado pelo Decreto nº 34.857, |
+| ~~transportadoras enquadradas na situação prevista no § 6º deste artigo.~~ | (Revogado pelo Decreto nº 34.857, |
 | de 2025, |  |
 
 com vigência a partir de 1º de outubro de 2025)
 
-| § 8º As empresas enquadradas no Simples Nacional poderão optar pela sistemática de que |  |
+| ~~§ 8º As empresas enquadradas no Simples Nacional poderão optar pela sistemática de que~~ |  |
 | --- | --- |
-| trata o inciso III do caput deste artigo, exclusivamente para recolhimento do ICMS devido por |  |
-| substituição tributária, nas prestações de serviço de transporte rodoviário de sal marinho. | (Revogado pelo |
+| ~~trata o inciso III do caput deste artigo, exclusivamente para recolhimento do ICMS devido por~~ |  |
+| ~~substituição tributária, nas prestações de serviço de transporte rodoviário de sal marinho.~~ | (Revogado pelo |
 | Decreto nº 34.857, de 2025, |  |
 
 com vigência a partir de 1º de outubro de 2025)
 
-| Art. 31. O benefício previsto nesta Seção será aplicado em substituição ao regime de |  |
+| ~~Art. 31. O benefício previsto nesta Seção será aplicado em substituição ao regime de~~ |  |
 | --- | --- |
-| tributação normal, ficando vedada a utilização de quaisquer créditos fiscais. | (Revogado pelo Decreto nº |
+| ~~tributação normal, ficando vedada a utilização de quaisquer créditos fiscais.~~ | (Revogado pelo Decreto nº |
 | 34.857, de 2025, |  |
 
 com vigência a partir de 1º de outubro de 2025)
 
-| Parágrafo único. Não se aplica a vedação prevista no caput deste artigo, nas seguintes |  |  |  |  |
+| ~~Parágrafo único. Não se aplica a vedação prevista no caput deste artigo, nas seguintes~~ |  |  |  |  |
 | --- | --- | --- | --- | --- |
-| hipóteses: (Parágrafo Único transformado em § 1º pelo Decreto nº 34.264, de 2024) |  |  |  |  |
-| § 1º Não se aplica a vedação prevista no caput deste artigo, nas seguintes hipóteses: (§ 1º |  |  |  |  |
-| incluído pelo Decreto nº 34.264, de 2024) |  | (Revogado pelo Decreto nº 34.857, de 2025, | com vigência | a |
+| ~~hipóteses:~~ (Parágrafo Único transformado em § 1º pelo Decreto nº 34.264, de 2024) |  |  |  |  |
+| ~~§ 1º Não se aplica a vedação prevista no caput deste artigo, nas seguintes hipóteses: (§ 1º~~ |  |  |  |  |
+| ~~incluído pelo Decreto nº 34.264, de 2024~~) |  | (Revogado pelo Decreto nº 34.857, de 2025, | com vigência | a |
 | partir de 1º de outubro de 2025) |  |  |  |  |
 
-| I - devolução ou retorno de mercadoria, quanto ao valor do imposto debitado por ocasião |  |  |
+| ~~I - devolução ou retorno de mercadoria, quanto ao valor do imposto debitado por ocasião~~ |  |  |
 | --- | --- | --- |
-| da saída da mercadoria, no período em que tiver ocorrido a sua entrada no estabelecimento, bem quanto |  |  |
-| ao ICMS recolhido na forma do inciso III do caput do art. 32, deste Anexo; |  |  |
-| II - às operações realizadas pelas transportadoras que utilizarem o benefício constante no § |  |  |
-| 6º do art. 30, deste Anexo; |  |  |
-| *III - às operações referidas no inciso IV do caput do art. 311, deste Decreto, conforme |  |  |
-| previsto no § 4º do referido artigo. (Retificado no DOE nº 15.290, de 22/10/2022) |  |  |
-| § 2º Para fins do disposto no caput deste artigo, fica vedada ainda a utilização do crédito |  |  |
-| presumido estabelecido no Decreto nº 29.420, de 27 de dezembro de 2019. |  |  |
-|  |  | (Incluído pelo Decreto nº 34.264, |
-| de 2024) | (Revogado pelo Decreto nº 34.857, de 2025, |  |
+| ~~da saída da mercadoria, no período em que tiver ocorrido a sua entrada no estabelecimento, bem quanto~~ |  |  |
+| ~~ao ICMS recolhido na forma do inciso III do caput do art. 32, deste Anexo;~~ |  |  |
+| ~~II - às operações realizadas pelas transportadoras que utilizarem o benefício constante no~~ § |  |  |
+| ~~6º do art. 30, deste Anexo;~~ |  |  |
+| ~~*III - às operações referidas no inciso IV do caput do art. 311, deste Decreto, conforme~~ |  |  |
+| ~~previsto no § 4º do referido artigo. (Retificado no DOE nº 15.290, de 22/10/2022)~~ |  |  |
+| ~~§ 2º Para fins do disposto no caput deste artigo, fica vedada ainda a utilização do crédito~~ |  |  |
+| ~~presumido estabelecido no Decreto nº 29.420, de 27 de dezembro de 2019.~~ |  |  |
+|  |  | ~~(Incluído pelo Decreto nº 34.264,~~ |
+| ~~de 2024~~) | (Revogado pelo Decreto nº 34.857, de 2025, |  |
 
 com vigência a partir de 1º de outubro de 2025)
 
-| Art. 32. O contribuinte beneficiário da sistemática disposta no art. 30 deste Anexo, nas |  |  |  |
+| ~~Art. 32. O contribuinte beneficiário da sistemática disposta no art. 30 deste Anexo, nas~~ |  |  |  |
 | --- | --- | --- | --- |
-| operações interestaduais, deverá: | (Revogado pelo Decreto nº 34.857, de 2025, | com vigência | a partir de 1º |
+| ~~operações interestaduais, deverá:~~ | (Revogado pelo Decreto nº 34.857, de 2025, | com vigência | a partir de 1º |
 | de outubro de 2025) |  |  |  |
 
-I - emitir nota fiscal eletrônica identificando o código estabelecido na Nomenclatura Comum do Mercosul – NCM para os produtos;
+~~I - emitir nota fiscal eletrônica identificando o código estabelecido na Nomenclatura Comum do Mercosul – NCM para os produtos;~~
 
-II - realizar a confirmação de saída de NF-e, por meio eletrônico, disponibilizado na Unidade Virtual de Tributação, no site www.set.rn.gov.br;
+~~II - realizar a confirmação de saída de NF-e, por meio eletrônico, disponibilizado na Unidade Virtual de Tributação, no site www.set.rn.gov.br;~~
 
-III - recolher antecipadamente o ICMS incidente sobre a operação com sal e o ICMS substituto incidente sobre o serviço de transporte de carga quando devido, observado o § 1º deste artigo;
+~~III - recolher antecipadamente o ICMS incidente sobre a operação com sal e o ICMS substituto incidente sobre o serviço de transporte de carga quando devido, observado o § 1º deste artigo;~~
 
-IV - gerar e imprimir o Documento de Autorização de Saída, através da Unidade Virtual de Tributação, no site www.set.rn.gov.br;
+~~IV - gerar e imprimir o Documento de Autorização de Saída, através da Unidade Virtual de Tributação, no site www.set.rn.gov.br;~~
 
-V - na escrituração das operações de entradas, lançar os documentos fiscais na forma prevista no art. 130 deste Decreto e, concluídos os lançamentos, proceder ao estorno de todos os créditos; (Retificado no DOE nº 15.315, de 01/12/2022)
+~~V - na escrituração das operações de entradas, lançar os documentos fiscais na forma prevista no art. 130 deste Decreto e, concluídos os lançamentos, proceder ao estorno de todos os créditos; (Retificado no DOE nº 15.315, de 01/12/2022)~~
 
-VI - emitir o Conhecimento de Transporte Eletrônico (CT-e), conforme o disposto no art. 111 § 11, deste Decreto. (Retificado no DOE nº 15.315, de 01/12/2022)
+~~VI - emitir o Conhecimento de Transporte Eletrônico (CT-e), conforme o disposto no art. 111 § 11, deste Decreto. (Retificado no DOE nº 15.315, de 01/12/2022)~~
 
-VI - emitir o Conhecimento de Transporte Eletrônico (CT-e), conforme o disposto no art. 111, § 11, do Anexo 011 deste Decreto. (Redação dada pelo Decreto nº 33.151, de 2023)
+~~VI - emitir o Conhecimento de Transporte Eletrônico (CT-e), conforme o disposto no art. 111, § 11, do Anexo 011 deste Decreto. (Redação dada pelo Decreto nº 33.151, de 2023)~~
 
-| § 1º Ficará dispensado do recolhimento antecipado de que trata o inciso III do caput deste |  |  |  |
+| ~~§ 1º Ficará dispensado do recolhimento antecipado de que trata o inciso III do caput deste~~ |  |  |  |
 | --- | --- | --- | --- |
-| artigo, os contribuintes credenciados para operações com sal e que estejam adimplentes com suas |  |  |  |
-| obrigações tributárias. | (Revogado pelo Decreto nº 34.857, de 2025, | com vigência | a partir de 1º de outubro |
+| ~~artigo, os contribuintes credenciados para operações com sal e que estejam adimplentes com suas~~ |  |  |  |
+| ~~obrigações tributárias.~~ | (Revogado pelo Decreto nº 34.857, de 2025, | com vigência | a partir de 1º de outubro |
 | de 2025) |  |  |  |
 
-| § 2º O documento previsto no inciso IV do caput deste artigo deverá acompanhar o |  |
+| ~~§ 2º O documento previsto no inciso IV do caput deste artigo deverá acompanhar o~~ |  |
 | --- | --- |
-| trânsito da mercadoria e ser apresentado as autoridades fiscais, quando solicitado. | (Revogado pelo |
+| ~~trânsito da mercadoria e ser apresentado as autoridades fiscais, quando solicitado.~~ | (Revogado pelo |
 | Decreto nº 34.857, de 2025, |  |
 
 com vigência a partir de 1º de outubro de 2025)
 
-| § 3º O CT-e, previsto no inciso VI, do caput deste artigo, deverá conter no campo |  |
+| ~~§ 3º O CT-e, previsto no inciso VI, do caput deste artigo, deverá conter no campo~~ |  |
 | --- | --- |
-| informações complementares a seguinte expressão “CONTRIBUINTE SUBSTITUTO TRIBUTÁRIO |  |
-| OPTANTE PELO BENEFÍCIO PREVISTO NO ART. 30 DO ANEXO 004 DO DECRETO-RN QUE |  |
-| DISCIPLINA O ICMS”. (Retificado no DOE nº 15.315, de 01/12/2022) | (Revogado pelo Decreto nº |
+| ~~informações complementares a seguinte expressão “CONTRIBUINTE SUBSTITUTO TRIBUTÁRIO~~ |  |
+| ~~OPTANTE PELO BENEFÍCIO PREVISTO NO ART. 30 DO ANEXO 004 DO DECRETO-RN QUE~~ |  |
+| ~~DISCIPLINA O ICMS”. (Retificado no DOE nº 15.315, de 01/12/2022)~~ | (Revogado pelo Decreto nº |
 | 34.857, de 2025, |  |
 
 com vigência a partir de 1º de outubro de 2025)
 
-| Art. 33. O contribuinte será excluído do benefício previsto no art. 30 deste Anexo, |  |
+| ~~Art. 33. O contribuinte será excluído do benefício previsto no art. 30 deste Anexo,~~ |  |
 | --- | --- |
-| quando: | (Revogado pelo Decreto nº 34.857, de 2025, |
+| ~~quando:~~ | (Revogado pelo Decreto nº 34.857, de 2025, |
 
 com vigência a partir de 1º de outubro de 2025)
 
-I - requerer o seu cancelamento;
+~~I - requerer o seu cancelamento;~~
 
-II - deixar de recolher o ICMS devido no prazo previsto, por 2 (dois) meses consecutivos após o vencimento do imposto;
+~~II - deixar de recolher o ICMS devido no prazo previsto, por 2 (dois) meses consecutivos após o vencimento do imposto;~~
 
-| III - descumprir, reiteradamente, as obrigações estabelecidas na legislação estadual, |  |  |  |
+| ~~III - descumprir, reiteradamente, as obrigações estabelecidas na legislação estadual,~~ |  |  |  |
 | --- | --- | --- | --- |
-| especialmente as previstas no art. 32 deste Anexo; |  |  |  |
-| IV - tiver débito formalizado em Auto de Infração com trânsito em julgado na esfera |  |  |  |
-| administrativa, não quitado; |  |  |  |
-| V - tiver débito inscrito na Dívida Ativa do Estado. |  |  |  |
-| Parágrafo único. O contribuinte excluído do benefício poderá solicitar seu reingresso, |  |  |  |
-| desde que satisfaça as condições exigidas para enquadramento e tenha sanado as causas que deram |  |  |  |
-| origem à sua exclusão. | (Revogado pelo Decreto nº 34.857, de 2025, | com vigência | a partir de 1º de |
+| ~~especialmente as previstas no art. 32 deste Anexo;~~ |  |  |  |
+| ~~IV - tiver débito formalizado em Auto de Infração com trânsito em julgado na esfera~~ |  |  |  |
+| ~~administrativa, não quitado;~~ |  |  |  |
+| ~~V - tiver débito inscrito na Dívida Ativa do Estado.~~ |  |  |  |
+| ~~Parágrafo único. O contribuinte excluído do benefício poderá solicitar seu reingresso,~~ |  |  |  |
+| ~~desde que satisfaça as condições exigidas para enquadramento e tenha sanado as causas que deram~~ |  |  |  |
+| ~~origem à sua exclusão.~~ | (Revogado pelo Decreto nº 34.857, de 2025, | com vigência | a partir de 1º de |
 | outubro de 2025) |  |  |  |
 
-| Art. 34. Nas operações de remessa de sal marinho realizadas pelos estabelecimentos |  |
+| ~~Art. 34. Nas operações de remessa de sal marinho realizadas pelos estabelecimentos~~ |  |
 | --- | --- |
-| localizados neste Estado, destinadas ao Terminal Portuário da Cia Docas do Rio Grande do Norte |  |
-| (CODERN) e demais instalações flutuantes fundeadas, para fins de armazenamento, poderá ser emitida |  |
-| Nota Fiscal eletrônica – NFe englobando o total do volume diário remetido, com base em Relatório de |  |
-| Cargas contendo as informações relativas à cada remessa, com identificação do remetente, visando o |  |
-| controle de estoque de sal armazenado pertencente à cada empresa. | (Revogado pelo Decreto nº 34.857, de |
+| ~~localizados neste Estado, destinadas ao Terminal Portuário da Cia Docas do Rio Grande do Norte~~ |  |
+| ~~(CODERN) e demais instalações flutuantes fundeadas, para fins de armazenamento, poderá ser emitida~~ |  |
+| ~~Nota Fiscal eletrônica – NFe englobando o total do volume diário remetido, com base em Relatório de~~ |  |
+| ~~Cargas contendo as informações relativas à cada remessa, com identificação do remetente, visando o~~ |  |
+| ~~controle de estoque de sal armazenado pertencente à cada empresa.~~ | (Revogado pelo Decreto nº 34.857, de |
 | 2025, |  |
 
 com vigência a partir de 1º de outubro de 2025)
 
-| Parágrafo único. Na hipótese prevista no caput deste artigo, deverá ser obedecido o regime |  |  |  |  |  |  |
+| ~~Parágrafo único. Na hipótese prevista no caput deste artigo, deverá ser obedecido o regime~~ |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
-| de competência para efeito de emissão das Notas Fiscais Eletrônicas, o que deverá ocorrer até o final do |  |  |  |  |  |  |
-| dia seguinte à remessa dos referidos produtos, devendo os Relatórios de Cargas serem disponibilizados, |  |  |  |  |  |  |
-| em arquivo eletrônico, quando solicitados pelo fisco. |  |  | (Revogado pelo Decreto nº 34.857, de 2025, |  |  | com |
+| ~~de competência para efeito de emissão das Notas Fiscais Eletrônicas, o que deverá ocorrer até o final do~~ |  |  |  |  |  |  |
+| ~~dia seguinte à remessa dos referidos produtos, devendo os Relatórios de Cargas serem disponibilizados,~~ |  |  |  |  |  |  |
+| ~~em arquivo eletrônico, quando solicitados pelo fisco.~~ |  |  | (Revogado pelo Decreto nº 34.857, de 2025, |  |  | com |
 | vigência a partir de 1º de outubro de 2025) |  |  |  |  |  |  |
 | Seção VIII |  |  |  |  |  |  |
 | Da Redução de Base de Cálculo nas Prestações de Serviço de Transporte de Sal Marinho (Conv. |  |  |  |  |  |  |
 | ICMS nº 103/19) |  |  |  |  |  |  |
 |  | (Incluída pelo Decreto nº 34.857, de 2025, com vigência a partir de 1º de outubro de 2025) |  |  |  |  |  |
-| Art. 34-A. Até 31 de dezembro de 2025, nas prestações interestaduais de serviço de |  |  |  |  |  |  |
-| transporte, a base de cálculo será reduzida em 50% (cinquenta por cento), vedada a utilização de |  |  |  |  |  |  |
-| quaisquer créditos, pelo prestador do serviço, inclusive o crédito presumido. (Convs. ICMS 103/19 e |  |  |  |  |  |  |
-| 226/23) | (Incluído pelo Decreto nº 34.857, de 2025, | com vigência |  | a partir de 1º de outubro de 2025) |  |  |
+| ~~Art. 34-A. Até 31 de dezembro de 2025, nas prestações interestaduais de serviço de~~ |  |  |  |  |  |  |
+| ~~transporte, a base de cálculo será reduzida em 50% (cinquenta por cento), vedada a utilização de~~ |  |  |  |  |  |  |
+| ~~quaisquer créditos, pelo prestador do serviço, inclusive o crédito presumido. (Convs. ICMS 103/19 e~~ |  |  |  |  |  |  |
+| ~~226/23~~) | ~~(Incluído pelo Decreto nº 34.857, de 2025,~~ | ~~com vigência~~ |  | ~~a partir de 1º de outubro de 2025~~) |  |  |
 
-| Art. 34-A. Até 30 de abril de 2026, nas prestações interestaduais de serviço de transporte |  |
+| ~~Art. 34-A. Até 30 de abril de 2026, nas prestações interestaduais de serviço de transporte~~ |  |
 | --- | --- |
-| de sal marinho, a base de cálculo será reduzida em 50% (cinquenta por cento), vedada a utilização de |  |
-| quaisquer créditos, pelo prestador do serviço, inclusive o crédito presumido. (Convs. ICMS 103/19 e |  |
-| 226/23) | (Redação dada pelo Decreto nº 35.208, de 2025) |
+| ~~de sal marinho, a base de cálculo será reduzida em 50% (cinquenta por cento), vedada a utilização de~~ |  |
+| ~~quaisquer créditos, pelo prestador do serviço, inclusive o crédito presumido. (Convs. ICMS 103/19 e~~ |  |
+| ~~226/23~~) | ~~(Redação dada pelo Decreto nº 35.208, de 2025)~~ |
 
 Art. 34-A. Até 31 de dezembro de 2026, nas prestações interestaduais de serviço de transporte de sal marinho, a base de cálculo será reduzida em 50% (cinquenta por cento), vedada a utilização de quaisquer créditos, pelo prestador do serviço, inclusive o crédito presumido. (Convs. ICMS 103/19 e 21/26) (Prorrogado pelo Decreto nº 35.408, de 2026)
 
@@ -1160,11 +1162,11 @@ IV - tiver débito inscrito na Dívida Ativa do Estado.
 
 CAPÍTULO IX DA REDUÇÃO DE BASE DE CÁLCULO NAS OPERAÇÕES DE IMPORTAÇÕES DO PARAGUAI EFETUADAS POR CONTRIBUINTE OPTANTE PELO SIMPLES NACIONAL
 
-**Art. 35.** Até 30 de abril de 2024, a base de cálculo do imposto fica reduzida, de forma que o ICMS devido seja equivalente a 7% (sete por cento) nas operações de importação de bens e mercadorias provenientes do Paraguai por via terrestre, realizado em Recinto Alfandegado da Delegacia da Receita Federal do Brasil em Foz do Iguaçu/PR, por microempresas optantes pelo SIMPLES NACIONAL,
+~~**Art. 35.** Até 30 de abril de 2024, a base de cálculo do imposto fica reduzida, de forma que o ICMS devido seja equivalente a 7% (sete por cento) nas operações de importação de bens e mercadorias provenientes do Paraguai por via terrestre, realizado em Recinto Alfandegado da Delegacia da Receita Federal do Brasil em Foz do Iguaçu/PR, por microempresas optantes pelo SIMPLES NACIONAL,~~
 
-previamente habilitadas a operar no Regime de Tributação Unificada (RTU), instituída pela Lei Federal n.º 11.898, de 8 de janeiro de 2009. (Convs. ICMS 61/12 e 178/21)
+~~previamente habilitadas a operar no Regime de Tributação Unificada (RTU), instituída pela Lei Federal n.º 11.898, de 8 de janeiro de 2009. (Convs. ICMS 61/12 e 178/21)~~
 
-**Art. 35.** Até 30 de abril de 2026, a base de cálculo do imposto fica reduzida, de forma que o ICMS devido seja equivalente a 7% (sete por cento) nas operações de importação de bens e mercadorias provenientes do Paraguai por via terrestre, realizado em Recinto Alfandegado da Delegacia da Receita Federal do Brasil em Foz do Iguaçu/PR, por microempresas optantes pelo Simples Nacional, previamente habilitadas a operar no Regime de Tributação Unificada (RTU), instituída pela Lei Federal nº 11.898, de 8 de janeiro de 2009. (Convs. ICMS 61/12 e 226/23) (Prorrogado pelo Decreto nº 33.328, de 2024)
+~~**Art. 35.** Até 30 de abril de 2026, a base de cálculo do imposto fica reduzida, de forma que o ICMS devido seja equivalente a 7% (sete por cento) nas operações de importação de bens e mercadorias provenientes do Paraguai por via terrestre, realizado em Recinto Alfandegado da Delegacia da Receita Federal do Brasil em Foz do Iguaçu/PR, por microempresas optantes pelo Simples Nacional, previamente habilitadas a operar no Regime de Tributação Unificada (RTU), instituída pela Lei Federal nº 11.898, de 8 de janeiro de 2009. (Convs. ICMS 61/12 e 226/23) (Prorrogado pelo Decreto nº 33.328, de 2024)~~
 
 **Art. 35.** Até 31 de dezembro de 2026, a base de cálculo do imposto fica reduzida, de forma que o ICMS devido seja equivalente a 7% (sete por cento) nas operações de importação de bens e mercadorias provenientes do Paraguai por via terrestre, realizado em Recinto Alfandegado da Delegacia da Receita Federal do Brasil em Foz do Iguaçu/PR, por microempresas optantes pelo SIMPLES NACIONAL, previamente habilitadas a operar no Regime de Tributação Unificada – RTU, instituída pela Lei Federal nº 11.898, de 8 de janeiro de 2009. (Convs. ICMS 61/12 e 21/26) (Prorrogado pelo Decreto nº 35.408, de 2026)
 
@@ -1188,17 +1190,17 @@ CAPÍTULO X DA REDUÇÃO DE BASE DE CÁLCULO NAS PRESTAÇÕES DE SERVIÇO DE TRA
 
 **§ 2º** Quando o serviço for contratado por valor inferior ao valor mínimo de referência fixado em ato do Secretário de Estado da Tributação, considerar-se-á, para efeitos de cálculo do imposto, o valor constante na pauta fiscal, que já contempla a redução de base de cálculo prevista neste artigo.
 
-**Art. 37.** Até 30 de abril de 2024, nas prestações interestaduais de serviço de transporte de sal marinho, a base de cálculo do imposto fica reduzida em 50% (cinquenta por cento), vedada a
+~~**Art. 37.** Até 30 de abril de 2024, nas prestações interestaduais de serviço de transporte de sal marinho, a base de cálculo do imposto fica reduzida em 50% (cinquenta por cento), vedada a~~
 
-utilização de quaisquer créditos, pelo prestador do serviço, inclusive o crédito presumido. (Conv. ICMS 103/19 e 178/21) (Revogado pelo Decreto nº 32.720, de 2023)
+~~utilização de quaisquer créditos, pelo prestador do serviço, inclusive o crédito presumido. (Conv. ICMS 103/19 e 178/21)~~ (Revogado pelo Decreto nº 32.720, de 2023)
 
-**Parágrafo único.** Quando o serviço for contratado por valor inferior ao valor mínimo de referência fixado em ato do Secretário de Estado da Tributação, considerar-se-á, para efeitos de cálculo do imposto, o valor constante na pauta fiscal, que já contempla a redução de base de cálculo prevista neste artigo. (Revogado pelo Decreto nº 32.720, de 2023)
+~~**Parágrafo único.** Quando o serviço for contratado por valor inferior ao valor mínimo de referência fixado em ato do Secretário de Estado da Tributação, considerar-se-á, para efeitos de cálculo do imposto, o valor constante na pauta fiscal, que já contempla a redução de base de cálculo prevista neste artigo.~~ (Revogado pelo Decreto nº 32.720, de 2023)
 
-**Art. 38.** De 1º de abril de 2021 até 30 de abril de 2024, nas prestações de serviços de transportes intermunicipal de pessoas, passageiros ou não, a base de cálculo do imposto fica reduzida em 80% (oitenta por cento). (Conv. ICMS 218/19, 24/21 e 178/21)
+~~**Art. 38.** De 1º de abril de 2021 até 30 de abril de 2024, nas prestações de serviços de transportes intermunicipal de pessoas, passageiros ou não, a base de cálculo do imposto fica reduzida em 80% (oitenta por cento). (Conv. ICMS 218/19, 24/21 e 178/21)~~
 
-**Art. 38.** De 1º de abril de 2021 até 30 de abril de 2026, nas prestações de serviços de transportes intermunicipal de pessoas, passageiros ou não, a base de cálculo do imposto fica reduzida em 80% (oitenta por cento). (Convs. ICMS 218/19, 24/21 e 226/23) (Prorrogado pelo Decreto nº 33.328, de 2024)
+~~**Art. 38.** De 1º de abril de 2021 até 30 de abril de 2026, nas prestações de serviços de transportes intermunicipal de pessoas, passageiros ou não, a base de cálculo do imposto fica reduzida em 80% (oitenta por cento). (Convs. ICMS 218/19, 24/21 e 226/23)~~ (Prorrogado pelo Decreto nº 33.328, de 2024)
 
-**Art. 38.** De 1º de dezembro de 2025 até 30 de abril de 2026, nas prestações de serviços de transportes intermunicipal de pessoas, passageiros ou não, a base de cálculo do imposto fica reduzida em 100% (cem por cento). (Convs. ICMS 19/24 e 138/24) (Redação dada pelo Decreto nº 35.088, de 2025)
+~~**Art. 38.** De 1º de dezembro de 2025 até 30 de abril de 2026, nas prestações de serviços de transportes intermunicipal de pessoas, passageiros ou não, a base de cálculo do imposto fica reduzida em 100% (cem por cento). (Convs. ICMS 19/24 e 138/24) (Redação dada pelo Decreto nº 35.088, de 2025)~~
 
 **Art. 38.** De 1º de dezembro de 2025 até 31 de dezembro de 2026, nas prestações de serviços de transportes intermunicipal de pessoas, passageiros ou não, a base de cálculo do imposto fica reduzida em 100% (cem por cento). (Convs. ICMS 19/24, 138/24 e 21/26) (Prorrogado pelo Decreto nº 35.408, de 2026)
 
@@ -1322,19 +1324,19 @@ CAPÍTULO XII DA REDUÇÃO DE BASE DE CÁLCULO NAS DEMAIS HIPÓTESES
 
 **Art. 43.** Nas operações internas com sucatas de papel, vidro e plásticos, destinadas a estabelecimento industrial, que tenham como objetivo a reciclagem, de forma que a carga tributária seja equivalente à aplicação do percentual de 1% (um por cento) sobre o valor da operação, vedada a utilização de quaisquer créditos fiscais relacionados com as operações de que tratam os referidos produtos. (Convs. ICMS 7/13 e 100/19)
 
-**Art. 44.** Até 31 de dezembro de 2021, nas operações e prestações internas destinadas à construção e instalação de estabelecimento comercial do tipo Shopping Center, neste Estado, de forma que a carga tributária aplicável seja equivalente a 12% (doze por cento), observado o seguinte: (Conv. ICMS 183/19)
+~~**Art. 44.** Até 31 de dezembro de 2021, nas operações e prestações internas destinadas à construção e instalação de estabelecimento comercial do tipo Shopping Center, neste Estado, de forma que a carga tributária aplicável seja equivalente a 12% (doze por cento), observado o seguinte: (Conv. ICMS 183/19)~~
 
-**Art. 44.** De 29 de dezembro de 2022 até 31 de dezembro de 2024, nas operações e prestações internas destinadas à construção e instalação de estabelecimento comercial do tipo Shopping
+~~**Art. 44.** De 29 de dezembro de 2022 até 31 de dezembro de 2024, nas operações e prestações internas destinadas à construção e instalação de estabelecimento comercial do tipo Shopping~~
 
-Center, neste Estado, de forma que a carga tributária aplicável seja equivalente a 12% (doze por cento), observado o seguinte: (Convs. ICMS 183/19 e 192/22) (Redação dada pelo Decreto nº 32.394, de 2023)
+~~Center, neste Estado, de forma que a carga tributária aplicável seja equivalente a 12% (doze por cento), observado o seguinte: (Convs. ICMS 183/19 e 192/22) (Redação dada pelo Decreto nº 32.394, de 2023)~~
 
-**Art. 44.** De 29 de dezembro de 2022 até 30 de abril de 2026, nas operações e prestações internas destinadas à construção e instalação de estabelecimento comercial do tipo Shopping Center, neste Estado, de forma que a carga tributária aplicável seja equivalente a 12% (doze por cento), observado o seguinte: (Convs. ICMS nºs 183/19 e 204/23) (Redação dada pelo Decreto nº 33.293, de 2023)
+~~**Art. 44.** De 29 de dezembro de 2022 até 30 de abril de 2026, nas operações e prestações internas destinadas à construção e instalação de estabelecimento comercial do tipo Shopping Center, neste Estado, de forma que a carga tributária aplicável seja equivalente a 12% (doze por cento), observado o seguinte: (Convs. ICMS nºs 183/19 e 204/23) (Redação dada pelo Decreto nº 33.293, de 2023)~~
 
 **Art. 44.** De 29 de dezembro de 2022 até 31 de dezembro de 2026, nas operações e prestações internas destinadas à construção e instalação de estabelecimento comercial do tipo Shopping Center neste Estado, de forma que a carga tributária aplicável seja equivalente a 12% (doze por cento), observado o seguinte: (Convs. ICMS 183/19 e 21/26) (Prorrogado pelo Decreto nº 35.408, de 2026)
 
-**§ 1º** Considera-se fase de implantação do empreendimento referido no caput deste artigo, o período compreendido entre o início da obra e os 24 (vinte e quatro) meses subsequentes ou seu término, o que ocorrer primeiro.
+~~**§ 1º** Considera-se fase de implantação do empreendimento referido no caput deste artigo, o período compreendido entre o início da obra e os 24 (vinte e quatro) meses subsequentes ou seu término, o que ocorrer primeiro.~~
 
-**§ 1º** Considera-se fase de implantação do empreendimento referido no caput deste artigo, o período compreendido entre o início da obra e os 36 (trinta e seis) meses subsequentes ou seu término, o que ocorrer primeiro. (Convs. ICMS nºs 183/19 e 204/23) (Redação dada pelo Decreto nº 33.293, de 2023)
+~~**§ 1º** Considera-se fase de implantação do empreendimento referido no caput deste artigo, o período compreendido entre o início da obra e os 36 (trinta e seis) meses subsequentes ou seu término, o que ocorrer primeiro. (Convs. ICMS nºs 183/19 e 204/23) (Redação dada pelo Decreto nº 33.293, de 2023)~~
 
 **§ 1º** Considera-se fase de implantação do empreendimento referido no caput o período compreendido entre o início da obra e os quarenta e oito meses subsequentes ou seu término, o que ocorrer primeiro. (Convs. ICMS 183/19 e 50/25) (Redação dada pelo Decreto nº 34.586, de 2025)
 

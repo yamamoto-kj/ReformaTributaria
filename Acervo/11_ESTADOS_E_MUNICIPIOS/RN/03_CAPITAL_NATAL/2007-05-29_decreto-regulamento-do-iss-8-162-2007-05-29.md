@@ -20,13 +20,15 @@ palavras_chave:
 
 # Decreto (Regulamento do ISS) nº 8.162, de 2007-05-29 (natal-rn)
 
+> **Texto riscado.** O que o PDF original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 27/12/2026 comparando com o PDF.
+
 REGULAMENTO DO IMPOSTO SOBRE SERVIÇOS – NATAL/RN Instituído pelo Decreto Nº 8.162 de 29/05/2007, publicado no DOM nº 1.155 de 31/05/2007 – Edição extra, alterado pelo Decreto nº 8.195 de 28/06/2007, publicado no DOM nº 1.173 de 29/06/2007, alterado pelo Decreto n° 8.511, de 19/08/2008, Publicado no DOM nº 1.414 de 20/08/2008, alterado pelo Decreto nº. 8.596, de 27/11/2008, Publicado no DOM nº 1.478 de 09/12/2008, alterado pelo Decreto nº 8.683 de 26/03/2009, Publicado no DOM nº 1.546 de 27/03/2009 (vigência a partir de 01.04.2009), alterado pelo Decreto nº 9.116 de 24/06/2010, Publicado no DOM nº 1.826 de 02/07/2010, alterado pelo Decreto nº 9.152 de 28/07/2010, Publicado no DOM nº 1.842 de 29/07/2010, alterado pelo Decreto nº 9.315 de 14/02/2011, Publicado no DOM nº 1.973 de 15/02/2011, alterado pelo Decreto nº 9.411 de 14/06/2011, Publicado no DOM nº 2.054 de 15/06/2011, alterado pelo Decreto nº 9.629 de 29/02/2012, Publicado no DOM nº 2.225 de 01/03/2012, alterado pelo Decreto nº 9.759 de 30/07/2012, Publicado no DOM nº 2325 de 31/07/2012, alterado pelo Decreto nº 10.725 de 24/06/2015, Publicado no DOM nº 3056 de 25/06/2015. (vigência a partir de 01/07/2015), alterado pelo Decreto nº 10.901 de 01/12/2015, Publicado no DOM nº 3172 de 02/12/2015 (vigência a partir de 01/01/2016), alterado pelo Decreto nº 11.021 de 02/06/2016, Publicado no DOM nº 3305 de 03/06/2016 (Efeitos a partir de 01/08/2016), alterado pelo Decreto nº 11.176 de 29/12/2016, Publicado no DOM nº 3452 de 30/12/2016, alterado pelo Decreto nº 11.187 de 31/01/2017, Publicado no DOM nº 3478 de 01/02/2017, alterado pelo Decreto nº 11.214 de 31/03/2017, Publicado no DOM nº 3519 de 03/04/2017, alterado pelo Decreto 11.457 de 30/01/2018, Publicado no DOM nº 3734 de 01/02/2018 e alterado pelo Decreto N.º 11.586 de 19/09/2018, Publicado no DOM nº de 20/09/2018.
 
 CAPÍTULO I Das Disposições Básicas
 
 SEÇÃO I Do Fato Gerador
 
-**Art.1º.** Constitui fato gerador do ISS – Imposto Sobre Serviços a prestação de serviços, por pessoa física ou jurídica, com ou sem estabelecimento fixo, ainda que esses serviços não se constituam como atividade preponderante do prestador e, especialmente, a prestação dos seguintes serviços: 1 – Serviços de informática e congêneres. 1.01 – Análise e desenvolvimento de sistemas. 1.02 – Programação. 1.03 – Processamento de dados e congêneres. 1.03 - Processamento, armazenamento ou hospedagem de dados, textos, imagens, vídeos, páginas eletrônicas, aplicativos e sistemas de informação, entre outros formatos, e congêneres. (Redação dada pelo Decreto Nº 11.457 de 30/01/2018) 1.04 – Elaboração de programas de computadores, inclusive de jogos eletrônicos. 1.04 - Elaboração de programas de computadores, inclusive de jogos eletrônicos, independentemente da arquitetura construtiva da máquina em que o programa será executado, incluindo tablets, smartphones e congêneres. (Redação dada pelo Decreto Nº 11.457 de 30/01/2018) 1.05 – Licenciamento ou cessão de direito de uso de programas de computação. 1.06 – Assessoria e consultoria em informática. 1.07 – Suporte técnico em informática, inclusive instalação, configuração e manutenção de programas de computação e bancos de dados. 1.08 – Planejamento, confecção, manutenção e atualização de páginas eletrônicas. 1.09 – Disponibilização, sem cessão definitiva, de conteúdos de áudio, vídeo, imagem e texto por meio da internet,
+**Art.1º.** Constitui fato gerador do ISS – Imposto Sobre Serviços a prestação de serviços, por pessoa física ou jurídica, com ou sem estabelecimento fixo, ainda que esses serviços não se constituam como atividade preponderante do prestador e, especialmente, a prestação dos seguintes serviços: 1 – Serviços de informática e congêneres. 1.01 – Análise e desenvolvimento de sistemas. 1.02 – Programação. ~~1.03 – Processamento de dados e congêneres.~~ 1.03 - Processamento, armazenamento ou hospedagem de dados, textos, imagens, vídeos, páginas eletrônicas, aplicativos e sistemas de informação, entre outros formatos, e congêneres. (Redação dada pelo Decreto Nº 11.457 de 30/01/2018) ~~1.04 – Elaboração de programas de computadores, inclusive de jogos eletrônicos.~~ 1.04 - Elaboração de programas de computadores, inclusive de jogos eletrônicos, independentemente da arquitetura construtiva da máquina em que o programa será executado, incluindo tablets, smartphones e congêneres. (Redação dada pelo Decreto Nº 11.457 de 30/01/2018) 1.05 – Licenciamento ou cessão de direito de uso de programas de computação. 1.06 – Assessoria e consultoria em informática. 1.07 – Suporte técnico em informática, inclusive instalação, configuração e manutenção de programas de computação e bancos de dados. 1.08 – Planejamento, confecção, manutenção e atualização de páginas eletrônicas. 1.09 – Disponibilização, sem cessão definitiva, de conteúdos de áudio, vídeo, imagem e texto por meio da internet,
 
 respeitada a imunidade de livros, jornais e periódicos (exceto a distribuição de conteúdos pelas prestadoras de Serviço de Acesso Condicionado, de que trata a Lei no 12.485, de 12 de setembro de 2011, sujeita ao ICMS). (Incluído pelo Decreto Nº 11.457 de 30/01/2018) 2 – Serviços de pesquisas e desenvolvimento de qualquer natureza. 2.01 – Serviços de pesquisas e desenvolvimento de qualquer natureza. 3 – Serviços prestados mediante locação, cessão de direito de uso e congêneres. 3.01 – Cessão de direito de uso de marcas e de sinais de propaganda. 3.02 – Exploração de salões de festas, centro de convenções, escritórios virtuais, stands, quadras esportivas, estádios, ginásios, auditórios, casas de espetáculos, parques de diversões, canchas e congêneres, para realização de eventos ou negócios de qualquer natureza. 3.03 – Locação, sublocação, arrendamento, direito de passagem ou permissão de uso, compartilhado ou não, de ferrovia, rodovia, postes, cabos, dutos e condutos de qualquer natureza. 3.04 – Cessão de andaimes, palcos, coberturas e outras estruturas de uso temporário. 4 – Serviços de saúde, assistência médica e congêneres. 4.01 – Medicina e biomedicina. 4.02 – Análises clínicas, patologia, eletricidade médica, radioterapia, quimioterapia, ultra-sonografia, ressonância magnética, radiologia, tomografia e congêneres. 4.03 – Hospitais, clínicas, laboratórios, sanatórios, manicômios, casas de saúde, prontos-socorros, ambulatórios e congêneres. 4.04 – Instrumentação cirúrgica. 4.05 – Acupuntura. 4.06 – Enfermagem, inclusive serviços auxiliares. 4.07 – Serviços farmacêuticos. 4.08 – Terapia ocupacional, fisioterapia e fonoaudiologia. 4.9 – Terapias de qualquer espécie destinadas ao tratamento físico, orgânico e mental. 4.10 – Nutrição. 4.11 – Obstetrícia. 4.12 – Odontologia. 4.13 – Ortóptica. 4.14 – Próteses sob encomenda. 4.15 – Psicanálise. 4.16 – Psicologia. 4.17 – Casas de repouso e de recuperação, creches, asilos e congêneres. 4.18 – Inseminação artificial, fertilização in vitro e congêneres.
 
@@ -34,13 +36,13 @@ respeitada a imunidade de livros, jornais e periódicos (exceto a distribuição
 
 7.04 – Demolição. 7.05 – Reparação, conservação e reforma de edifícios, estradas, pontes, portos e congêneres (exceto o fornecimento de mercadorias produzidas pelo prestador dos serviços, fora do local da prestação dos serviços, que fica sujeito ao ICMS). 7.06 – Colocação e instalação de tapetes, carpetes, assoalhos, cortinas, revestimentos de parede, vidros, divisórias, placas de gesso e congêneres, com material fornecido pelo tomador do serviço. 7.07 – Recuperação, raspagem, polimento e lustração de pisos e congêneres. 7.08 – Calafetação. 7.9 – Varrição, coleta, remoção, incineração, tratamento, reciclagem, separação e destinação final de lixo, rejeitos e outros resíduos quaisquer. 7.10 – Limpeza, manutenção e conservação de vias e logradouros públicos, imóveis, chaminés, piscinas, parques, jardins e congêneres. 7.11 – Decoração e jardinagem, inclusive corte e poda de árvores. 7.12 – Controle e tratamento de efluentes de qualquer natureza e de agentes físicos, químicos e biológicos. 7.13 – Dedetização, desinfecção, desinsetização, imunização, higienização, desratização, pulverização e congêneres. 7.14 – Florestamento, reflorestamento, semeadura, adubação e congêneres. 7.15 – Escoramento, contenção de encostas e serviços congêneres. 7.16 – Florestamento, reflorestamento, semeadura, adubação, reparação de solo, plantio, silagem, colheita, corte e descascamento de árvores, silvicultura, exploração florestal e dos serviços congêneres indissociáveis da formação, manutenção e colheita de florestas, para quaisquer fins e por quaisquer meios. (Redação dada pelo Decreto Nº 11.457 de 30/01/2018) 7.17 – Acompanhamento e fiscalização da execução de obras de engenharia, arquitetura e urbanismo. 7.18 – Aerofotogrametria (inclusive interpretação), cartografia, mapeamento, levantamentos topográficos, batimétricos, geográficos, geodésicos, geológicos, geofísicos e congêneres. 7.19 – Pesquisa, perfuração, cimentação, mergulho, perfilagem, concretação, testemunhagem, pescaria, estimulação e outros serviços relacionados com a exploração e explotação de petróleo, gás natural e de outros recursos minerais. 7.20 – Nucleação e bombardeamento de nuvens e congêneres. 8 – Serviços de educação, ensino, orientação pedagógica e educacional, instrução, treinamento e avaliação pessoal de qualquer grau ou natureza. 8.01 – Ensino regular pré-escolar, fundamental, médio e superior. 8.02 – Instrução, treinamento, orientação pedagógica e educacional, avaliação de conhecimentos de qualquer natureza. 9 – Serviços relativos à hospedagem, turismo, viagens e congêneres. 9.01 – Hospedagem de qualquer natureza em hotéis, apart-service condominiais, flat, aparthotéis, hotéis residência, residence-service, suite service, hotelaria marítima, motéis, pensões e congêneres; ocupação por temporada com fornecimento de serviço (o valor da alimentação e gorjeta, quando incluído no preço da diária, fica sujeito ao Imposto Sobre Serviços).
 
-9.02 – Agenciamento, organização, promoção, intermediação e execução de programas de turismo, passeios, viagens, excursões, hospedagens e congêneres. 9.03 – Guias de turismo. 10 – Serviços de intermediação e congêneres. 10.01 – Agenciamento, corretagem ou intermediação de câmbio, de seguros, de cartões de crédito, de planos de saúde e de planos de previdência privada. 10.02 – Agenciamento, corretagem ou intermediação de títulos em geral, valores mobiliários e contratos quaisquer. 10.03 – Agenciamento, corretagem ou intermediação de direitos de propriedade industrial, artística ou literária. 10.04 – Agenciamento, corretagem ou intermediação de contratos de arrendamento mercantil (leasing), de franquia (franchising) e de faturização (factoring). 10.05 – Agenciamento, corretagem ou intermediação de bens móveis ou imóveis, não abrangidos em outros itens ou subitens, inclusive aqueles realizados no âmbito de Bolsas de Mercadorias e Futuros, por quaisquer meios. 10.06 – Agenciamento marítimo. 10.07 – Agenciamento de notícias. 10.08 – Agenciamento de publicidade e propaganda, inclusive o agenciamento de veiculação por quaisquer meios. 10.9 – Representação de qualquer natureza, inclusive comercial. 10.10 – Distribuição de bens de terceiros. 11 – Serviços de guarda, estacionamento, armazenamento, vigilância e congêneres. 11.01 – Guarda e estacionamento de veículos terrestres automotores, de aeronaves e de embarcações. 11.02 – Vigilância, segurança ou monitoramento de bens e pessoas. 11.02 - Vigilância, segurança ou monitoramento de bens, pessoas e semoventes. (Redação dada pelo Decreto Nº 11.457 de 30/01/2018) 11.03 – Escolta, inclusive de veículos e cargas. 11.04 – Armazenamento, depósito, carga, descarga, arrumação e guarda de bens de qualquer espécie. 12 – Serviços de diversões, lazer, entretenimento e congêneres. 12.01 – Espetáculos teatrais. 12.02 – Exibições cinematográficas. 12.03 – Espetáculos circenses. 12.04 – Programas de auditório. 12.05 – Parques de diversões, centros de lazer e congêneres. 12.06 – Boates, taxi-dancing e congêneres. 12.07 – Shows, ballet, danças, desfiles, bailes, óperas, concertos, recitais, festivais e congêneres. 12.08 – Feiras, exposições, congressos e congêneres.
+9.02 – Agenciamento, organização, promoção, intermediação e execução de programas de turismo, passeios, viagens, excursões, hospedagens e congêneres. 9.03 – Guias de turismo. 10 – Serviços de intermediação e congêneres. 10.01 – Agenciamento, corretagem ou intermediação de câmbio, de seguros, de cartões de crédito, de planos de saúde e de planos de previdência privada. 10.02 – Agenciamento, corretagem ou intermediação de títulos em geral, valores mobiliários e contratos quaisquer. 10.03 – Agenciamento, corretagem ou intermediação de direitos de propriedade industrial, artística ou literária. 10.04 – Agenciamento, corretagem ou intermediação de contratos de arrendamento mercantil (leasing), de franquia (franchising) e de faturização (factoring). 10.05 – Agenciamento, corretagem ou intermediação de bens móveis ou imóveis, não abrangidos em outros itens ou subitens, inclusive aqueles realizados no âmbito de Bolsas de Mercadorias e Futuros, por quaisquer meios. 10.06 – Agenciamento marítimo. 10.07 – Agenciamento de notícias. 10.08 – Agenciamento de publicidade e propaganda, inclusive o agenciamento de veiculação por quaisquer meios. 10.9 – Representação de qualquer natureza, inclusive comercial. 10.10 – Distribuição de bens de terceiros. 11 – Serviços de guarda, estacionamento, armazenamento, vigilância e congêneres. 11.01 – Guarda e estacionamento de veículos terrestres automotores, de aeronaves e de embarcações. ~~11.02 – Vigilância, segurança ou monitoramento de bens e pessoas.~~ 11.02 - Vigilância, segurança ou monitoramento de bens, pessoas e semoventes. (Redação dada pelo Decreto Nº 11.457 de 30/01/2018) 11.03 – Escolta, inclusive de veículos e cargas. 11.04 – Armazenamento, depósito, carga, descarga, arrumação e guarda de bens de qualquer espécie. 12 – Serviços de diversões, lazer, entretenimento e congêneres. 12.01 – Espetáculos teatrais. 12.02 – Exibições cinematográficas. 12.03 – Espetáculos circenses. 12.04 – Programas de auditório. 12.05 – Parques de diversões, centros de lazer e congêneres. 12.06 – Boates, taxi-dancing e congêneres. 12.07 – Shows, ballet, danças, desfiles, bailes, óperas, concertos, recitais, festivais e congêneres. 12.08 – Feiras, exposições, congressos e congêneres.
 
-12.9 – Bilhares, boliches e diversões eletrônicas ou não. 12.10 – Corridas e competições de animais. 12.11 – Competições esportivas ou de destreza física ou intelectual, com ou sem a participação do espectador. 12.12 – Execução de música. 12.13 – Produção, mediante ou sem encomenda prévia, de eventos, espetáculos, entrevistas, shows, ballet, danças, desfiles, bailes, teatros, óperas, concertos, recitais, festivais e congêneres. 12.14 – Fornecimento de música para ambientes fechados ou não, mediante transmissão por qualquer processo. 12.15 – Desfiles de blocos carnavalescos ou folclóricos, trios elétricos e congêneres. 12.16 – Exibição de filmes, entrevistas, musicais, espetáculos, shows, concertos, desfiles, óperas, competições esportivas, de destreza intelectual ou congêneres. 12.17 – Recreação e animação, inclusive em festas e eventos de qualquer natureza. 13 – Serviços relativos à fonografia, fotografia, cinematografia e reprografia. 13.01 – Fonografia ou gravação de sons, inclusive trucagem, dublagem, mixagem e congêneres. 13.02 – Fotografia e cinematografia, inclusive revelação, ampliação, cópia, reprodução, trucagem e congêneres. 13.03 – Reprografia, microfilmagem e digitalização. 13.04 – Composição gráfica, fotocomposição, clicheria, zincografia, litografia, fotolitografia. 13.05 - Composição gráfica, inclusive confecção de impressos gráficos, fotocomposição, clicheria, zincografia, litografia e fotolitografia, exceto se destinados a posterior operação de comercialização ou industrialização, ainda que incorporados, de qualquer forma, a outra mercadoria que deva ser objeto de posterior circulação, tais como bulas, rótulos, etiquetas, caixas, cartuchos, embalagens e manuais técnicos e de instrução, quando ficarão sujeitos ao ICMS. (Incluído pelo Decreto Nº 11.457 de 30/01/2018) 14 – Serviços relativos a bens de terceiros. 14.01 – Lubrificação, limpeza, lustração, revisão, carga e recarga, conserto, restauração, blindagem, manutenção e conservação de máquinas, veículos, aparelhos, equipamentos, motores, elevadores ou de qualquer objeto (exceto peças e partes empregadas, que ficam sujeitas ao ICMS). 14.02 – Assistência técnica. 14.03 – Recondicionamento de motores (exceto peças e partes empregadas, que ficam sujeitas ao ICMS). 14.04 – Recauchutagem ou regeneração de pneus. 14.05 – Restauração, recondicionamento, acondicionamento, pintura, beneficiamento, lavagem, secagem, tingimento, galvanoplastia, anodização, corte, recorte, polimento, plastificação e congêneres, de objetos quaisquer. 14.05 - Restauração, recondicionamento, acondicionamento, pintura, beneficiamento, lavagem, secagem, tingimento, galvanoplastia, anodização, corte, recorte, plastificação, costura, acabamento, polimento e congêneres de objetos quaisquer. (Redação dada pelo Decreto Nº 11.457 de 30/01/2018) 14.06 – Instalação e montagem de aparelhos, máquinas e equipamentos, inclusive montagem industrial, prestados ao usuário final, exclusivamente com material por ele fornecido. 14.07 – Colocação de molduras e congêneres.
+12.9 – Bilhares, boliches e diversões eletrônicas ou não. 12.10 – Corridas e competições de animais. 12.11 – Competições esportivas ou de destreza física ou intelectual, com ou sem a participação do espectador. 12.12 – Execução de música. 12.13 – Produção, mediante ou sem encomenda prévia, de eventos, espetáculos, entrevistas, shows, ballet, danças, desfiles, bailes, teatros, óperas, concertos, recitais, festivais e congêneres. 12.14 – Fornecimento de música para ambientes fechados ou não, mediante transmissão por qualquer processo. 12.15 – Desfiles de blocos carnavalescos ou folclóricos, trios elétricos e congêneres. 12.16 – Exibição de filmes, entrevistas, musicais, espetáculos, shows, concertos, desfiles, óperas, competições esportivas, de destreza intelectual ou congêneres. 12.17 – Recreação e animação, inclusive em festas e eventos de qualquer natureza. 13 – Serviços relativos à fonografia, fotografia, cinematografia e reprografia. 13.01 – Fonografia ou gravação de sons, inclusive trucagem, dublagem, mixagem e congêneres. 13.02 – Fotografia e cinematografia, inclusive revelação, ampliação, cópia, reprodução, trucagem e congêneres. 13.03 – Reprografia, microfilmagem e digitalização. 13.04 – Composição gráfica, fotocomposição, clicheria, zincografia, litografia, fotolitografia. 13.05 - Composição gráfica, inclusive confecção de impressos gráficos, fotocomposição, clicheria, zincografia, litografia e fotolitografia, exceto se destinados a posterior operação de comercialização ou industrialização, ainda que incorporados, de qualquer forma, a outra mercadoria que deva ser objeto de posterior circulação, tais como bulas, rótulos, etiquetas, caixas, cartuchos, embalagens e manuais técnicos e de instrução, quando ficarão sujeitos ao ICMS. (Incluído pelo Decreto Nº 11.457 de 30/01/2018) 14 – Serviços relativos a bens de terceiros. 14.01 – Lubrificação, limpeza, lustração, revisão, carga e recarga, conserto, restauração, blindagem, manutenção e conservação de máquinas, veículos, aparelhos, equipamentos, motores, elevadores ou de qualquer objeto (exceto peças e partes empregadas, que ficam sujeitas ao ICMS). 14.02 – Assistência técnica. 14.03 – Recondicionamento de motores (exceto peças e partes empregadas, que ficam sujeitas ao ICMS). 14.04 – Recauchutagem ou regeneração de pneus. ~~14.05 – Restauração, recondicionamento, acondicionamento, pintura, beneficiamento, lavagem, secagem, tingimento, galvanoplastia, anodização, corte, recorte, polimento, plastificação e congêneres, de objetos quaisquer.~~ 14.05 - Restauração, recondicionamento, acondicionamento, pintura, beneficiamento, lavagem, secagem, tingimento, galvanoplastia, anodização, corte, recorte, plastificação, costura, acabamento, polimento e congêneres de objetos quaisquer. (Redação dada pelo Decreto Nº 11.457 de 30/01/2018) 14.06 – Instalação e montagem de aparelhos, máquinas e equipamentos, inclusive montagem industrial, prestados ao usuário final, exclusivamente com material por ele fornecido. 14.07 – Colocação de molduras e congêneres.
 
 14.08 – Encadernação, gravação e douração de livros, revistas e congêneres. 14.09 – Alfaiataria e costura, quando o material for fornecido pelo usuário final, exceto aviamento. 14.10 – Tinturaria e lavanderia. 14.11 – Tapeçaria e reforma de estofamentos em geral. 14.12 – Funilaria e lanternagem. 14.13– Carpintaria e serralheria. 14.14 – Guincho intramunicipal, guindaste e içamento. (Incluído pelo Decreto Nº 11.457 de 30/01/2018) 15 – Serviços relacionados ao setor bancário ou financeiro, inclusive aqueles prestados por instituições financeiras autorizadas a funcionar pela União ou por quem de direito. 15.01 – Administração de fundos quaisquer, de consórcio, de cartão de crédito ou débito e congêneres, de carteira de clientes, de cheques pré-datados e congêneres. 15.02 – Abertura de contas em geral, inclusive conta-corrente, conta de investimentos e aplicação e caderneta de poupança, no País e no exterior, bem como a manutenção das referidas contas ativas e inativas. 15.03 – Locação e manutenção de cofres particulares, de terminais eletrônicos, de terminais de atendimento e de bens e equipamentos em geral. 15.04 – Fornecimento ou emissão de atestados em geral, inclusive atestado de idoneidade, atestado de capacidade financeira e congêneres. 15.05 – Cadastro, elaboração de ficha cadastral, renovação cadastral e congêneres, inclusão ou exclusão no Cadastro de Emitentes de Cheques sem Fundos – CCF ou em quaisquer outros bancos cadastrais. 15.06 – Emissão, reemissão e fornecimento de avisos, comprovantes e documentos em geral; abono de firmas; coleta e entrega de documentos, bens e valores; comunicação com outra agência ou com a administração central; licenciamento eletrônico de veículos; transferência de veículos; agenciamento fiduciário ou depositário; devolução de bens em custódia. 15.07 – Acesso, movimentação, atendimento e consulta a contas em geral, por qualquer meio ou processo, inclusive por telefone, fac-símile, internet e telex, acesso a terminais de atendimento, inclusive vinte e quatro horas; acesso a outro banco e a rede compartilhada; fornecimento de saldo, extrato e demais informações relativas a contas em geral, por qualquer meio ou processo. 15.08 – Emissão, reemissão, alteração, cessão, substituição, cancelamento e registro de contrato de crédito; estudo, análise e avaliação de operações de crédito; emissão, concessão, alteração ou contratação de aval, fiança, anuência e congêneres; serviços relativos a abertura de crédito, para quaisquer fins. 15.9 – Arrendamento mercantil (leasing) de quaisquer bens, inclusive cessão de direitos e obrigações, substituição de garantia, alteração, cancelamento e registro de contrato, e demais serviços relacionados ao arrendamento mercantil (leasing). 15.10 – Serviços relacionados a cobranças, recebimentos ou pagamentos em geral, de títulos quaisquer, de contas ou carnês, de câmbio, de tributos e por conta de terceiros, inclusive os efetuados por meio eletrônico, automático ou por máquinas de atendimento; fornecimento de posição de cobrança, recebimento ou pagamento; emissão de carnês, fichas de compensação, impressos e documentos em geral. 15.11 – Devolução de títulos, protesto de títulos, sustação de protesto, manutenção de títulos, reapresentação de títulos, e demais serviços a eles relacionados. 15.12 – Custódia em geral, inclusive de títulos e valores mobiliários.
 
-15.13 – Serviços relacionados a operações de câmbio em geral, edição, alteração, prorrogação, cancelamento e baixa de contrato de câmbio; emissão de registro de exportação ou de crédito; cobrança ou depósito no exterior; emissão, fornecimento e cancelamento de cheques de viagem; fornecimento, transferência, cancelamento e demais serviços relativos a carta de crédito de importação, exportação e garantias recebidas; envio e recebimento de mensagens em geral relacionadas a operações de câmbio. 15.14 – Fornecimento, emissão, reemissão, renovação e manutenção de cartão magnético, cartão de crédito, cartão de débito, cartão salário e congêneres. 15.15 – Compensação de cheques e títulos quaisquer; serviços relacionados a depósito, inclusive depósito identificado, a saque de contas quaisquer, por qualquer meio ou processo, inclusive em terminais eletrônicos e de atendimento. 15.16 – Emissão, reemissão, liquidação, alteração, cancelamento e baixa de ordens de pagamento, ordens de crédito e similares, por qualquer meio ou processo; serviços relacionados à transferência de valores, dados, fundos, pagamentos e similares, inclusive entre contas em geral. 15.17 – Emissão, fornecimento, devolução, sustação, cancelamento e oposição de cheques quaisquer, avulso ou por talão. 15.18 – Serviços relacionados a crédito imobiliário, avaliação e vistoria de imóvel ou obra, análise técnica e jurídica, emissão, reemissão, alteração, transferência e renegociação de contrato, emissão e reemissão do termo de quitação e demais serviços relacionados a crédito imobiliário. 16 – Serviços de transporte de natureza municipal. 16.01 – Serviços de transporte de natureza municipal. 16.01 - Serviços de transporte coletivo municipal rodoviário, metroviário, ferroviário e aquaviário de passageiros. (Redação dada pelo Decreto Nº 11.457 de 30/01/2018) 16.02 - Outros serviços de transporte de natureza municipal. (Incluído pelo Decreto Nº 11.457 de 30/01/2018) 17 – Serviços de apoio técnico, administrativo, jurídico, contábil, comercial e congêneres. 17.01 – Assessoria ou consultoria de qualquer natureza, não contida em outros itens desta lista; análise, exame, pesquisa, coleta, compilação e fornecimento de dados e informações de qualquer natureza, inclusive cadastro e similares. 17.02 – Datilografia, digitação, estenografia, expediente, secretaria em geral, resposta audível, redação, edição, interpretação, revisão, tradução, apoio e infra-estrutura administrativa e congêneres. 17.03 – Planejamento, coordenação, programação ou organização técnica, financeira ou administrativa. 17.04 – Recrutamento, agenciamento, seleção e colocação de mão-de-obra. 17.05 – Fornecimento de mão-de-obra, mesmo em caráter temporário, inclusive de empregados ou trabalhadores, avulsos ou temporários, contratados pelo prestador de serviço. 17.06 – Propaganda e publicidade, inclusive promoção de vendas, planejamento de campanhas ou sistemas de publicidade, elaboração de desenhos, textos e demais materiais publicitários. 17.07 – Franquia (franchising). 17.08
+15.13 – Serviços relacionados a operações de câmbio em geral, edição, alteração, prorrogação, cancelamento e baixa de contrato de câmbio; emissão de registro de exportação ou de crédito; cobrança ou depósito no exterior; emissão, fornecimento e cancelamento de cheques de viagem; fornecimento, transferência, cancelamento e demais serviços relativos a carta de crédito de importação, exportação e garantias recebidas; envio e recebimento de mensagens em geral relacionadas a operações de câmbio. 15.14 – Fornecimento, emissão, reemissão, renovação e manutenção de cartão magnético, cartão de crédito, cartão de débito, cartão salário e congêneres. 15.15 – Compensação de cheques e títulos quaisquer; serviços relacionados a depósito, inclusive depósito identificado, a saque de contas quaisquer, por qualquer meio ou processo, inclusive em terminais eletrônicos e de atendimento. 15.16 – Emissão, reemissão, liquidação, alteração, cancelamento e baixa de ordens de pagamento, ordens de crédito e similares, por qualquer meio ou processo; serviços relacionados à transferência de valores, dados, fundos, pagamentos e similares, inclusive entre contas em geral. 15.17 – Emissão, fornecimento, devolução, sustação, cancelamento e oposição de cheques quaisquer, avulso ou por talão. 15.18 – Serviços relacionados a crédito imobiliário, avaliação e vistoria de imóvel ou obra, análise técnica e jurídica, emissão, reemissão, alteração, transferência e renegociação de contrato, emissão e reemissão do termo de quitação e demais serviços relacionados a crédito imobiliário. 16 – Serviços de transporte de natureza municipal. ~~16.01 – Serviços de transporte de natureza municipal.~~ 16.01 - Serviços de transporte coletivo municipal rodoviário, metroviário, ferroviário e aquaviário de passageiros. (Redação dada pelo Decreto Nº 11.457 de 30/01/2018) 16.02 - Outros serviços de transporte de natureza municipal. (Incluído pelo Decreto Nº 11.457 de 30/01/2018) 17 – Serviços de apoio técnico, administrativo, jurídico, contábil, comercial e congêneres. 17.01 – Assessoria ou consultoria de qualquer natureza, não contida em outros itens desta lista; análise, exame, pesquisa, coleta, compilação e fornecimento de dados e informações de qualquer natureza, inclusive cadastro e similares. 17.02 – Datilografia, digitação, estenografia, expediente, secretaria em geral, resposta audível, redação, edição, interpretação, revisão, tradução, apoio e infra-estrutura administrativa e congêneres. 17.03 – Planejamento, coordenação, programação ou organização técnica, financeira ou administrativa. 17.04 – Recrutamento, agenciamento, seleção e colocação de mão-de-obra. 17.05 – Fornecimento de mão-de-obra, mesmo em caráter temporário, inclusive de empregados ou trabalhadores, avulsos ou temporários, contratados pelo prestador de serviço. 17.06 – Propaganda e publicidade, inclusive promoção de vendas, planejamento de campanhas ou sistemas de publicidade, elaboração de desenhos, textos e demais materiais publicitários. 17.07 – Franquia (franchising). 17.08
 
 – Perícias, laudos, exames técnicos e análises técnicas.
 
@@ -48,7 +50,7 @@ respeitada a imunidade de livros, jornais e periódicos (exceto a distribuição
 
 17.11 – Administração em geral, inclusive de bens e negócios de terceiros. 17.12 – Leilão e congêneres. 17.13 – Advocacia. 17.14 – Arbitragem de qualquer espécie, inclusive jurídica. 17.15 – Auditoria. 17.16 – Análise de Organização e Métodos. 17.17 – Atuária e cálculos técnicos de qualquer natureza. 17.18 – Contabilidade, inclusive serviços técnicos e auxiliares. 17.19 – Consultoria e assessoria econômica ou financeira. 17.20 – Estatística. 17.21 – Cobrança em geral. 17.22 – Assessoria, análise, avaliação, atendimento, consulta, cadastro, seleção, gerenciamento de informações, administração de contas a receber ou a pagar e em geral, relacionados a operações de faturização (factoring). 17.23 – Apresentação de palestras, conferências, seminários e congêneres. 17.24 - Inserção de textos, desenhos e outros materiais de propaganda e publicidade, em qualquer meio (exceto em livros, jornais, periódicos e nas modalidades de serviços de radiodifusão sonora e de sons e imagens de recepção livre e gratuita). (Incluído pelo Decreto Nº 11.457 de 30/01/2018) 18 – Serviços de regulação de sinistros vinculados a contratos de seguros; inspeção e avaliação de riscos para cobertura de contratos de seguros; prevenção e gerência de riscos seguráveis e congêneres. 18.01 – Serviços de regulação de sinistros vinculados a contratos de seguros; inspeção e avaliação de riscos para cobertura de contratos de seguros; prevenção e gerência de riscos seguráveis e congêneres. 19 – Serviços de distribuição e venda de bilhetes e demais produtos de loteria, bingos, cartões, pules ou cupons de apostas, sorteios, prêmios, inclusive os decorrentes de títulos de capitalização e congêneres. 19.01 – Serviços de distribuição e venda de bilhetes e demais produtos de loteria, bingos, cartões, pules ou cupons de apostas, sorteios, prêmios, inclusive os decorrentes de títulos de capitalização e congêneres. 20 – Serviços portuários, aeroportuários, ferroportuários, de terminais rodoviários, ferroviários e metroviários. 20.01 – Serviços portuários, ferroportuários, utilização de porto, movimentação de passageiros, reboque de embarcações, rebocador escoteiro, atracação, desatracação, serviços de praticagem, capatazia, armazenagem de qualquer natureza, serviços acessórios, movimentação de mercadorias, serviços de apoio marítimo, de movimentação ao largo, serviços de armadores, estiva, conferência, logística e congêneres. 20.02 – Serviços aeroportuários, utilização de aeroporto, movimentação de passageiros, armazenagem de qualquer natureza, capatazia, movimentação de aeronaves, serviços de apoio aeroportuários, serviços acessórios, movimentação de mercadorias, logística e congêneres. 20.03 – Serviços de terminais rodoviários, ferroviários, metroviários, movimentação de passageiros, mercadorias, inclusive suas operações, logística e congêneres. 21 – Serviços de registros públicos, cartorários e notariais.
 
-21.01 – Serviços de registros públicos, cartorários e notariais. 22 – Serviços de exploração de rodovia. 22.01 – Serviços de exploração de rodovia mediante cobrança de preço ou pedágio dos usuários, envolvendo execução de serviços de conservação, manutenção, melhoramentos para adequação de capacidade e segurança de trânsito, operação, monitoração, assistência aos usuários e outros serviços definidos em contratos, atos de concessão ou de permissão ou em normas oficiais. 23 – Serviços de programação e comunicação visual, desenho industrial e congêneres. 23.01 – Serviços de programação e comunicação visual, desenho industrial e congêneres. 24 – Serviços de chaveiros, confecção de carimbos, placas, sinalização visual, banners, adesivos e congêneres. 24.01 – Serviços de chaveiros, confecção de carimbos, placas, sinalização visual, banners, adesivos e congêneres. 25 – Serviços funerários. 25.01 – Funerais, inclusive fornecimento de caixão, urna ou esquifes; aluguel de capela; transporte do corpo cadavérico; fornecimento de flores, coroas e outros paramentos; desembaraço de certidão de óbito; fornecimento de véu, essa e outros adornos; embalsamento, embelezamento, conservação ou restauração de cadáveres. 25.02 – Cremação de corpos e partes de corpos cadavéricos. 25.02 - Translado intramunicipal e cremação de corpos e partes de corpos cadavéricos. (Redação dada pelo Decreto Nº 11.457 de 30/01/2018) 25.03 – Planos ou convênio funerários. 25.04 – Manutenção e conservação de jazigos e cemitérios. 25.05 - Cessão de uso de espaços em cemitérios para sepultamento. (Incluído pelo Decreto Nº 11.457 de 30/01/2018) 26 – Serviços de coleta, remessa ou entrega de correspondências, documentos, objetos, bens ou valores, inclusive pelos correios e suas agências franqueadas; courrier e congêneres. 26.01 – Serviços de coleta, remessa ou entrega de correspondências, documentos, objetos, bens ou valores, inclusive pelos correios e suas agências franqueadas; courrier e congêneres. 27 – Serviços de assistência social. 27.01 – Serviços de assistência social. 28 – Serviços de avaliação de bens e serviços de qualquer natureza. 28.01 – Serviços de avaliação de bens e serviços de qualquer natureza. 29 – Serviços de biblioteconomia. 29.01 – Serviços de biblioteconomia. 30 – Serviços de biologia, biotecnologia e química. 30.01 – Serviços de biologia, biotecnologia e química. 31 – Serviços técnicos em edificações, eletrônica, eletrotécnica, mecânica, telecomunicações e congêneres.
+21.01 – Serviços de registros públicos, cartorários e notariais. 22 – Serviços de exploração de rodovia. 22.01 – Serviços de exploração de rodovia mediante cobrança de preço ou pedágio dos usuários, envolvendo execução de serviços de conservação, manutenção, melhoramentos para adequação de capacidade e segurança de trânsito, operação, monitoração, assistência aos usuários e outros serviços definidos em contratos, atos de concessão ou de permissão ou em normas oficiais. 23 – Serviços de programação e comunicação visual, desenho industrial e congêneres. 23.01 – Serviços de programação e comunicação visual, desenho industrial e congêneres. 24 – Serviços de chaveiros, confecção de carimbos, placas, sinalização visual, banners, adesivos e congêneres. 24.01 – Serviços de chaveiros, confecção de carimbos, placas, sinalização visual, banners, adesivos e congêneres. 25 – Serviços funerários. 25.01 – Funerais, inclusive fornecimento de caixão, urna ou esquifes; aluguel de capela; transporte do corpo cadavérico; fornecimento de flores, coroas e outros paramentos; desembaraço de certidão de óbito; fornecimento de véu, essa e outros adornos; embalsamento, embelezamento, conservação ou restauração de cadáveres. ~~25.02 – Cremação de corpos e partes de corpos cadavéricos.~~ 25.02 - Translado intramunicipal e cremação de corpos e partes de corpos cadavéricos. (Redação dada pelo Decreto Nº 11.457 de 30/01/2018) 25.03 – Planos ou convênio funerários. 25.04 – Manutenção e conservação de jazigos e cemitérios. 25.05 - Cessão de uso de espaços em cemitérios para sepultamento. (Incluído pelo Decreto Nº 11.457 de 30/01/2018) 26 – Serviços de coleta, remessa ou entrega de correspondências, documentos, objetos, bens ou valores, inclusive pelos correios e suas agências franqueadas; courrier e congêneres. 26.01 – Serviços de coleta, remessa ou entrega de correspondências, documentos, objetos, bens ou valores, inclusive pelos correios e suas agências franqueadas; courrier e congêneres. 27 – Serviços de assistência social. 27.01 – Serviços de assistência social. 28 – Serviços de avaliação de bens e serviços de qualquer natureza. 28.01 – Serviços de avaliação de bens e serviços de qualquer natureza. 29 – Serviços de biblioteconomia. 29.01 – Serviços de biblioteconomia. 30 – Serviços de biologia, biotecnologia e química. 30.01 – Serviços de biologia, biotecnologia e química. 31 – Serviços técnicos em edificações, eletrônica, eletrotécnica, mecânica, telecomunicações e congêneres.
 
 31.01 – Serviços técnicos em edificações, eletrônica, eletrotécnica, mecânica, telecomunicações e congêneres. 32 – Serviços de desenhos técnicos. 32.01 – Serviços de desenhos técnicos. 33 – Serviços de desembaraço aduaneiro, comissários, despachantes e congêneres. 33.01 – Serviços de desembaraço aduaneiro, comissários, despachantes e congêneres. 34 – Serviços de investigações particulares, detetives e congêneres. 34.01 – Serviços de investigações particulares, detetives e congêneres. 35 – Serviços de reportagem, assessoria de imprensa, jornalismo e relações públicas. 35.01 – Serviços de reportagem, assessoria de imprensa, jornalismo e relações públicas. 36 – Serviços de meteorologia. 36.01 – Serviços de meteorologia. 37 – Serviços de artistas, atletas, modelos e manequins. 37.01 – Serviços de artistas, atletas, modelos e manequins. 38 – Serviços de museologia. 38.01 – Serviços de museologia. 39 – Serviços de ourivesaria e lapidação. 39.01 – Serviços de ourivesaria e lapidação (quando o material for fornecido pelo tomador do serviço). 40 – Serviços relativos a obras de arte sob encomenda. 40.01 – Obras de arte sob encomenda.
 
@@ -62,7 +64,7 @@ respeitada a imunidade de livros, jornais e periódicos (exceto a distribuição
 
 SEÇÃO II Do Local da Prestação
 
-**Art. 2º.** O serviço considera-se prestado e o imposto devido no local do estabelecimento prestador ou, na falta do estabelecimento, no local do domicílio do prestador, exceto nas hipóteses previstas nos incisos I a XX, quando o imposto é devido no local:
+~~**Art. 2º.** O serviço considera-se prestado e o imposto devido no local do estabelecimento prestador ou, na falta do estabelecimento, no local do domicílio do prestador, exceto nas hipóteses previstas nos incisos I a XX, quando o imposto é devido no local:~~
 
 **Art. 2º.** O serviço considera-se prestado e o imposto devido no local do estabelecimento prestador ou, na falta do
 
@@ -86,7 +88,7 @@ VIII – da execução da decoração e jardinagem, do corte e poda de árvores,
 
 IX – do controle e tratamento do efluente de qualquer natureza e de agentes físicos, químicos e biológicos, no caso dos serviços descritos no subitem 7.12 do artigo 1º deste regulamento;
 
-X – do florestamento, reflorestamento, semeadura, adubação e congêneres, no caso dos serviços descritos no subitem 7.14 do artigo 1º deste regulamento;
+~~X – do florestamento, reflorestamento, semeadura, adubação e congêneres, no caso dos serviços descritos no subitem 7.14 do artigo 1º deste regulamento;~~
 
 X - do florestamento, reflorestamento, semeadura, adubação, reparação de solo, plantio, silagem, colheita, corte, descascamento de árvores, silvicultura, exploração florestal e serviços congêneres indissociáveis da formação, manutenção e colheita de florestas para quaisquer fins e por quaisquer meios; (Redação dada pelo Decreto Nº 11.457 de 30/01/2018)
 
@@ -96,7 +98,7 @@ XII – da limpeza e dragagem, no caso dos serviços descritos no subitem 7.16 d
 
 XIII – onde o bem estiver guardado ou estacionado, no caso dos serviços descritos no subitem 11.01 do artigo 1º deste regulamento;
 
-XIV – dos bens ou do domicílio das pessoas vigiados, segurados ou monitorados, no caso dos serviços descritos no subitem 11.02 do artigo 1º deste regulamento;
+~~XIV – dos bens ou do domicílio das pessoas vigiados, segurados ou monitorados, no caso dos serviços descritos no subitem 11.02 do artigo 1º deste regulamento;~~
 
 XIV - dos bens, dos semoventes ou do domicílio das pessoas vigiados, segurados ou monitorados, no caso dos serviços descritos no subitem 11.02 do artigo 1º deste regulamento; (Redação dada pelo Decreto Nº 11.457 de 30/01/2018)
 
@@ -104,9 +106,9 @@ XV – do armazenamento, depósito, carga, descarga, arrumação e guarda do bem
 
 XVI – da execução dos serviços de diversão, lazer, entretenimento e congêneres, no caso dos serviços descritos nos subitens do item 12, exceto o 12.13, do artigo 1º deste regulamento;
 
-XVII – do Município onde está sendo executado o transporte, no caso dos serviços descritos pelo subitem 16.01 do
+~~XVII – do Município onde está sendo executado o transporte, no caso dos serviços descritos pelo subitem 16.01 do~~
 
-artigo 1º deste regulamento;
+~~artigo 1º deste regulamento;~~
 
 XVII - do Município onde está sendo executado o transporte, no caso dos serviços descritos pelo item 16 do artigo 1º deste regulamento; (Redação dada pelo Decreto Nº 11.457 de 30/01/2018)
 
@@ -142,13 +144,13 @@ V – permanência ou ânimo de permanecer no local, para a exploração econôm
 
 **§ 5º.** Considera-se ocorrido o fato gerador do imposto no local do estabelecimento prestador nos serviços executados em águas marítimas, excetuados os serviços descritos no subitem 20.01 deste regulamento.
 
-**§ 6º.** A circunstância do serviço, por sua natureza, ser executado, habitual ou eventualmente, fora do
+~~**§ 6º.** A circunstância do serviço, por sua natureza, ser executado, habitual ou eventualmente, fora do~~
 
-estabelecimento, não o descaracteriza como estabelecimento prestador, para os efeitos deste artigo.
+~~estabelecimento, não o descaracteriza como estabelecimento prestador, para os efeitos deste artigo.~~
 
 **§ 6º.** Na hipótese de descumprimento do disposto no caput ou no § 1º, ambos do art. 25-A deste regulamento, o imposto será devido no local do estabelecimento do tomador ou intermediário do serviço ou, na falta de estabelecimento, onde ele estiver domiciliado. (Redação dada pelo Decreto Nº 11.457 de 30/01/2018)
 
-**§ 7º.** São, também, considerados estabelecimentos prestadores os locais onde são exercidas as atividades de prestação de serviços de diversões públicas de natureza itinerante.
+~~**§ 7º.** São, também, considerados estabelecimentos prestadores os locais onde são exercidas as atividades de prestação de serviços de diversões públicas de natureza itinerante.~~
 
 **§ 7º.** No caso dos serviços descritos nos subitens 10.04 e 15.09, o valor do imposto é devido ao Município declarado como domicílio tributário da pessoa jurídica ou física tomadora do serviço, conforme informação prestada por este. (Redação dada pelo Decreto Nº 11.457 de 30/01/2018)
 
@@ -222,7 +224,7 @@ XXI - a pessoa jurídica tomadora ou intermediária de serviços, ainda que imun
 
 **§ 2º.** O responsável, ao efetuar a retenção do imposto, deve fornecer comprovante de retenção ao prestador do serviço, na forma que dispuser a legislação tributária.
 
-**§ 3º.** Os responsáveis a que se refere este artigo estão obrigados ao recolhimento integral do imposto devido, multas e demais encargos, independentemente de ter sido efetuada sua retenção na fonte.
+~~**§ 3º.** Os responsáveis a que se refere este artigo estão obrigados ao recolhimento integral do imposto devido, multas e demais encargos, independentemente de ter sido efetuada sua retenção na fonte.~~
 
 **§3º.** Os responsáveis a que se refere este artigo estão obrigados ao recolhimento integral do imposto devido,
 
@@ -232,7 +234,7 @@ I – a parcela comprovadamente retida pelo responsável tributário especificad
 
 II – após o vencimento do tributo devido, sem que tenha havido o integral recolhimento, o crédito tributário não adimplido, atualizado monetariamente e acrescido de multa e demais encargos, pode, sem prejuízo do previsto no inciso I, ser exigido do responsável tributário especificado no caput deste artigo ou do contribuinte prestador do serviço. (Incluído pelo Decreto Nº Nº 11.187 de 31/01/2017)
 
-**§4º** – A obrigação de retenção e recolhimento do tributo a que se refere este artigo aplica-se exclusivamente aos tomadores de serviços regularmente inscritos no cadastro mobiliário desta Secretaria Municipal de Tributação e estabelecidos no Município de Natal. (Incluído pelo Decreto Nº Nº 11.187 de 31/01/2017)
+~~**§4º** – A obrigação de retenção e recolhimento do tributo a que se refere este artigo aplica-se exclusivamente aos tomadores de serviços regularmente inscritos no cadastro mobiliário desta Secretaria Municipal de Tributação e estabelecidos no Município de Natal. (Incluído pelo Decreto Nº Nº 11.187 de 31/01/2017)~~
 
 **§ 4º.** Tratando-se de pessoa jurídica, a obrigação de retenção e recolhimento do tributo a que se refere este artigo aplica-se exclusivamente àquelas regularmente inscritas no cadastro mobiliário da Secretaria Municipal de Tributação de Natal e estabelecidas neste Município. (Redação dada pelo Decreto Nº 11.457 de 30/01/2018)
 
@@ -276,19 +278,19 @@ SEÇÃO VI Da Base de Cálculo
 
 **§ 4º.** Entende-se por desconto incondicional, para efeito do parágrafo anterior, aquele que se efetiva no momento da operação de prestação de serviço, não dependendo de evento futuro e incerto.
 
-§. 5º. Na prestação de serviços a que se referem os itens 7.02 e 7.05 do artigo 1º, deste Regulamento, na hipótese de substituição tributária, o imposto sobre serviço é calculado sobre o preço do serviço, deduzindo-se o valor dos materiais incorporados à obra que ficam sujeitos ao ICMS e fornecidos pelo prestador de serviço, nas seguintes proporções:
+§. ~~5º. Na prestação de serviços a que se referem os itens 7.02 e 7.05 do artigo 1º, deste Regulamento, na hipótese de substituição tributária, o imposto sobre serviço é calculado sobre o preço do serviço, deduzindo-se o valor dos materiais incorporados à obra que ficam sujeitos ao ICMS e fornecidos pelo prestador de serviço, nas seguintes proporções:~~
 
-I – dezoito por cento quando se tratar de obra de pavimentação;
+~~I – dezoito por cento quando se tratar de obra de pavimentação;~~
 
-II – quarenta por cento do valor dos demais serviços.
+~~II – quarenta por cento do valor dos demais serviços.~~
 
-§. 5º. Revogado. (Revogado pelo Decreto Nº 11.187 de 31/01/2017)
+§. ~~5º. Revogado. (Revogado pelo Decreto Nº 11.187 de 31/01/2017)~~
 
 **§ 5º.** Na prestação de serviços a que se referem os itens 7.02 e 7.05 do artigo 1º, deste Regulamento, o imposto sobre serviço é calculado sobre o preço do serviço, deduzindo-se o valor dos materiais adquiridos, de terceiros, pelo prestador de serviços e efetivamente incorporados à obra, com a comprovação através dos documentos fiscais de aquisição de mercadorias que identifiquem o seu emitente, o destinatário, o local, a obra, a data de emissão, bem como as mercadorias, tudo consignado pelo emitente. (Redação dada pelo Decreto Nº 11.214 de 31/03/2017)
 
-§. 6º. Na prestação de serviços a que se refere o item 4.02 e de hospitais e clínicas de hemodiálise a que se refere o item 4.03, ambos do artigo 1º deste Regulamento, o Imposto Sobre Serviços é calculado sobre o preço do serviço, deduzindo-se 40% (quarenta por cento) da base de cálculo.
+§. ~~6º. Na prestação de serviços a que se refere o item 4.02 e de hospitais e clínicas de hemodiálise a que se refere o item 4.03, ambos do artigo 1º deste Regulamento, o Imposto Sobre Serviços é calculado sobre o preço do serviço, deduzindo-se 40% (quarenta por cento) da base de cálculo.~~
 
-**§ 6º** – Na prestação de serviços a que se refere o item 4.02, e de hospitais e clínicas de hemodiálise a que se refere o item 4.03, ambos do artigo 60, desta Lei, o imposto sobre serviço é calculado sobre o preço do serviço, deduzindo-se 40% (quarenta por cento) da base de cálculo, na hipótese em que o tomador de serviços seja o Município de Natal e esses serviços sejam remunerados pelo Sistema Único de Saúde (SUS). (Redação dada pelo Decreto Nº 11.187 de 31/01/2017)
+~~**§ 6º** – Na prestação de serviços a que se refere o item 4.02, e de hospitais e clínicas de hemodiálise a que se refere o item 4.03, ambos do artigo 60, desta Lei, o imposto sobre serviço é calculado sobre o preço do serviço, deduzindo-se 40% (quarenta por cento) da base de cálculo, na hipótese em que o tomador de serviços seja o Município de Natal e esses serviços sejam remunerados pelo Sistema Único de Saúde (SUS). (Redação dada pelo Decreto Nº 11.187 de 31/01/2017)~~
 
 **§ 6º.** Na prestação de serviços a que se refere o item 4.02, e de hospitais e clínicas de hemodiálise a que se refere o item 4.03, ambos do artigo 1º, deste Regulamento, o imposto sobre serviço é calculado sobre o preço do serviço, deduzindo-se 40% (quarenta por cento) da base de cálculo, na hipótese em que o tomador de serviços seja o Município de Natal e esses serviços sejam remunerados pelo Sistema Único de Saúde (SUS). (Redação dada pelo Decreto Nº 11.214 de 31/03/2017)
 
@@ -438,7 +440,7 @@ II – portaria, quando individual.
 
 **Art. 18.** A estimativa entra em vigor no mês seguinte:
 
-I – ao da publicação, no Diário Oficial, do ato que a instituiu, quando geral;
+~~I – ao da publicação, no Diário Oficial, do ato que a instituiu, quando geral;~~
 
 I - ao da publicação, no Diário Oficial, do ato que a instituiu, quando geral ou quando da revisão automática dos valores estimados de que trata o art. 22, IV; (Redação alterada pelo Decreto nº. 9.629, de 29/02/2012)
 
@@ -454,9 +456,9 @@ a) a emitir os documentos fiscais previstos nos incisos de I a IV do artigo 91;
 
 b) a escriturar os livros fiscais de que trata o artigo 81;
 
-**Art. 20.** O contribuinte enquadrado no regime de estimativa deve fazer, em 31 de dezembro de cada ano, a
+~~**Art. 20.** O contribuinte enquadrado no regime de estimativa deve fazer, em 31 de dezembro de cada ano, a~~
 
-apuração do imposto conforme disposto no artigo 24 parágrafo 2º e artigo 125 deste Regulamento.
+~~apuração do imposto conforme disposto no artigo 24 parágrafo 2º e artigo 125 deste Regulamento.~~
 
 **Art. 20.** O contribuinte enquadrado no regime de estimativa deve fazer, em 31 de dezembro de cada ano, a apuração do imposto, tomando por base o somatório total das NFS-e emitidas e recolher, através de DAM, o Imposto Sobre Serviços correspondente a diferença a maior relativa ao seu real movimento econômico. (Redação dada pelo Decreto nº. 9.629, de 29/02/2012)
 
@@ -464,7 +466,7 @@ apuração do imposto conforme disposto no artigo 24 parágrafo 2º e artigo 125
 
 **Art. 21.** Interrompida a aplicação do regime de estimativa, seja qual for o motivo, o contribuinte deve fazer a apuração de que trata o artigo anterior, hipótese em que a diferença de imposto verificada entre o valor efetivamente apurado e o estimado deve ser recolhida dentro de 30 (trinta) dias da data da interrupção ou cessação da aplicação do regime, sem os acréscimos legais.
 
-**Parágrafo único** - O regime de estimativa é interrompido quando for deferido o pedido para emissão de NFS-e. (Incluído pelo Decreto Nº 8.683 de 26/03/2009)
+~~**Parágrafo único** - O regime de estimativa é interrompido quando for deferido o pedido para emissão de NFS-e. (Incluído pelo Decreto Nº 8.683 de 26/03/2009)~~
 
 **Parágrafo único** - Revogado. (Redação dada pelo Decreto nº. 9.629, de 29/02/2012)
 
@@ -482,11 +484,11 @@ IV – revisar automaticamente os valores estimados com base nas emissões de NF
 
 **Art. 23.** A reclamação relacionada com a aplicação do disposto no artigo anterior, deve ser apresentada à Secretaria Municipal de Tributação no prazo de 30 dias, contados da ciência do contribuinte, não tendo efeito suspensivo.
 
-**Art. 24.** As Empresas que estão sujeitas ao regime de estimativa com Imposto Sobre Serviços a recolher estimado em valor igual ou inferior a R$ 150,00 ao mês ficam desobrigadas da emissão de notas fiscais de serviços e da respectiva escrituração no Livro Eletrônico de Registro de Prestação de Serviços.
+~~**Art. 24.** As Empresas que estão sujeitas ao regime de estimativa com Imposto Sobre Serviços a recolher estimado em valor igual ou inferior a R$ 150,00 ao mês ficam desobrigadas da emissão de notas fiscais de serviços e da respectiva escrituração no Livro Eletrônico de Registro de Prestação de Serviços.~~
 
-§.1º. A empresa enquadrada neste artigo fica obrigada a manter, em boa ordem e guarda e enquanto não decorrido o prazo decadencial e não prescritas eventuais ações que lhes sejam pertinentes, o Livro Caixa, no qual deve estar escriturada toda a sua movimentação financeira, inclusive bancária, e todos os documentos e demais papéis que serviram de base para respectiva escrituração.
+§.~~1º. A empresa enquadrada neste artigo fica obrigada a manter, em boa ordem e guarda e enquanto não decorrido o prazo decadencial e não prescritas eventuais ações que lhes sejam pertinentes, o Livro Caixa, no qual deve estar escriturada toda a sua movimentação financeira, inclusive bancária, e todos os documentos e demais papéis que serviram de base para respectiva escrituração.~~
 
-§. 2º. O contribuinte enquadrado neste artigo deve fazer em 31 de Dezembro de cada ano a apuração do Imposto Sobre Serviços, tomando-se por base a receita bruta anual de prestação de serviços registrada no Livro Caixa e recolher, através de DAM, o Imposto Sobre Serviços correspondente a diferença a maior relativa ao seu real movimento econômico.
+§. ~~2º. O contribuinte enquadrado neste artigo deve fazer em 31 de Dezembro de cada ano a apuração do Imposto Sobre Serviços, tomando-se por base a receita bruta anual de prestação de serviços registrada no Livro Caixa e recolher, através de DAM, o Imposto Sobre Serviços correspondente a diferença a maior relativa ao seu real movimento econômico.~~
 
 **Art. 24.** Revogado. (Redação dada pelo Decreto nº. 9.629, de 29/02/2012)
 
@@ -526,7 +528,7 @@ I – elaboração de planos diretores, estudos de viabilidade, estudos organiza
 
 II – elaboração de anteprojetos, projetos básicos e projetos executivos para trabalho de engenharia;
 
-III – fiscalização e supervisão de obras e serviços de engenharia;
+~~III – fiscalização e supervisão de obras e serviços de engenharia;~~
 
 III – fiscalização, supervisão e assessoria técnica de obras e serviços de engenharia. (Redação dada pelo Decreto Nº 11.214 de 31/03/2017)
 
@@ -550,7 +552,7 @@ VIII – usinagem de concreto e asfalto;
 
 IX – outros serviços diretamente relacionados a obras de construção civil, hidráulicas elétricas e semelhantes;
 
-§. 3º. Não se enquadra como serviços auxiliares ou complementares da execução de obras de construção civil, hidráulicas, elétricas e outras semelhantes:
+§. ~~3º. Não se enquadra como serviços auxiliares ou complementares da execução de obras de construção civil, hidráulicas, elétricas e outras semelhantes:~~
 
 **§ 3º.** Não se enquadram como serviços auxiliares ou complementares da execução de obras de construção civil, hidráulicas, elétricas e outras semelhantes, para fins de dedução de base de cálculo: (Redação dada pelo Decreto Nº 11.214 de 31/03/2017)
 
@@ -574,23 +576,23 @@ IX – serviços de engenharia consultiva; (Incluído pelo Decreto Nº 11.214 de
 
 X - outros análogos. (Incluído pelo Decreto Nº 11.214 de 31/03/2017)
 
-**§ 4º.** Para efeito de dedução do material da base de cálculo do Imposto Sobre Serviços, segundo o artigo 26 “caput” deste regulamento, são computados apenas os materiais que se incorporam à obra.
+~~**§ 4º.** Para efeito de dedução do material da base de cálculo do Imposto Sobre Serviços, segundo o artigo 26 “caput” deste regulamento, são computados apenas os materiais que se incorporam à obra.~~
 
 **§ 4º.** Para efeito de dedução do material da base de cálculo do Imposto Sobre Serviços, segundo o artigo 26 “caput” deste regulamento, são computados apenas os materiais fornecidos pelo prestador que se incorporam à obra. (Redação dada pelo Decreto Nº 11.214 de 31/03/2017)
 
 **§ 5º.** Para efeito do parágrafo anterior são indedutíveis:
 
-I - escoras, andaimes, formas e torres;
+~~I - escoras, andaimes, formas e torres;~~
 
 I – escoras, andaimes, tapumes, formas e torres; (Redação dada pelo Decreto Nº 11.214 de 31/03/2017)
 
-II - elevadores, ferramentas e máquinas;
+~~II - elevadores, ferramentas e máquinas;~~
 
 II – elevadores, ferramentas, máquinas, aparelhos e equipamentos; (Redação dada pelo Decreto Nº 11.214 de 31/03/2017)
 
 III – materiais adquiridos para formação de estoques ou armazenados fora dos canteiros das obras, que não foram utilizados na construção;
 
-IV - materiais e subempreitadas cujos documentos não estejam revestidos das características ou formalidades legais, previstas na legislação federal, estadual ou municipal, especialmente no que concerne à perfeita identificação do emitente e do destinatário, bem como das mercadorias e dos serviços;
+~~IV - materiais e subempreitadas cujos documentos não estejam revestidos das características ou formalidades legais, previstas na legislação federal, estadual ou municipal, especialmente no que concerne à perfeita identificação do emitente e do destinatário, bem como das mercadorias e dos serviços;~~
 
 IV – materiais cujos documentos não estejam revestidos das características ou formalidades legais, previstas na legislação federal, estadual ou municipal, especialmente no que concerne ao previsto no §5º do artigo 11 desse Regulamento; (Redação dada pelo Decreto Nº 11.214 de 31/03/2017)
 
@@ -616,7 +618,7 @@ I – Quando se tratar de emissão de nota fiscal de prestação de serviço com
 
 II – As notas fiscais que visam comprovar os materiais aplicados devem conter obrigatoriamente: a data, nome da empresa construtora e o endereço da obra, sob pena de serem desconsiderados os documentos para fins de dedução.
 
-IV – A Dedução dos materiais incorporados a obra só é possível quando for comprovado,por meio de contrato, que os materiais utilizados na obra foram fornecidos pelo prestador de serviço.
+~~IV – A Dedução dos materiais incorporados a obra só é possível quando for comprovado,por meio de contrato, que os materiais utilizados na obra foram fornecidos pelo prestador de serviço.~~
 
 III – A Dedução dos materiais incorporados a obra só é possível quando for comprovado, por meio de contrato, que os materiais utilizados na obra foram fornecidos pelo prestador de serviço. (Renumerado do inciso IV, pelo Decreto Nº 8.683 de 26/03/2009)
 
@@ -958,7 +960,7 @@ imposto apurado por meio de procedimento fiscal e informado através de auto de 
 
 b) o contribuinte enquadrado no regime de estimativa.
 
-**Parágrafo único** - No caso do inciso I, o lançamento do imposto se fará nos livros e documentos fiscais, sob exclusiva responsabilidade do contribuinte, ficando sujeito a posterior homologação pela autoridade administrativa.
+~~**Parágrafo único** - No caso do inciso I, o lançamento do imposto se fará nos livros e documentos fiscais, sob exclusiva responsabilidade do contribuinte, ficando sujeito a posterior homologação pela autoridade administrativa.~~
 
 **§ 1º.** No caso do inciso I, o lançamento do imposto se fará nas declarações e documentos fiscais, sob exclusiva responsabilidade do contribuinte, ficando sujeito a posterior homologação pela autoridade administrativa. (Renumerado e redação dada pelo Decreto nº 11.586, de 19/09/2018)
 
@@ -968,17 +970,17 @@ b) o contribuinte enquadrado no regime de estimativa.
 
 SEÇÃO II Da Apuração
 
-**Art. 66.** O contribuinte enquadrado no regime de apuração mensal, ao final de cada mês, em relação às prestações de serviços realizadas no período, apurará no Livro eletrônico de Registro de Prestação de Serviços de modelo e formato utilizado pela Declaração Digital de Serviços:
+~~**Art. 66.** O contribuinte enquadrado no regime de apuração mensal, ao final de cada mês, em relação às prestações de serviços realizadas no período, apurará no Livro eletrônico de Registro de Prestação de Serviços de modelo e formato utilizado pela Declaração Digital de Serviços:~~
 
-I - o valor total das prestações de serviços constantes das notas fiscais emitidas;
+~~I - o valor total das prestações de serviços constantes das notas fiscais emitidas;~~
 
-II - a base de cálculo do imposto;
+~~II - a base de cálculo do imposto;~~
 
-III - o imposto devido, como resultado da multiplicação da alíquota pela base de cálculo e que deve ser recolhido no prazo do artigo 70;
+~~III - o imposto devido, como resultado da multiplicação da alíquota pela base de cálculo e que deve ser recolhido no prazo do artigo 70;~~
 
-IV - o valor das notas fiscais de serviços, referentes às operações isentas ou não tributadas.
+~~IV - o valor das notas fiscais de serviços, referentes às operações isentas ou não tributadas.~~
 
-**Parágrafo único** – Os contribuintes enquadrados no regime de que trata este artigo, quando o Imposto Sobre Serviços for substituído, devem registrar no Livro Eletrônico de Registro de Prestação de Serviços, segundo caput deste artigo, que a nota fiscal emitida foi substituída.
+~~**Parágrafo único** – Os contribuintes enquadrados no regime de que trata este artigo, quando o Imposto Sobre Serviços for substituído, devem registrar no Livro Eletrônico de Registro de Prestação de Serviços, segundo caput deste artigo, que a nota fiscal emitida foi substituída.~~
 
 **Art. 66** - Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
@@ -986,13 +988,13 @@ SEÇÃO III Do Pagamento SUBSEÇÃO I Do Documento de Recolhimento
 
 **Art. 67.** O recolhimento do imposto é feito, junto aos agentes arrecadadores de tributos municipais, mediante documento emitido por meio eletrônico, denominado “Documento de Arrecadação Municipal” – DAM.
 
-**§ 1º** - O recolhimento do imposto, relativo aos serviços consignados através das Notas Fiscais de Serviços Eletrônica - NFS-e, deverá ser feito, exclusivamente, por meio de Documento de Arrecadação Municipal - DAM emitido pelo sistema da Nota Fiscal de Serviços Eletrônica – NFS-e. (Incluído pelo Decreto Nº 8.596 de 27/11/2008)
+~~**§ 1º** - O recolhimento do imposto, relativo aos serviços consignados através das Notas Fiscais de Serviços Eletrônica - NFS-e, deverá ser feito, exclusivamente, por meio de Documento de Arrecadação Municipal - DAM emitido pelo sistema da Nota Fiscal de Serviços Eletrônica – NFS-e. (Incluído pelo Decreto Nº 8.596 de 27/11/2008)~~
 
 **§ 1º.** O recolhimento do imposto, relativo aos serviços consignados através de Nota Fiscal de Serviços Eletrônica NFS-e, deve ser feito por meio de Documento de Arrecadação Municipal - DAM emitido pelo sistema da Secretaria Municipal de Tributação, exceto pelos modelos “ISS SUBSTITUTO” e “ISS EVENTUAL” quando não contiver a inscrição do contribuinte. (Redação dada pelo Decreto Nº 9.315 de 14/02/2011)
 
 **§ 2º.** O disposto no § 1º deste artigo não se aplica: (Incluído pelo Decreto Nº 8.596 de 27/11/2008)
 
-I - aos contribuintes responsáveis, de que trata o artigo 64 da Lei nº 3.882 de 11 de dezembro de 1989, quando o prestador de serviços deixar de efetuar a conversão do Recibo Provisório de Serviço - RPS por Nota Fiscal eletrônica-NFS-e; (Incluído pelo Decreto Nº 8.596 de 27/11/2008)
+~~I - aos contribuintes responsáveis, de que trata o artigo 64 da Lei nº 3.882 de 11 de dezembro de 1989, quando o prestador de serviços deixar de efetuar a conversão do Recibo Provisório de Serviço - RPS por Nota Fiscal eletrônica-NFS-e; (Incluído pelo Decreto Nº 8.596 de 27/11/2008)~~
 
 I - aos contribuintes responsáveis, de que trata o artigo 64 da Lei nº 3.882 de 11 de dezembro de 1989; (Redação dada pelo Decreto Nº 9.152 de 28/07/2010)
 
@@ -1002,17 +1004,17 @@ III - as empresas estabelecidas no Município de Natal e enquadradas no Regime E
 
 **§ 3º.** A rede bancária receberá o Documento de Arrecadação Municipal-DAM tratado no § 1º deste artigo até a data de vencimento nele constante. (Incluído pelo Decreto Nº 8.596 de 27/11/2008)
 
-**§ 4º.** Após a data de vencimento, outro DAM poderá ser obtido, exclusivamente através sistema da Nota Fiscal de Serviços Eletrônica, que calculará os acréscimos legais, de acordo com nova data de vencimento das obrigações. (Incluído pelo Decreto Nº 8.596 de 27/11/2008)
+~~**§ 4º.** Após a data de vencimento, outro DAM poderá ser obtido, exclusivamente através sistema da Nota Fiscal de Serviços Eletrônica, que calculará os acréscimos legais, de acordo com nova data de vencimento das obrigações. (Incluído pelo Decreto Nº 8.596 de 27/11/2008)~~
 
-**§ 4º.** Após a data de vencimento, outro DAM, específico para quitação de NFS-e, poderá ser obtido, exclusivamente através do sistema da Nota Fiscal de Serviços Eletrônica, que calculará os acréscimos legais, de acordo com nova data de vencimento das obrigações, exceto nos casos previstos no inciso I deste artigo que será no modelo ISS SUBSTITUTO, obtido através do sítio da Secretaria Municipal de Tributação. (Redação dada pelo Decreto Nº 9.152 de 28/07/2010).
+~~**§ 4º.** Após a data de vencimento, outro DAM, específico para quitação de NFS-e, poderá ser obtido, exclusivamente através do sistema da Nota Fiscal de Serviços Eletrônica, que calculará os acréscimos legais, de acordo com nova data de vencimento das obrigações, exceto nos casos previstos no inciso I deste artigo que será no modelo ISS SUBSTITUTO, obtido através do sítio da Secretaria Municipal de Tributação. (Redação dada pelo Decreto Nº 9.152 de 28/07/2010).~~
 
 **§ 4º.** Após a data de vencimento, o contribuinte poderá obter outro DAM para quitação do ISS homologado e/ou substituto, através do sítio da Secretaria Municipal de Tributação que calculará os acréscimos legais, de acordo com nova data de vencimento das obrigações. (Redação dada pelo Decreto Nº 9.315 de 14/02/2011) SUBSEÇÃO II Dos Prazos
 
-**Art. 68.** Fica a Secretaria Municipal de Tributação autorizada a fixar os prazos de vencimento do Imposto Sobre Serviços.
+~~**Art. 68.** Fica a Secretaria Municipal de Tributação autorizada a fixar os prazos de vencimento do Imposto Sobre Serviços.~~
 
 **Art. 68.** O Imposto Sobre Serviços deve ser recolhido, mensalmente, até o dia 10 do mês subsequente ao da ocorrência do fato gerador, observadas as demais disposições desta subseção.
 
-**Parágrafo único** - O disposto no caput não se aplica aos contribuintes optantes pelo regime de tributação Simples Nacional, que obedecem à legislação específica. (Redação dada pelo Decreto Nº 11.457 de 30/01/2018)
+~~**Parágrafo único** - O disposto no caput não se aplica aos contribuintes optantes pelo regime de tributação Simples Nacional, que obedecem à legislação específica. (Redação dada pelo Decreto Nº 11.457 de 30/01/2018)~~
 
 **§ 1º** - O disposto no caput não se aplica aos contribuintes optantes pelo regime de tributação Simples Nacional, que obedecem à legislação específica. (Incluído pelo Decreto Nº 11.586 de 19/09/2018)
 
@@ -1036,17 +1038,17 @@ CAPÍTULO IV Dos Livros e Documentários Fiscais
 
 SEÇÃO I Das Disposições Comuns
 
-**Art. 74.** Todo sujeito passivo de obrigação tributária deve manter os livros, documentários fiscais e as Declarações Digitais de Serviços Completas, exigidos pela legislação, comprobatórios das operações e receitas oriundas de serviços prestados ou tomados, ainda que não tributáveis, destinados aos respectivos registros, à exceção dos casos previstos na Legislação Tributária.
+~~**Art. 74.** Todo sujeito passivo de obrigação tributária deve manter os livros, documentários fiscais e as Declarações Digitais de Serviços Completas, exigidos pela legislação, comprobatórios das operações e receitas oriundas de serviços prestados ou tomados, ainda que não tributáveis, destinados aos respectivos registros, à exceção dos casos previstos na Legislação Tributária.~~
 
-**Art. 74.** Todo sujeito passivo de obrigação tributária deve manter os livros, documentários fiscais e as Declarações Digitais de Serviços Completas, exigidos pela legislação, comprobatórios das operações e receitas oriundas de serviços prestados ou tomados, ainda que não tributáveis, destinados aos respectivos registros, conforme disposto no artigo 79 deste decreto, à exceção dos casos previstos na Legislação Tributária. (Redação dada pelo Decreto Nº 9.315 de 14/02/2011)
+~~**Art. 74.** Todo sujeito passivo de obrigação tributária deve manter os livros, documentários fiscais e as Declarações Digitais de Serviços Completas, exigidos pela legislação, comprobatórios das operações e receitas oriundas de serviços prestados ou tomados, ainda que não tributáveis, destinados aos respectivos registros, conforme disposto no artigo 79 deste decreto, à exceção dos casos previstos na Legislação Tributária. (Redação dada pelo Decreto Nº 9.315 de 14/02/2011)~~
 
 **Art. 74.** Todo sujeito passivo de obrigação tributária deve manter os livros, documentários fiscais, as Declarações de Operações de Arrendamento Mercantil (DAME) e as Declarações Digitais de Serviços completas, exigidos pela legislação, comprobatórios das operações e receitas oriundas de serviços prestados ou tomados, ainda que não tributáveis, destinados aos respectivos registros, conforme disposto no artigo 79 deste Decreto, à exceção dos casos previstos na Legislação Tributária. (Redação dada pelo Decreto Nº 9.759 de 30/07/2012)
 
 **§ 1º.** A prestação de serviços tributáveis é comprovada mediante a emissão obrigatória de qualquer documento fiscal previsto nos incisos I a IV do artigo 91, ou outra forma que venha a ser autorizada pela Secretaria Municipal de Tributação, a qual se destine à apuração da receita bruta mensal, para fins de declaração e pagamento do imposto.
 
-**§ 2º.** A emissão de documento fiscal previsto nos incisos I a IV do artigo 91 dar-se-á:
+~~**§ 2º.** A emissão de documento fiscal previsto nos incisos I a IV do artigo 91 dar-se-á:~~
 
-§. 2º. A emissão de documento fiscal previsto nos incisos I, III ou IV do artigo 91 deste decreto dar-se-á: (Redação dada pelo Decreto Nº 9.315 de 14/02/2011)
+§. ~~2º. A emissão de documento fiscal previsto nos incisos I, III ou IV do artigo 91 deste decreto dar-se-á: (Redação dada pelo Decreto Nº 9.315 de 14/02/2011)~~
 
 **§ 2º.** A emissão de documento fiscal previsto nos incisos I a IV do artigo 91 dar-se-á: (Redação dada pelo Decreto Nº 9.759 de 30/07/2012)
 
@@ -1056,13 +1058,13 @@ II - quando ocorrer complementação do preço em decorrência de reajustamento 
 
 **§ 3º.** A emissão de documento fiscal, previsto nos incisos I, III ou IV do artigo 91 deste decreto, em data diferente a da ocorrência do fato gerador constitui emissão em desacordo, sujeito as penalidades previstas na legislação em vigor. (Incluído pelo Decreto Nº 9.315 de 14/02/2011)
 
-**§ 4º.** A falta de informações ou informações divergentes por contribuinte enquadrado no regime do SIMPLES, conforme Lei nº 123/2006, relativos à apuração e ao pagamento do ISSQN, através do sistema da Receita Federal do Brasil, gerará pendência nesta Secretaria Municipal de Tributação, impedindo a liberação de certidão negativa nos termos do artigo 2º da Lei Complementar Municipal nº 10/1996. (Incluído pelo Decreto Nº 9.315 de 14/02/2011)
+~~**§ 4º.** A falta de informações ou informações divergentes por contribuinte enquadrado no regime do SIMPLES, conforme Lei nº 123/2006, relativos à apuração e ao pagamento do ISSQN, através do sistema da Receita Federal do Brasil, gerará pendência nesta Secretaria Municipal de Tributação, impedindo a liberação de certidão negativa nos termos do artigo 2º da Lei Complementar Municipal nº 10/1996. (Incluído pelo Decreto Nº 9.315 de 14/02/2011)~~
 
 **§ 4º.** A falta de informações ou informações divergentes por contribuinte enquadrado no regime do SIMPLES, conforme Lei nº 123/2006, relativos à apuração e ao pagamento do ISSQN, através do sistema da Receita Federal do Brasil, gerará pendência nesta Secretaria Municipal de Tributação, impedindo a liberação de certidão negativa nos termos do artigo 4º da Lei Complementar Municipal nº 168/2017. (Redação dada pelo Decreto Nº 11.457 de 30/01/2018)
 
 **Art. 75.** Ficam desobrigados da emissão de Notas Fiscais de Serviços os Prestadores de Serviços:
 
-I – pessoa física;
+~~I – pessoa física;~~
 
 I - Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
@@ -1072,21 +1074,21 @@ III - o prestador de serviço de administração de cartão de crédito, em rela
 
 IV - a administradora de consórcio, em relação, exclusivamente, a este serviço;
 
-V - o prestador de serviço de transporte coletivo, referente, exclusivamente, a transporte urbano de passageiros;
+~~V - o prestador de serviço de transporte coletivo, referente, exclusivamente, a transporte urbano de passageiros;~~
 
 V - Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-VI – os contribuintes sujeitos ao Regime de Estimativa enquadrados no artigo 24 deste regulamento;
+~~VI – os contribuintes sujeitos ao Regime de Estimativa enquadrados no artigo 24 deste regulamento;~~
 
 VI - Revogado. (Redação dada pelo Decreto nº. 9.629, de 29/02/2012)
 
-VII – outras que a legislação assim determinar.
+~~VII – outras que a legislação assim determinar.~~
 
-VII - o prestador de serviços de registros públicos, cartorários e notariais; (Redação dada pelo Decreto nº. 9.629, de 29/02/2012)
+~~VII - o prestador de serviços de registros públicos, cartorários e notariais; (Redação dada pelo Decreto nº. 9.629, de 29/02/2012)~~
 
 VII - Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-VIII - o Microempreendedor Individual (MEI), assim considerados aqueles enquadrados no art. 966 da Lei nº 10.406, de 10 de janeiro de 2002 e que atendam os requisitos do art. 91, da resolução nº 94, do Comitê Gestor do Simples Nacional, de 29 de novembro de 2011. (Incluído pelo Decreto nº. 9.629, de 29/02/2012)
+~~VIII - o Microempreendedor Individual (MEI), assim considerados aqueles enquadrados no art. 966 da Lei nº 10.406, de 10 de janeiro de 2002 e que atendam os requisitos do art. 91, da resolução nº 94, do Comitê Gestor do Simples Nacional, de 29 de novembro de 2011. (Incluído pelo Decreto nº. 9.629, de 29/02/2012)~~
 
 VIII - o Microempreendedor Individual (MEI), assim considerados aqueles enquadrados no art. 966 da Lei nº 10.406, de 10 de janeiro de 2002 e que atendam os requisitos do art. 91 da Resolução nº 94 do Comitê Gestor do Simples Nacional, de 29 de novembro de 2011, nas prestações de serviços para pessoa física, em conformidade com o disposto no art. 26, §6º, II da Lei Complementar nº 123, de 14 de dezembro de 2006. (Redação dada pelo Decreto Nº 11.457 de 30/01/2018)
 
@@ -1094,7 +1096,7 @@ VIII - o Microempreendedor Individual (MEI), assim considerados aqueles enquadra
 
 interesse e controle da fiscalização.
 
-**Parágrafo único** - O documento fiscal considerado inidôneo é apreendido pela fiscalização, mediante termo escrito e circunstanciado, sujeitando-se o contribuinte ao arbitramento da base de cálculo do imposto, quando for o caso, sem prejuízo de outras penalidades legais.
+~~**Parágrafo único** - O documento fiscal considerado inidôneo é apreendido pela fiscalização, mediante termo escrito e circunstanciado, sujeitando-se o contribuinte ao arbitramento da base de cálculo do imposto, quando for o caso, sem prejuízo de outras penalidades legais.~~
 
 **Parágrafo único** - Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
@@ -1116,7 +1118,7 @@ III - a especificação dos documentos perdidos, extraviados, furtados ou roubad
 
 **Art. 79.** Os livros e documentos fiscais devem ser conservados pelo prazo de 5 (cinco) anos, contados da data do seu encerramento ou de sua emissão, e quando forem objeto de processo pendente, até sua decisão definitiva, ainda que esta seja proferida após aquele prazo.
 
-**Parágrafo único** - Em caso de dissolução de sociedade, observado o prazo fixado no caput, são atendidas, quanto aos livros fiscais, as normas que regulam, nas leis comerciais, a guarda e conservação dos livros de escrituração.
+~~**Parágrafo único** - Em caso de dissolução de sociedade, observado o prazo fixado no caput, são atendidas, quanto aos livros fiscais, as normas que regulam, nas leis comerciais, a guarda e conservação dos livros de escrituração.~~
 
 **§ 1º.** Em caso de dissolução de sociedade, observado o prazo fixado no caput, são atendidas, quanto aos livros fiscais, as normas que regulam, nas leis comerciais, a guarda e conservação dos livros de escrituração. (Renumerado pelo Decreto Nº 8.596 de 27/11/2008)
 
@@ -1130,131 +1132,131 @@ III - a especificação dos documentos perdidos, extraviados, furtados ou roubad
 
 SEÇÃO II Dos Livros Fiscais
 
-**Art. 81.** Salvo disposição em contrário, o contribuinte deve manter em cada estabelecimento, conforme as prestações de serviços que realizar, os seguintes livros:
+~~**Art. 81.** Salvo disposição em contrário, o contribuinte deve manter em cada estabelecimento, conforme as prestações de serviços que realizar, os seguintes livros:~~
 
-I – Livro Eletrônico de Registro de Prestação de Serviços – destinado à escrituração eletrônica do movimento econômico de serviços prestados para os quais se exija a emissão de Notas Fiscais e à apuração do imposto devido.
+~~I – Livro Eletrônico de Registro de Prestação de Serviços – destinado à escrituração eletrônica do movimento econômico de serviços prestados para os quais se exija a emissão de Notas Fiscais e à apuração do imposto devido.~~
 
-II – Registro de Impressos Fiscais – utilizado por estabelecimentos gráficos que confeccionarem impressos e documentos fiscais para uso próprio ou para terceiros.
+~~II – Registro de Impressos Fiscais – utilizado por estabelecimentos gráficos que confeccionarem impressos e documentos fiscais para uso próprio ou para terceiros.~~
 
 **Art. 81.** Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-**Art. 82.** O livro fiscal eletrônico deve ser impresso mensalmente de acordo com os modelos e formatos constantes do anexo II.
+~~**Art. 82.** O livro fiscal eletrônico deve ser impresso mensalmente de acordo com os modelos e formatos constantes do anexo II.~~
 
-**§ 1º.** Quando da abertura e fechamento de Livro Eletrônico de Registro de Prestação de Serviços, os respectivos, Termo de Abertura de Livro Fiscal e Termo de Encerramento de Livro Fiscal devem ser impressos de acordo com os modelos e formatos constantes nos anexos III e IV respectivamente.
+~~**§ 1º.** Quando da abertura e fechamento de Livro Eletrônico de Registro de Prestação de Serviços, os respectivos, Termo de Abertura de Livro Fiscal e Termo de Encerramento de Livro Fiscal devem ser impressos de acordo com os modelos e formatos constantes nos anexos III e IV respectivamente.~~
 
-**§ 2º.** O contribuinte deve possuir, no mínimo, um Livro Eletrônico de Registro de Prestação de Serviços encadernado por ano contendo todas as competências fiscais do exercício, mesmo que, em determinado período, o contribuinte não tenha emitido nota fiscal de serviços. 3º. O livro Eletrônico de Prestação de Serviços não é obrigatório para os contribuintes definidos no artigo 90 deste Regulamento.
+~~**§ 2º.** O contribuinte deve possuir, no mínimo, um Livro Eletrônico de Registro de Prestação de Serviços encadernado por ano contendo todas as competências fiscais do exercício, mesmo que, em determinado período, o contribuinte não tenha emitido nota fiscal de serviços. 3º. O livro Eletrônico de Prestação de Serviços não é obrigatório para os contribuintes definidos no artigo 90 deste Regulamento.~~
 
-**§ 4º.** Devem imprimir mensalmente, de acordo com o modelo e formato constante no anexo V, a Declaração Digital de Serviços Completa os contribuintes obrigados à entrega da Declaração Digital de Serviços, mesmo aqueles sem atividade econômica de prestação de serviços e que ainda não solicitaram o pedido de baixa de inscrição mobiliária junto a Secretaria Municipal de Tributação, exceto os definidos no artigo 119 deste regulamento.
+~~**§ 4º.** Devem imprimir mensalmente, de acordo com o modelo e formato constante no anexo V, a Declaração Digital de Serviços Completa os contribuintes obrigados à entrega da Declaração Digital de Serviços, mesmo aqueles sem atividade econômica de prestação de serviços e que ainda não solicitaram o pedido de baixa de inscrição mobiliária junto a Secretaria Municipal de Tributação, exceto os definidos no artigo 119 deste regulamento.~~
 
 **Art. 82.** Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-**Art. 83.** Nos casos de alteração da razão social, do endereço ou da atividade, com a manutenção do mesmo número de inscrição mobiliária, a escrituração eletrônica deve prosseguir nos mesmos Livros Fiscais.
+~~**Art. 83.** Nos casos de alteração da razão social, do endereço ou da atividade, com a manutenção do mesmo número de inscrição mobiliária, a escrituração eletrônica deve prosseguir nos mesmos Livros Fiscais.~~
 
 **Art. 83.** Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-**Art. 84.** Nos casos de fusão, incorporação, transformação, cisão ou aquisição, desde que permaneça o mesmo número de inscrição mobiliária, o titular pode usar os Livros Fiscais que utilizava anteriormente.
+~~**Art. 84.** Nos casos de fusão, incorporação, transformação, cisão ou aquisição, desde que permaneça o mesmo número de inscrição mobiliária, o titular pode usar os Livros Fiscais que utilizava anteriormente.~~
 
 **Art. 84.** Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-**Art. 85.** O sujeito passivo que possuir mais de um estabelecimento, deve manter escrituração eletrônica fiscal distinta para cada um deles.
+~~**Art. 85.** O sujeito passivo que possuir mais de um estabelecimento, deve manter escrituração eletrônica fiscal distinta para cada um deles.~~
 
 **Art. 85.** Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-**Art. 86.** Os livros fiscais não podem ser retirados do estabelecimento, sob pretexto algum, salvo para apresentação à repartição fiscal, quando apreendidos pela fiscalização ou quando estiverem em escritório do profissional contabilista da empresa. 1º. No caso de apreensão dos livros fiscais, o Auditor do Tesouro Municipal emite competente Termo de Apreensão, deixando uma via em poder do contribuinte. 2º. Presumem-se inexistentes os livros fiscais:
+~~**Art. 86.** Os livros fiscais não podem ser retirados do estabelecimento, sob pretexto algum, salvo para apresentação à repartição fiscal, quando apreendidos pela fiscalização ou quando estiverem em escritório do profissional contabilista da empresa. 1º. No caso de apreensão dos livros fiscais, o Auditor do Tesouro Municipal emite competente Termo de Apreensão, deixando uma via em poder do contribuinte. 2º. Presumem-se inexistentes os livros fiscais:~~
 
-I - não colocados à disposição da fiscalização na empresa, no escritório do profissional contabilista ou na
+~~I - não colocados à disposição da fiscalização na empresa, no escritório do profissional contabilista ou na~~
 
-repartição fiscal, dentro dos prazos concedidos durante a ação fiscal;
+~~repartição fiscal, dentro dos prazos concedidos durante a ação fiscal;~~
 
-II – Os livros que não se encontrem de acordo com modelo e formato exigidos por este regulamento.
+~~II – Os livros que não se encontrem de acordo com modelo e formato exigidos por este regulamento.~~
 
 **Art. 86.** Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-**Art. 87.** A escrituração eletrônica dos Livros Fiscais deve ser feita até o dia 10 do mês subsequente da data de emissão da nota fiscal de serviço em ordem cronológica.
+~~**Art. 87.** A escrituração eletrônica dos Livros Fiscais deve ser feita até o dia 10 do mês subsequente da data de emissão da nota fiscal de serviço em ordem cronológica.~~
 
 **Art. 87.** Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-**Art. 88.** A escrituração eletrônica no Livro de Registro de Prestação de Serviços deve ser feita mediante o lançamento:
+~~**Art. 88.** A escrituração eletrônica no Livro de Registro de Prestação de Serviços deve ser feita mediante o lançamento:~~
 
-I – dos valores totais das operações relativas a prestação de serviços de cada nota emitida;
+~~I – dos valores totais das operações relativas a prestação de serviços de cada nota emitida;~~
 
-II – de informação das notas fiscais canceladas;
+~~II – de informação das notas fiscais canceladas;~~
 
-III – de informação das notas fiscais avulsas;
+~~III – de informação das notas fiscais avulsas;~~
 
-IV - da base de cálculo de cada nota fiscal emitida;
+~~IV - da base de cálculo de cada nota fiscal emitida;~~
 
-V - da alíquota cabível para cada tipo de serviço prestado;
+~~V - da alíquota cabível para cada tipo de serviço prestado;~~
 
-VI - da informação se houve retenção do Imposto Sobre Serviços para nota fiscal emitida;
+~~VI - da informação se houve retenção do Imposto Sobre Serviços para nota fiscal emitida;~~
 
-VII - no campo observações, de anotações diversas, como o motivo do cancelamento de documento fiscal, a base legal para reduções de base de cálculo e alíquota.
+~~VII - no campo observações, de anotações diversas, como o motivo do cancelamento de documento fiscal, a base legal para reduções de base de cálculo e alíquota.~~
 
-**§ 1º.** As páginas do livro eletrônico devem ser numeradas por período de competência no formato X/N onde o X corresponde ao número da página e N ao número total de páginas relacionadas àquela competência.
+~~**§ 1º.** As páginas do livro eletrônico devem ser numeradas por período de competência no formato X/N onde o X corresponde ao número da página e N ao número total de páginas relacionadas àquela competência.~~
 
-**§ 2º.** Os lançamentos retificadores devem ser realizados através do Programa da Declaração Digital de Serviços definido no art. 123 deste Regulamento.
+~~**§ 2º.** Os lançamentos retificadores devem ser realizados através do Programa da Declaração Digital de Serviços definido no art. 123 deste Regulamento.~~
 
 **Art. 88.** Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-**Art. 89.** Os Termos de Abertura e de Encerramento devem conter:
+~~**Art. 89.** Os Termos de Abertura e de Encerramento devem conter:~~
 
-I - a denominação do Livro;
+~~I - a denominação do Livro;~~
 
-II – a previsão do número total de páginas, com sua respectiva numeração;
+~~II – a previsão do número total de páginas, com sua respectiva numeração;~~
 
-III – o número do Livro;
+~~III – o número do Livro;~~
 
-IV – a razão social e endereço completo do prestador de serviços;
+~~IV – a razão social e endereço completo do prestador de serviços;~~
 
-V – o número da inscrição municipal (CAM), e federal (CNPJ) do prestador de serviços;
+~~V – o número da inscrição municipal (CAM), e federal (CNPJ) do prestador de serviços;~~
 
-VI – a assinatura do representante legal e seu número de inscrição no CPF;
+~~VI – a assinatura do representante legal e seu número de inscrição no CPF;~~
 
-VII - a assinatura do contador, e seu número de inscrição no CPF e no CRC, se for o caso;
+~~VII - a assinatura do contador, e seu número de inscrição no CPF e no CRC, se for o caso;~~
 
-VIII – campo específico para assinatura do Auditor quando da realização de procedimento de fiscalização.
+~~VIII – campo específico para assinatura do Auditor quando da realização de procedimento de fiscalização.~~
 
-**§ 1º.** As páginas centrais do Livro devem conter:
+~~**§ 1º.** As páginas centrais do Livro devem conter:~~
 
-I – a denominação do Livro;
+~~I – a denominação do Livro;~~
 
-II – campo para o número da inscrição municipal (CAM) do prestador de serviços;
+~~II – campo para o número da inscrição municipal (CAM) do prestador de serviços;~~
 
-III – campo para a indicação do período (mês/ano) de apuração;
+~~III – campo para a indicação do período (mês/ano) de apuração;~~
 
-IV - colunas distintas para a data de emissão, numeração, série e valor das notas fiscais;
+~~IV - colunas distintas para a data de emissão, numeração, série e valor das notas fiscais;~~
 
-V – campo para indicação da espécie e do tipo dos documentos fiscais emitidos;
+~~V – campo para indicação da espécie e do tipo dos documentos fiscais emitidos;~~
 
-VI – campo destinado a observações;
+~~VI – campo destinado a observações;~~
 
-VII – campo para indicação da base de cálculo do imposto, da alíquota aplicável e do valor do Imposto Sobre Serviços a recolher;
+~~VII – campo para indicação da base de cálculo do imposto, da alíquota aplicável e do valor do Imposto Sobre Serviços a recolher;~~
 
-VIII - campo destinado a informar se a nota fiscal foi retida.
+~~VIII - campo destinado a informar se a nota fiscal foi retida.~~
 
-**§ 2º.** Os Livros Eletrônicos de Registro de Prestação de Serviços devem obedecer a uma ordem cronológica de impressão, seguindo a seqüência utilizada regularmente pelo contribuinte.
+~~**§ 2º.** Os Livros Eletrônicos de Registro de Prestação de Serviços devem obedecer a uma ordem cronológica de impressão, seguindo a seqüência utilizada regularmente pelo contribuinte.~~
 
 **Art. 89.** Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-**Art. 90.** Ficam dispensados da obrigatoriedade do uso do Livro Eletrônico de Registro de Prestação de Serviços:
+~~**Art. 90.** Ficam dispensados da obrigatoriedade do uso do Livro Eletrônico de Registro de Prestação de Serviços:~~
 
-I – pessoa física;
+~~I – pessoa física;~~
 
-II - a instituição financeira e a sociedade integrante do sistema de distribuição de títulos e valores mobiliários, autorizadas a funcionar pelo Banco Central;
+~~II - a instituição financeira e a sociedade integrante do sistema de distribuição de títulos e valores mobiliários, autorizadas a funcionar pelo Banco Central;~~
 
-III - o prestador de serviço de administração de cartão de crédito, em relação, exclusivamente, a este serviço;
+~~III - o prestador de serviço de administração de cartão de crédito, em relação, exclusivamente, a este serviço;~~
 
-IV - a administradora de consórcio, em relação, exclusivamente, a este serviço;
+~~IV - a administradora de consórcio, em relação, exclusivamente, a este serviço;~~
 
-V - o prestador de serviço de transporte coletivo, referente, exclusivamente, a transporte urbano de passageiros;
+~~V - o prestador de serviço de transporte coletivo, referente, exclusivamente, a transporte urbano de passageiros;~~
 
-VI - os contribuintes sujeitos ao Regime de Estimativa enquadrados no artigo 24;
+~~VI - os contribuintes sujeitos ao Regime de Estimativa enquadrados no artigo 24;~~
 
-VII – outras que a legislação assim determinar.
+~~VII – outras que a legislação assim determinar.~~
 
-VII – Os contribuintes autorizados à emissão de NFS-e; (Redação dada pelo Decreto Nº 8.683 de 26/03/2009)
+~~VII – Os contribuintes autorizados à emissão de NFS-e; (Redação dada pelo Decreto Nº 8.683 de 26/03/2009)~~
 
-VIII - outras que a legislação assim determinar. (Incluído pelo Decreto Nº 8.683 de 26/03/2009)
+~~VIII - outras que a legislação assim determinar. (Incluído pelo Decreto Nº 8.683 de 26/03/2009)~~
 
 **Art. 90.** Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
@@ -1264,17 +1266,17 @@ SEÇÃO III Do Documentário Fiscal SUBSEÇÃO I Das Disposições Comuns
 
 I – Nota Fiscal de Prestação de Serviços:
 
-a) Série “A”;
+a) ~~Série “A”;~~
 
 a) Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-b) Simplificada – Série “AS”;
+b) ~~Simplificada – Série “AS”;~~
 
 b) Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
 c) Avulsa – Série Única;
 
-d) Nota Fiscal de Serviços Imune/Isento - Série “C”
+d) ~~Nota Fiscal de Serviços Imune/Isento - Série “C”~~
 
 d) Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
@@ -1292,11 +1294,11 @@ VI – Declaração Digital de Serviços Completa;
 
 VII – Recibos de Entrega da Declaração Digital de Serviços - DDS;
 
-VIII - Solicitação para Impressão de Documentos Fiscais (SIDF);
+~~VIII - Solicitação para Impressão de Documentos Fiscais (SIDF);~~
 
 VIII - Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-IX – Autorização para Impressão de Documentos Fiscais (AIDF);
+~~IX – Autorização para Impressão de Documentos Fiscais (AIDF);~~
 
 IX – Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
@@ -1310,87 +1312,87 @@ XIII - Recibo de processamento da Declaração Eletrônica de Serviços de Insti
 
 **§ 1º.** Considera-se Nota Fiscal de Serviço eletrônica-NFS-e, o documento gerado e armazenado eletronicamente em sistema próprio do Município do Natal, com o objetivo de registrar as operações relativas à prestação de serviços, o qual deve ser fornecido pelo prestador de serviço. (Incluído pelo Decreto Nº 8.596 de 27/11/2008)
 
-**§ 2º** - Considera-se Recibo Provisório de Serviços-RPS, o documento emitido pelo prestador de serviços, em caso de eventual impedimento da emissão da NFS-e, o qual será posteriormente convertidos em NFS-e, na forma e prazo previstos neste decreto. (Incluído pelo Decreto Nº 8.596 de 27/11/2008)
+~~**§ 2º** - Considera-se Recibo Provisório de Serviços-RPS, o documento emitido pelo prestador de serviços, em caso de eventual impedimento da emissão da NFS-e, o qual será posteriormente convertidos em NFS-e, na forma e prazo previstos neste decreto. (Incluído pelo Decreto Nº 8.596 de 27/11/2008)~~
 
 **§ 2º.** Considera-se Recibo Provisório de Serviços-RPS, o documento emitido pelo prestador de serviços,em caso de eventual impedimento da emissão da NFS-e, ou quando pelo volume ou modalidade dos serviços sua emissão seja mais viável, o qual será posteriormente convertidos em NFS-e, na forma e prazo previstos neste decreto. Redação dada pelo Decreto nº. 9.629, de 29/02/2012) SUBSEÇÃO II Das Notas Fiscais de Serviço
 
-**Art. 92.** As Notas Fiscais emitidas por ocasião da prestação de serviços devem ser previamente autenticadas pela repartição competente, de acordo com as seguintes modalidades:
+~~**Art. 92.** As Notas Fiscais emitidas por ocasião da prestação de serviços devem ser previamente autenticadas pela repartição competente, de acordo com as seguintes modalidades:~~
 
 **Art. 92.** Os documentos fiscais emitidos por ocasião da prestação de serviços serão do tipo Nota Fiscal de Serviços Eletrônica (NFS-e) ou Nota Fiscal de Serviços Avulsa (NFA). (Redação dada pelo Decreto Nº 11.457 de
 
 30/01/2018)
 
-I - Nota Fiscal de Serviços – Série “A”;
+~~I - Nota Fiscal de Serviços – Série “A”;~~
 
 I - Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-II - Nota Fiscal de Serviços Simplificada – Série “AS”;
+~~II - Nota Fiscal de Serviços Simplificada – Série “AS”;~~
 
 II - Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-III - Nota Fiscal de Serviços Avulsa - Série Única;
+~~III - Nota Fiscal de Serviços Avulsa - Série Única;~~
 
 III - Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-IV - Nota Fiscal de Serviços Imune/Isento - Série “C”.
+~~IV - Nota Fiscal de Serviços Imune/Isento - Série “C”.~~
 
 IV - Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-**§ 1º.** Fica instituído documento que retifica dados no preenchimento de Notas Fiscais de Serviços, nas seguintes hipóteses:
+~~**§ 1º.** Fica instituído documento que retifica dados no preenchimento de Notas Fiscais de Serviços, nas seguintes hipóteses:~~
 
 **§ 1º.** Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-I – nas retificações de dados antes do prazo para pagamento regulamentar do Imposto sobre Serviços, o contribuinte pode alterar qualquer dos itens especificados no documento conforme modelo do anexo XII;
+~~I – nas retificações de dados antes do prazo para pagamento regulamentar do Imposto sobre Serviços, o contribuinte pode alterar qualquer dos itens especificados no documento conforme modelo do anexo XII;~~
 
-I – nas retificações de dados antes do prazo para pagamento regulamentar do Imposto sobre Serviços, o contribuinte pode alterar qualquer dos itens especificados no documento conforme modelo do anexo XI; (Redação dada pelo Decreto Nº 8.596 de 27/11/2008)
+~~I – nas retificações de dados antes do prazo para pagamento regulamentar do Imposto sobre Serviços, o contribuinte pode alterar qualquer dos itens especificados no documento conforme modelo do anexo XI; (Redação dada pelo Decreto Nº 8.596 de 27/11/2008)~~
 
 I - Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-II - nas retificações de dados após o prazo para pagamento regulamentar do Imposto sobre Serviços, as alterações não podem diminuir o valor do tributo;
+~~II - nas retificações de dados após o prazo para pagamento regulamentar do Imposto sobre Serviços, as alterações não podem diminuir o valor do tributo;~~
 
 II - Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-III – o documento retificador deve possui duas vias, onde a 1ª via deve ser destinada ao tomador do serviço e a 2 ª via ao prestador;
+~~III – o documento retificador deve possui duas vias, onde a 1ª via deve ser destinada ao tomador do serviço e a 2 ª via ao prestador;~~
 
 III - Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-IV - é obrigatório anexar a 2ª via do documento retificador na Nota Fiscal em poder do contribuinte, anexa ao bloco de notas fiscais, à disposição da Secretaria Municipal de Tributação.
+~~IV - é obrigatório anexar a 2ª via do documento retificador na Nota Fiscal em poder do contribuinte, anexa ao bloco de notas fiscais, à disposição da Secretaria Municipal de Tributação.~~
 
 IV - Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-**§ 2º.** O disposto no parágrafo 1º do art. 92 não se aplica as NFS-e. (Incluído pelo Decreto Nº 8.596 de 27/11/2008)
+~~**§ 2º.** O disposto no parágrafo 1º do art. 92 não se aplica as NFS-e. (Incluído pelo Decreto Nº 8.596 de 27/11/2008)~~
 
 **§2º.** Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-**§ 3º.** Quando se tratar de NFS-e o contribuinte pode, antes do prazo para pagamento do imposto previsto na legislação ou após sua quitação, substituí-la por outra NFS-e possibilitando a modificação de quaisquer dados que a componha, exceto a data da prestação do serviço, sua respectiva competência e demais campos bloqueados automaticamente pelo sistema emissor da NFS-e. (Incluído pelo Decreto Nº 9.152 de 28/07/2010)
+~~**§ 3º.** Quando se tratar de NFS-e o contribuinte pode, antes do prazo para pagamento do imposto previsto na legislação ou após sua quitação, substituí-la por outra NFS-e possibilitando a modificação de quaisquer dados que a componha, exceto a data da prestação do serviço, sua respectiva competência e demais campos bloqueados automaticamente pelo sistema emissor da NFS-e. (Incluído pelo Decreto Nº 9.152 de 28/07/2010)~~
 
-**§ 3º.** Quando se tratar de NFS-e o contribuinte pode, a qualquer momento, substituí-la por outra NFS-e possibilitando a modificação de quaisquer dados que a componha, exceto se, após o dia 10 do mês subsequente ao da ocorrência do fato gerador, a NFS-e vier a reduzir o tributo a ser pago. (Redação dada pelo Decreto Nº 9.315 de 14/02/2011)
+~~**§ 3º.** Quando se tratar de NFS-e o contribuinte pode, a qualquer momento, substituí-la por outra NFS-e possibilitando a modificação de quaisquer dados que a componha, exceto se, após o dia 10 do mês subsequente ao da ocorrência do fato gerador, a NFS-e vier a reduzir o tributo a ser pago. (Redação dada pelo Decreto Nº 9.315 de 14/02/2011)~~
 
 **§ 3º.** Revogado. (Redação dada pelo Decreto nº. 9.629, de 29/02/2012)
 
-**§ 4º.** A substituição da NFS-e após o prazo para pagamento do imposto, sem a ocorrência deste e que importe em redução do tributo, só pode ser efetuada na Secretaria Municipal de Tributação, através de requerimento, depois de constatada a não ocorrência do fato gerador do imposto sobre a diferença. (Incluído pelo Decreto Nº 9.152 de 28/07/2010)
+~~**§ 4º.** A substituição da NFS-e após o prazo para pagamento do imposto, sem a ocorrência deste e que importe em redução do tributo, só pode ser efetuada na Secretaria Municipal de Tributação, através de requerimento, depois de constatada a não ocorrência do fato gerador do imposto sobre a diferença. (Incluído pelo Decreto Nº 9.152 de 28/07/2010)~~
 
-**§ 4º.** A substituição de NFS-e que importe em redução do tributo nela declarado, nos termos do parágrafo 3º deste artigo, após o dia 10 do mês subsequente ao da ocorrência do fato gerador, apenas poderá ser substituída na Secretaria Municipal de Tributação depois da entrega dos documentos comprobatórios da retificação juntamente com o requerimento disposto no anexo XIV deste decreto e constatada a não ocorrência do fato gerador do imposto sobre a diferença. (Redação dada pelo Decreto Nº 9.315 de 14/02/2011)
+~~**§ 4º.** A substituição de NFS-e que importe em redução do tributo nela declarado, nos termos do parágrafo 3º deste artigo, após o dia 10 do mês subsequente ao da ocorrência do fato gerador, apenas poderá ser substituída na Secretaria Municipal de Tributação depois da entrega dos documentos comprobatórios da retificação juntamente com o requerimento disposto no anexo XIV deste decreto e constatada a não ocorrência do fato gerador do imposto sobre a diferença. (Redação dada pelo Decreto Nº 9.315 de 14/02/2011)~~
 
 **§ 4º.** Revogado. (Redação dada pelo Decreto nº. 9.629, de 29/02/2012)
 
-**§ 5º.** Tratando-se de serviço prestado a tomador Órgão Público, responsável pela retenção e recolhimento do imposto, sujeito ao Regime Contábil de Caixa, o prazo regulamentar previsto no inciso I do § 1º e no § 3º deste artigo passa a ser o previsto no parágrafo único do artigo 70 deste decreto. (Incluído pelo Decreto Nº 9.152 de 28/07/2010)
+~~**§ 5º.** Tratando-se de serviço prestado a tomador Órgão Público, responsável pela retenção e recolhimento do imposto, sujeito ao Regime Contábil de Caixa, o prazo regulamentar previsto no inciso I do § 1º e no § 3º deste artigo passa a ser o previsto no parágrafo único do artigo 70 deste decreto. (Incluído pelo Decreto Nº 9.152 de 28/07/2010)~~
 
 **§ 5º.** Revogado. (Redação dada pelo Decreto nº. 9.629, de 29/02/2012)
 
-**§ 6º.** Será considerada emissão em desacordo a substituição de NFS-e que venha a modificar a data da prestação do serviço constante da NFS-e substituída. (Incluído pelo Decreto Nº 9.315 de 14/02/2011)
+~~**§ 6º.** Será considerada emissão em desacordo a substituição de NFS-e que venha a modificar a data da prestação do serviço constante da NFS-e substituída. (Incluído pelo Decreto Nº 9.315 de 14/02/2011)~~
 
 **§ 6º.** Revogado. (Redação dada pelo Decreto nº. 9.629, de 29/02/2012)
 
-**§ 7º.** A substituição de uma NFS-e gera uma nova nota fiscal com numeração diferente da substituída que é automaticamente cancelada. (Incluído pelo Decreto Nº 9.315 de 14/02/2011)
+~~**§ 7º.** A substituição de uma NFS-e gera uma nova nota fiscal com numeração diferente da substituída que é automaticamente cancelada. (Incluído pelo Decreto Nº 9.315 de 14/02/2011)~~
 
 **§ 7º.** Revogado. (Redação dada pelo Decreto nº. 9.629, de 29/02/2012)
 
 **Art. 92-A.** As Notas Fiscais de Serviço Eletrônica - NFS-e emitidas por ocasião da prestação de serviços devem ser previamente autorizadas pela repartição competente. (Incluído pelo Decreto nº. 9.629, de 29/02/2012)
 
-**§ 1º.** Quando se tratar de NFS-e o contribuinte pode, no prazo máximo de 60 (sessenta dias) a contar da data da emissão, substituí-la por outra possibilitando a modificação de quaisquer dados que a componha, exceto se, após o dia 10 do mês subsequente ao da ocorrência do fato gerador, a NFS-e vier a reduzir o tributo a ser pago; (Incluído pelo Decreto nº. 9.629, de 29/02/2012)
+~~**§ 1º.** Quando se tratar de NFS-e o contribuinte pode, no prazo máximo de 60 (sessenta dias) a contar da data da emissão, substituí-la por outra possibilitando a modificação de quaisquer dados que a componha, exceto se, após o dia 10 do mês subsequente ao da ocorrência do fato gerador, a NFS-e vier a reduzir o tributo a ser pago; (Incluído pelo Decreto nº. 9.629, de 29/02/2012)~~
 
-**§ 1º.** Quando se tratar de NFS-e o contribuinte pode, no prazo de 1 (um) ano contado da primeira emissão, substituí-la uma única vez, possibilitando a modificação de quaisquer dados que a componha, exceto se, após o dia 10 do mês subsequente ao da ocorrência do fato gerador, a nova NFS-e vier a: (Redação dada pelo Decreto nº. 10.725, de 24/06/2015)
+~~**§ 1º.** Quando se tratar de NFS-e o contribuinte pode, no prazo de 1 (um) ano contado da primeira emissão, substituí-la uma única vez, possibilitando a modificação de quaisquer dados que a componha, exceto se, após o dia 10 do mês subsequente ao da ocorrência do fato gerador, a nova NFS-e vier a: (Redação dada pelo Decreto nº. 10.725, de 24/06/2015)~~
 
 **§ 1º.** Quando se tratar de NFS-e o contribuinte pode, no prazo de 1 (um) ano contados da primeira emissão, substituí-la uma única vez, possibilitando a modificação de quaisquer dados que a componha, exceto se, após o dia 10 do mês subsequente ao da ocorrência do fato gerador, a nova NFS-e vier a: (Redação dada pelo Decreto Nº 11.457 de 30/01/2018)
 
@@ -1400,15 +1402,15 @@ II – alterar a data da prestação do serviço para momento posterior; ou (Inc
 
 III – atribuir a responsabilidade pelo recolhimento do tributo ao tomador do serviço. (Incluído pelo Decreto nº. 10.725, de 24/06/2015)
 
-**§ 2º.** A substituição de NFS-e que importe em redução do tributo nela declarado, nos termos do parágrafo 3º deste artigo, após o dia 10 do mês subsequente ao da ocorrência do fato gerador, apenas poderá ser substituída na
+~~**§ 2º.** A substituição de NFS-e que importe em redução do tributo nela declarado, nos termos do parágrafo 3º deste artigo, após o dia 10 do mês subsequente ao da ocorrência do fato gerador, apenas poderá ser substituída na~~
 
-Secretaria Municipal de Tributação depois da entrega dos documentos comprobatórios da retificação juntamente com o requerimento disposto no anexo XIV deste decreto e constatada a não ocorrência do fato gerador do imposto sobre a diferença; (Incluído pelo Decreto nº. 9.629, de 29/02/2012)
+~~Secretaria Municipal de Tributação depois da entrega dos documentos comprobatórios da retificação juntamente com o requerimento disposto no anexo XIV deste decreto e constatada a não ocorrência do fato gerador do imposto sobre a diferença; (Incluído pelo Decreto nº. 9.629, de 29/02/2012)~~
 
-**§ 2º.** A exceção de que trata o parágrafo anterior apenas poderá ocorrer mediante deferimento pela Secretaria Municipal de Tributação depois da entrega dos documentos comprobatórios da substituição, acompanhado do requerimento gerado pelo próprio sistema da nota, conforme modelo disposto no anexo XIV deste decreto. (Redação dada pelo Decreto nº. 10.725, de 24/06/2015)
+~~**§ 2º.** A exceção de que trata o parágrafo anterior apenas poderá ocorrer mediante deferimento pela Secretaria Municipal de Tributação depois da entrega dos documentos comprobatórios da substituição, acompanhado do requerimento gerado pelo próprio sistema da nota, conforme modelo disposto no anexo XIV deste decreto. (Redação dada pelo Decreto nº. 10.725, de 24/06/2015)~~
 
 **§ 2º.** Ultrapassado o prazo previsto no parágrafo anterior ou nas hipóteses previstas em seus incisos I, II, e III, a substituição da NFS-e apenas poderá ocorrer mediante deferimento pela Secretaria Municipal de Tributação depois da entrega dos documentos comprobatórios, acompanhados do requerimento gerado pelo próprio sistema eletrônico de emissão da NFS-e. (Redação dada pelo Decreto Nº 11.457 de 30/01/2018)
 
-**§ 3º.** Tratando-se de serviço prestado a tomador Órgão Público, responsável pela retenção e recolhimento do imposto, sujeito ao Regime Contábil de Caixa, o prazo regulamentar previsto no inciso I do § 1º e no § 3º deste artigo passa a ser o previsto no parágrafo único do artigo 70 deste decreto; (Incluído pelo Decreto nº. 9.629, de 29/02/2012)
+~~**§ 3º.** Tratando-se de serviço prestado a tomador Órgão Público, responsável pela retenção e recolhimento do imposto, sujeito ao Regime Contábil de Caixa, o prazo regulamentar previsto no inciso I do § 1º e no § 3º deste artigo passa a ser o previsto no parágrafo único do artigo 70 deste decreto; (Incluído pelo Decreto nº. 9.629, de 29/02/2012)~~
 
 **§ 3º.** Revogado. (Redação dada pelo Decreto nº. 10.725, de 24/06/2015)
 
@@ -1424,63 +1426,63 @@ Secretaria Municipal de Tributação depois da entrega dos documentos comprobat�
 
 **Parágrafo único** - A emissão da NFS-e é vedada ainda para os casos em que o contribuinte esteja sob regime especial de fiscalização, quando apenas será permitida a utilização do modelo previsto na alínea “c” do inciso “I” do artigo 91 deste regulamento. (Incluído pelo Decreto nº. 11.586, de 19/09/2018)
 
-**Art. 93.** Exceto nos casos específicos previstos neste Regulamento, o sujeito passivo deve utilizar a Nota Fiscal de Serviço, Série A, conforme anexo VI que deve conter, no mínimo, os seguintes itens:
+~~**Art. 93.** Exceto nos casos específicos previstos neste Regulamento, o sujeito passivo deve utilizar a Nota Fiscal de Serviço, Série A, conforme anexo VI que deve conter, no mínimo, os seguintes itens:~~
 
-I - a denominação “Nota Fiscal de Serviços, série A”;
+~~I - a denominação “Nota Fiscal de Serviços, série A”;~~
 
-II - número de ordem da nota fiscal e o número e destinação da via;
+~~II - número de ordem da nota fiscal e o número e destinação da via;~~
 
-III - campo destinado ao registro da data de emissão;
+~~III - campo destinado ao registro da data de emissão;~~
 
-IV – nome, razão social, endereço completo, número de inscrição municipal (CAM), número de inscrição no Cadastro Nacional de Pessoa Jurídica (CNPJ) e número de inscrição estadual do emitente;
+~~IV – nome, razão social, endereço completo, número de inscrição municipal (CAM), número de inscrição no Cadastro Nacional de Pessoa Jurídica (CNPJ) e número de inscrição estadual do emitente;~~
 
-V - campos destinados ao registro do nome e da razão social, endereço completo, número de inscrição municipal (CAM) e federal (CPF ou CNPJ), do tomador do serviço;
+~~V - campos destinados ao registro do nome e da razão social, endereço completo, número de inscrição municipal (CAM) e federal (CPF ou CNPJ), do tomador do serviço;~~
 
-VI - campo destinado à descriminação dos serviços prestados, seguidos de colunas separadas e distintas, destinadas ao registro da quantidade, unidade, do valor unitário e do valor total da prestação do serviço, alíquota, e, na parte inferior das colunas, campo destinado ao registro do valor total da nota fiscal e total das deduções;
+~~VI - campo destinado à descriminação dos serviços prestados, seguidos de colunas separadas e distintas, destinadas ao registro da quantidade, unidade, do valor unitário e do valor total da prestação do serviço, alíquota, e, na parte inferior das colunas, campo destinado ao registro do valor total da nota fiscal e total das deduções;~~
 
-VII - campos destinados ao registro do valor das deduções, do valor do Imposto Sobre Serviços e do valor total dos serviços;
+~~VII - campos destinados ao registro do valor das deduções, do valor do Imposto Sobre Serviços e do valor total dos serviços;~~
 
-VIII - a expressão: “VÁLIDA SE EMITIDA ATÉ (dia/mês/ano)” ao lado da data de emissão;
+~~VIII - a expressão: “VÁLIDA SE EMITIDA ATÉ (dia/mês/ano)” ao lado da data de emissão;~~
 
-IX - espaço reservado às gráficas contendo: o nome, razão social, endereço completo, o número da inscrição municipal (CAM), estadual e federal (CNPJ) da gráfica responsável pela sua confecção, o número de jogos e de vias impressos e a data da impressão, a data de autorização para confecção e o número do processo de autorização. Parágrafo Único: A Nota Fiscal de Serviços Série “A” pode ser impressa com campos destinados a fatura conforme Anexo VII.
+~~IX - espaço reservado às gráficas contendo: o nome, razão social, endereço completo, o número da inscrição municipal (CAM), estadual e federal (CNPJ) da gráfica responsável pela sua confecção, o número de jogos e de vias impressos e a data da impressão, a data de autorização para confecção e o número do processo de autorização. Parágrafo Único: A Nota Fiscal de Serviços Série “A” pode ser impressa com campos destinados a fatura conforme Anexo VII.~~
 
 **Art. 93.** Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-**Art. 94.** A Nota Fiscal de Serviço Simplificada, série “AS”, cujo tamanho não pode ser inferior a 7,5 x 10,5 cm, conforme modelo anexo VIII, deve observar o seguinte:
+~~**Art. 94.** A Nota Fiscal de Serviço Simplificada, série “AS”, cujo tamanho não pode ser inferior a 7,5 x 10,5 cm, conforme modelo anexo VIII, deve observar o seguinte:~~
 
-I - deve ser destinada exclusivamente quando o tomador do serviço for pessoa física;
+~~I - deve ser destinada exclusivamente quando o tomador do serviço for pessoa física;~~
 
-II - deve conter as seguintes indicações:
+~~II - deve conter as seguintes indicações:~~
 
-a) a denominação “Nota Fiscal de Serviços Simplificada, série AS”;
+a) ~~a denominação “Nota Fiscal de Serviços Simplificada, série AS”;~~
 
-b) número de ordem da nota fiscal e o número e destinação da via;
+b) ~~número de ordem da nota fiscal e o número e destinação da via;~~
 
-c) campo destinado ao registro da data de emissão;
+c) ~~campo destinado ao registro da data de emissão;~~
 
-d) nome ou razão social, endereço completo, número de inscrição municipal (CAM) do emitente;
+d) ~~nome ou razão social, endereço completo, número de inscrição municipal (CAM) do emitente;~~
 
-e) nome do tomador do serviço;
+e) ~~nome do tomador do serviço;~~
 
 f)
 
-campo destinado à discriminação dos serviços prestados e do valor total da prestação do serviço;
+~~campo destinado à discriminação dos serviços prestados e do valor total da prestação do serviço;~~
 
-g) a expressão: “VÁLIDA SE EMITIDA ATÉ (dia/mês/ano)”, ao lado da data de emissão;
+g) ~~a expressão: “VÁLIDA SE EMITIDA ATÉ (dia/mês/ano)”, ao lado da data de emissão;~~
 
-h) espaço reservado às gráficas contendo: o nome ou razão social, endereço completo, o número da inscrição municipal (CAM), estadual e federal (CNPJ) da gráfica responsável pela sua confecção, o número de jogos e de vias impressos e a data da impressão, a data de autorização para confecção e o número do processo de autorização.
+h) ~~espaço reservado às gráficas contendo: o nome ou razão social, endereço completo, o número da inscrição municipal (CAM), estadual e federal (CNPJ) da gráfica responsável pela sua confecção, o número de jogos e de vias impressos e a data da impressão, a data de autorização para confecção e o número do processo de autorização.~~
 
 **Art. 94.** Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-**Art. 95.** A Nota Fiscal de Serviço Avulsa é de uso obrigatório para aqueles contribuintes que prestem serviços em caráter eventual no âmbito do Município de Natal, mesmo que nele não sejam sediados, nem tenham filiais, sucursais, escritórios de representação ou contato na forma da lei.
+~~**Art. 95.** A Nota Fiscal de Serviço Avulsa é de uso obrigatório para aqueles contribuintes que prestem serviços em caráter eventual no âmbito do Município de Natal, mesmo que nele não sejam sediados, nem tenham filiais, sucursais, escritórios de representação ou contato na forma da lei.~~
 
-**Art. 95** A Nota Fiscal de Serviço Avulsa é de uso obrigatório para aqueles contribuintes que prestem serviços em caráter eventual no âmbito do Município de Natal, mesmo que nele não sejam sediados, nem tenham filiais, sucursais, escritórios de representação ou contato, nem possua documento fiscal autorizado pelo Município de Natal, na forma da lei. (Redação dada pelo Decreto nº. 9.629, de 29/02/2012)
+~~**Art. 95** A Nota Fiscal de Serviço Avulsa é de uso obrigatório para aqueles contribuintes que prestem serviços em caráter eventual no âmbito do Município de Natal, mesmo que nele não sejam sediados, nem tenham filiais, sucursais, escritórios de representação ou contato, nem possua documento fiscal autorizado pelo Município de Natal, na forma da lei. (Redação dada pelo Decreto nº. 9.629, de 29/02/2012)~~
 
 **Art. 95** - A Nota Fiscal de Serviço Avulsa é de uso obrigatório para aqueles contribuintes que estejam sob regime de fiscalização especial ou que prestem serviços em caráter eventual no âmbito do Município de Natal, mesmo que nele não sejam sediados, nem tenham filiais, sucursais, escritórios de representação ou contato, nem possua documento fiscal autorizado pelo Município de Natal, na forma da lei. (Redação dada pelo Decreto nº. 11.586, de 19/09/2018)
 
-**Art. 96.** A Nota Fiscal de Serviço Avulsa, de emissão pelo Setor de Fiscalização Mobiliária, é expedida em duas (02) vias, sendo a primeira via destinada ao tomador do serviço e a segunda via para arquivo do prestador do
+~~**Art. 96.** A Nota Fiscal de Serviço Avulsa, de emissão pelo Setor de Fiscalização Mobiliária, é expedida em duas (02) vias, sendo a primeira via destinada ao tomador do serviço e a segunda via para arquivo do prestador do~~
 
-serviço juntamente com o comprovante de recolhimento do imposto correspondente.
+~~serviço juntamente com o comprovante de recolhimento do imposto correspondente.~~
 
 **Art. 96.** A Nota Fiscal de Serviço Avulsa, de emissão pela Secretaria Municipal de Tributação, por meio eletrônico, é expedida em duas (02) vias, sendo a primeira via destinada ao tomador do serviço e a segunda via para arquivo do prestador do serviço juntamente com o comprovante de recolhimento do imposto correspondente. (Redação dada pelo Decreto Nº 8.511 de 19/08/2008)
 
@@ -1500,15 +1502,15 @@ VI – natureza da prestação dos serviços, quantidade, discriminação, preç
 
 VII – data da emissão;
 
-VIII – selo fiscal de autenticação da Secretaria Municipal de Tributação.
+~~VIII – selo fiscal de autenticação da Secretaria Municipal de Tributação.~~
 
 VIII – código para validação digital. (Redação dada pelo Decreto Nº 8.511 de 19/08/2008)
 
-**Art. 98.** A Nota Fiscal de Serviço Avulsa é requerida pelo prestador de serviços ao Setor de Fiscalização Mobiliária e, após a comprovação do recolhimento do Imposto devido, é fornecida de imediato ao requerente.
+~~**Art. 98.** A Nota Fiscal de Serviço Avulsa é requerida pelo prestador de serviços ao Setor de Fiscalização Mobiliária e, após a comprovação do recolhimento do Imposto devido, é fornecida de imediato ao requerente.~~
 
 **Art. 98.** A Nota Fiscal de Serviço Avulsa é requerida pelo prestador de serviço, sendo liberada automaticamente para impressão, após a constatação pelo sistema de arrecadação municipal, do pagamento do imposto devido. (Redação dada pelo Decreto Nº 8.511 de 19/08/2008)
 
-**§1º.** Após o recolhimento do imposto devido e sua conseqüente emissão, a Nota Fiscal de Serviço Avulsa somente poderá ser cancelada ou modificada, mediante requerimento dirigido ao Chefe do Departamento de Receita Mobiliária da Secretaria Municipal de Tributação, contendo os requisitos de que trata o art. 6º da Lei Municipal nº 5.872/08, publicada no DOM nº 1389 de 08 de julho de 2008. (Incluído pelo Decreto Nº 8.511 de 19/08/2008)
+~~**§1º.** Após o recolhimento do imposto devido e sua conseqüente emissão, a Nota Fiscal de Serviço Avulsa somente poderá ser cancelada ou modificada, mediante requerimento dirigido ao Chefe do Departamento de Receita Mobiliária da Secretaria Municipal de Tributação, contendo os requisitos de que trata o art. 6º da Lei Municipal nº 5.872/08, publicada no DOM nº 1389 de 08 de julho de 2008. (Incluído pelo Decreto Nº 8.511 de 19/08/2008)~~
 
 **§ 1º.** Após o recolhimento do imposto devido e sua conseqüente emissão, a Nota Fiscal de Serviço Avulsa somente poderá ser cancelada ou substituída mediante requerimento dirigido ao Departamento de Receita Mobiliária da Secretaria Municipal de Tributação. (Redação dada pelo Decreto nº. 9.629, de 29/02/2012)
 
@@ -1516,7 +1518,7 @@ VIII – código para validação digital. (Redação dada pelo Decreto Nº 8.51
 
 **§ 3º** - A utilização da Nota Fiscal de Serviço Avulsa será automaticamente atribuída em substituição à utilização de NFS-e já autorizada a contribuinte inscrito nesta municipalidade sempre que este esteja submetido a regime especial de fiscalização, permanecendo essa condição enquanto perdurar tal regime. (Incluído pelo Decreto nº. 11.586, de 19/09/2018)
 
-**Art. 99.** A Nota Fiscal Série C deve ser emitida quando o serviço prestado compreender operação imune ou isenta.
+~~**Art. 99.** A Nota Fiscal Série C deve ser emitida quando o serviço prestado compreender operação imune ou isenta.~~
 
 **Art. 99.** Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
@@ -1584,7 +1586,7 @@ XVII - valor da base de cálculo; (Incluído pelo Decreto Nº 8.596 de 27/11/200
 
 XVIII – alíquota do ISS; (Incluído pelo Decreto Nº 8.596 de 27/11/2008)
 
-XIX - valor Zo ISS; (Incluído pelo Decreto Nº 8.596 de 27/11/2008)
+~~XIX - valor Zo ISS; (Incluído pelo Decreto Nº 8.596 de 27/11/2008)~~
 
 XIX - valor do ISS; (Incluído pelo Decreto Nº 8.683 de 26/03/2009)
 
@@ -1612,27 +1614,27 @@ XXVII – outras retenções. (Incluído pelo Decreto Nº 9.315 de 14/02/2011)
 
 **§ 3º** - A identificação do tomador de serviços de que trata o inciso X do “caput” deste artigo é opcional para as pessoas físicas. (Incluído pelo Decreto Nº 8.596 de 27/11/2008)
 
-**Art. 99-B.** Para geração do RPS, o contribuinte deve solicitar autorização à Secretaria Municipal de Tributação SEMUT, através do aplicativo para emissão de NFS-e, disponibilizado no endereço eletrônico htpp://www.natal.rn.gov.br/semut. (Incluído pelo Decreto Nº 8.596 de 27/11/2008).
+~~**Art. 99-B.** Para geração do RPS, o contribuinte deve solicitar autorização à Secretaria Municipal de Tributação SEMUT, através do aplicativo para emissão de NFS-e, disponibilizado no endereço eletrônico htpp://www.natal.rn.gov.br/semut. (Incluído pelo Decreto Nº 8.596 de 27/11/2008).~~
 
-**Art. 99-B.** Na impossibilidade de emissão da NFS-e, considerando eventuais problemas técnicos, o contribuinte deverá emitir RPS, que atenderá aos requisitos mínimos abaixo: (Redação dada pelo Decreto Nº 9.315 de 14/02/2011)
+~~**Art. 99-B.** Na impossibilidade de emissão da NFS-e, considerando eventuais problemas técnicos, o contribuinte deverá emitir RPS, que atenderá aos requisitos mínimos abaixo: (Redação dada pelo Decreto Nº 9.315 de 14/02/2011)~~
 
 **Art. 99-B.** Os prestadores de serviços que emitirem RPS deverão atender aos requisitos mínimos abaixo relacionados, sendo obrigatória sua entrega aos tomadores dos serviços. (Redação dada pelo Decreto nº. 9.629, de 29/02/2012)
 
 I - Expressão em caixa alta “RECIBO PROVISÓRIO DE SERVIÇO – RPS”; (Incluído pelo Decreto Nº 9.315 de 14/02/2011)
 
-II - Expressão “Este documento não substitui a NFS-e e deverá ser substituído por NFS-e até o 10º (décimo) dia subsequente ao de sua emissão, não podendo ultrapassar o dia 5 (cinco) do mês seguinte ao da prestação de serviços, conforme § 5º do artigo 99-B do Decreto 8.162/2007”; (Incluído pelo Decreto Nº 9.315 de 14/02/2011)
+~~II - Expressão “Este documento não substitui a NFS-e e deverá ser substituído por NFS-e até o 10º (décimo) dia subsequente ao de sua emissão, não podendo ultrapassar o dia 5 (cinco) do mês seguinte ao da prestação de serviços, conforme § 5º do artigo 99-B do Decreto 8.162/2007”; (Incluído pelo Decreto Nº 9.315 de 14/02/2011)~~
 
 II - Expressão “Este documento não substitui a NFS-e, conforme § 5º do artigo 99-B do Decreto 8.162/2007”; (Redação dada pelo Decreto nº. 9.629, de 29/02/2012)
 
-III - Expressão “RPS emitido em duas (02) vias, sendo a 1ª (primeira) entregue ao tomador do serviço, ficando a 2ª (segunda) em poder do emitente”; (Incluído pelo Decreto Nº 9.315 de 14/02/2011)
+~~III - Expressão “RPS emitido em duas (02) vias, sendo a 1ª (primeira) entregue ao tomador do serviço, ficando a 2ª (segunda) em poder do emitente”; (Incluído pelo Decreto Nº 9.315 de 14/02/2011)~~
 
 III - Revogado. (Redação dada pelo Decreto nº. 9.629, de 29/02/2012)
 
-IV - Expressão “A não conversão do RPS em NFS-e equipara-se a não emissão de Nota Fiscal de Serviço e sua conversão fora do prazo, sujeitará o prestador de serviços às penalidades previstas na legislação em vigor”; (Incluído pelo Decreto Nº 9.315 de 14/02/2011)
+~~IV - Expressão “A não conversão do RPS em NFS-e equipara-se a não emissão de Nota Fiscal de Serviço e sua conversão fora do prazo, sujeitará o prestador de serviços às penalidades previstas na legislação em vigor”; (Incluído pelo Decreto Nº 9.315 de 14/02/2011)~~
 
 IV - Expressão “A não conversão do RPS em NFS-e equipara-se a não emissão de Nota Fiscal de Serviço”; (Redação dada pelo Decreto nº. 9.629, de 29/02/2012)
 
-V - O RPS deverá ser numerado, nas suas duas (02) vias, obrigatoriamente em ordem crescente sequencial a partir do número 1 (um) sem que haja a incidência de intervalos com numeração não usada; (Incluído pelo Decreto Nº 9.315 de 14/02/2011)
+~~V - O RPS deverá ser numerado, nas suas duas (02) vias, obrigatoriamente em ordem crescente sequencial a partir do número 1 (um) sem que haja a incidência de intervalos com numeração não usada; (Incluído pelo Decreto Nº 9.315 de 14/02/2011)~~
 
 V - O RPS deverá ser numerado em ordem crescente, preferencialmente a partir do número 1 (um) e sem que haja a incidência de intervalos com numeração não usada; (Redação dada pelo Decreto nº. 9.629, de 29/02/2012)
 
@@ -1646,25 +1648,25 @@ IX - Razão Social do Prestador; (Incluído pelo Decreto Nº 9.315 de 14/02/2011
 
 X - Valor total do RPS; (Incluído pelo Decreto Nº 9.315 de 14/02/2011)
 
-XI - Valor do ISS; (Incluído pelo Decreto Nº 9.315 de 14/02/2011)
+~~XI - Valor do ISS; (Incluído pelo Decreto Nº 9.315 de 14/02/2011)~~
 
 XI - Revogado. (Redação dada pelo Decreto nº. 9.629, de 29/02/2012)
 
-**§ 1º** - O RPS a ser emitido pelo prestador do serviço somente pode ser obtido através do sistema de NFS-e disponibilizado pela Secretaria Municipal de Tributação. (Incluído pelo Decreto Nº 8.596 de 27/11/2008)
+~~**§ 1º** - O RPS a ser emitido pelo prestador do serviço somente pode ser obtido através do sistema de NFS-e disponibilizado pela Secretaria Municipal de Tributação. (Incluído pelo Decreto Nº 8.596 de 27/11/2008)~~
 
 **§ 1º.** O RPS a ser emitido pelo prestador do serviço é de responsabilidade do próprio contribuinte, devendo, contudo, atender aos requisitos mínimos de que trata o art. 99-B deste decreto. (Redação dada pelo Decreto Nº 9.315 de 14/02/2011)
 
-**§ 2º.** O RPS deve ser emitido em 2 (duas) vias, sendo a 1ª (primeira) entregue ao tomador de serviços, ficando a 2ª (segunda) em poder do emitente. (Incluído pelo Decreto Nº 8.596 de 27/11/2008)
+~~**§ 2º.** O RPS deve ser emitido em 2 (duas) vias, sendo a 1ª (primeira) entregue ao tomador de serviços, ficando a 2ª (segunda) em poder do emitente. (Incluído pelo Decreto Nº 8.596 de 27/11/2008)~~
 
 **§ 2º.** Revogado. (Redação dada pelo Decreto nº. 9.629, de 29/02/2012)
 
-**§ 3º.** Havendo indício, suspeita ou prova fundada, apurado através de regular procedimento fiscal administrativo, de que a emissão do RPS está impossibilitando a perfeita apuração dos serviços prestados, da receita auferida e do imposto devido, a SEMUT poderá sujeitar o contribuinte aos procedimentos de Autorização de Impressão de Documento Fiscal – AIDF, previsto no Decreto nº. 8.162/07. (Incluído pelo Decreto Nº 8.596 de 27/11/2008)
+~~**§ 3º.** Havendo indício, suspeita ou prova fundada, apurado através de regular procedimento fiscal administrativo, de que a emissão do RPS está impossibilitando a perfeita apuração dos serviços prestados, da receita auferida e do imposto devido, a SEMUT poderá sujeitar o contribuinte aos procedimentos de Autorização de Impressão de Documento Fiscal – AIDF, previsto no Decreto nº. 8.162/07. (Incluído pelo Decreto Nº 8.596 de 27/11/2008)~~
 
 **§ 3º.** Revogado; (Redação dada pelo Decreto nº. 9.629, de 29/02/2012)
 
-**§ 4º** - O RPS é numerado obrigatoriamente, para cada prestador de serviço, em ordem crescente seqüencial a
+~~**§ 4º** - O RPS é numerado obrigatoriamente, para cada prestador de serviço, em ordem crescente seqüencial a~~
 
-partir do número 1 (um). (Incluído pelo Decreto Nº 8.596 de 27/11/2008)
+~~partir do número 1 (um). (Incluído pelo Decreto Nº 8.596 de 27/11/2008)~~
 
 **§ 4º.** O RPS é numerado obrigatoriamente, para cada estabelecimento prestador de serviço, preferencialmente em ordem crescente a partir do número 1 (um), podendo ser fracionado em series, quando o estabelecimento utilizar mais de um emissor; (Redação dada pelo Decreto nº. 9.629, de 29/02/2012)
 
@@ -1698,19 +1700,19 @@ IV - às pessoas físicas autorizadas pelo prestador de serviços emitente de NF
 
 **§ 3º** - A SEMUT comunicará aos interessados, através de correio eletrônico, a deliberação sobre o pedido de autorização; (Incluído pelo Decreto Nº 8.596 de 27/11/2008)
 
-**§ 4º** - A opção tratada no § 2 º deste artigo, uma vez deferida, é irretratável. (Incluído pelo Decreto Nº 8.596 de 27/11/2008)
+~~**§ 4º** - A opção tratada no § 2 º deste artigo, uma vez deferida, é irretratável. (Incluído pelo Decreto Nº 8.596 de 27/11/2008)~~
 
 **§ 4º** - A opção tratada no § 2 º deste artigo, uma vez deferida, só será modificada mediante análise pela Fiscalização; (Redação dada pelo Decreto Nº 9.152 de 28/07/2010)
 
-**§ 5º** - O disposto no § 2º não se aplica aos profissionais autônomos, que não poderão emitir NFS-e. (Incluído pelo Decreto Nº 8.596 de 27/11/2008)
+~~**§ 5º** - O disposto no § 2º não se aplica aos profissionais autônomos, que não poderão emitir NFS-e. (Incluído pelo Decreto Nº 8.596 de 27/11/2008)~~
 
-**§ 5º.** O disposto no § 2º não se aplica aos profissionais autônomos e aos empreendedores individuais, que não poderão emitir NFS-e; (Redação dada pelo Decreto Nº 9.315 de 14/02/2011)
+~~**§ 5º.** O disposto no § 2º não se aplica aos profissionais autônomos e aos empreendedores individuais, que não poderão emitir NFS-e; (Redação dada pelo Decreto Nº 9.315 de 14/02/2011)~~
 
 **§ 5º.** Revogado. (Redação dada pelo Decreto nº. 9.629, de 29/02/2012)
 
-**§ 6º.** Os prestadores de serviços que optarem pela NFS-e iniciarão sua emissão no primeiro dia após o deferimento da autorização, na conformidade do que dispõe este decreto. (Incluído pelo Decreto Nº 8.596 de 27/11/2008)
+~~**§ 6º.** Os prestadores de serviços que optarem pela NFS-e iniciarão sua emissão no primeiro dia após o deferimento da autorização, na conformidade do que dispõe este decreto. (Incluído pelo Decreto Nº 8.596 de 27/11/2008)~~
 
-**§ 6º.** Os prestadores de serviço que optarem pela NFS-e iniciarão sua emissão no primeiro dia útil do mês subseqüente ao deferimento da autorização, salvo os contribuintes que iniciarem suas atividades de prestação de serviços no mês do deferimento e não tenham solicitado autorização para AIDF. (Redação dada pelo Decreto Nº 8.683 de 26/03/2009)
+~~**§ 6º.** Os prestadores de serviço que optarem pela NFS-e iniciarão sua emissão no primeiro dia útil do mês subseqüente ao deferimento da autorização, salvo os contribuintes que iniciarem suas atividades de prestação de serviços no mês do deferimento e não tenham solicitado autorização para AIDF. (Redação dada pelo Decreto Nº 8.683 de 26/03/2009)~~
 
 **§ 6º.** Os prestadores de serviço de que trata o inciso I do artigo 99-C, deverão iniciar a emissão da NFS-e a partir da data do deferimento para autorização do sistema; (Redação dada pelo Decreto Nº 9.315 de 14/02/2011)
 
@@ -1718,11 +1720,11 @@ IV - às pessoas físicas autorizadas pelo prestador de serviços emitente de NF
 
 **§ 8º** - Caso o tomador do serviço não receba ou queira receber a NFS-e, via correio eletrônico, deverá o prestador do serviço entregá-la impressa, no momento em que solicitado; (Incluído pelo Decreto Nº 8.596 de 27/11/2008)
 
-**§ 9º** - Os prestadores de serviços obrigados ou que optarem pela emissão da NFS-e, que estejam de posse de Talonários de Notas Fiscais anteriormente autorizados, devem devolvê-los a SEMUT, na forma regulamentada. (Incluído pelo Decreto Nº 8.596 de 27/11/2008)
+~~**§ 9º** - Os prestadores de serviços obrigados ou que optarem pela emissão da NFS-e, que estejam de posse de Talonários de Notas Fiscais anteriormente autorizados, devem devolvê-los a SEMUT, na forma regulamentada. (Incluído pelo Decreto Nº 8.596 de 27/11/2008)~~
 
 **§ 9º.** Os prestadores de serviços obrigados ou que optarem pela emissão da NFS-e, que estejam de posse de Talonários de Notas Fiscais anteriormente autorizados, devem devolvê-los a Secretaria Municipal de Tributação, no prazo de trinta (30) dias, a contar do prazo de que trata o § 6º deste artigo; (Redação dada pelo Decreto Nº 9.315 de 14/02/2011)
 
-**§ 10.** Os contribuintes definidos em portaria de que trata o §1º deste artigo terão o prazo de 30 (trinta) dias para solicitar, através de processo administrativo, o desbloqueio de senha para a emissão de NFS-e; (Incluído pelo Decreto Nº 8.683 de 26/03/2009)
+~~**§ 10.** Os contribuintes definidos em portaria de que trata o §1º deste artigo terão o prazo de 30 (trinta) dias para solicitar, através de processo administrativo, o desbloqueio de senha para a emissão de NFS-e; (Incluído pelo Decreto Nº 8.683 de 26/03/2009)~~
 
 **§ 10.** A portaria de que trata o §1º deste artigo deverá definir o prazo que o contribuinte terá para solicitar, através de processo administrativo, o desbloqueio de senha para a emissão de NFS-e, podendo ser prorrogado à critério da administração; (Redação dada pelo Decreto nº. 9.629, de 29/02/2012)
 
@@ -1732,91 +1734,91 @@ IV - às pessoas físicas autorizadas pelo prestador de serviços emitente de NF
 
 **§ 13.** O contribuinte pode, na mesma NFS-e, descrever quantos itens lhe convier, desde que trate do mesmo item da lista de serviço previsto no artigo 1º deste decreto e não ultrapasse o limite de linhas disponíveis no sistema. (Incluído pelo Decreto Nº 9.315 de 14/02/2011)
 
-**Art. 99-D.** O sistema de NFS-e proverá os recursos técnicos necessários para que os sistemas individuais dos usuários possam transmitir e receber os dados referentes às NFS-e. (Incluído pelo Decreto Nº 8.596 de 27/11/2008)
+~~**Art. 99-D.** O sistema de NFS-e proverá os recursos técnicos necessários para que os sistemas individuais dos usuários possam transmitir e receber os dados referentes às NFS-e. (Incluído pelo Decreto Nº 8.596 de 27/11/2008)~~
 
 **Art. 99-D.** O sistema de NFS-e proverá os recursos técnicos necessários para que os sistemas individuais dos usuários possam transmitir e receber os dados referentes às NFS-e, inclusive permitindo a recepção em lotes de RPS, visando à conversão de NFS-e. (Redação dada pelo Decreto Nº 9.315 de 14/02/2011)
 
-**Art. 100.** A Nota Fiscal é impressa em talão, para preenchimento manual, ou formulário contínuo, para preenchimento por processo mecanizado ou informatizado, salvo as exceções previstas neste Regulamento.
+~~**Art. 100.** A Nota Fiscal é impressa em talão, para preenchimento manual, ou formulário contínuo, para preenchimento por processo mecanizado ou informatizado, salvo as exceções previstas neste Regulamento.~~
 
-Art.100.. A Nota Fiscal é impressa em talão ou gerada de forma eletrônica, sendo preenchida de forma manual, mecânica ou informatizada. (Redação dada pelo Decreto Nº 8.596 de 27/11/2008)
+~~Art.100.. A Nota Fiscal é impressa em talão ou gerada de forma eletrônica, sendo preenchida de forma manual, mecânica ou informatizada. (Redação dada pelo Decreto Nº 8.596 de 27/11/2008)~~
 
 **Art.100.** A Nota Fiscal é gerada de forma eletrônica, sendo sua impressão a representação fiel das informações contidas no arquivo gerado. (Redação dada pelo Decreto nº. 9.629, de 29/02/2012)
 
-**Art. 101.** A Nota Fiscal quando confeccionada em talonário é emitida com decalque a carbono dupla face ou fita copiativa e manuscrita à tinta; quando em formulário contínuo, é emitida de forma legível, devendo, em qualquer caso, a emissão obedecer à ordem seqüencial numérica e cronológica crescente.
+~~**Art. 101.** A Nota Fiscal quando confeccionada em talonário é emitida com decalque a carbono dupla face ou fita copiativa e manuscrita à tinta; quando em formulário contínuo, é emitida de forma legível, devendo, em qualquer caso, a emissão obedecer à ordem seqüencial numérica e cronológica crescente.~~
 
-**§ 1º.** São consideradas inidôneas as Notas Fiscais que contiverem indicações inexatas, emendas ou rasuras, que lhes prejudiquem a clareza ou emitidas fora da validade.
+~~**§ 1º.** São consideradas inidôneas as Notas Fiscais que contiverem indicações inexatas, emendas ou rasuras, que lhes prejudiquem a clareza ou emitidas fora da validade.~~
 
-**§ 2º.** Outras indicações, além das expressamente exigidas, podem ser feitas nas Notas Fiscais, observando o disposto no parágrafo anterior.
+~~**§ 2º.** Outras indicações, além das expressamente exigidas, podem ser feitas nas Notas Fiscais, observando o disposto no parágrafo anterior.~~
 
 **Art. 101.** Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-**Art. 102.** A impressão e emissão das Notas Fiscais de Serviços só podem ser efetuadas com prévia autorização e autenticação da Secretaria Municipal de Tributação, mediante requerimento, de acordo com modelo de formulário anexo IX.
+~~**Art. 102.** A impressão e emissão das Notas Fiscais de Serviços só podem ser efetuadas com prévia autorização e autenticação da Secretaria Municipal de Tributação, mediante requerimento, de acordo com modelo de formulário anexo IX.~~
 
 **Art. 102.** Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-**Art. 103.** A autorização para impressão de Notas Fiscais de Serviços tem validade de 90 (noventa) dias, a contar da data da concessão, considerando-se inidôneas as confeccionadas após esse prazo.
+~~**Art. 103.** A autorização para impressão de Notas Fiscais de Serviços tem validade de 90 (noventa) dias, a contar da data da concessão, considerando-se inidôneas as confeccionadas após esse prazo.~~
 
 **Art. 103.** Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-**Art. 104.** A Nota Fiscal de Serviços tem um prazo para emissão de 02 (dois) anos a contar da data da autorização para sua impressão, considerando-se inidônea a Nota Fiscal de Serviços emitida após esse prazo.
+~~**Art. 104.** A Nota Fiscal de Serviços tem um prazo para emissão de 02 (dois) anos a contar da data da autorização para sua impressão, considerando-se inidônea a Nota Fiscal de Serviços emitida após esse prazo.~~
 
-**Parágrafo único** – O período de validade da nota fiscal de que trata o “caput” deste artigo, deve ser impresso na parte superior direita da respectiva nota, conforme modelos anexos, quando da sua confecção, pelo estabelecimento gráfico, de forma destacada, com a seguinte informação: “VÁLIDA SE EMITIDA ATÉ dia/mês/ano”.
+~~**Parágrafo único** – O período de validade da nota fiscal de que trata o “caput” deste artigo, deve ser impresso na parte superior direita da respectiva nota, conforme modelos anexos, quando da sua confecção, pelo estabelecimento gráfico, de forma destacada, com a seguinte informação: “VÁLIDA SE EMITIDA ATÉ dia/mês/ano”.~~
 
 **Art. 104.** Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-**Art. 105.** Exceto o disposto no art. 94, deste regulamento, as Notas Fiscais de Serviços tem as dimensões mínimas de 16 x 22 centímetros e devem ser emitidas com no mínimo 2 (duas) vias, com a seguinte destinação:
+~~**Art. 105.** Exceto o disposto no art. 94, deste regulamento, as Notas Fiscais de Serviços tem as dimensões mínimas de 16 x 22 centímetros e devem ser emitidas com no mínimo 2 (duas) vias, com a seguinte destinação:~~
 
-I - 1ª via – tomador do serviço;
+~~I - 1ª via – tomador do serviço;~~
 
-II - 2ª via – em poder do prestador, anexa ao bloco de notas fiscais, à disposição da Secretaria Municipal de Tributação.
+~~II - 2ª via – em poder do prestador, anexa ao bloco de notas fiscais, à disposição da Secretaria Municipal de Tributação.~~
 
-**§ 1º.** A não conservação da 2ª via da Nota Fiscal é considerada extravio de documento fiscal sujeitando o contribuinte às penalidades previstas na legislação tributária municipal.
+~~**§ 1º.** A não conservação da 2ª via da Nota Fiscal é considerada extravio de documento fiscal sujeitando o contribuinte às penalidades previstas na legislação tributária municipal.~~
 
-**§ 2º.** As Notas Fiscais de Serviços Simplificada são emitidas em, no mínimo, 02 (duas) vias sendo destinada a primeira ao tomador do serviço, ficando a segunda via anexa ao bloco, à disposição da Secretaria Municipal de Tributação.
+~~**§ 2º.** As Notas Fiscais de Serviços Simplificada são emitidas em, no mínimo, 02 (duas) vias sendo destinada a primeira ao tomador do serviço, ficando a segunda via anexa ao bloco, à disposição da Secretaria Municipal de Tributação.~~
 
-**§ 3º.** As diversas vias nas Notas Fiscais não se substituem em suas respectivas funções.
+~~**§ 3º.** As diversas vias nas Notas Fiscais não se substituem em suas respectivas funções.~~
 
 **Art. 105.** Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-**Art. 106.** As Notas Fiscais são numeradas em ordem crescente, de 000.001 a 999.999 e em blocos de 50 (cinqüenta) jogos.
+~~**Art. 106.** As Notas Fiscais são numeradas em ordem crescente, de 000.001 a 999.999 e em blocos de 50 (cinqüenta) jogos.~~
 
-**§ 1º.** Atingido o número limite, a numeração deve ser reiniciada, seguida da letra “A”, e sucessivamente, com a junção de nova letra na ordem alfabética.
+~~**§ 1º.** Atingido o número limite, a numeração deve ser reiniciada, seguida da letra “A”, e sucessivamente, com a junção de nova letra na ordem alfabética.~~
 
-**§ 2º.** A emissão dos documentos, em cada bloco, é feita pela ordem de numeração referida neste artigo.
+~~**§ 2º.** A emissão dos documentos, em cada bloco, é feita pela ordem de numeração referida neste artigo.~~
 
-**§ 3º.** Os blocos são utilizados pela ordem de numeração das Notas Fiscais, não sendo permitido o uso simultâneo de blocos de Notas Fiscais no mesmo estabelecimento.
+~~**§ 3º.** Os blocos são utilizados pela ordem de numeração das Notas Fiscais, não sendo permitido o uso simultâneo de blocos de Notas Fiscais no mesmo estabelecimento.~~
 
-**§ 4º.** Cada estabelecimento seja matriz, filial, sucursal, agência, depósito, escritório ou qualquer outro, deve ter talonário próprio.
+~~**§ 4º.** Cada estabelecimento seja matriz, filial, sucursal, agência, depósito, escritório ou qualquer outro, deve ter talonário próprio.~~
 
 **Art. 106.** Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-**Art. 107.** Em caso de alteração do endereço e/ou razão social pode o sujeito passivo utilizar as Notas Fiscais já confeccionadas com endereço e/ou razão social anterior, se dentro do prazo de validade, mediante aposição de carimbo com a nova razão social e/ou endereço, desde que devidamente comunicada à Secretaria Municipal de Tributação a alteração cadastral, na forma deste Regulamento.
+~~**Art. 107.** Em caso de alteração do endereço e/ou razão social pode o sujeito passivo utilizar as Notas Fiscais já confeccionadas com endereço e/ou razão social anterior, se dentro do prazo de validade, mediante aposição de carimbo com a nova razão social e/ou endereço, desde que devidamente comunicada à Secretaria Municipal de Tributação a alteração cadastral, na forma deste Regulamento.~~
 
 **Art. 107** - Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-**Art. 108.** Na Nota Fiscal emitida pelo prestador de serviços de construção civil, no campo destinado à descrição dos serviços, devem ser especificados, além da localização da obra, os valores dos serviços e as reduções da base de cálculo, na forma da lei.
+~~**Art. 108.** Na Nota Fiscal emitida pelo prestador de serviços de construção civil, no campo destinado à descrição dos serviços, devem ser especificados, além da localização da obra, os valores dos serviços e as reduções da base de cálculo, na forma da lei.~~
 
 **Art. 108.** Na NFS-e emitida pelo prestador de serviços de construção civil, no campo destinado à descrição dos serviços, devem ser especificados o nome e a localização da obra. (Redação dada pelo Decreto Nº 11.457 de 30/01/2018)
 
-**Art. 109.** Sempre que o valor da base de cálculo for diverso do valor da prestação de serviços, o contribuinte menciona essa circunstância na Nota fiscal, indicando o dispositivo pertinente da legislação, bem como o valor sobre o qual tiver sido calculado o imposto.
+~~**Art. 109.** Sempre que o valor da base de cálculo for diverso do valor da prestação de serviços, o contribuinte menciona essa circunstância na Nota fiscal, indicando o dispositivo pertinente da legislação, bem como o valor sobre o qual tiver sido calculado o imposto.~~
 
 **Art. 109.** Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-**Art. 110.** A Nota Fiscal de serviços é cancelada:
+~~**Art. 110.** A Nota Fiscal de serviços é cancelada:~~
 
-I - quando houver lacuna na seqüência numérica e cronológica de emissão, dando-se seqüência à última Nota Fiscal emitida, vedada a emissão com data retroativa;
+~~I - quando houver lacuna na seqüência numérica e cronológica de emissão, dando-se seqüência à última Nota Fiscal emitida, vedada a emissão com data retroativa;~~
 
-II - findo o prazo de validade, sem que tenha sido utilizada;
+~~II - findo o prazo de validade, sem que tenha sido utilizada;~~
 
-III - quando houver erro no preenchimento ou rasura.
+~~III - quando houver erro no preenchimento ou rasura.~~
 
-**Parágrafo único** - A Nota Fiscal cancelada deve ter todas as suas vias anexadas ao talonário, ou arquivadas, quando se tratar de Nota Fiscal não confeccionada em talonário, bem como o número daquela que porventura a substituir e o motivo do cancelamento, sob pena de ter o imposto calculado como se a operação houvesse sido realizada.
+~~**Parágrafo único** - A Nota Fiscal cancelada deve ter todas as suas vias anexadas ao talonário, ou arquivadas, quando se tratar de Nota Fiscal não confeccionada em talonário, bem como o número daquela que porventura a substituir e o motivo do cancelamento, sob pena de ter o imposto calculado como se a operação houvesse sido realizada.~~
 
 **Art. 110** - Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-**Art. 110-A.** A NFS-e poderá ser cancelada pelo emitente, através do mesmo sistema eletrônico, até a data de vencimento ou do pagamento do imposto, o que ocorrer primeiro. (Incluído pelo Decreto Nº 8.596 de 27/11/2008)
+~~**Art. 110-A.** A NFS-e poderá ser cancelada pelo emitente, através do mesmo sistema eletrônico, até a data de vencimento ou do pagamento do imposto, o que ocorrer primeiro. (Incluído pelo Decreto Nº 8.596 de 27/11/2008)~~
 
-**Art. 110-A.** A NFS-e poderá ser cancelada pelo emitente, através do mesmo sistema eletrônico, até o dia 10 do mês subsequente ao da ocorrência do fato gerador.(Redação dada pelo Decreto Nº 9.315 de 14/02/2011)
+~~**Art. 110-A.** A NFS-e poderá ser cancelada pelo emitente, através do mesmo sistema eletrônico, até o dia 10 do mês subsequente ao da ocorrência do fato gerador.(Redação dada pelo Decreto Nº 9.315 de 14/02/2011)~~
 
 **Art. 110-A.** A NFS-e poderá ser cancelada pelo emitente, através do mesmo sistema eletrônico: (Redação dada pelo Decreto Nº 11.457 de 30/01/2018)
 
@@ -1824,17 +1826,17 @@ I - Até o dia 10 do mês subsequente ao da ocorrência do fato gerador, indepen
 
 II – Após o prazo previsto no inciso anterior, através de requerimento gerado pelo próprio sistema eletrônico de emissão da NFS-e. (Incluído pelo Decreto Nº 11.457 de 30/01/2018)
 
-**§ 1º.** Após o vencimento ou o pagamento do imposto, a NFS-e somente poderá ser cancelada através de requerimento formalizado perante a Secretaria Municipal de Tributação. (Incluído pelo Decreto Nº 8.596 de 27/11/2008)
+~~**§ 1º.** Após o vencimento ou o pagamento do imposto, a NFS-e somente poderá ser cancelada através de requerimento formalizado perante a Secretaria Municipal de Tributação. (Incluído pelo Decreto Nº 8.596 de 27/11/2008)~~
 
-**§ 1º.** Após o período tratado no caput deste artigo, a NFS-e somente poderá ser cancelada através de requerimento formalizado perante a Secretaria Municipal de Tributação. (Redação dada pelo Decreto Nº 9.315 de 14/02/2011)
+~~**§ 1º.** Após o período tratado no caput deste artigo, a NFS-e somente poderá ser cancelada através de requerimento formalizado perante a Secretaria Municipal de Tributação. (Redação dada pelo Decreto Nº 9.315 de 14/02/2011)~~
 
-**§ 1º.** Após o período tratado no caput deste artigo, a NFS-e somente poderá ser cancelada através de requerimento formalizado perante a Secretaria Municipal de Tributação, desde que não decorridos 30 (trinta) dias da emissão da nota fiscal. (Redação dada pelo Decreto nº. 10.725, de 24/06/2015)
+~~**§ 1º.** Após o período tratado no caput deste artigo, a NFS-e somente poderá ser cancelada através de requerimento formalizado perante a Secretaria Municipal de Tributação, desde que não decorridos 30 (trinta) dias da emissão da nota fiscal. (Redação dada pelo Decreto nº. 10.725, de 24/06/2015)~~
 
 **§ 1º.** Na hipótese do inciso II do caput, o cancelamento, quando requerido após 30 (trinta) dias da emissão da NFS-e, sujeitará o prestador de serviços às penalidades previstas na legislação em vigor. (Redação dada pelo Decreto Nº 11.457 de 30/01/2018)
 
-**§ 2º.** O requerimento de que trata o § 1º deste artigo deve vir acompanhado, além dos elementos que justifiquem o cancelamento da NFS-e, do termo de cancelamento de NFS-e preenchido e assinado pelo responsável pela empresa perante a Secretaria Municipal de Tributação, conforme modelo previsto no anexo XII deste decreto; (Incluído pelo Decreto Nº 9.152 de 28/07/2010)
+~~**§ 2º.** O requerimento de que trata o § 1º deste artigo deve vir acompanhado, além dos elementos que justifiquem o cancelamento da NFS-e, do termo de cancelamento de NFS-e preenchido e assinado pelo responsável pela empresa perante a Secretaria Municipal de Tributação, conforme modelo previsto no anexo XII deste decreto; (Incluído pelo Decreto Nº 9.152 de 28/07/2010)~~
 
-**§ 2º.** O requerimento de que trata o § 1º deste artigo apenas deve ocorrer quando comprovadamente ficar constatada a não ocorrência do fato gerador ou duplicidade de emissão de NFS-e, devendo vir, nestes casos, acompanhado de elementos que justifiquem o cancelamento da NFS-e e do termo de cancelamento de NFS-e preenchido e assinado pelo responsável pela empresa perante a Secretaria Municipal de Tributação gerado pelo próprio sistema da nota, conforme modelo previsto no anexo XII deste decreto; (Redação dada pelo Decreto nº. 10.725, de 24/06/2015)
+~~**§ 2º.** O requerimento de que trata o § 1º deste artigo apenas deve ocorrer quando comprovadamente ficar constatada a não ocorrência do fato gerador ou duplicidade de emissão de NFS-e, devendo vir, nestes casos, acompanhado de elementos que justifiquem o cancelamento da NFS-e e do termo de cancelamento de NFS-e preenchido e assinado pelo responsável pela empresa perante a Secretaria Municipal de Tributação gerado pelo próprio sistema da nota, conforme modelo previsto no anexo XII deste decreto; (Redação dada pelo Decreto nº. 10.725, de 24/06/2015)~~
 
 **§ 2º.** O requerimento de que trata o inciso II do caput, gerado pelo próprio sistema eletrônico de emissão da NFS-e e assinado pelo responsável pela empresa perante a Secretaria Municipal de Tributação, somente será deferido quando comprovadamente ficar constatada a não ocorrência do fato gerador ou duplicidade de emissão de NFS-e, devendo vir, nestes casos, acompanhado de elementos que justifiquem o cancelamento. (Redação dada pelo Decreto Nº 11.457 de 30/01/2018)
 
@@ -1844,51 +1846,51 @@ II – Após o prazo previsto no inciso anterior, através de requerimento gerad
 
 **§ 5º.** Tratando-se de cancelamento, previsto no caput deste artigo, fica o contribuinte obrigado a informar, no momento do cancelamento, o motivo. (Incluído pelo Decreto Nº 9.315 de 14/02/2011)
 
-**Art. 111.** O estabelecimento pode emitir Notas Fiscais em formulários contínuos, por processo mecanizado ou por
+~~**Art. 111.** O estabelecimento pode emitir Notas Fiscais em formulários contínuos, por processo mecanizado ou por~~
 
-processamento eletrônico de dados, devendo, para tanto, solicitar a autorização ao Setor de Fiscalização Mobiliária, informando como deve processar a emissão e juntando modelo do formulário ao requerimento.
+~~processamento eletrônico de dados, devendo, para tanto, solicitar a autorização ao Setor de Fiscalização Mobiliária, informando como deve processar a emissão e juntando modelo do formulário ao requerimento.~~
 
-**§ 1º.** A Nota fiscal confeccionada em formulário contínuo, além das características pertinentes à respectiva modalidade de nota, deve conter:
+~~**§ 1º.** A Nota fiscal confeccionada em formulário contínuo, além das características pertinentes à respectiva modalidade de nota, deve conter:~~
 
-I – a numeração de ordem, autorizada pelo Setor de Fiscalização Mobiliária, atribuída pela seqüência do programa informatizado a ser preenchido no momento da emissão, no seu corpo e em seu rodapé destacável;
+~~I – a numeração de ordem, autorizada pelo Setor de Fiscalização Mobiliária, atribuída pela seqüência do programa informatizado a ser preenchido no momento da emissão, no seu corpo e em seu rodapé destacável;~~
 
-II – o número de controle do formulário, pré-impresso tipograficamente.
+~~II – o número de controle do formulário, pré-impresso tipograficamente.~~
 
-**§ 2º.** Não podem ser impressas em formulários contínuos as Notas Fiscais Simplificadas.
+~~**§ 2º.** Não podem ser impressas em formulários contínuos as Notas Fiscais Simplificadas.~~
 
-**§ 3º.** Os contribuintes que utilizarem Notas Fiscais emitidas na forma deste artigo devem encadernar as 2ªs vias em volumes com no máximo 500 (quinhentas) notas, em ordem de numeração, ficando à disposição da Secretaria Municipal de Tributação e, sendo ainda obrigados a arquivar todas as vias quando forem canceladas ou tiverem o formulário inutilizado.
+~~**§ 3º.** Os contribuintes que utilizarem Notas Fiscais emitidas na forma deste artigo devem encadernar as 2ªs vias em volumes com no máximo 500 (quinhentas) notas, em ordem de numeração, ficando à disposição da Secretaria Municipal de Tributação e, sendo ainda obrigados a arquivar todas as vias quando forem canceladas ou tiverem o formulário inutilizado.~~
 
 **Art. 111.** Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-**Art. 112.** O sujeito passivo que exercer, também, atividade tributada pelo ICMS pode utilizar Nota Fiscal de serviço conjugada com a Nota Fiscal autorizada pelo Estado, com a inclusão de campos que atendam às normas da legislação tributária deste Município.
+~~**Art. 112.** O sujeito passivo que exercer, também, atividade tributada pelo ICMS pode utilizar Nota Fiscal de serviço conjugada com a Nota Fiscal autorizada pelo Estado, com a inclusão de campos que atendam às normas da legislação tributária deste Município.~~
 
-**§ 1º.** A numeração tipográfica da Nota Fiscal conjugada deve ser autorizada pelas Fazendas Estadual e Municipal.
+~~**§ 1º.** A numeração tipográfica da Nota Fiscal conjugada deve ser autorizada pelas Fazendas Estadual e Municipal.~~
 
-**§ 2º.** São de apresentação imediata:
+~~**§ 2º.** São de apresentação imediata:~~
 
-I - Livro Eletrônico de Registro de Prestação de Serviços;
+~~I - Livro Eletrônico de Registro de Prestação de Serviços;~~
 
-II - talonário fiscal em utilização ou documento equivalente.
+~~II - talonário fiscal em utilização ou documento equivalente.~~
 
 **Art. 112.** Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-**Art. 113.** Os cupons emitidos por máquina registradora de acesso à estacionamento de veículos substitui a Nota Fiscal de serviços, tendo assim validade fiscal e obedecendo os seguintes critérios:
+~~**Art. 113.** Os cupons emitidos por máquina registradora de acesso à estacionamento de veículos substitui a Nota Fiscal de serviços, tendo assim validade fiscal e obedecendo os seguintes critérios:~~
 
 **Art. 113.** Os cupons de acesso à estacionamento de veículos, serão considerados como RPS e, como tal, deverão ser obrigatoriamente convertidos em NFS-e, nos prazos estabelecidos neste Regulamento e obedecer os critérios dispostos no art. 99-B. (Redação dada pelo Decreto nº. 9.629, de 29/02/2012)
 
-I - conter obrigatoriamente nome ou razão social do prestador do serviço; inscrição no Cadastro Municipal de Contribuintes-CAM; inscrição no Cadastro Nacional de Pessoa JurídicaCNPJ; endereço do prestador do serviço; natureza do serviço; valor do serviço; data de emissão do cupom; número de série do cupom e da autorização da série pela Secretaria Municipal de Tributação;
+~~I - conter obrigatoriamente nome ou razão social do prestador do serviço; inscrição no Cadastro Municipal de Contribuintes-CAM; inscrição no Cadastro Nacional de Pessoa JurídicaCNPJ; endereço do prestador do serviço; natureza do serviço; valor do serviço; data de emissão do cupom; número de série do cupom e da autorização da série pela Secretaria Municipal de Tributação;~~
 
 I - Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-IIser fornecido ao tomador do serviço via do cupom de validade fiscal.
+~~IIser fornecido ao tomador do serviço via do cupom de validade fiscal.~~
 
 II - Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-**§ 1º.** Os contribuintes prestadores de serviços que utilizem o cupom de máquina registradora em substituição à Nota Fiscal de Serviços devem fornecer ao Fisco Municipal, quando solicitado, documentação minuciosa, completa e atualizada dos arquivos geradores de emissão de cupons e do sistema contendo descrição, gabarito de registro (layout) dos arquivos, listagem dos programas e as alterações ocorridas, bem como informações técnicas e operacionais do sistema de processamento de dados voltados para a segurança das informações fiscais, remetidas e/ou retiradas eletronicamente.
+~~**§ 1º.** Os contribuintes prestadores de serviços que utilizem o cupom de máquina registradora em substituição à Nota Fiscal de Serviços devem fornecer ao Fisco Municipal, quando solicitado, documentação minuciosa, completa e atualizada dos arquivos geradores de emissão de cupons e do sistema contendo descrição, gabarito de registro (layout) dos arquivos, listagem dos programas e as alterações ocorridas, bem como informações técnicas e operacionais do sistema de processamento de dados voltados para a segurança das informações fiscais, remetidas e/ou retiradas eletronicamente.~~
 
 **§ 1º.** Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-**§ 2º.** Fica o prestador de serviços emissor de cupom por máquina registradora, com validade fiscal, sujeito ao disposto nos artigos 116 à 127 deste Regulamento.
+~~**§ 2º.** Fica o prestador de serviços emissor de cupom por máquina registradora, com validade fiscal, sujeito ao disposto nos artigos 116 à 127 deste Regulamento.~~
 
 **§ 2º.** Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
@@ -1898,7 +1900,7 @@ II - Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
 SUBSEÇÃO III Do Cupom Fiscal
 
-**Art. 115.** A requerimento do interessado, pode ser autorizada em Regime Especial, através de Portaria, a emissão de Cupom Fiscal por equipamento Emissor de Cupom Fiscal (ECF) em substituição à Nota Fiscal de Serviço, na forma da legislação específica.
+~~**Art. 115.** A requerimento do interessado, pode ser autorizada em Regime Especial, através de Portaria, a emissão de Cupom Fiscal por equipamento Emissor de Cupom Fiscal (ECF) em substituição à Nota Fiscal de Serviço, na forma da legislação específica.~~
 
 **Art. 115.** Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
@@ -1906,11 +1908,11 @@ SUBSEÇÃO III Do Cupom Fiscal
 
 **Art. 116.** A Declaração Digital de Serviços (DDS) deve ser entregue mensalmente por todas as pessoas jurídicas, ainda que imunes ou isentas, inscritas no Cadastro Mobiliário de Contribuintes, prestadoras de serviços ou tomadoras de serviços de terceiros, na condição de substituto tributário, segundo legislação aplicável.
 
-**§ 1º** As pessoas jurídicas prestadoras de serviços devem declarar o movimento econômico mensal que consiste na escrituração de todas as notas fiscais emitidas canceladas e avulsas; na informação dos serviços prestados sem emissão de notas fiscais, bem como as deduções, do Imposto Sobre Serviços, previstas na legislação tributária municipal.
+~~**§ 1º** As pessoas jurídicas prestadoras de serviços devem declarar o movimento econômico mensal que consiste na escrituração de todas as notas fiscais emitidas canceladas e avulsas; na informação dos serviços prestados sem emissão de notas fiscais, bem como as deduções, do Imposto Sobre Serviços, previstas na legislação tributária municipal.~~
 
 **§ 1º.** As pessoas jurídicas prestadoras de serviços, referidas no caput, devem entregar a Declaração Digital de Serviços (DDS) referente ao mês da ocorrência do fato gerador, em relação aos serviços tomados, independentemente de substituição tributária, observado o disposto no inciso III do § 1º do art. 120 deste Regulamento, ou em relação aos serviços prestados sujeitos a autorização específica. (Redação dada pelo Decreto Nº 11.457 de 30/01/2018)
 
-**§ 2º.** As pessoas jurídicas tomadoras de serviços de terceiros, referidas no caput, devem entregar a Declaração Digital de Serviços (DDS) referente ao mês da emissão da nota fiscal ou documento pelo prestador dos serviços considerando o disposto nos incisos III e IV do § 1º do art.120 deste Regulamento.
+~~**§ 2º.** As pessoas jurídicas tomadoras de serviços de terceiros, referidas no caput, devem entregar a Declaração Digital de Serviços (DDS) referente ao mês da emissão da nota fiscal ou documento pelo prestador dos serviços considerando o disposto nos incisos III e IV do § 1º do art.120 deste Regulamento.~~
 
 **§ 2º.** As pessoas jurídicas tomadoras de serviços de terceiros, referidas no caput, devem entregar a Declaração Digital de Serviços (DDS) referente ao mês da ocorrência do fato gerador, considerando o disposto nos incisos III e
 
@@ -1930,31 +1932,31 @@ I – moeda eletrônica (“e-money”): cartão com determinado valor monetári
 
 II - cartão pré-pago: aquele destinado ao pagamento de bens e serviços específicos, com uma carga de crédito pré-definida. (Incluído pelo Decreto nº 9.116 de 02/07/2010)
 
-**Art. 117.** A Declaração Digital de Serviços (DDS) é gerada por meio eletrônico e entregue à Secretaria Municipal de Tributação até o dia 10(dez) do mês subseqüente ao da competência a que se refere, independendo da existência de movimento econômico tributável.
+~~**Art. 117.** A Declaração Digital de Serviços (DDS) é gerada por meio eletrônico e entregue à Secretaria Municipal de Tributação até o dia 10(dez) do mês subseqüente ao da competência a que se refere, independendo da existência de movimento econômico tributável.~~
 
 **Art. 117.** A Declaração Digital de Serviços (DDS) deverá ser transmitida até o dia 10 (dez) do mês subsequente ao da competência a que se refere. (Redação dada pelo Decreto Nº 11.457 de 30/01/2018)
 
-**§ 1º.** O programa de computador da Declaração Digital de Serviços (DDS) está disponível no endereço eletrônico www.natal.rn.gov.br/semut ou em CD-ROM a ser obtido pelo interessado na Secretaria Municipal de Tributação.
+~~**§ 1º.** O programa de computador da Declaração Digital de Serviços (DDS) está disponível no endereço eletrônico www.natal.rn.gov.br/semut ou em CD-ROM a ser obtido pelo interessado na Secretaria Municipal de Tributação.~~
 
 **§ 1º.** Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-**§ 2º.** O arquivo contendo a Declaração Digital de Serviços (DDS) deve ser transmitido pela internet ou entregue à Secretaria Municipal de Tributação gravado em meio eletrônico.
+~~**§ 2º.** O arquivo contendo a Declaração Digital de Serviços (DDS) deve ser transmitido pela internet ou entregue à Secretaria Municipal de Tributação gravado em meio eletrônico.~~
 
 **§ 2º.** Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-**§ 3º.** Não havendo expediente na Secretaria Municipal de Tributação, o dia de entrega da Declaração Digital de Serviços (DDS) é prorrogado para o primeiro dia útil seguinte.
+~~**§ 3º.** Não havendo expediente na Secretaria Municipal de Tributação, o dia de entrega da Declaração Digital de Serviços (DDS) é prorrogado para o primeiro dia útil seguinte.~~
 
 **§ 3º.** Não havendo expediente na Secretaria Municipal de Tributação, o prazo previsto no caput será prorrogado para o primeiro dia útil seguinte. (Redação dada pelo Decreto Nº 11.457 de 30/01/2018)
 
-**§ 4º.** O recibo de entrega é gerado após o envio e o contribuinte deve arquivá-lo pelo prazo de 5 (cinco) anos.
+~~**§ 4º.** O recibo de entrega é gerado após o envio e o contribuinte deve arquivá-lo pelo prazo de 5 (cinco) anos.~~
 
 **§ 4º.** O recibo de entrega é gerado após o envio e o contribuinte deve arquivá-lo pelo prazo de 5 (cinco) anos. (Redação dada pelo Decreto Nº 11.457 de 30/01/2018)
 
-**§ 5º.** As devidas correções quando da entrega da Declaração Digital de Serviços (DDS) por meio eletrônico devem ser realizadas respeitando-se os prazos estabelecidos neste regulamento.
+~~**§ 5º.** As devidas correções quando da entrega da Declaração Digital de Serviços (DDS) por meio eletrônico devem ser realizadas respeitando-se os prazos estabelecidos neste regulamento.~~
 
 **§ 5º.** Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-**§ 6º.** Na ocorrência de problemas técnicos que impossibilitem a transmissão da Declaração Digital de Serviços (DDS) via internet, o contribuinte deve entregá-la por meio eletrônico, observados os prazos estabelecidos neste regulamento.
+~~**§ 6º.** Na ocorrência de problemas técnicos que impossibilitem a transmissão da Declaração Digital de Serviços (DDS) via internet, o contribuinte deve entregá-la por meio eletrônico, observados os prazos estabelecidos neste regulamento.~~
 
 **§ 6º.** Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
@@ -1964,13 +1966,13 @@ II - cartão pré-pago: aquele destinado ao pagamento de bens e serviços espec�
 
 **§ 2º** - A não apresentação ou apresentação inexata ou incorreta da declaração de operações de crédito e débito prevista no art. 116-A deste regulamento é passível de multa nos termos dos incisos XI e XII do artigo 86 da Lei 3.882/89 – Código Tributário do Município do Natal. (Incluído pelo Decreto nº 9.116 de 02/07/2010)
 
-**Art. 118.** A Declaração Digital de Serviços é obrigatória para as pessoas jurídicas definidas no art.116 deste regulamento, que estejam como ativos na situação cadastral, ficando dispensados:
+~~**Art. 118.** A Declaração Digital de Serviços é obrigatória para as pessoas jurídicas definidas no art.116 deste regulamento, que estejam como ativos na situação cadastral, ficando dispensados:~~
 
-I - da escrituração manual das notas fiscais no Livro de Prestação de Serviços definido neste regulamento;
+~~I - da escrituração manual das notas fiscais no Livro de Prestação de Serviços definido neste regulamento;~~
 
-II - da autorização para abertura e fechamento de Livro de Registro de Prestação de Serviços pela Secretaria Municipal de Tributação definido neste regulamento;
+~~II - da autorização para abertura e fechamento de Livro de Registro de Prestação de Serviços pela Secretaria Municipal de Tributação definido neste regulamento;~~
 
-III - da entrega das terceiras vias da notas fiscais de serviço na Secretaria Municipal de Tributação.
+~~III - da entrega das terceiras vias da notas fiscais de serviço na Secretaria Municipal de Tributação.~~
 
 **Art. 118** - Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
@@ -1978,17 +1980,17 @@ III - da entrega das terceiras vias da notas fiscais de serviço na Secretaria M
 
 I – os contribuintes cadastrados como pessoas físicas;
 
-II – os contribuintes sujeitos ao regime de estimativa do Imposto Sobre Serviços com valor mensal igual ou inferior a R$ 150,00 (cento e cinqüenta reais)
+~~II – os contribuintes sujeitos ao regime de estimativa do Imposto Sobre Serviços com valor mensal igual ou inferior a R$ 150,00 (cento e cinqüenta reais)~~
 
 II - Revogado. (Redação dada pelo Decreto nº. 9.629, de 29/02/2012)
 
-III – Os contribuintes emitentes de NFS-e, exceto quando o documento recebido por serviço não se tratar de NFSe; (Incluído pelo Decreto Nº 8.683 de 26/03/2009)
+~~III – Os contribuintes emitentes de NFS-e, exceto quando o documento recebido por serviço não se tratar de NFSe; (Incluído pelo Decreto Nº 8.683 de 26/03/2009)~~
 
-III – Os contribuintes emitentes de NFS-e, exceto para os serviços recebidos; (Redação dada pelo Decreto Nº 9.315 de 14/02/2011)
+~~III – Os contribuintes emitentes de NFS-e, exceto para os serviços recebidos; (Redação dada pelo Decreto Nº 9.315 de 14/02/2011)~~
 
 III – Os contribuintes emitentes de NFS-e, exceto para os serviços tomados”. (Redação dada pelo Decreto nº. 9.629, de 29/02/2012)
 
-IV – Os tomadores de serviços quando os documentos recebidos tratarem de NFS-e.(Incluído pelo Decreto Nº 8.683 de 26/03/2009)
+~~IV – Os tomadores de serviços quando os documentos recebidos tratarem de NFS-e.(Incluído pelo Decreto Nº 8.683 de 26/03/2009)~~
 
 IV – Revogado; (Redação dada pelo Decreto Nº 9.152 de 28/07/2010)
 
@@ -2000,145 +2002,145 @@ I – os dados cadastrais do prestador, tomador ou intermediário de serviços;
 
 II – a identificação do responsável pela declaração;
 
-III – as notas fiscais emitidas pelo prestador de serviços;
+~~III – as notas fiscais emitidas pelo prestador de serviços;~~
 
-III – as notas fiscais emitidas pelo prestador de serviços, exceto quando tratarem de NFS-e; (Redação dada pelo Decreto Nº 8.683 de 26/03/2009)
+~~III – as notas fiscais emitidas pelo prestador de serviços, exceto quando tratarem de NFS-e; (Redação dada pelo Decreto Nº 8.683 de 26/03/2009)~~
 
 III - Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-IV – as notas fiscais canceladas ou extraviadas;
+~~IV – as notas fiscais canceladas ou extraviadas;~~
 
-IV – as notas fiscais canceladas ou extraviadas, exceto quando tratarem de NFS-e; (Redação dada pelo Decreto Nº 8.683 de 26/03/2009)
+~~IV – as notas fiscais canceladas ou extraviadas, exceto quando tratarem de NFS-e; (Redação dada pelo Decreto Nº 8.683 de 26/03/2009)~~
 
 IV - Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-V – os documentos referentes a serviços tomados ou intermediados de terceiro, inclusive os documentos emitidos por prestador de serviço estabelecido fora do Município de Natal, em que o tomador ou intermediador esteja obrigado a efetuar a retenção na forma da legislação tributária municipal;
+~~V – os documentos referentes a serviços tomados ou intermediados de terceiro, inclusive os documentos emitidos por prestador de serviço estabelecido fora do Município de Natal, em que o tomador ou intermediador esteja obrigado a efetuar a retenção na forma da legislação tributária municipal;~~
 
-V – Os documentos referentes a serviços tomados ou intermediados de terceiro, inclusive os documentos emitidos por prestador de serviço estabelecido fora do município de Natal, em que o tomador ou intermediador esteja obrigado a efetuar a retenção na forma da legislação tributária municipal, exceto quando tratarem de NFS-e; (Redação dada pelo Decreto Nº 8.683 de 26/03/2009)
+~~V – Os documentos referentes a serviços tomados ou intermediados de terceiro, inclusive os documentos emitidos por prestador de serviço estabelecido fora do município de Natal, em que o tomador ou intermediador esteja obrigado a efetuar a retenção na forma da legislação tributária municipal, exceto quando tratarem de NFS-e; (Redação dada pelo Decreto Nº 8.683 de 26/03/2009)~~
 
 V – Os documentos referentes a serviços tomados ou intermediados de terceiro, inclusive os documentos emitidos por prestador de serviço estabelecido fora do município de Natal, em que o tomador ou intermediador esteja obrigado a efetuar a retenção na forma da legislação tributária municipal; (Redação dada pelo Decreto Nº 9.152 de 28/07/2010)
 
-VI – as deduções da base de cálculo do imposto a recolher, relativas ao patrocínio de projetos de incentivo à cultura, conforme previsto na Lei 5.323, de 28 de novembro de 2001;
+~~VI – as deduções da base de cálculo do imposto a recolher, relativas ao patrocínio de projetos de incentivo à cultura, conforme previsto na Lei 5.323, de 28 de novembro de 2001;~~
 
 VI - Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
 VII – o valor do Imposto Sobre Serviços retido pelos responsáveis tributários estabelecidos no Município de Natal, nas hipóteses previstas na legislação tributária do município;
 
-VIII – o valor do Imposto Sobre Serviços declarado como devido, inclusive em regime de estimativa e o retido;
+~~VIII – o valor do Imposto Sobre Serviços declarado como devido, inclusive em regime de estimativa e o retido;~~
 
 VII - Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
 IX – as bases legais que autorizam reduções na base de cálculo do Imposto Sobre Serviços, quando for a hipótese;
 
-X – o Mapa de Informações Econômico-Fiscais, para o caso específico de instituições de ensino;
+~~X – o Mapa de Informações Econômico-Fiscais, para o caso específico de instituições de ensino;~~
 
 X - Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-XI – os códigos dos planos de contas e os respectivos serviços tributáveis vinculados a esses códigos, para o caso específico de instituições financeiras;
+~~XI – os códigos dos planos de contas e os respectivos serviços tributáveis vinculados a esses códigos, para o caso específico de instituições financeiras;~~
 
 XI - Revogado. (Redação dada pelo Decreto Nº 11.021 de 02/06/2016)
 
 XII – a descrição e o valor dos serviços do período nos casos de contribuintes que estão dispensados da emissão de notas fiscais, conforme previsto neste regulamento, através do enquadramento do Contribuinte em Regime de Autorização Específica, exceto os descritos no inciso XI deste artigo;
 
-XIII - os documentos recebidos pelos prestadores de serviços relativos a serviços tomados, independentemente de substituição tributária;
+~~XIII - os documentos recebidos pelos prestadores de serviços relativos a serviços tomados, independentemente de substituição tributária;~~
 
-XIII – os documentos recebidos pelos prestadores de serviços relativos a serviços tomados independentemente de substituição tributária, exceto quando tratarem de NFS-e; (Redação dada pelo Decreto Nº 8.683 de 26/03/2009)
+~~XIII – os documentos recebidos pelos prestadores de serviços relativos a serviços tomados independentemente de substituição tributária, exceto quando tratarem de NFS-e; (Redação dada pelo Decreto Nº 8.683 de 26/03/2009)~~
 
 XIII – os documentos recebidos pelos prestadores de serviços relativos a serviços tomados independentemente de substituição tributária; (Redação dada pelo Decreto Nº 9.152 de 28/07/2010)
 
-XIV – valor diário do Imposto sobre Serviços registrado através da “redução Z”, de cada máquina, para os contribuintes que utilizam o Emissor de Cupom Fiscal (ECF) misto através do enquadramento do Contribuinte em Regime de Autorização Específica. O campo descrição do serviço deve conter exclusivamente a informação composta pelo número de série do equipamento seguido da data do movimento no formato dd/mm/aaaa.
+~~XIV – valor diário do Imposto sobre Serviços registrado através da “redução Z”, de cada máquina, para os contribuintes que utilizam o Emissor de Cupom Fiscal (ECF) misto através do enquadramento do Contribuinte em Regime de Autorização Específica. O campo descrição do serviço deve conter exclusivamente a informação composta pelo número de série do equipamento seguido da data do movimento no formato dd/mm/aaaa.~~
 
-XIV – valor mensal do Imposto sobre Serviços registrado através do relatório mensal de cada máquina, para os contribuintes que utilizam o Emissor de Cupom Fiscal (ECF) através do enquadramento do Contribuinte em Regime de Autorização Específica. O campo “descrição do serviço” deve conter exclusivamente a informação composta pelo número de série do equipamento seguido da data do movimento no formato mm/aaaa; (Redação dada pelo Decreto Nº 9.152 de 28/07/2010)
+~~XIV – valor mensal do Imposto sobre Serviços registrado através do relatório mensal de cada máquina, para os contribuintes que utilizam o Emissor de Cupom Fiscal (ECF) através do enquadramento do Contribuinte em Regime de Autorização Específica. O campo “descrição do serviço” deve conter exclusivamente a informação composta pelo número de série do equipamento seguido da data do movimento no formato mm/aaaa; (Redação dada pelo Decreto Nº 9.152 de 28/07/2010)~~
 
 XIV - Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-XV – valor mensal do Imposto sobre Serviços devido pelos contribuintes que exercem a atividade de estacionamento de veículos e utilizam a emissão de cupom com validade fiscal, através do enquadramento do Contribuinte em Regime de Autorização Específica. O campo descrição do serviço deve conter exclusivamente a informação composta pela faixa de numeração no formato numeroinicial-numerofinal.
+~~XV – valor mensal do Imposto sobre Serviços devido pelos contribuintes que exercem a atividade de estacionamento de veículos e utilizam a emissão de cupom com validade fiscal, através do enquadramento do Contribuinte em Regime de Autorização Específica. O campo descrição do serviço deve conter exclusivamente a informação composta pela faixa de numeração no formato numeroinicial-numerofinal.~~
 
 XV - Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-XVI - valor mensal da diferença de receita de serviço prestado sem a respectiva emissão do documento fiscal, quando se tratar de denúncia espontânea do contribuinte. O campo descrição do serviço, da guia autorização específica, neste caso, deve conter a expressão “Diferença de receita apurada por denúncia espontânea”. (Incluído pelo Decreto Nº 9.152 de 28/07/2010)
+~~XVI - valor mensal da diferença de receita de serviço prestado sem a respectiva emissão do documento fiscal, quando se tratar de denúncia espontânea do contribuinte. O campo descrição do serviço, da guia autorização específica, neste caso, deve conter a expressão “Diferença de receita apurada por denúncia espontânea”. (Incluído pelo Decreto Nº 9.152 de 28/07/2010)~~
 
 XVI - Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-**§ 1º** - Os registros de que trata este artigo referem-se ao mês:
+~~**§ 1º** - Os registros de que trata este artigo referem-se ao mês:~~
 
 **§ 1º** - Os registros de que trata este artigo referem-se ao mês: (Redação dada pelo Decreto Nº 11.457 de 30/01/2018)
 
-I – de emissão da nota fiscal de serviços, no caso de serviços prestados;
+~~I – de emissão da nota fiscal de serviços, no caso de serviços prestados;~~
 
 I - Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
 II – da efetiva prestação dos serviços, quando o contribuinte for desobrigado da emissão de notas fiscais;
 
-III – da emissão documento fiscal no caso de serviços tomados;
+~~III – da emissão documento fiscal no caso de serviços tomados;~~
 
-III – da emissão documento fiscal ou Recibo Provisório de Serviço – RPS, no caso de serviços tomados; (Redação dada pelo Decreto nº. 9.629, de 29/02/2012)
+~~III – da emissão documento fiscal ou Recibo Provisório de Serviço – RPS, no caso de serviços tomados; (Redação dada pelo Decreto nº. 9.629, de 29/02/2012)~~
 
 III – da efetiva prestação do serviço, no caso de serviços tomados; (Redação dada pelo Decreto Nº 11.457 de 30/01/2018)
 
-IV – do pagamento, no caso dos serviços tomados pelos órgãos e entidades da Administração Pública Direta e Indireta do Município, do Estado e da União.
+~~IV – do pagamento, no caso dos serviços tomados pelos órgãos e entidades da Administração Pública Direta e Indireta do Município, do Estado e da União.~~
 
 IV – do pagamento ao prestador, no caso dos serviços tomados pelos órgãos e entidades da Administração Pública Direta e Indireta do Município, do Estado e da União. (Redação dada pelo Decreto Nº 11.457 de 30/01/2018)
 
-V - da efetiva prestação dos serviços, quando o contribuinte efetuar denúncia espontânea no caso específico do inciso XVI deste artigo. (Incluído pelo Decreto Nº 9.152 de 28/07/2010)
+~~V - da efetiva prestação dos serviços, quando o contribuinte efetuar denúncia espontânea no caso específico do inciso XVI deste artigo. (Incluído pelo Decreto Nº 9.152 de 28/07/2010)~~
 
 V - Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-**§ 2º.** Ficam excetuados do registro a que se refere o inciso V do caput do Art. 120 deste regulamento, os documentos fiscais referentes a serviços tributados apenas pelo ICMS.
+~~**§ 2º.** Ficam excetuados do registro a que se refere o inciso V do caput do Art. 120 deste regulamento, os documentos fiscais referentes a serviços tributados apenas pelo ICMS.~~
 
 **§ 2º.** Ficam excetuados do registro a que se refere o inciso V e XIII do caput do Art. 120 deste regulamento, os documentos fiscais referentes a serviços tributados apenas pelo ICMS. (Redação dada pelo Decreto Nº 11.457 de 30/01/2018)
 
-**§ 3º.** A obrigação prevista no inciso X deste artigo substitui o preenchimento do Mapa de Informações EconômicoFiscais – MIEF, instituído pela Portaria Nº 024/94-GS/SEMFI, de 11 de março de 1994, obrigando o referido contribuinte a preencher somente um Mapa Demonstrativo de Descontos nas Mensalidades – MDDM que deve permanecer na instituição pelo prazo de 5 (cinco) anos.
+~~**§ 3º.** A obrigação prevista no inciso X deste artigo substitui o preenchimento do Mapa de Informações EconômicoFiscais – MIEF, instituído pela Portaria Nº 024/94-GS/SEMFI, de 11 de março de 1994, obrigando o referido contribuinte a preencher somente um Mapa Demonstrativo de Descontos nas Mensalidades – MDDM que deve permanecer na instituição pelo prazo de 5 (cinco) anos.~~
 
-**§ 3º.** O Mapa de Informações Econômico-Fiscais de que trata o inciso X deste artigo deve ser preenchido por todas as instituições de ensino em substituição à nota fiscal; (Redação dada pelo Decreto Nº 9.152 de 28/07/2010)
+~~**§ 3º.** O Mapa de Informações Econômico-Fiscais de que trata o inciso X deste artigo deve ser preenchido por todas as instituições de ensino em substituição à nota fiscal; (Redação dada pelo Decreto Nº 9.152 de 28/07/2010)~~
 
 **§ 3º.** Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-**§ 4º.** As instituições de ensino de que trata o § 3º deste artigo, quando da eventual emissão de nota fiscal, devem zerar a base de cálculo do imposto, fazendo constar no corpo da nota a expressão “Imposto apurado através do Mapa de Informações Econômico-Fiscais, conforme § 4º do artigo 120 do Decreto nº 8.162/07”, de forma a não possibilitar duplicidade na cobrança do imposto, uma vez que esse é apurado através do Mapa de Informações Econômico-Fiscais; (Incluído pelo Decreto Nº 9.152 de 28/07/2010)
+~~**§ 4º.** As instituições de ensino de que trata o § 3º deste artigo, quando da eventual emissão de nota fiscal, devem zerar a base de cálculo do imposto, fazendo constar no corpo da nota a expressão “Imposto apurado através do Mapa de Informações Econômico-Fiscais, conforme § 4º do artigo 120 do Decreto nº 8.162/07”, de forma a não possibilitar duplicidade na cobrança do imposto, uma vez que esse é apurado através do Mapa de Informações Econômico-Fiscais; (Incluído pelo Decreto Nº 9.152 de 28/07/2010)~~
 
 **§ 4º.** Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-**§ 5º.** As instituições de ensino de que trata o § 3º deste artigo, quando da concessão de descontos incondicionais nas mensalidades, devem preencher, semestralmente, as Fichas Demonstrativas de Descontos nas Mensalidades, conforme modelo previsto no anexo XIII deste decreto; (Incluído pelo Decreto Nº 9.152 de 28/07/2010)
+~~**§ 5º.** As instituições de ensino de que trata o § 3º deste artigo, quando da concessão de descontos incondicionais nas mensalidades, devem preencher, semestralmente, as Fichas Demonstrativas de Descontos nas Mensalidades, conforme modelo previsto no anexo XIII deste decreto; (Incluído pelo Decreto Nº 9.152 de 28/07/2010)~~
 
 **§ 5º.** Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-**§ 6º.** As instituições de ensino de que trata o § 3º deste artigo, quando da concessão de bolsas de estudos, autorizadas pelo Programa de Incentivo à Educação Universitária – PROEDUC, devem declarar no Mapa de Informações Econômico-Fiscais, em turmas específicas com o título “PROEDUC – Nome da turma”, com os valores efetivamente recebidos dos alunos; (Incluído pelo Decreto Nº 9.152 de 28/07/2010)
+~~**§ 6º.** As instituições de ensino de que trata o § 3º deste artigo, quando da concessão de bolsas de estudos, autorizadas pelo Programa de Incentivo à Educação Universitária – PROEDUC, devem declarar no Mapa de Informações Econômico-Fiscais, em turmas específicas com o título “PROEDUC – Nome da turma”, com os valores efetivamente recebidos dos alunos; (Incluído pelo Decreto Nº 9.152 de 28/07/2010)~~
 
-**§ 6º.** As instituições de ensino de que trata o § 3º deste artigo, quando da concessão de bolsas de estudos, autorizadas pelo Programa de Incentivo à Educação Universitária – PROEDUC, devem declarar no Mapa de Informações Econômico-Fiscais, em turmas específicas com o título “PROEDUC – Nome da turma”, os valores das mensalidades dos alunos; (Redação dada pelo Decreto Nº 9.315 de 14/02/2011)
+~~**§ 6º.** As instituições de ensino de que trata o § 3º deste artigo, quando da concessão de bolsas de estudos, autorizadas pelo Programa de Incentivo à Educação Universitária – PROEDUC, devem declarar no Mapa de Informações Econômico-Fiscais, em turmas específicas com o título “PROEDUC – Nome da turma”, os valores das mensalidades dos alunos; (Redação dada pelo Decreto Nº 9.315 de 14/02/2011)~~
 
 **§ 6º.** Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-**§ 7º.** Findo o exercício fiscal, havendo saldo do imposto a pagar, no caso das instituições de ensino de que trata o
+~~**§ 7º.** Findo o exercício fiscal, havendo saldo do imposto a pagar, no caso das instituições de ensino de que trata o~~
 
-**§ 6º** deste artigo, após o encerramento da competência e a respectiva transmissão da Declaração Digital de Serviço de dezembro, o valor será calculado e recolhido no prazo regulamentar; (Incluído pelo Decreto Nº 9.152 de 28/07/2010)
+~~**§ 6º** deste artigo, após o encerramento da competência e a respectiva transmissão da Declaração Digital de Serviço de dezembro, o valor será calculado e recolhido no prazo regulamentar; (Incluído pelo Decreto Nº 9.152 de 28/07/2010)~~
 
 **§ 7º.** Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-**§ 8º.** Os valores das mensalidades de que trata o § 6º deste artigo referem-se ao valor bruto da mensalidade, o qual compreende os valores pagos pelos alunos e o desconto pretendido pela instituição; (Incluído pelo Decreto Nº 9.315 de 14/02/2011)
+~~**§ 8º.** Os valores das mensalidades de que trata o § 6º deste artigo referem-se ao valor bruto da mensalidade, o qual compreende os valores pagos pelos alunos e o desconto pretendido pela instituição; (Incluído pelo Decreto Nº 9.315 de 14/02/2011)~~
 
-**§ 9º.** As regras dispostas nos incisos X, XIV e XV não de aplicam aos contribuintes devidamente autorizados a emitir a NFS-e. (Incluído pelo Decreto nº. 9.629, de 29/02/2012)
+~~**§ 9º.** As regras dispostas nos incisos X, XIV e XV não de aplicam aos contribuintes devidamente autorizados a emitir a NFS-e. (Incluído pelo Decreto nº. 9.629, de 29/02/2012)~~
 
 **§ 9º.** Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-**Art. 121.** A Declaração Digital de Serviços (DDS) é entregue ainda na ocorrência das seguintes hipóteses:
+~~**Art. 121.** A Declaração Digital de Serviços (DDS) é entregue ainda na ocorrência das seguintes hipóteses:~~
 
-I – fusão, cisão ou incorporação;
+~~I – fusão, cisão ou incorporação;~~
 
-II – inexistindo, no período fiscal, movimento econômico ou informações de que trata o art. 120 deste regulamento, exceto as informações referidas no inciso V do caput do mesmo artigo. Parágrafo Único – Na hipótese do inciso I, a pessoa jurídica resultante fica responsável pela entrega da Declaração Digital de Serviços (DDS) referentes a serviços prestados pelas empresas fusionadas, cindidas ou incorporadas.
+~~II – inexistindo, no período fiscal, movimento econômico ou informações de que trata o art. 120 deste regulamento, exceto as informações referidas no inciso V do caput do mesmo artigo. Parágrafo Único – Na hipótese do inciso I, a pessoa jurídica resultante fica responsável pela entrega da Declaração Digital de Serviços (DDS) referentes a serviços prestados pelas empresas fusionadas, cindidas ou incorporadas.~~
 
 **Art. 121.** Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-**Art. 122.** As Declarações entregues na forma deste Decreto devem ser impressas e conservadas pelo prazo de 5 (cinco) anos contados da data da sua transmissão ou entrega à Secretaria Municipal de Tributação.
+~~**Art. 122.** As Declarações entregues na forma deste Decreto devem ser impressas e conservadas pelo prazo de 5 (cinco) anos contados da data da sua transmissão ou entrega à Secretaria Municipal de Tributação.~~
 
 **Art. 122.** As Declarações entregues na forma deste Decreto devem ser guardadas em meio digital ou impressas, sendo obrigatória a sua conservação pelo prazo de 5 (cinco) anos contados da data da sua transmissão ou entrega à Secretaria Municipal de Tributação. (Redação dada pelo Decreto Nº 11.457 de 30/01/2018)
 
 **§ 1º.** A obrigação de que trata este artigo é extensiva:
 
-I – aos Livros Fiscais Eletrônicos, que devem ser impressos mensalmente de acordo com modelo e formato utilizado pela Declaração Digital de Serviços (DDS);
+~~I – aos Livros Fiscais Eletrônicos, que devem ser impressos mensalmente de acordo com modelo e formato utilizado pela Declaração Digital de Serviços (DDS);~~
 
 I – Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-II - aos Termos de Abertura e de Encerramento de Livro Fiscal;
+~~II - aos Termos de Abertura e de Encerramento de Livro Fiscal;~~
 
 II – Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
@@ -2150,27 +2152,27 @@ V – aos comprovantes de retenção.
 
 **§ 2º.** Os Termos de Abertura e de Encerramento de Livro Fiscal devem ser encadernados juntamente com os documentos previstos no inciso I deste artigo, ficando o contribuinte obrigado a possuir no mínimo, um livro de registro encadernado por ano.
 
-**Art. 123.** A retificação de informação já declarada na Declaração Digital de Serviços (DDS) deve ser realizada através do envio da Declaração retificadora até o prazo estipulado no Art. 117 deste regulamento. Parágrafo Único – Após o prazo estipulado no Art. 117 deste regulamento, a Declaração Digital de Serviços (DDS) Retificadora cujo valor do Imposto Sobre Serviços a recolher seja inferior ao anteriormente declarado só poderá ser entregue através de meio eletrônico à Secretaria Municipal de Tributação, com cópias dos documentos comprobatórios da retificação. Parágrafo Único – Após o prazo estipulado no Art. 117 deste regulamento, a Declaração Digital de Serviços (DDS) retificadora cujo valor do Imposto Sobre Serviços a recolher seja inferior ao anteriormente declarado apenas será efetivada após análise e deferimento pela Secretaria Municipal de Tributação, devendo o declarante apresentar os documentos comprobatórios da retificação. (Redação dada pelo Decreto Nº 11.457 de 30/01/2018)
+**Art. 123.** A retificação de informação já declarada na Declaração Digital de Serviços (DDS) deve ser realizada através do envio da Declaração retificadora até o prazo estipulado no Art. 117 deste regulamento. ~~Parágrafo Único – Após o prazo estipulado no Art. 117 deste regulamento, a Declaração Digital de Serviços (DDS) Retificadora cujo valor do Imposto Sobre Serviços a recolher seja inferior ao anteriormente declarado só poderá ser entregue através de meio eletrônico à Secretaria Municipal de Tributação, com cópias dos documentos comprobatórios da retificação.~~ Parágrafo Único – Após o prazo estipulado no Art. 117 deste regulamento, a Declaração Digital de Serviços (DDS) retificadora cujo valor do Imposto Sobre Serviços a recolher seja inferior ao anteriormente declarado apenas será efetivada após análise e deferimento pela Secretaria Municipal de Tributação, devendo o declarante apresentar os documentos comprobatórios da retificação. (Redação dada pelo Decreto Nº 11.457 de 30/01/2018)
 
 **Art. 124.** A não entrega da Declaração Digital de Serviços (DDS) não desobriga ao recolhimento do Imposto Sobre Serviços correspondente aos serviços prestados, tomados ou vinculados ao responsável tributário nos respectivos prazos previstos na legislação tributária municipal.
 
-**Art. 125.** Os contribuintes submetidos ao regime de Imposto Sobre Serviços estimado, não enquadrados no inciso II do Art. 119 deste regulamento, devem entregar a Declaração Digital de Serviços (DDS) mensalmente.
+~~**Art. 125.** Os contribuintes submetidos ao regime de Imposto Sobre Serviços estimado, não enquadrados no inciso II do Art. 119 deste regulamento, devem entregar a Declaração Digital de Serviços (DDS) mensalmente.~~
 
-**Art. 125.** Os contribuintes submetidos ao regime de Imposto Sobre Serviços estimado, não enquadrados no inciso II do Art. 119 deste regulamento, devem entregar a Declaração Digital de Serviços (DDS) mensalmente, exceto quando autorizados a emitir NFS-e. (Redação dada pelo Decreto nº. 9.629, de 29/02/2012)
+~~**Art. 125.** Os contribuintes submetidos ao regime de Imposto Sobre Serviços estimado, não enquadrados no inciso II do Art. 119 deste regulamento, devem entregar a Declaração Digital de Serviços (DDS) mensalmente, exceto quando autorizados a emitir NFS-e. (Redação dada pelo Decreto nº. 9.629, de 29/02/2012)~~
 
-**§ 1º.** Em cada competência, são emitidas pelo programa as guias de recolhimento com o valor mensal estimado do imposto para o contribuinte, abatendo-se as deduções e o imposto retido por terceiros.
+~~**§ 1º.** Em cada competência, são emitidas pelo programa as guias de recolhimento com o valor mensal estimado do imposto para o contribuinte, abatendo-se as deduções e o imposto retido por terceiros.~~
 
-**§ 2º.** Ao final do exercício, o programa da Declaração Digital de Serviços (DDS) emite uma guia de recolhimento complementar com o valor do Imposto Sobre Serviços próprio que corresponde a um valor ajustado pela diferença a maior relativa ao real movimento econômico do contribuinte durante todo o exercício e o valor total estimado para o referido ano.
+~~**§ 2º.** Ao final do exercício, o programa da Declaração Digital de Serviços (DDS) emite uma guia de recolhimento complementar com o valor do Imposto Sobre Serviços próprio que corresponde a um valor ajustado pela diferença a maior relativa ao real movimento econômico do contribuinte durante todo o exercício e o valor total estimado para o referido ano.~~
 
-**§ 3º.** A emissão da guia de recolhimento complementar do Imposto Sobre Serviços próprio definido no parágrafo anterior não é possível para os contribuintes que possuem declaração em atraso.
+~~**§ 3º.** A emissão da guia de recolhimento complementar do Imposto Sobre Serviços próprio definido no parágrafo anterior não é possível para os contribuintes que possuem declaração em atraso.~~
 
-**§ 4º.** Após o prazo regulamentar para recolhimento do imposto complementar definido no parágrafo 2º, é calculado o valor do imposto a recolher com o acréscimo de multa e juros na forma da legislação tributária municipal.
+~~**§ 4º.** Após o prazo regulamentar para recolhimento do imposto complementar definido no parágrafo 2º, é calculado o valor do imposto a recolher com o acréscimo de multa e juros na forma da legislação tributária municipal.~~
 
 **Art. 125.** Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
 **Art. 126.** Os contribuintes substitutos, responsáveis pela retenção e recolhimento do Imposto Sobre Serviços, ficam obrigados a emitir no momento do registro, de acordo com modelo e formato utilizado pela Declaração Digital de Serviços (DDS), o documento comprobatório do valor do imposto retido e a fornecê-lo ao prestador do serviço respectivo.
 
-**Parágrafo único** - Quando o prestador do serviço for emissor de NFS-e o comprovante de retenção de que trata o caput deste artigo deverá ser gerado, pelo responsável pela retenção e recolhimento do imposto sobre serviço, obrigatoriamente pelo endereço eletrônico da Secretaria Municipal de Tributação http://www.natal.rn.gov.br/semut/nfse”. (Incluído pelo Decreto Nº 9.152 de 28/07/2010)
+~~**Parágrafo único** - Quando o prestador do serviço for emissor de NFS-e o comprovante de retenção de que trata o caput deste artigo deverá ser gerado, pelo responsável pela retenção e recolhimento do imposto sobre serviço, obrigatoriamente pelo endereço eletrônico da Secretaria Municipal de Tributação http://www.natal.rn.gov.br/semut/nfse”. (Incluído pelo Decreto Nº 9.152 de 28/07/2010)~~
 
 **Parágrafo único** – Aplica-se o disposto no caput deste artigo também para os casos de NFS-e recebidas, sujeitas à retenção, conforme legislação em vigor”. (Redação dada pelo Decreto Nº 9.315 de 14/02/2011)
 
@@ -2272,53 +2274,53 @@ IV – a prestação de informações inexatas ou inverídicas ou o preenchiment
 
 SEÇÃO VI Da Solicitação para Impressão de Documentos Fiscais
 
-**Art. 128.** A confecção de documentos fiscais é requerida pelo sujeito passivo à Secretaria Municipal de Tributação, através de formulário “Solicitação para Impressão de Documentos Fiscais” (SIDF), conforme anexo X.
+~~**Art. 128.** A confecção de documentos fiscais é requerida pelo sujeito passivo à Secretaria Municipal de Tributação, através de formulário “Solicitação para Impressão de Documentos Fiscais” (SIDF), conforme anexo X.~~
 
-**§ 1º.** Devem assinar a SIDF o contribuinte ou representante legal do sujeito passivo e o responsável pelo estabelecimento gráfico.
+~~**§ 1º.** Devem assinar a SIDF o contribuinte ou representante legal do sujeito passivo e o responsável pelo estabelecimento gráfico.~~
 
-**§ 2º.** A SIDF deve conter os seguintes dados:
+~~**§ 2º.** A SIDF deve conter os seguintes dados:~~
 
-I - nome ou razão social, endereço completo, inscrição municipal (CAM), inscrição no Cadastro Nacional de Pessoa Jurídica - CNPJ, telefones para contato do requerente e da gráfica responsável pela confecção do documento fiscal;
+~~I - nome ou razão social, endereço completo, inscrição municipal (CAM), inscrição no Cadastro Nacional de Pessoa Jurídica - CNPJ, telefones para contato do requerente e da gráfica responsável pela confecção do documento fiscal;~~
 
-II - descrição completa do documento fiscal contendo espécie, série, numeração, quantidade, formato e outros dados de relevância;
+~~II - descrição completa do documento fiscal contendo espécie, série, numeração, quantidade, formato e outros dados de relevância;~~
 
-III – data, assinatura do requerente e do responsável pelo estabelecimento gráfico;
+~~III – data, assinatura do requerente e do responsável pelo estabelecimento gráfico;~~
 
-IV – espaço reservado à repartição fiscal.
+~~IV – espaço reservado à repartição fiscal.~~
 
-**§ 3º.** O requerimento deve ser instruído com os seguintes documentos, sem prejuízo da juntada de outros, quando solicitados pela Secretaria Municipal de Tributação:
+~~**§ 3º.** O requerimento deve ser instruído com os seguintes documentos, sem prejuízo da juntada de outros, quando solicitados pela Secretaria Municipal de Tributação:~~
 
-I - fotocópia da carteira de identidade e do CPF do representante legal e procuração específica para o ato, se for o caso;
+~~I - fotocópia da carteira de identidade e do CPF do representante legal e procuração específica para o ato, se for o caso;~~
 
-II - via original, ou cópia da AIDF (Autorização para Impressão de Documentos Fiscais) expedida, previamente, pela Secretaria Municipal de Tributação Estadual, quando se tratar de Nota Fiscal de Serviços conjugada com a Nota Fiscal autorizada pelo Estado;
+~~II - via original, ou cópia da AIDF (Autorização para Impressão de Documentos Fiscais) expedida, previamente, pela Secretaria Municipal de Tributação Estadual, quando se tratar de Nota Fiscal de Serviços conjugada com a Nota Fiscal autorizada pelo Estado;~~
 
-III – CNPJ da empresa requerente;
+~~III – CNPJ da empresa requerente;~~
 
-**§ 4º.** O requerimento não deve conter rasuras. Caso seja necessária retificação do pedido, o requerente apresenta nova solicitação, que é anexada a SIDF anterior pelo setor responsável.
+~~**§ 4º.** O requerimento não deve conter rasuras. Caso seja necessária retificação do pedido, o requerente apresenta nova solicitação, que é anexada a SIDF anterior pelo setor responsável.~~
 
 **Art. 128** - Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-**Art. 129.** A AIDF (Autorização para Impressão de Documentos Fiscais) é expedida pelo setor competente da Secretaria Municipal de Tributação no prazo de 5 (cinco) dias úteis, caso não haja nenhum impedimento ou retificação a ser feita no pedido.
+~~**Art. 129.** A AIDF (Autorização para Impressão de Documentos Fiscais) é expedida pelo setor competente da Secretaria Municipal de Tributação no prazo de 5 (cinco) dias úteis, caso não haja nenhum impedimento ou retificação a ser feita no pedido.~~
 
-**§ 1º.** A AIDF (Autorização para Impressão de Documentos Fiscais) deve conter:
+~~**§ 1º.** A AIDF (Autorização para Impressão de Documentos Fiscais) deve conter:~~
 
-I - descrição completa do documento fiscal autorizado e número do processo de autorização;
+~~I - descrição completa do documento fiscal autorizado e número do processo de autorização;~~
 
-II – a expressão “AUTORIZAÇÃO VÁLIDA POR 90 DIAS”;
+~~II – a expressão “AUTORIZAÇÃO VÁLIDA POR 90 DIAS”;~~
 
-III – a expressão “OS DOCUMENTOS AUTORIZADOS TERÃO VALIDADE DE 2 ANOS A PARTIR DA DATA DA AUTORIZAÇÃO”;
+~~III – a expressão “OS DOCUMENTOS AUTORIZADOS TERÃO VALIDADE DE 2 ANOS A PARTIR DA DATA DA AUTORIZAÇÃO”;~~
 
-IV – dados do estabelecimento gráfico e do contribuinte.
+~~IV – dados do estabelecimento gráfico e do contribuinte.~~
 
-**§ 2º.** A AIDF (Autorização para Impressão de Documentos Fiscais) é emitida em 3 (três) vias, com a seguinte destinação:
+~~**§ 2º.** A AIDF (Autorização para Impressão de Documentos Fiscais) é emitida em 3 (três) vias, com a seguinte destinação:~~
 
-I – 1ª para o requerente;
+~~I – 1ª para o requerente;~~
 
-II – 2ª para a gráfica que confeccionar o documento fiscal;
+~~II – 2ª para a gráfica que confeccionar o documento fiscal;~~
 
-III – 3ª para o arquivo da Secretaria Municipal de Tributação.
+~~III – 3ª para o arquivo da Secretaria Municipal de Tributação.~~
 
-**§ 3º.** A AIDF (Autorização para Impressão de Documentos Fiscais) fica à disposição do requerente pelo prazo de 90 (noventa) dias, findo o qual é cancelada.
+~~**§ 3º.** A AIDF (Autorização para Impressão de Documentos Fiscais) fica à disposição do requerente pelo prazo de 90 (noventa) dias, findo o qual é cancelada.~~
 
 **Art. 129** - Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
@@ -2328,23 +2330,23 @@ CAPÍTULO V Do Cadastro Mobiliário de Contribuintes
 
 SEÇÃO I Das Disposições Comuns
 
-**Art. 130.** É obrigada a inscrever-se no Cadastro Mobiliário de Contribuintes, da Secretaria Municipal de Tributação, toda pessoa física e jurídica que:
+~~**Art. 130.** É obrigada a inscrever-se no Cadastro Mobiliário de Contribuintes, da Secretaria Municipal de Tributação, toda pessoa física e jurídica que:~~
 
-I - exerça atividade sujeita ao Imposto Sobre Serviços, ainda que imune ou isenta;
+~~I - exerça atividade sujeita ao Imposto Sobre Serviços, ainda que imune ou isenta;~~
 
-II - tenha condição de responsável pelo recolhimento de tributo municipal, por atribuição da Lei;
+~~II - tenha condição de responsável pelo recolhimento de tributo municipal, por atribuição da Lei;~~
 
-III - esteja sujeita à prévia licença de localização, ainda que não contribuinte do Imposto Sobre Serviços;
+~~III - esteja sujeita à prévia licença de localização, ainda que não contribuinte do Imposto Sobre Serviços;~~
 
-§. 1º. Para efeito do disposto neste artigo, consideram-se estabelecimentos autônomos:
+§. ~~1º. Para efeito do disposto neste artigo, consideram-se estabelecimentos autônomos:~~
 
-I - os pertencentes a diferentes pessoas físicas ou jurídicas, ainda que localizados no mesmo endereço e com idênticas atividades econômicas;
+~~I - os pertencentes a diferentes pessoas físicas ou jurídicas, ainda que localizados no mesmo endereço e com idênticas atividades econômicas;~~
 
-II - os pertencentes à mesma pessoa física ou jurídica que funcionem em locais diversos.
+~~II - os pertencentes à mesma pessoa física ou jurídica que funcionem em locais diversos.~~
 
-§. 2º. Não se compreendem como locais diversos os pavimentos de uma mesma edificação ou duas ou mais edificações que se comuniquem internamente.
+§. ~~2º. Não se compreendem como locais diversos os pavimentos de uma mesma edificação ou duas ou mais edificações que se comuniquem internamente.~~
 
-§. 3º. O Comprovante de Inscrição Municipal – CIM é documento de apresentação imediata.
+§. ~~3º. O Comprovante de Inscrição Municipal – CIM é documento de apresentação imediata.~~
 
 **Art. 130.** O Cadastro Mobiliário de Contribuinte - CAM é constituído pelos dados de inscrição e respectivas
 
@@ -2356,25 +2358,25 @@ II - tenha condição de responsável pelo recolhimento de tributo municipal, po
 
 III - esteja sujeita à prévia licença de localização, ainda que não contribuinte do Imposto Sobre Serviços de Qualquer Natureza – ISS. (Redação dada pelo Decreto Nº 8.195 de 28/06/2007)
 
-**Art. 131.** Compõem o Cadastro Mobiliário de Contribuintes:
+~~**Art. 131.** Compõem o Cadastro Mobiliário de Contribuintes:~~
 
-I - razão social;
+~~I - razão social;~~
 
-II - nome fantasia;
+~~II - nome fantasia;~~
 
-III - endereço;
+~~III - endereço;~~
 
-IV - número de inscrição federal – CNPJ;
+~~IV - número de inscrição federal – CNPJ;~~
 
-V - natureza jurídica;
+~~V - natureza jurídica;~~
 
-VI - atividade econômica;
+~~VI - atividade econômica;~~
 
-VII - quadro societário e responsável;
+~~VII - quadro societário e responsável;~~
 
-VIII - área do estabelecimento;
+~~VIII - área do estabelecimento;~~
 
-IX - outras informações que a legislação tributária dispuser.
+~~IX - outras informações que a legislação tributária dispuser.~~
 
 **Art. 131.** O contribuinte deve promover tantas inscrições quantos forem os seus estabelecimentos ou locais de atividade. (Redação dada pelo Decreto Nº 8.195 de 28/06/2007)
 
@@ -2386,33 +2388,33 @@ II - os pertencentes à mesma pessoa física ou jurídica que funcionem em locai
 
 **§ 2º.** Não se compreendem como locais diversos os pavimentos de uma mesma edificação ou duas ou mais edificações que se comuniquem internamente. (Incluído pelo Decreto Nº 8.195 de 28/06/2007)
 
-**Art. 132.** As atividades são classificadas por códigos, em conformidade com a Tabela de Classificação Nacional de Atividades Econômico-Fiscais – CNAE FISCAL, da Comissão Nacional de Classificação Econômica - CONCLA.
+~~**Art. 132.** As atividades são classificadas por códigos, em conformidade com a Tabela de Classificação Nacional de Atividades Econômico-Fiscais – CNAE FISCAL, da Comissão Nacional de Classificação Econômica - CONCLA.~~
 
 **Art. 132.** As atividades são classificadas por códigos, de conformidade com a Tabela de Classificação Nacional de Atividades Econômico - Fiscais – CNAE FISCAL, da Comissão Nacional de Classificação Econômica – CONCLA. (Redação dada pelo Decreto Nº 8.195 de 28/06/2007)
 
-**Art. 133.** A inscrição no Cadastro Mobiliário de Contribuintes da Secretaria Municipal de Tributação é enquadrada em uma das seguintes situações cadastrais:
+~~**Art. 133.** A inscrição no Cadastro Mobiliário de Contribuintes da Secretaria Municipal de Tributação é enquadrada em uma das seguintes situações cadastrais:~~
 
-I – Ativa, quando:
+~~I – Ativa, quando:~~
 
-a) a pessoa jurídica que obtiver, junto ao órgão competente, a licença de localização ou comunicar o reinício de
+~~a) a pessoa jurídica que obtiver, junto ao órgão competente, a licença de localização ou comunicar o reinício de~~
 
-sua atividade temporariamente suspensa, quando devidamente licenciada;
+~~sua atividade temporariamente suspensa, quando devidamente licenciada;~~
 
-b) a pessoa física ou jurídica que for cadastrada de ofício, por Auditor do Tesouro Municipal, exercendo atividade sem a prévia licença pelo órgão competente;
+~~b) a pessoa física ou jurídica que for cadastrada de ofício, por Auditor do Tesouro Municipal, exercendo atividade sem a prévia licença pelo órgão competente;~~
 
-c) a pessoa física obtiver sua inscrição no CAM.
+~~c) a pessoa física obtiver sua inscrição no CAM.~~
 
-II – Suspensa:
+~~II – Suspensa:~~
 
-a) Voluntariamente, a pessoa física ou jurídica que comunicar à Secretaria Municipal de Tributação, através de processo, a interrupção temporária de suas atividades;
+a) ~~Voluntariamente, a pessoa física ou jurídica que comunicar à Secretaria Municipal de Tributação, através de processo, a interrupção temporária de suas atividades;~~
 
-b) De ofício, por ato do chefe Setor do Cadastro Mobiliário com deferimento expresso do chefe do Departamento de Receita Mobiliária nos casos definidos na alínea “a” e “b” do artigo 145, inciso I;
+b) ~~De ofício, por ato do chefe Setor do Cadastro Mobiliário com deferimento expresso do chefe do Departamento de Receita Mobiliária nos casos definidos na alínea “a” e “b” do artigo 145, inciso I;~~
 
-III - Em processo de baixa quando a baixa de inscrição do contribuinte ainda não foi concluída;
+~~III - Em processo de baixa quando a baixa de inscrição do contribuinte ainda não foi concluída;~~
 
-IV - Encerrada, quando houver sido deferida sua solicitação de baixa;
+~~IV - Encerrada, quando houver sido deferida sua solicitação de baixa;~~
 
-V - Cancelada, quando determinado por ato do Secretário Municipal de Tributação, conforme o disposto o art. 145, II.
+~~V - Cancelada, quando determinado por ato do Secretário Municipal de Tributação, conforme o disposto o art. 145, II.~~
 
 **Art. 133.** A inscrição no Cadastro Mobiliário de Contribuintes da Secretaria Municipal de Tributação é enquadrada em uma das seguintes situações cadastrais: (Redação dada pelo Decreto Nº 8.195 de 28/06/2007)
 
@@ -2434,33 +2436,33 @@ IV - Encerrada, quando houver sido deferida sua solicitação de baixa; (Redaç�
 
 V - Cancelada, quando determinado o cancelamento por ato do Secretário Municipal de Tributação. (Redação dada pelo Decreto Nº 8.195 de 28/06/2007)
 
-**Art. 134.** Quando da inscrição no Cadastro Mobiliário de Contribuintes ou de suas respectivas alterações é preenchida a Ficha de Inscrição Cadastral (FIC), contendo informações prestadas pelo contribuinte ou obtidas pela Secretaria Municipal de Tributação.
+~~**Art. 134.** Quando da inscrição no Cadastro Mobiliário de Contribuintes ou de suas respectivas alterações é preenchida a Ficha de Inscrição Cadastral (FIC), contendo informações prestadas pelo contribuinte ou obtidas pela Secretaria Municipal de Tributação.~~
 
-§. 1º. Para a inscrição do contribuinte pessoa jurídica, os documentos exigidos são:
+§. ~~1º. Para a inscrição do contribuinte pessoa jurídica, os documentos exigidos são:~~
 
-I – FIC devidamente preenchida;
+~~I – FIC devidamente preenchida;~~
 
-II – cópia do cartão do CNPJ – Cadastro Nacional de Pessoa Jurídica;
+~~II – cópia do cartão do CNPJ – Cadastro Nacional de Pessoa Jurídica;~~
 
-III – cópia do ato constitutivo e as alterações, quando houver, devidamente registrados no órgão competente;
+~~III – cópia do ato constitutivo e as alterações, quando houver, devidamente registrados no órgão competente;~~
 
-IV - inscrição da unidade imobiliária no cadastro imobiliário da Secretaria Municipal de Tributação;
+~~IV - inscrição da unidade imobiliária no cadastro imobiliário da Secretaria Municipal de Tributação;~~
 
-V – cópia de identidade e CPF - Cadastro de Pessoa Física - dos responsáveis legais.
+~~V – cópia de identidade e CPF - Cadastro de Pessoa Física - dos responsáveis legais.~~
 
-**§ 2º.** Para a inscrição do contribuinte, pessoa física, os documentos exigidos são:
+~~**§ 2º.** Para a inscrição do contribuinte, pessoa física, os documentos exigidos são:~~
 
-I – FIC devidamente preenchida;
+~~I – FIC devidamente preenchida;~~
 
-II – cópia da Carteira de Identidade;
+~~II – cópia da Carteira de Identidade;~~
 
-III – cópia do CPF - Cadastro de Pessoa Física;
+~~III – cópia do CPF - Cadastro de Pessoa Física;~~
 
-IV - comprovante de registro no órgão de classe, quando for o caso.
+~~IV - comprovante de registro no órgão de classe, quando for o caso.~~
 
-**§ 3º.** Como complemento do pedido de inscrição, o contribuinte é obrigado a apresentar quaisquer documentos exigidos em Atos Normativos e a fornecer quaisquer informações que lhe sejam solicitadas, desde que relacionadas com o objeto do pedido.
+~~**§ 3º.** Como complemento do pedido de inscrição, o contribuinte é obrigado a apresentar quaisquer documentos exigidos em Atos Normativos e a fornecer quaisquer informações que lhe sejam solicitadas, desde que relacionadas com o objeto do pedido.~~
 
-**§ 4º.** Os dados cadastrais do contribuinte são alterados de ofício quando constatadas pela Secretaria Municipal de Tributação informações inexatas ou inverídicas, sem prejuízo das penalidades cabíveis.
+~~**§ 4º.** Os dados cadastrais do contribuinte são alterados de ofício quando constatadas pela Secretaria Municipal de Tributação informações inexatas ou inverídicas, sem prejuízo das penalidades cabíveis.~~
 
 **Art. 134.** Para a inscrição no Cadastro Mobiliário de Contribuintes, suas respectivas alterações ou pedido de baixa, no caso de pessoa jurídica ou empresário, é necessário o preenchimento e transmissão de formulário eletrônico ou aplicativo “on line” disponibilizado no sítio da Secretaria Municipal de Tributação ou de ente convenente do Cadastro Sincronizado Nacional. (Redação dada pelo Decreto Nº 8.195 de 28/06/2007)
 
@@ -2470,7 +2472,7 @@ IV - comprovante de registro no órgão de classe, quando for o caso.
 
 **§ 3º.** O cadastro municipal de contribuintes é composto das informações prestadas na forma do caput deste artigo, responsabilizando-se o contribuinte ou o seu representante legal pela veracidade das informações transmitidas e dos documentos fornecidos, sendo qualquer fraude ou erro insanável, causa de cancelamento da respectiva inscrição, sem prejuízo das penalidades cabíveis. (Redação dada pelo Decreto Nº 8.195 de 28/06/2007)
 
-**§ 4º.** Para a inscrição do contribuinte, pessoa física, é necessário o preenchimento da Ficha de Inscrição Cadastral – FIC e sua entrega no Setor de Cadastro Mobiliário, da Secretaria Municipal de Tributação, sendo apresentados para conferência de dados, no ato do cadastramento, os seguintes documentos: (Redação dada pelo Decreto Nº 8.195 de 28/06/2007)
+~~**§ 4º.** Para a inscrição do contribuinte, pessoa física, é necessário o preenchimento da Ficha de Inscrição Cadastral – FIC e sua entrega no Setor de Cadastro Mobiliário, da Secretaria Municipal de Tributação, sendo apresentados para conferência de dados, no ato do cadastramento, os seguintes documentos: (Redação dada pelo Decreto Nº 8.195 de 28/06/2007)~~
 
 **§ 4º.** Em se tratando de inscrição ou respectivas alterações, no caso do contribuinte pessoa física, é necessário o preenchimento e transmissão de todos os dados exigidos no formulário eletrônico “online” disponibilizado no sítio da Secretaria Municipal de Tributação, com o escaneamento dos seguintes documentos: (Redação dada pelo Decreto Nº 10.901 de 01/12/2015)
 
@@ -2484,7 +2486,7 @@ IV – comprovante de habilitação para o exercício da atividade, quando for o
 
 de 28/06/2007)
 
-V – comprovante de residência; (Incluído pelo Decreto Nº 8.195 de 28/06/2007)
+~~V – comprovante de residência; (Incluído pelo Decreto Nº 8.195 de 28/06/2007)~~
 
 V – outros especificados no formulário eletrônico disponibilizado ou definidos pela Secretaria Municipal de Tributação. (Redação dada pelo Decreto Nº 10.901 de 01/12/2015)
 
@@ -2496,37 +2498,37 @@ V – outros especificados no formulário eletrônico disponibilizado ou definid
 
 **§ 8º.** A Secretaria Municipal de Tributação apenas confirmará a inscrição tratada no § 4º após satisfeitas todas as exigências solicitadas. (Incluído pelo Decreto Nº 10.901 de 01/12/2015)
 
-**Art. 135.** A comprovação de inscrição no Cadastro Mobiliário de Contribuintes é feita por meio do Comprovante de Inscrição Municipal - CIM, que é mantido em cada estabelecimento do contribuinte.
+~~**Art. 135.** A comprovação de inscrição no Cadastro Mobiliário de Contribuintes é feita por meio do Comprovante de Inscrição Municipal - CIM, que é mantido em cada estabelecimento do contribuinte.~~
 
-**§ 1º.** O CIM, quando encontrado em poder de terceiros, ou sempre que houver prova ou suspeita de sua adulteração ou falsificação total ou parcial, é apreendido pela Secretaria Municipal de Tributação, lavrando-se o respectivo termo de apreensão, indicando os motivos deste ato.
+~~**§ 1º.** O CIM, quando encontrado em poder de terceiros, ou sempre que houver prova ou suspeita de sua adulteração ou falsificação total ou parcial, é apreendido pela Secretaria Municipal de Tributação, lavrando-se o respectivo termo de apreensão, indicando os motivos deste ato.~~
 
-**§ 2º.** O número do CIM deve constar obrigatoriamente:
+~~**§ 2º.** O número do CIM deve constar obrigatoriamente:~~
 
-I - nas notas fiscais, livros fiscais, documentos de arrecadação municipal e nos demais documentos previstos na legislação fiscal, que sejam ou venham a ser exigidos.
+~~I - nas notas fiscais, livros fiscais, documentos de arrecadação municipal e nos demais documentos previstos na legislação fiscal, que sejam ou venham a ser exigidos.~~
 
 **Art. 135.** O número de inscrição municipal deve constar obrigatoriamente nas notas fiscais de serviços e nos demais documentos previstos na legislação tributária municipal, que sejam ou venham a ser exigidos; (Redação dada pelo Decreto Nº 8.195 de 28/06/2007)
 
-**Art. 136.** A inscrição no Cadastro Mobiliário de Contribuintes é intransferível, exceto nos casos de incorporação ou sucessão de pessoas jurídicas.
+~~**Art. 136.** A inscrição no Cadastro Mobiliário de Contribuintes é intransferível, exceto nos casos de incorporação ou sucessão de pessoas jurídicas.~~
 
 **Art. 136.** A inscrição no Cadastro Mobiliário de Contribuintes é intransferível, exceto nos casos de incorporação ou sucessão de pessoas jurídicas. (Redação dada pelo Decreto Nº 8.195 de 28/06/2007)
 
-**Art. 137.** É vedado ao contribuinte não inscrito ou, quando inscrito, encontrar-se na situação cadastral suspensa, cancelada, baixada ou em processo de baixa, imprimir ou utilizar notas fiscais de serviços, livros fiscais e outros documentos fiscais.
+~~**Art. 137.** É vedado ao contribuinte não inscrito ou, quando inscrito, encontrar-se na situação cadastral suspensa, cancelada, baixada ou em processo de baixa, imprimir ou utilizar notas fiscais de serviços, livros fiscais e outros documentos fiscais.~~
 
-**Art. 137.** É vedado ao contribuinte não inscrito ou, quando inscrito, encontrar-se em situação cadastral diferente de ativa, imprimir ou utilizar notas fiscais de serviços ou outros documentos fiscais.(Redação dada pelo Decreto Nº 8.195 de 28/06/2007)
+~~**Art. 137.** É vedado ao contribuinte não inscrito ou, quando inscrito, encontrar-se em situação cadastral diferente de ativa, imprimir ou utilizar notas fiscais de serviços ou outros documentos fiscais.(Redação dada pelo Decreto Nº 8.195 de 28/06/2007)~~
 
 **Art. 137.** Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-**Art. 138.** As inscrições dos contribuintes são revalidadas ou recadastradas de acordo com determinação do Chefe do Departamento de Receita Mobiliária.
+~~**Art. 138.** As inscrições dos contribuintes são revalidadas ou recadastradas de acordo com determinação do Chefe do Departamento de Receita Mobiliária.~~
 
 **Art. 138.** As inscrições dos contribuintes são revalidadas ou recadastradas de acordo com Ato Normativo baixado pela autoridade competente, observando-se, sempre, no caso de pessoa jurídica ou empresário, os termos dos convênios firmados com os convenentes do Cadastro Sincronizado Nacional na área de atuação do Município de Natal. (Redação dada pelo Decreto Nº 8.195 de 28/06/2007)
 
 SEÇÃO II Da Alteração Cadastral
 
-**Art. 139.** O contribuinte inscrito no Cadastro Mobiliário de Contribuintes está obrigado a comunicar à Secretaria Municipal de Tributação, dentro de 30 (trinta) dias a partir da ocorrência, toda e qualquer alteração nos dados cadastrais constantes do art.131, deste Regulamento, sem prejuízo do disposto no artigo anterior.
+~~**Art. 139.** O contribuinte inscrito no Cadastro Mobiliário de Contribuintes está obrigado a comunicar à Secretaria Municipal de Tributação, dentro de 30 (trinta) dias a partir da ocorrência, toda e qualquer alteração nos dados cadastrais constantes do art.131, deste Regulamento, sem prejuízo do disposto no artigo anterior.~~
 
-**§ 1º.** Para a alteração dos dados cadastrais previstos no caput deste artigo, ficam os contribuintes obrigados a apresentar o registro das alterações efetuadas nos órgãos competentes.
+~~**§ 1º.** Para a alteração dos dados cadastrais previstos no caput deste artigo, ficam os contribuintes obrigados a apresentar o registro das alterações efetuadas nos órgãos competentes.~~
 
-**§ 2º.** Constatada a alteração cadastral a Secretaria Municipal de Tributação pode promover de ofício a atualização nos dados fiscais do contribuinte.
+~~**§ 2º.** Constatada a alteração cadastral a Secretaria Municipal de Tributação pode promover de ofício a atualização nos dados fiscais do contribuinte.~~
 
 **Art. 139.** O contribuinte inscrito no Cadastro Mobiliário de Contribuintes está obrigado a comunicar à Secretaria Municipal de Tributação, dentro de 30 (trinta) dias a partir da ocorrência, toda e qualquer alteração nos seus dados cadastrais, sem prejuízo do disposto no artigo anterior. (Redação dada pelo Decreto Nº 8.195 de 28/06/2007)
 
@@ -2534,21 +2536,21 @@ SEÇÃO II Da Alteração Cadastral
 
 SEÇÃO III Da Baixa de Inscrição
 
-**Art. 140.** A baixa da inscrição no Cadastro Mobiliário de Contribuintes é requerida pelo contribuinte, ou responsável legal, à Secretaria Municipal de Tributação, no prazo de 30 (trinta) dias, contados do ato ou fato que o motivou.
+~~**Art. 140.** A baixa da inscrição no Cadastro Mobiliário de Contribuintes é requerida pelo contribuinte, ou responsável legal, à Secretaria Municipal de Tributação, no prazo de 30 (trinta) dias, contados do ato ou fato que o motivou.~~
 
-**§ 1º.** Em se tratando de pessoa jurídica, deve instruir o processo de baixa a seguinte documentação:
+~~**§ 1º.** Em se tratando de pessoa jurídica, deve instruir o processo de baixa a seguinte documentação:~~
 
-I - requerimento fornecido pela Secretaria Municipal de Tributação, devidamente preenchido;
+~~I - requerimento fornecido pela Secretaria Municipal de Tributação, devidamente preenchido;~~
 
-II - original do comprovante de pagamento da taxa de serviços correspondente;
+~~II - original do comprovante de pagamento da taxa de serviços correspondente;~~
 
-III - cópia do ato de dissolução, se for o caso, devidamente registrado no órgão competente.
+~~III - cópia do ato de dissolução, se for o caso, devidamente registrado no órgão competente.~~
 
-§. 2º. Em se tratando de pessoa física, deve instruir o processo de baixa a seguinte documentação:
+§. ~~2º. Em se tratando de pessoa física, deve instruir o processo de baixa a seguinte documentação:~~
 
-I - requerimento fornecido pela Secretaria Municipal de Tributação, devidamente preenchido;
+~~I - requerimento fornecido pela Secretaria Municipal de Tributação, devidamente preenchido;~~
 
-II - original do comprovante de pagamento da taxa de serviços correspondente;
+~~II - original do comprovante de pagamento da taxa de serviços correspondente;~~
 
 **Art. 140.** A baixa da inscrição no Cadastro Mobiliário de Contribuintes é requerida pelo contribuinte, ou responsável legal, à Secretaria Municipal de Tributação, no prazo de 30 (trinta) dias, contados do ato ou fato que o motivou. (Redação dada pelo Decreto Nº 8.195 de 28/06/2007)
 
@@ -2556,7 +2558,7 @@ II - original do comprovante de pagamento da taxa de serviços correspondente;
 
 **§ 2º.** Concedida à baixa de inscrição, deve o contribuinte manter sob sua guarda os livros e documentos fiscais pelo prazo de cinco anos, contados da data da solicitação. (Redação dada pelo Decreto Nº 8.195 de 28/06/2007)
 
-**§ 3º.** Em se tratando de pessoa física, deve instruir o processo de baixa o requerimento fornecido pela Secretaria Municipal de Tributação, devidamente preenchido; (Incluído pelo Decreto Nº 8.195 de 28/06/2007)
+~~**§ 3º.** Em se tratando de pessoa física, deve instruir o processo de baixa o requerimento fornecido pela Secretaria Municipal de Tributação, devidamente preenchido; (Incluído pelo Decreto Nº 8.195 de 28/06/2007)~~
 
 **§ 3º.** Em se tratando de pessoa física, o requerimento será em formulário eletrônico específico de baixa disponibilizado no sítio da Secretaria Municipal de Tributação; (Redação dada pelo Decreto Nº 10.901 de 01/12/2015)
 
@@ -2564,15 +2566,15 @@ II - original do comprovante de pagamento da taxa de serviços correspondente;
 
 exigências solicitadas. (Incluído pelo Decreto Nº 10.901 de 01/12/2015)
 
-**Art. 141.** Não é concedida baixa ao contribuinte inscrito no Cadastro Mobiliário de Contribuintes que estiver em débito com a Secretaria Municipal de Tributação, ficando o deferimento do pedido adiado até a liquidação do débito.
+~~**Art. 141.** Não é concedida baixa ao contribuinte inscrito no Cadastro Mobiliário de Contribuintes que estiver em débito com a Secretaria Municipal de Tributação, ficando o deferimento do pedido adiado até a liquidação do débito.~~
 
 **Art. 141.** Não é concedida baixa ao contribuinte inscrito no Cadastro Mobiliário de Contribuintes quando, após o pedido de baixa, e em diligência, for constatado que continua a exercer a atividade, mesmo que em endereço diverso do cadastrado, sem prejuízo das cominações legais cabíveis. (Redação dada pelo Decreto Nº 8.195 de 28/06/2007)
 
-**Art. 142.** Na hipótese de apuração de débito em processo de baixa de inscrição, relativamente a obrigação principal, será o contribuinte notificado para efetuar o pagamento no prazo de 5 (cinco) dias úteis, findo o qual lavrar-se-á auto de infração.
+~~**Art. 142.** Na hipótese de apuração de débito em processo de baixa de inscrição, relativamente a obrigação principal, será o contribuinte notificado para efetuar o pagamento no prazo de 5 (cinco) dias úteis, findo o qual lavrar-se-á auto de infração.~~
 
-§. 1º. Após a lavratura do auto de infração de que trata este artigo, o qual tem tramitação normal em separado, são devolvidos ao contribuinte os documentos fiscais e os livros fiscais devidamente encerrados, exceto os não utilizados.
+§. ~~1º. Após a lavratura do auto de infração de que trata este artigo, o qual tem tramitação normal em separado, são devolvidos ao contribuinte os documentos fiscais e os livros fiscais devidamente encerrados, exceto os não utilizados.~~
 
-§. 2º. Ao processo de baixa de inscrição deve ser anexada cópia do auto de infração.
+§. ~~2º. Ao processo de baixa de inscrição deve ser anexada cópia do auto de infração.~~
 
 **Art. 142.** Durante o procedimento de baixa de inscrição, apurada a existência de créditos tributários vencidos e não recolhidos, bem como constatado o não cumprimento de obrigações tributárias acessórias previstas na legislação tributária municipal, será levantado o montante do tributo e lavrados os respectivos autos de infração, que terão tramitação normal em separado. (Redação dada pelo Decreto Nº 8.195 de 28/06/2007)
 
@@ -2580,13 +2582,13 @@ exigências solicitadas. (Incluído pelo Decreto Nº 10.901 de 01/12/2015)
 
 **§ 2º.** No caso de tributo lançado de ofício, o montante levantado será informado ao Setor competente da Secretaria Municipal de Tributação para que seja inscrito em dívida ativa. (Redação dada pelo Decreto Nº 8.195 de 28/06/2007)
 
-**Art. 143.** Os documentos fiscais não utilizados pelo contribuinte são apreendidos pela Secretaria Municipal de Tributação e inutilizados.
+~~**Art. 143.** Os documentos fiscais não utilizados pelo contribuinte são apreendidos pela Secretaria Municipal de Tributação e inutilizados.~~
 
-**Art. 143.** As notas fiscais não utilizadas pelo contribuinte são recolhidas pela fiscalização e inutilizadas. (Redação dada pelo Decreto Nº 8.195 de 28/06/2007)
+~~**Art. 143.** As notas fiscais não utilizadas pelo contribuinte são recolhidas pela fiscalização e inutilizadas. (Redação dada pelo Decreto Nº 8.195 de 28/06/2007)~~
 
 **Art. 143** - Revogado. (Redação dada pelo Decreto nº. 11.457, de 30/01/2018)
 
-**Art. 144.** Deferido o processo de baixa, o contribuinte tem sua inscrição encerrada com o fornecimento da respectiva Certidão de Baixa.
+~~**Art. 144.** Deferido o processo de baixa, o contribuinte tem sua inscrição encerrada com o fornecimento da respectiva Certidão de Baixa.~~
 
 **Art. 144.** - Deferido o pedido de baixa, o contribuinte tem sua inscrição encerrada com o fornecimento da respectiva Certidão de Baixa. (Redação dada pelo Decreto Nº 8.195 de 28/06/2007)
 
@@ -2594,37 +2596,37 @@ exigências solicitadas. (Incluído pelo Decreto Nº 10.901 de 01/12/2015)
 
 SEÇÃO IV Da Suspensão e do Cancelamento da Inscrição
 
-**Art. 145.** Pode ser suspensa ou cancelada a inscrição mobiliária de qualquer contribuinte, nas seguintes hipóteses:
+~~**Art. 145.** Pode ser suspensa ou cancelada a inscrição mobiliária de qualquer contribuinte, nas seguintes hipóteses:~~
 
-I - suspensão:
+~~I - suspensão:~~
 
-a) quando o contribuinte deixar de exibir livros ou documentos fiscais que se relacionem com a apuração ou pagamento do imposto, após ser notificado ou intimado por três vezes consecutivas;
+~~a) quando o contribuinte deixar de exibir livros ou documentos fiscais que se relacionem com a apuração ou pagamento do imposto, após ser notificado ou intimado por três vezes consecutivas;~~
 
-b) quando o contribuinte desacatar a autoridade fiscal ou embaraçar sua atividade fiscalizadora;
+~~b) quando o contribuinte desacatar a autoridade fiscal ou embaraçar sua atividade fiscalizadora;~~
 
-c) a requerimento do contribuinte que deseje suspender temporariamente suas atividades.
+~~c) a requerimento do contribuinte que deseje suspender temporariamente suas atividades.~~
 
-II - cancelamento:
+~~II - cancelamento:~~
 
-a) quando o contribuinte tiver sido punido com a suspensão da sua inscrição e cometer nova infração sujeita à mesma pena;
+~~a) quando o contribuinte tiver sido punido com a suspensão da sua inscrição e cometer nova infração sujeita à mesma pena;~~
 
-b) quando o contribuinte não for localizado no domicílio fiscal eleito;
+~~b) quando o contribuinte não for localizado no domicílio fiscal eleito;~~
 
-c) quando o contribuinte não atender às normas relativas à revalidação ou recadastramento;
+~~c) quando o contribuinte não atender às normas relativas à revalidação ou recadastramento;~~
 
-d) quando o contribuinte na situação de suspensão temporária de atividade não optar pela reativação, pela baixa de inscrição ou pela renovação da suspensão dentro do prazo regulamentar.
+~~d) quando o contribuinte na situação de suspensão temporária de atividade não optar pela reativação, pela baixa de inscrição ou pela renovação da suspensão dentro do prazo regulamentar.~~
 
-**§ 1º.** A suspensão ou cancelamento é precedida de processo regular, concedendo-se ao contribuinte amplo direito de defesa.
+~~**§ 1º.** A suspensão ou cancelamento é precedida de processo regular, concedendo-se ao contribuinte amplo direito de defesa.~~
 
-**§ 2º.** Cancelada a inscrição, nos termos da alínea “a”, inciso II, deste artigo, a fiscalização promove a apreensão dos livros e documentos fiscais não utilizados encontrados em poder do contribuinte;
+~~**§ 2º.** Cancelada a inscrição, nos termos da alínea “a”, inciso II, deste artigo, a fiscalização promove a apreensão dos livros e documentos fiscais não utilizados encontrados em poder do contribuinte;~~
 
-§.3º. O cancelamento e a suspensão devem ser publicados no Diário Oficial do Município;
+§.~~3º. O cancelamento e a suspensão devem ser publicados no Diário Oficial do Município;~~
 
-**§ 4º** A suspensão de inscrição municipal nos termos da alínea “a”, inciso II, do artigo 132, deste regulamento, não pode ser superior a 12 (doze) meses, devendo o contribuinte ao final deste prazo optar pela reativação, pela baixa de inscrição ou pela renovação da suspensão uma única vez por igual período. A inércia do contribuinte nesta situação pode acarretar a cancelamento da inscrição municipal por ato do Secretário Municipal de Tributação.
+~~**§ 4º** A suspensão de inscrição municipal nos termos da alínea “a”, inciso II, do artigo 132, deste regulamento, não pode ser superior a 12 (doze) meses, devendo o contribuinte ao final deste prazo optar pela reativação, pela baixa de inscrição ou pela renovação da suspensão uma única vez por igual período. A inércia do contribuinte nesta situação pode acarretar a cancelamento da inscrição municipal por ato do Secretário Municipal de Tributação.~~
 
-**§ 5º.** A suspensão de ofício não pode ser superior a 30 (trinta) dias, e durante o período de suspensão qualquer documento fiscal emitido pelo prestador será considerado inidôneo. A suspensão cessa com o atendimento das exigências feitas pelo Auditor do Tesouro Municipal.
+~~**§ 5º.** A suspensão de ofício não pode ser superior a 30 (trinta) dias, e durante o período de suspensão qualquer documento fiscal emitido pelo prestador será considerado inidôneo. A suspensão cessa com o atendimento das exigências feitas pelo Auditor do Tesouro Municipal.~~
 
-**§ 6º.** O reinicio de atividade suspensa voluntariamente depende de prévia comunicação a Secretaria Municipal de Tributação, sem prejuízo das cominações legais.
+~~**§ 6º.** O reinicio de atividade suspensa voluntariamente depende de prévia comunicação a Secretaria Municipal de Tributação, sem prejuízo das cominações legais.~~
 
 **Art. 145.** Mediante ato do Secretário Municipal de Tributação pode ser suspensa ou cancelada a inscrição de qualquer contribuinte, nas seguintes hipóteses: (Redação dada pelo Decreto Nº 8.195 de 28/06/2007)
 
@@ -2646,7 +2648,7 @@ c) quando o contribuinte não atender às normas relativas à revalidação ou r
 
 d) quando suspenso por inadimplência costumaz a que se refere a alínea “c” do inciso anterior pelo período de 2 (dois) anos sem que tenha solicitado sua reativação. (Incluído pelo Decreto Nº 11.176 de 29/12/2016)
 
-**§ 1º.** A suspensão ou cancelamento é precedida de processo regular. (Redação dada pelo Decreto Nº 8.195 de 28/06/2007)
+~~**§ 1º.** A suspensão ou cancelamento é precedida de processo regular. (Redação dada pelo Decreto Nº 8.195 de 28/06/2007)~~
 
 **§ 1º.** A suspensão ou cancelamento é precedida de processo regular, exceto a suspensão a que se refere a alínea “c” do inciso I, e o cancelamento a que se refere a alínea “d” do inciso II, casos em que se exigirá apenas a publicação do ato no Diário Oficial do Município. (Redação dada pelo Decreto Nº 11.176 de 29/12/2016)
 
@@ -2654,7 +2656,7 @@ d) quando suspenso por inadimplência costumaz a que se refere a alínea “c”
 
 **§ 3º.** O cancelamento é publicado no Diário Oficial do Município; (Redação dada pelo Decreto Nº 8.195 de 28/06/2007)
 
-**§ 4º.** a suspensão cessa com o atendimento das exigências feitas pelo Fisco. (Redação dada pelo Decreto Nº 8.195 de 28/06/2007)
+~~**§ 4º.** a suspensão cessa com o atendimento das exigências feitas pelo Fisco. (Redação dada pelo Decreto Nº 8.195 de 28/06/2007)~~
 
 **§ 4º.** A suspensão cessa com o atendimento das exigências feitas pelo Fisco, nos casos previstos nas alíneas “a” e “b” do inciso I deste artigo. (Redação dada pelo Decreto Nº 11.176 de 29/12/2016)
 
@@ -2706,7 +2708,7 @@ SEÇÃO II Da Apreensão e Devolução de Bens, Livros e Documentos SUBSEÇÃO I
 
 SEÇÃO III Do Regime Especial de Fiscalização
 
-**Art. 152.** O contribuinte fica sujeito a regime especial de fiscalização a critério do Chefe do Setor de Fiscalização Mobiliária nos seguintes casos:
+~~**Art. 152.** O contribuinte fica sujeito a regime especial de fiscalização a critério do Chefe do Setor de Fiscalização Mobiliária nos seguintes casos:~~
 
 **Art. 152** - O contribuinte fica sujeito a Regime Especial de Fiscalização a critério do Departamento de Tributos Mobiliários nos seguintes casos: (Redação dada pelo Decreto 11.586, de 19/09/2018)
 
@@ -2722,7 +2724,7 @@ V – quando deixar de recolher a integralidade do imposto declarado em NFS-e po
 
 VI – quando deixar de recolher o imposto declarado em NFS-e de qualquer uma de suas competências por um período de noventa (90) dias ou mais. (Incluído pelo Decreto 11.586, de 19/09/2018)
 
-**Parágrafo único** - A medida pode consistir em permanência fiscal, além de outras que venham a ser adotadas no interesse da Secretaria Municipal de Tributação nos termos da legislação aplicável.
+~~**Parágrafo único** - A medida pode consistir em permanência fiscal, além de outras que venham a ser adotadas no interesse da Secretaria Municipal de Tributação nos termos da legislação aplicável.~~
 
 **§ 1º** – Quando submetido a regime de fiscalização especial, o contribuinte terá sua autorização de emissão de nota fiscal alterada de NFS-e para Nota Fiscal Avulsa nos termos deste regulamento, além de: (Renumerado e com redação dada pelo Decreto 11.586, de 19/09/2018)
 

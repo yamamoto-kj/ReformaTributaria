@@ -20,6 +20,8 @@ palavras_chave:
 
 # Decreto (regulamento do IPVA) nº 1.083-E, de 1995-10-25 (RR)
 
+> **Texto riscado.** O que o PDF original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 27/12/2026 comparando com o PDF.
+
 DECRETO Nº 1083 DE 25 DE OUTUBRO DE 1995. Alterado pelo Decreto nº 1.166-E de 09 de fevereiro de 1996. Alterado pelo Decreto nº 5.580-E de 30 de dezembro de 2003. Alterado pelo Decreto nº 37.132-E de 13 de dezembro de 2024. Alterado pelo Decreto nº 39.700-E de 17 de dezembro de 2025.
 
 Aprova o Regulamento do Imposto sobre a Propriedade de Veículos Automotores – IPVA, Instituído através da Lei nº 059, de 28 de dezembro de 1993. O GOVERNO DO ESTADO DE RORAIMA, no uso das atribuições que lhe confere o art. 62, III, da Constituição do Estado e, tendo em vista o disposto no art. 178, da Lei nº 059, de 28 de dezembro de 1993.
@@ -64,17 +66,17 @@ a) encerre a imunidade ou a isenção anteriormente concedida ao proprietário o
 
 b) ocorra a transmissão da propriedade ou da posse de veículo de pessoa imune para pessoa que não goze do benefício da imunidade ou da isenção;
 
-**Parágrafo único.** Para efeito do disposto no inciso I, quando o veículo for adquirido em outra unidade da Federação, cujo emplacamento deva realizar-se neste Estado, considera-se ocorrido o fato gerador na data da primeira entrada do veículo no território roraimense, comprovada através de chancela da repartição fazendária no documento fiscal de origem. Redação Original
+**Parágrafo único.** Para efeito do disposto no inciso I, quando o veículo for adquirido em outra unidade da Federação, cujo emplacamento deva realizar-se neste Estado, considera-se ocorrido o fato gerador na data da primeira entrada do veículo no território roraimense, comprovada através de chancela da repartição fazendária no documento fiscal de origem. ~~Redação Original~~
 
-**Art. 2º.** Considera-se o fato gerador do IPVA:
+~~**Art. 2º.** Considera-se o fato gerador do IPVA:~~
 
-I – o veículo terrestre, usado e já licenciado no Estado de Roraima no 1º dia do mês de janeiro de cada ano;
+~~I – o veículo terrestre, usado e já licenciado no Estado de Roraima no 1º dia do mês de janeiro de cada ano;~~
 
-II – a data de emissão de documento translativo da propriedade de veículos novos;
+~~II – a data de emissão de documento translativo da propriedade de veículos novos;~~
 
-III – a data do licenciamento no Estado de Roraima, de veículos licenciados em outra Unidade da Federação.
+~~III – a data do licenciamento no Estado de Roraima, de veículos licenciados em outra Unidade da Federação.~~
 
-IV – a data em que ocorrer a alteração ensejadora da incidência do imposto, em veículos cujos proprietários anteriores estavam isentos ou não tributados.
+~~IV – a data em que ocorrer a alteração ensejadora da incidência do imposto, em veículos cujos proprietários anteriores estavam isentos ou não tributados.~~
 
 CAPÍTULO II DA INCIDÊNCIA
 
@@ -84,11 +86,11 @@ CAPÍTULO II DA INCIDÊNCIA
 
 **§ 1º** O IPVA exclui outro imposto ou taxa que possa gravar a utilização do veículo, ressalvada a aplicação de taxas e multas previstas no Regulamento do Código Nacional de Trânsito.
 
-**§ 2º** Não serão registrados ou licenciados veículos automotores sem a prova do pagamento do imposto ou do ato exonerativo de seu recolhimento. Redação Original
+**§ 2º** Não serão registrados ou licenciados veículos automotores sem a prova do pagamento do imposto ou do ato exonerativo de seu recolhimento. ~~Redação Original~~
 
-**§ 1º.** Nos casos de transferência de propriedade, o documento de arrecadação devidamente homologado pela repartição fazendária, será entregue ao novo proprietário para efeito de registro junto o Departamento de Trânsito deste Estado.
+~~**§ 1º.** Nos casos de transferência de propriedade, o documento de arrecadação devidamente homologado pela repartição fazendária, será entregue ao novo proprietário para efeito de registro junto o Departamento de Trânsito deste Estado.~~
 
-**§ 2º.** Para efeito do disposto no parágrafo anterior, será considerado o prazo de validade do imposto anteriormente recolhido.
+~~**§ 2º.** Para efeito do disposto no parágrafo anterior, será considerado o prazo de validade do imposto anteriormente recolhido.~~
 
 **§ 3º** Acrescentado pelo Decreto n.º 5.580-E de 30.12.03
 
@@ -102,7 +104,7 @@ SEÇÃO I DA NÃO INCIDÊNCIA
 
 I – da União, dos Estados, do distrito Federal e dos Municípios; Inciso II Alterado pelo Decreto nº 5.580-E de 30.12.03
 
-II – dos partidos políticos, inclusive suas fundações; Redação Original II dos templos e dos partidos políticos, inclusive suas fundações;
+II – dos partidos políticos, inclusive suas fundações; Redação Original ~~II dos templos e dos partidos políticos, inclusive suas fundações;~~
 
 III – das entidades sindicais dos trabalhadores e das instituições de educação de assistência social, sem fins lucrativos que:
 
@@ -120,7 +122,7 @@ V – das instituições religiosas de qualquer culto.
 
 **§ 1º** Nos casos dos incisos II a V do caput deste artigo, a não incidência será declarada através de ato administrativo expedido pelo Diretor do Departamento da Receita da Secretaria de Estado da Fazenda mediante requerimento do interessado, e valerá para os exercícios seguintes, desde que o beneficiado observe os seguintes requisitos: Redação Original
 
-**§ 1º.** Nos casos dos incisos II, III, e IV, deste artigo, a não incidência será declarada através de ato administrativo expedido pelo Diretor do Departamento da Receita da Secretaria de Estado da Fazenda, mediante requerimento do interessado, e valerá para os exercícios seguintes, desde que o beneficiado cumpra os requisitos legais. Incisos I, II, III e §§ 2º e 3º Acrescentados pelo Decreto nº 5.580-E de 30.12.03
+~~**§ 1º.** Nos casos dos incisos II, III, e IV, deste artigo, a não incidência será declarada através de ato administrativo expedido pelo Diretor do Departamento da Receita da Secretaria de Estado da Fazenda, mediante requerimento do interessado, e valerá para os exercícios seguintes, desde que o beneficiado cumpra os requisitos legais.~~ Incisos I, II, III e §§ 2º e 3º Acrescentados pelo Decreto nº 5.580-E de 30.12.03
 
 I – não distribua qualquer parcela de seu patrimônio ou de suas rendas, a título de lucro ou participação no seu resultado;
 
@@ -170,7 +172,7 @@ IV – os veículos devidamente equipados para os serviços de extinção de inc
 
 V – os veículos pertencentes ao patrimônio de repartições consulares e dos organismos internacionais com os quais o Brasil mantenha relações diplomáticas, ou seja, membros. Inciso VI Alterado pelo Decreto n.º 5.580-E de 30.12.03
 
-VI – táxi. Redação Original VI táxi e nibus urbanos; e
+VI – táxi. Redação Original ~~VI táxi e nibus urbanos; e~~
 
 VII – utilitários de propriedades das instituições filantrópicas.
 
@@ -248,27 +250,27 @@ CAPÍTULO VI DO LANÇAMENTO E DO PAGAMENTO DO IMPOSTO
 
 **Art. 11.** O lançamento do imposto será efetuado mediante emissão de documento de arrecadação pela Secretaria da Fazenda, podendo ser expedido conjuntamente com o documento de licenciamento ou registro nos órgãos competentes. Redação original:
 
-CAPÍTULO VI DO PAGAMENTO DO IMPOSTO
+~~CAPÍTULO VI DO PAGAMENTO DO IMPOSTO~~
 
-**Art. 11.** O valor do imposto será recolhido diretamente pelo contribuinte ou responsável na rede bancária autorizada ou na repartição Fazendária do Município onde o veículo automotor esteja registrado e licenciado, obedecendo o calendário de vencimento e a forma prevista neste Regulamento.
+~~**Art. 11.** O valor do imposto será recolhido diretamente pelo contribuinte ou responsável na rede bancária autorizada ou na repartição Fazendária do Município onde o veículo automotor esteja registrado e licenciado, obedecendo o calendário de vencimento e a forma prevista neste Regulamento.~~
 
 (Art. 12 Alterado pelo Decreto nº 1.166-E de 09/02/96)
 
 **Art. 12.** O imposto será recolhido: Redação original:
 
-**Art. 12.** Os prazos para pagamento do imposto são: Inciso I alterado pelo Decreto nº 5.580-E de 30.12.03
+~~**Art. 12.** Os prazos para pagamento do imposto são:~~ Inciso I alterado pelo Decreto nº 5.580-E de 30.12.03
 
 I – 05 (cinco) dias, para veículo novo de fabricação nacional:
 
 a) contados da data da emissão do documento fiscal de compra, quando adquirido neste Estado;
 
-b) contados da entrada do veículo no Estado de Roraima, observada a data da chancela da repartição fazendária no documento fiscal de origem, quando adquirido em outra unidade da Federação; Redação anterior dada pelo Decreto n.º 1.166-E de 09.02.96 I por ocasião da saída da concessionária, de veículo novo de fabricação nacional e, em se tratando de veículo impostado, quando do desembaraço aduaneiro; Redação original: I 30 (trinta) dias, tratando-se de veículo novo, contados da data de emissão do documento fiscal relativo à transmissão de propriedade; e (Inciso II alterado pelo Decreto n.º 1.166-E de 09/02/96)
+b) contados da entrada do veículo no Estado de Roraima, observada a data da chancela da repartição fazendária no documento fiscal de origem, quando adquirido em outra unidade da Federação; Redação anterior dada pelo Decreto n.º 1.166-E de 09.02.96 ~~I por ocasião da saída da concessionária, de veículo novo de fabricação nacional e, em se tratando de veículo impostado, quando do desembaraço aduaneiro;~~ Redação original: ~~I 30 (trinta) dias, tratando-se de veículo novo, contados da data de emissão do documento fiscal relativo à transmissão de propriedade; e~~ (Inciso II alterado pelo Decreto n.º 1.166-E de 09/02/96)
 
 II – por ocasião da transmissão do veículo cuja propriedade anterior estejas isenta ou não tributada;
 
 Redação original:
 
-II – 30 (trinta) dias contados da data da sua transmissão ao novo proprietário, tratando-se de veículos cuja propriedade estivesse isenta ou não tributada; (Incisos III e IV acrescentados pelo Decreto nº 1.166-E de 09/02/96)
+~~II – 30 (trinta) dias contados da data da sua transmissão ao novo proprietário, tratando-se de veículos cuja propriedade estivesse isenta ou não tributada;~~ (Incisos III e IV acrescentados pelo Decreto nº 1.166-E de 09/02/96)
 
 III – no caso de veículo usado, conforme diretrizes baixadas por portaria do Secretário de Estado da Fazenda; e
 
@@ -290,13 +292,13 @@ II - o pagamento do imposto poderá ser feito:
 
 a) em até 10 (dez) parcelas iguais, mensais e consecutivas, ou em cota única, conforme os prazos fixados e divulgados pela Secretaria de Estado da Fazenda; ou (alterado pelo Decreto nº 39.700/2025, com efeitos a partir de 01/01/2026) Redação original
 
-a) em até 6 (seis) parcelas iguais, mensais e consecutivas, ou em cota única, conforme os prazos fixados e divulgados pela Secretaria de Estado da Fazenda; e
+~~a) em até 6 (seis) parcelas iguais, mensais e consecutivas, ou em cota única, conforme os prazos fixados e divulgados pela Secretaria de Estado da Fazenda; e~~
 
 b) integralmente, de forma antecipada, até a data limite do último dia útil do mês de fevereiro do ano em que haja ocorrido o fato gerador do imposto, com desconto de 10% (dez por cento), calculado sobre o valor total do imposto, conforme o disposto no § 3º do art. 103 da Lei nº 059, de 28 de dezembro de 1993.
 
 **§ 1º** - A. O desconto previsto no § 1º, inciso II, alínea “b”, deste artigo não se aplica ao veículo beneficiário da alíquota reduzida prevista no inciso IV, do art. 100, da Lei nº 059, de 28 de dezembro de 1993. Redação anterior
 
-IIo pagamento do imposto poderá ser feito em até 3 (três) parcelas mensais e consecutivas, corrigidas pela UFERR, conforme os prazos fixados e divulgados pela Secretaria de Estado da fazenda.
+~~IIo pagamento do imposto poderá ser feito em até 3 (três) parcelas mensais e consecutivas, corrigidas pela UFERR, conforme os prazos fixados e divulgados pela Secretaria de Estado da fazenda.~~
 
 **§ 2º.** É vedado o pagamento parcelado:
 
@@ -304,31 +306,31 @@ I – no caso de transferência de veículo para outra unidade da Federação;
 
 II - quando o valor total do imposto for igual ou inferior a 01 (uma) UFERR vigente no mês de janeiro de cada exercício. (alterado pelo Decreto nº 39.700/2025, com efeitos a partir de 01/01/2026) Redação origianl
 
-II – quando o valor do imposto for igual ou inferior a 01 (uma) UFERR vigente no mês de janeiro de cada exercício. Redação original:
+~~II – quando o valor do imposto for igual ou inferior a 01 (uma) UFERR vigente no mês de janeiro de cada exercício.~~ Redação original:
 
-**§ 1º.** Nos prazos estabelecidos pela Secretaria de Fazenda, tratando-se de veículo usado;
+~~**§ 1º.** Nos prazos estabelecidos pela Secretaria de Fazenda, tratando-se de veículo usado;~~
 
-**§ 2º.** No ato da transferência, independentemente do calendário de pagamento, tratando-se de veículo transferido de outra Unidade da Federação, desde que o imposto não tenha sido recolhido integralmente. (Art. 13 alterado pelo Decreto n.º 5.580-E de 30/12/03)
+~~**§ 2º.** No ato da transferência, independentemente do calendário de pagamento, tratando-se de veículo transferido de outra Unidade da Federação, desde que o imposto não tenha sido recolhido integralmente.~~ (Art. 13 alterado pelo Decreto n.º 5.580-E de 30/12/03)
 
 **Art. 13.** O valor do imposto será recolhido diretamente pelo contribuinte ou responsável na rede bancária autorizada ou na repartição Fazendária do Município onde o veículo estiver registrado e licenciado, obedecendo os prazos de vencimento e a forma prevista neste Regulamento.
 
 (Redação anterior dada pelo Decreto n.º 1.166-E de 09/02/96)
 
-**Art. 13.** O pagamento do imposto será efetuado em parcela única ou em até três parcelas mensais, corrigidas pela UFIR, conforme os prazos fixados e divulgados através de Portaria do Secretário de Estado da Fazenda. Redação original:
+~~**Art. 13.** O pagamento do imposto será efetuado em parcela única ou em até três parcelas mensais, corrigidas pela UFIR, conforme os prazos fixados e divulgados através de Portaria do Secretário de Estado da Fazenda.~~ Redação original:
 
-**Art. 13.** O pagamento do imposto será efetuado em parcela única ou em até três parcelas mensais, corrigidas pela UFIR, conforme os prazos fixados e divulgados pela Secretaria de Estado da Fazenda.
+~~**Art. 13.** O pagamento do imposto será efetuado em parcela única ou em até três parcelas mensais, corrigidas pela UFIR, conforme os prazos fixados e divulgados pela Secretaria de Estado da Fazenda.~~
 
 §§ 1ª a 5ª revogados pelo Decreto n.º 5.580-E de 30.12.03
 
-**§ 1º.** No caso da transferência de veículo para uma outra Unidade da Federação o imposto será exigido em uma única parcela.
+~~**§ 1º.** No caso da transferência de veículo para uma outra Unidade da Federação o imposto será exigido em uma única parcela.~~
 
-**§ 2º.** O imposto será exigível uma única vez por ano e exclui outro imposto ou taxa que possa gravar a sua utilização.
+~~**§ 2º.** O imposto será exigível uma única vez por ano e exclui outro imposto ou taxa que possa gravar a sua utilização.~~
 
-**§ 3º.** O disposto no parágrafo anterior não se aplica às taxas e multas previstas em Regulamento do Código Nacional de Trânsito.
+~~**§ 3º.** O disposto no parágrafo anterior não se aplica às taxas e multas previstas em Regulamento do Código Nacional de Trânsito.~~
 
-**§ 4º.** É vedado o pagamento parcelado quando o valor do imposto for igual ou inferior a 01 (uma) UFERR vigente para o mês de janeiro de cada exercício.
+~~**§ 4º.** É vedado o pagamento parcelado quando o valor do imposto for igual ou inferior a 01 (uma) UFERR vigente para o mês de janeiro de cada exercício.~~
 
-**§ 5º.** Não serão registrados ou licenciados veículos automotores sem a prova do pagamento do imposto ou ato exonerativo de seu recolhimento.
+~~**§ 5º.** Não serão registrados ou licenciados veículos automotores sem a prova do pagamento do imposto ou ato exonerativo de seu recolhimento.~~
 
 CAPÍTULO VII DAS PENALIDADES
 
@@ -350,7 +352,7 @@ CAPÍTULO VIII DA RESTITUIÇÃO DO IMPOSTO
 
 **Art. 17.** Far-se-á a restituição do imposto por requerimento escrito e fundamentado do interessado, dirigido à Secretaria de Estado da Fazenda, instruído com os seguintes documentos: Redação original:
 
-**Art. 17.** Far-se-á a restituição do imposto por provocação escrita e fundamentada do interessado, dirigida ao titular da Pasta fazendária, observadas as normas pertinentes, sendo parte legítima para pleitear a restituição o contribuinte ou responsável que comprovar o pagamento indevido.
+~~**Art. 17.** Far-se-á a restituição do imposto por provocação escrita e fundamentada do interessado, dirigida ao titular da Pasta fazendária, observadas as normas pertinentes, sendo parte legítima para pleitear a restituição o contribuinte ou responsável que comprovar o pagamento indevido.~~
 
 Incisos I, II, III e §§ 2º, 3º e 4º acrescentados pelos Decreto nº 5.580-E de 30.12.03
 
@@ -364,7 +366,7 @@ III – cópia da Carteira de Identidade ou outro documento que a substitua, do 
 
 **§ 3º** Compete ao Secretário da Fazenda decidir sobre os pedidos de restituição do IPVA, após manifestação do Departamento da Receita. (alterado pelo Decreto nº 39.700/2025, com efeitos a partir de 01/01/2026) Redação original
 
-**§ 3º** Compete ao Secretário da Fazenda decidir sobre os pedidos de restituição do IPVA, após manifestação da Divisão de Tributação, quando se tratar de recolhimento comprovadamente a maior, em duplicidade ou com flagrante erro no preenchimento do Documento de Arrecadação Estadual – DARE, e ao Contencioso Administrativo Fiscal, nos casos de Autos de Infração.
+~~**§ 3º** Compete ao Secretário da Fazenda decidir sobre os pedidos de restituição do IPVA, após manifestação da Divisão de Tributação, quando se tratar de recolhimento comprovadamente a maior, em duplicidade ou com flagrante erro no preenchimento do Documento de Arrecadação Estadual – DARE, e ao Contencioso Administrativo Fiscal, nos casos de Autos de Infração.~~
 
 **§ 4º** A restituição parcial ou total será atualizada monetariamente, na mesma proporção dos demais acréscimos legais recolhidos.
 

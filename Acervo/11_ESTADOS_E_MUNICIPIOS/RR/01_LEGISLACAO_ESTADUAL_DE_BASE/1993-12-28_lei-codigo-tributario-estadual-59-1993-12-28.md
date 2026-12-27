@@ -20,6 +20,8 @@ palavras_chave:
 
 # Lei (Codigo Tributario Estadual) nº 59, de 1993-12-28 (RR)
 
+> **Texto riscado.** O que o PDF original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 27/12/2026 comparando com o PDF.
+
 CÓDIGO TRIBUTÁRIO ESTADUAL ÍNDICE LIVRO I - TRIBUTOS DA COMPETÊNCIA DO ESTADO TÍTULO I - DISPOSIÇÕES GERAIS – Art. 1º e 2º TÍTULO II - DAS LIMITAÇÕES AO PODER DE TRIBUTAR CAPÍTULO ÚNICO – Art. 3º TÍTULO III - DO IMPOSTO SOBRE OPERAÇÕES RELATIVAS A CIRCULAÇÃO DE MERCADORIAS E SOBRE PRESTAÇÕES DE SERVIÇOS DE TRANSPORTE INTERESTADUAL E INTERMUNICIPAL E DE COMUNICAÇÃO - ICMS
 
 CAPÍTULO I - DA INCIDÊNCIA – Art. 4º a 6º
@@ -124,23 +126,23 @@ CAPÍTULO VI - DO PAGAMENTO DO IMPOSTO – Art. 103
 
 CAPÍTULO VII - DAS PENALIDADES – Art. 104 e 105
 
-CAPÍTULO VIII - DAS DIPOSIÇÕES ESPECIAIS – Art. 106 a 110 TÍTULO VI - REVOGADO PELO ARTIGO 3º DA LEI N.º 244, DE 29.12.99); INCLUI OS ARTIGOS 111 A 112; DO ADICIONAL DO IMPOSTO SOBRE A RENDA E POVENTOS DE QUALQUER NATUREZA AIR
+CAPÍTULO VIII - DAS DIPOSIÇÕES ESPECIAIS – Art. 106 a 110 ~~TÍTULO VI - REVOGADO PELO ARTIGO 3º DA LEI N.º 244, DE 29.12.99); INCLUI OS ARTIGOS 111 A 112; DO ADICIONAL DO IMPOSTO SOBRE A RENDA E POVENTOS DE QUALQUER NATUREZA AIR~~
 
-CAPÍTULO I - DA INCIDÊNCIA – Art. 111 e 112 – revogado
+~~CAPÍTULO I - DA INCIDÊNCIA – Art. 111 e 112 – revogado~~
 
 CAPÍTULO II - DA BASE DE CÁLCULO E DA ALÍQUOTA – Art. 113 revogado
 
-CAPÍTULO III - DO SUJEITO PASSIVO - revogado
+~~CAPÍTULO III - DO SUJEITO PASSIVO - revogado~~
 
-SEÇÃO I - DO CONTRIBUINTE – Art. 114 - revogado
+~~SEÇÃO I - DO CONTRIBUINTE – Art. 114 - revogado~~
 
-SEÇÃO II - DO RESPONSÁVEL – Art. 115 - revogado
+~~SEÇÃO II - DO RESPONSÁVEL – Art. 115 - revogado~~
 
-CAPÍTULO IV - DO PAGAMENTO DO AIR – Art. 116 a 119 - revogado
+~~CAPÍTULO IV - DO PAGAMENTO DO AIR – Art. 116 a 119 - revogado~~
 
-CAPÍTULO VDAS PENALIDADES – Art. 120 - revogado
+~~CAPÍTULO VDAS PENALIDADES – Art. 120 - revogado~~
 
-CAPÍTULO VI - DAS DISPOSIÇÕES ESPECIAIS – Art. 121 e 122 - revogado TÍTULO VII - DAS TAXAS
+~~CAPÍTULO VI - DAS DISPOSIÇÕES ESPECIAIS – Art. 121 e 122 - revogado~~ TÍTULO VII - DAS TAXAS
 
 CAPÍTULO I - DAS DISPOSIÇÕES GERAIS – Art. 123 a 125
 
@@ -218,7 +220,7 @@ c) imposto sobre a propriedade de veículos automotores - IPVA;
 
 II – (revogado pela Lei nº 244/99) Redação original:
 
-II - adicional do imposto sobre a renda e proventos de qualquer natureza – AIR;
+~~II - adicional do imposto sobre a renda e proventos de qualquer natureza – AIR;~~
 
 III - taxas:
 
@@ -286,7 +288,7 @@ V – o fornecimento de mercadorias com prestação de serviços sujeitos ao Imp
 
 I – sobre a entrada de mercadoria ou bem importados do exterior, por pessoa física ou jurídica, ainda que não seja contribuinte habitual do imposto, qualquer que seja a sua finalidade; (redação dada pela Lei nº 358/02) Redação anterior
 
-I – sobre a entrada de mercadoria importada do exterior, por pessoa física ou jurídica, ainda quando se tratar de bem destinado a consumo ou ativo permanente do estabelecimento;
+~~I – sobre a entrada de mercadoria importada do exterior, por pessoa física ou jurídica, ainda quando se tratar de bem destinado a consumo ou ativo permanente do estabelecimento;~~
 
 II – sobre o serviço prestado no exterior ou cuja prestação se tenha iniciado no exterior;
 
@@ -296,41 +298,41 @@ IV – sobre a ulterior transmissão de propriedade de mercadorias que, tendo tr
 
 **§ 2º.** A característica do fato gerador independe da natureza jurídica da operação ou prestação que o constitua. (redação dada pela Lei nº 244/99). Redação original:
 
-**Art. 4º** O imposto a que se refere este Título tem como fato gerador as operações relativas à circulação de mercadorias e as prestações de serviços de transporte interestadual e intermunicipal e de comunicação, ainda que as operações e as prestações se iniciem no exterior.
+~~**Art. 4º** O imposto a que se refere este Título tem como fato gerador as operações relativas à circulação de mercadorias e as prestações de serviços de transporte interestadual e intermunicipal e de comunicação, ainda que as operações e as prestações se iniciem no exterior.~~
 
-**Parágrafo único.** O imposto incide também sobre a entrada de mercadoria importada do exterior, ainda que se trate de bem destinado a consumo ou ativo fixo do estabelecimento, assim como sobre o serviço prestado no exterior.
+~~**Parágrafo único.** O imposto incide também sobre a entrada de mercadoria importada do exterior, ainda que se trate de bem destinado a consumo ou ativo fixo do estabelecimento, assim como sobre o serviço prestado no exterior.~~
 
 **Art. 5º** Considera-se ocorrido o fato gerador do imposto no momento: (redação dada pela Lei nº 244/99) Redação original
 
-**Art. 5º.** Ocorre o fato gerador do imposto:
+~~**Art. 5º.** Ocorre o fato gerador do imposto:~~
 
 I – da saída de mercadorias de estabelecimento de contribuinte, ainda que para outros estabelecimentos do mesmo titular; (redação dada pela Lei nº 244/99) Redação original
 
-I - na entrada no estabelecimento destinatário ou no recebimento pelo importador de mercadoria ou bem, importados do exterior;
+~~I - na entrada no estabelecimento destinatário ou no recebimento pelo importador de mercadoria ou bem, importados do exterior;~~
 
 II – do fornecimento de alimentação, bebidas e outras mercadorias por qualquer estabelecimento; (redação dada pela Lei nº 244/99) Redação original
 
-II - na entrada no estabelecimento de contribuinte de bem oriundo de outro Estado, destinado a consumo ou a ativo fixo;
+~~II - na entrada no estabelecimento de contribuinte de bem oriundo de outro Estado, destinado a consumo ou a ativo fixo;~~
 
 III – da transmissão, a terceiro, de mercadoria depositada em armazém geral ou depósito fechado, no Estado do transmitente; (redação dada pela Lei nº 244/99) Redação original
 
-III - na utilização, por contribuinte, de serviço cuja prestação se tenha iniciado em outro Estado e não esteja vinculada a operação ou prestação subsequente alcançada pela incidência do imposto;
+~~III - na utilização, por contribuinte, de serviço cuja prestação se tenha iniciado em outro Estado e não esteja vinculada a operação ou prestação subsequente alcançada pela incidência do imposto;~~
 
 IV – da transmissão de propriedade de mercadoria, ou de título que a represente, quando a mercadoria não tiver transitado pelo estabelecimento transmitente; (redação dada pela Lei nº 244/99) Redação original
 
-IV - na aquisição, em licitação, promovida pelo Poder Público, de mercadoria ou bem, importados do exterior e apreendidos;
+~~IV - na aquisição, em licitação, promovida pelo Poder Público, de mercadoria ou bem, importados do exterior e apreendidos;~~
 
 V - do início da prestação de serviços de transporte interestadual e intermunicipal, de qualquer natureza; (redação dada pela Lei nº 244/99) Redação original
 
-V - na saída de mercadoria, a qualquer título, de estabelecimento de contribuinte, ainda que para outro estabelecimento do mesmo titular;
+~~V - na saída de mercadoria, a qualquer título, de estabelecimento de contribuinte, ainda que para outro estabelecimento do mesmo titular;~~
 
 VI – do ato final do transporte iniciado no exterior; (redação dada pela Lei nº 244/99) Redação original
 
-VI - na saída de mercadoria do estabelecimento extrator, produtor ou gerador, para qualquer outro estabelecimento, de idêntica titularidade ou não, localizado na mesma área ou em área contínua ou diversa, destinada a consumo ou a utilização em processo de tratamento ou de industrialização, ainda que as atividades sejam integradas;
+~~VI - na saída de mercadoria do estabelecimento extrator, produtor ou gerador, para qualquer outro estabelecimento, de idêntica titularidade ou não, localizado na mesma área ou em área contínua ou diversa, destinada a consumo ou a utilização em processo de tratamento ou de industrialização, ainda que as atividades sejam integradas;~~
 
 VII – das prestações onerosas de serviços de comunicação, feita por qualquer meio, inclusive a geração, a emissão, a recepção, a transmissão, a retransmissão, a repetição e a ampliação de comunicação de qualquer natureza; (redação dada pela Lei nº 244/99) Redação original
 
-VII - no fornecimento de alimentação, bebidas e outras mercadorias, por qualquer estabelecimento, incluídos os serviços prestados;
+~~VII - no fornecimento de alimentação, bebidas e outras mercadorias, por qualquer estabelecimento, incluídos os serviços prestados;~~
 
 VIII – do fornecimento de mercadoria com prestação de serviços:
 
@@ -338,31 +340,31 @@ a) não compreendidos na competência tributária dos Municípios;
 
 b) compreendidos na competência tributária dos Municípios e com indicação expressa de incidência do imposto de competência estadual, como definido na lei complementar aplicável; (redação dada pela Lei nº 244/99) Redação original
 
-VIII - no fornecimento de mercadoria com prestação de serviços:
+~~VIII - no fornecimento de mercadoria com prestação de serviços:~~
 
-a) não compreendidos na competência tributária dos municípios; e
+~~a) não compreendidos na competência tributária dos municípios; e~~
 
-b) compreendidos na competência tributária dos municípios e com indicação expressa de incidência do imposto de competência estadual, como definida em Lei Complementar.
+~~b) compreendidos na competência tributária dos municípios e com indicação expressa de incidência do imposto de competência estadual, como definida em Lei Complementar.~~
 
-IX – do desembaraço aduaneiro de mercadorias ou bens importados do exterior; (redação dada pela Lei nº 358/02) Redação anterior IX do desembaraço aduaneiro das mercadorias importadas do exterior; (redação dada pela Lei n.º 244/99) Redação original Redação anterior dada pela Lei n.º 158/96
+IX – do desembaraço aduaneiro de mercadorias ou bens importados do exterior; (redação dada pela Lei nº 358/02) Redação anterior ~~IX do desembaraço aduaneiro das mercadorias importadas do exterior; (redação dada pela Lei n.º 244/99)~~ Redação original ~~Redação anterior dada pela Lei n.º 158/96~~
 
-IX – na execução de serviços de transporte interestadual e intermunicipal, por qualquer via, de pessoas, bens, mercadorias ou valores. * Aplicam-se ao transporte aéreo as normas contidas na Lei nº 059, de 28 de dezembro de 1993, alusiva à prestação de serviço de transporte, principalmente em relação a contribuinte ou responsável, alíquota, base de cálculo, local e momento da operação. (redação do art. 2° da Lei n° 158/96). Redação original
+~~IX – na execução de serviços de transporte interestadual e intermunicipal, por qualquer via, de pessoas, bens, mercadorias ou valores. * Aplicam-se ao transporte aéreo as normas contidas na Lei nº 059, de 28 de dezembro de 1993, alusiva à prestação de serviço de transporte, principalmente em relação a contribuinte ou responsável, alíquota, base de cálculo, local e momento da operação. (redação do art. 2° da Lei n° 158/96).~~ Redação original
 
-IX – na execução de serviços de transporte interestadual e intermunicipal; e
+~~IX – na execução de serviços de transporte interestadual e intermunicipal; e~~
 
-X - na geração, emissão, transmissão, retransmissão, repetição, ampliação ou recepção de comunicação de qualquer natureza, por qualquer processo, ainda que iniciada ou prestada no exterior.
+~~X - na geração, emissão, transmissão, retransmissão, repetição, ampliação ou recepção de comunicação de qualquer natureza, por qualquer processo, ainda que iniciada ou prestada no exterior.~~
 
 X – do recebimento, pelo destinatário, de serviço prestado no exterior; (redação dada pela Lei nº 244/99)
 
-XI – da aquisição em licitação pública de mercadorias ou bens importados do exterior apreendidos ou abandonados; (redação dada pela Lei nº 358/02) Redação anterior XI da aquisição em licitação pública de mercadorias importadas do exterior apreendidas ou abandonadas; (inciso acrescentado pela Lei nº 244/99)
+XI – da aquisição em licitação pública de mercadorias ou bens importados do exterior apreendidos ou abandonados; (redação dada pela Lei nº 358/02) Redação anterior ~~XI da aquisição em licitação pública de mercadorias importadas do exterior apreendidas ou abandonadas; (inciso acrescentado pela Lei nº 244/99)~~
 
 XII – da entrada no território deste Estado de lubrificantes e combustíveis líquidos e gasosos derivados de petróleo e energia elétrica oriundos de outro Estado, quando não destinados à comercialização ou à industrialização; (inciso acrescentado pela Lei nº 244/00, com nova redação dada pela Lei n° 277/00) Redação anterior
 
-XII – da entrada, no território deste Estado, de lubrificantes e combustíveis líquidos e gasosos derivados de petróleo, oriundos de outra Unidade da Federação, quando não destinados à comercialização;
+~~XII – da entrada, no território deste Estado, de lubrificantes e combustíveis líquidos e gasosos derivados de petróleo, oriundos de outra Unidade da Federação, quando não destinados à comercialização;~~
 
 XIII – da utilização, por contribuinte, de serviço cuja prestação se tenha iniciado em outras Unidades da Federação e não esteja vinculada a operação ou prestação subsequente; (inciso acrescentado pela Lei nº 244/99)
 
-XIV - da entrada no território do estado de bem ou mercadoria oriundo de outro estado adquirido por contribuinte do imposto e destinado ao seu uso ou consumo ou à integração ao seu ativo imobilizado; (acrescentado pela Lei nº 1.608/2021) Redação anterior XIV da entrada, no estabelecimento do contribuinte, de bens oriundos de outra Unidade da Federação, destinado a consumo ou ao ativo permanente; (inciso acrescentado pela Lei nº 244/99)
+XIV - da entrada no território do estado de bem ou mercadoria oriundo de outro estado adquirido por contribuinte do imposto e destinado ao seu uso ou consumo ou à integração ao seu ativo imobilizado; (acrescentado pela Lei nº 1.608/2021) Redação anterior ~~XIV da entrada, no estabelecimento do contribuinte, de bens oriundos de outra Unidade da Federação, destinado a consumo ou ao ativo permanente; (inciso acrescentado pela Lei nº 244/99)~~
 
 XV – do encerramento das atividades, em relação às mercadorias existentes em estoque; (inciso acrescentado pela Lei nº 244/99)
 
@@ -380,21 +382,21 @@ XXI – da saída, de estabelecimento de contribuinte, de bem ou mercadoria dest
 
 **§ 1º.** Na hipótese do inciso VII, quando o serviço for prestado mediante pagamento em ficha, cartão ou assemelhados, considera-se ocorrido o fato gerador do imposto quando do fornecimento desses instrumentos ao usuário. (redação dada pela Lei nº 244/99) Redação anterior
 
-**§ 1º** Para os efeitos desta Lei, equipara-se à saída :
+~~**§ 1º** Para os efeitos desta Lei, equipara-se à saída~~ :
 
-I - a transmissão de propriedade de mercadoria, quando esta não transitar pelo estabelecimento do transmitente; e
+~~I - a transmissão de propriedade de mercadoria, quando esta não transitar pelo estabelecimento do transmitente; e~~
 
-II - o consumo ou a integração no ativo fixo de mercadoria produzida pelo próprio estabelecimento ou adquirida para industrialização ou comercialização.
+~~II - o consumo ou a integração no ativo fixo de mercadoria produzida pelo próprio estabelecimento ou adquirida para industrialização ou comercialização.~~
 
 **§ 2º.** Na hipótese do inciso IX, após o desembaraço aduaneiro, a entrega, pelo depositário da mercadoria ou bem importados do exterior deverá ser autorizada pelo órgão responsável pelo seu desembaraço que somente se fará mediante a exibição do comprovante de pagamento do imposto incidente no ato do despacho aduaneiro, salvo disposição em contrário. (redação dada pela Lei nº 244/99) 7
 
 Redação anterior
 
-**§ 2º** Na hipótese do inciso X, caso o serviço seja prestado mediante ficha, cartão ou assemelhados, considera-se ocorrido o fato gerador quando do fornecimento desses instrumentos ao usuário.
+~~**§ 2º** Na hipótese do inciso X, caso o serviço seja prestado mediante ficha, cartão ou assemelhados, considera-se ocorrido o fato gerador quando do fornecimento desses instrumentos ao usuário.~~
 
 **§ 3º.** Para os efeitos desta Lei, equipara-se à saída, o consumo ou integração ao ativo fixo de mercadoria produzida pelo próprio estabelecimento ou adquirida para industrialização ou comercialização. (redação dada pela Lei nº 244/99) Redação original
 
-**§ 3º** O imposto incide também sobre a ulterior transmissão de propriedade de mercadoria que, tendo transitado pelo estabelecimento transmitente, deste tenha saído sem pagamento do imposto em decorrência de operações não tributadas.
+~~**§ 3º** O imposto incide também sobre a ulterior transmissão de propriedade de mercadoria que, tendo transitado pelo estabelecimento transmitente, deste tenha saído sem pagamento do imposto em decorrência de operações não tributadas.~~
 
 **§ 4º** São irrelevantes para a caracterização do fato gerador:
 
@@ -426,47 +428,47 @@ CAPÍTULO II DA NÃO-INCIDÊNCIA
 
 **Art. 7º** O imposto não incide sobre: (redação dada pela Lei nº 244/99) Redação original:
 
-**Art. 7º** O imposto não incide sobre operação:
+~~**Art. 7º** O imposto não incide sobre operação:~~
 
 I – operação com livros, jornais, periódicos e o papel destinado à sua impressão; (redação dada pela Lei nº 244/99) Redação original
 
-I - que destine ao exterior produtos industrializados, excluídos os semi-elaborados definidos em Lei Complementar Federal, assim entendido como semi-elaborado o produto industrializado de qualquer origem, inacabado, que necessite, para a utilização que lhe é própria de nova industrialização.
+~~I - que destine ao exterior produtos industrializados, excluídos os semi-elaborados definidos em Lei Complementar Federal, assim entendido como semi-elaborado o produto industrializado de qualquer origem, inacabado, que necessite, para a utilização que lhe é própria de nova industrialização.~~
 
 II – operações e prestações que destinem ao exterior, mercadorias, inclusive produtos primários e produtos industrializados semielaborados, ou serviços; (redação dada pela Lei nº 244/99) Redação original
 
-II - que destine a outro Estado petróleo, inclusive lubrificantes, combustíveis líquidos e gasosos dele derivados, e energia elétrica;
+~~II - que destine a outro Estado petróleo, inclusive lubrificantes, combustíveis líquidos e gasosos dele derivados, e energia elétrica;~~
 
 III – operações interestaduais relativas a energia elétrica e petróleo, inclusive lubrificantes e combustíveis líquidos e gasosos dele derivados, quando destinado à industrialização ou à comercialização; 8
 
 (redação dada pela Lei nº 244/99) Redação original
 
-III - com ouro, quando definido em Lei como ativo financeiro ou instrumento cambial;
+~~III - com ouro, quando definido em Lei como ativo financeiro ou instrumento cambial;~~
 
-IV – operações com ouro, quando definido em lei como ativo financeiro ou instrumento cambial; (redação dada pela Lei nº 244/99) Redação original IV com livros, jornais e periódicos, inclusive o papel destinado a sua impressão;
+IV – operações com ouro, quando definido em lei como ativo financeiro ou instrumento cambial; (redação dada pela Lei nº 244/99) Redação original ~~IV com livros, jornais e periódicos, inclusive o papel destinado a sua impressão;~~
 
 V – operações relativas a mercadorias que tenham sido ou se destinem a ser utilizadas na prestação, pelo próprio autor da saída, de serviço de qualquer natureza definido em lei complementar como sujeito ao Imposto Sobre Serviços, de competência dos Municípios, ressalvadas as hipóteses previstas na mesma lei complementar; (redação dada pela Lei nº 244/99) Redação original
 
-V - de saída de mercadoria com destino a armazém geral situado neste Estado, para depósito em nome do remetente;
+~~V - de saída de mercadoria com destino a armazém geral situado neste Estado, para depósito em nome do remetente;~~
 
 VI – operações de qualquer natureza de que decorra a transferência de propriedade de estabelecimento industrial, comercial ou de outra espécie; (redação dada pela Lei nº 244/99) Redação original
 
-VI - de saída de mercadoria com destino a depósito fechado do próprio contribuinte localizado neste Estado;
+~~VI - de saída de mercadoria com destino a depósito fechado do próprio contribuinte localizado neste Estado;~~
 
-VII – operações decorrentes de alienação fiduciária em garantia, inclusive a operação efetuada pelo credor em decorrência do inadimplemento do devedor; (redação dada pela Lei nº 244/99) Redação original VII de saída de mercadoria dos estabelecimentos referidos nos incisos V e VI em retorno ao estabelecimento depositante;
+VII – operações decorrentes de alienação fiduciária em garantia, inclusive a operação efetuada pelo credor em decorrência do inadimplemento do devedor; (redação dada pela Lei nº 244/99) Redação original ~~VII de saída de mercadoria dos estabelecimentos referidos nos incisos V e VI em retorno ao estabelecimento depositante;~~
 
-VIII – operações de arrendamento mercantil e comodato não compreendida a venda do bem; (redação dada pela Lei nº 244/99) Redação original VIII decorrente de alienação fiduciária em garantia, bem como sobre a operação posterior ao vencimento do respectivo contrato de financiamento efetuada pelo credor fiduciário em razão do inadimplemento do devedor;
+VIII – operações de arrendamento mercantil e comodato não compreendida a venda do bem; (redação dada pela Lei nº 244/99) Redação original ~~VIII decorrente de alienação fiduciária em garantia, bem como sobre a operação posterior ao vencimento do respectivo contrato de financiamento efetuada pelo credor fiduciário em razão do inadimplemento do devedor;~~
 
 IX – operações de qualquer natureza de que decorra a transferência de bens móveis salvados de sinistro para companhias seguradoras; (redação dada pela Lei nº 244/99) Redação original
 
-IX -de abate de bovino, suíno, caprino e ovino, quando realizado por pecuaristas, para próprio consumo, em quantidade compatível para tal, na forma disposta em Regulamento.
+~~IX -de abate de bovino, suíno, caprino e ovino, quando realizado por pecuaristas, para próprio consumo, em quantidade compatível para tal, na forma disposta em Regulamento.~~
 
 X – operações de saídas de mercadorias com destino a armazém geral situado neste Estado, para depósito em nome do remetente; (redação dada pela Lei n.º 244/99) Redação original
 
-X -de saída ou fornecimento de água natural, proveniente de serviços públicos de captação, tratamento e distribuição para rede centralizada ou descentralizada, inclusive por empresas concessionárias ou permissionárias;
+~~X -de saída ou fornecimento de água natural, proveniente de serviços públicos de captação, tratamento e distribuição para rede centralizada ou descentralizada, inclusive por empresas concessionárias ou permissionárias;~~
 
-XI – operações de saídas de mercadorias com destino a depósito fechado do próprio contribuinte localizado neste Estado; (redação dada pela Lei nº 244/99) Redação original XI de saída de mercadorias, pertencentes a terceiros, de estabelecimento de empresa de transporte ou de depósito, por conta e ordem desta, ressalvada a aplicação do disposto no inciso IX do Art. 5º; e
+XI – operações de saídas de mercadorias com destino a depósito fechado do próprio contribuinte localizado neste Estado; (redação dada pela Lei nº 244/99) Redação original ~~XI de saída de mercadorias, pertencentes a terceiros, de estabelecimento de empresa de transporte ou de depósito, por conta e ordem desta, ressalvada a aplicação do disposto no inciso IX do Art. 5º; e~~
 
-XII – operações de saída de mercadorias dos estabelecimentos referidos nos incisos X e XI, em retorno ao estabelecimento depositante; (redação dada pela Lei nº 244/99) Redação original XII de fornecimento de energia elétrica para consumidor da classe residencial, com consumo mensal igual ou inferior a 100 (cem) KWH.
+XII – operações de saída de mercadorias dos estabelecimentos referidos nos incisos X e XI, em retorno ao estabelecimento depositante; (redação dada pela Lei nº 244/99) Redação original ~~XII de fornecimento de energia elétrica para consumidor da classe residencial, com consumo mensal igual ou inferior a 100 (cem) KWH.~~
 
 XIII – a saída ou fornecimento de água natural, potável, proveniente de serviços públicos de captação, tratamento e distribuição para rede centralizada ou descentralizada, inclusive por empresas concessionárias ou permissionárias. (inciso acrescentado pela Lei nº 244/99)
 
@@ -516,19 +518,19 @@ SEÇÃO I Da Base de Cálculo 10
 
 **Art. 11.** A base de cálculo do imposto é: (redação dada pela Lei nº 244/99) Redação original:
 
-**Art. 11.** Ressalvados os casos expressamente previstos na legislação, a base de cálculo do imposto nas hipóteses do artigo 5º é:
+~~**Art. 11.** Ressalvados os casos expressamente previstos na legislação, a base de cálculo do imposto nas hipóteses do artigo 5º é:~~
 
 I – na saída de mercadoria prevista nos incisos I, III e IV do artigo 5º, o valor da operação; (redação dada pela Lei nº 244/99) Redação original
 
-I - quanto à entrada ou ao recebimento aludidos no inciso I, o valor constante do documento de importação, acrescido do valor dos Impostos de Importação, sobre Produtos Industrializados e sobre Operações de Câmbio, bem como das demais despesas aduaneiras;
+~~I - quanto à entrada ou ao recebimento aludidos no inciso I, o valor constante do documento de importação, acrescido do valor dos Impostos de Importação, sobre Produtos Industrializados e sobre Operações de Câmbio, bem como das demais despesas aduaneiras;~~
 
 II – na hipótese do inciso II do artigo 5º, o valor da operação, compreendendo mercadorias e serviço; (redação dada pela Lei nº 244/99) Redação original
 
-II - quanto à entrada ou à utilização aludidas nos incisos II e III, o valor sobre o qual foi cobrado o imposto no Estado de origem, sendo o imposto a recolher correspondente à diferença entre a alíquota interna e a interestadual.
+~~II - quanto à entrada ou à utilização aludidas nos incisos II e III, o valor sobre o qual foi cobrado o imposto no Estado de origem, sendo o imposto a recolher correspondente à diferença entre a alíquota interna e a interestadual.~~
 
 III - nas hipóteses dos incisos V, VI e VII do artigo 5º, o preço do serviço; (redação dada pela Lei nº 244/99) Redação original
 
-III - quanto à aquisição aludida no inciso IV, o valor da arrematação, acrescido do valor dos Impostos de Importação e sobre Produtos Industrializados e de todas as despesas cobradas ou debitadas ao adquirente;
+~~III - quanto à aquisição aludida no inciso IV, o valor da arrematação, acrescido do valor dos Impostos de Importação e sobre Produtos Industrializados e de todas as despesas cobradas ou debitadas ao adquirente;~~
 
 IV – no fornecimento de que trata o inciso VIII do artigo 5º:
 
@@ -536,13 +538,13 @@ a) o valor da operação, na hipótese da alínea “a”;
 
 b) o preço corrente da mercadoria fornecida ou empregada, na hipótese da alínea “b”; (redação dada pela Lei nº 244/99) Redação original
 
-IV - quanto à saída aludida nos incisos V e VI, o valor da operação;
+~~IV - quanto à saída aludida nos incisos V e VI, o valor da operação;~~
 
 V – na hipótese do inciso IX do artigo 5º, a soma das seguintes parcelas:
 
 a) o valor da mercadoria ou bem constante dos documentos de importação, observado o disposto no artigo 15 desta Lei; (redação dada à alínea pela Lei nº 277/00) Redação anterior dada pela Lei nº 244/99:
 
-a) o valor da mercadoria ou bem com
+~~a) o valor da mercadoria ou bem com~~
 
 b) Imposto de Importação;
 
@@ -552,21 +554,21 @@ d) Imposto sobre Operações de Câmbio;
 
 e) quaisquer outros impostos, taxas contribuições e despesas aduaneiras. (redação dada à alínea pela Lei nº 358/02) Redação anterior
 
-e) quaisquer despesas aduaneiras; (redação dada pela Lei nº 244/99) Redação original
+~~e) quaisquer despesas aduaneiras; (redação dada pela Lei nº 244/99)~~ Redação original
 
-V - quanto ao fornecimento aludido no inciso VII, o valor total da operação, compreendendo as mercadorias e os serviços;
+~~V - quanto ao fornecimento aludido no inciso VII, o valor total da operação, compreendendo as mercadorias e os serviços;~~
 
 VI – na hipótese do inciso X do artigo 5º, o valor da prestação do serviço, acrescido, se for o caso, de todos os encargos relacionados com a sua utilização; (redação dada pela Lei n.º 244/99) Redação anterior
 
-VI - quanto ao fornecimento aludido no inciso VIII:
+~~VI - quanto ao fornecimento aludido no inciso VIII:~~
 
-a) o valor total da operação, na hipótese da alínea “a”; e
+~~a) o valor total da operação, na hipótese da alínea “a”; e~~
 
-b) o preço corrente da mercadoria fornecida ou empregada, na hipótese da alínea “b”.
+~~b) o preço corrente da mercadoria fornecida ou empregada, na hipótese da alínea “b”.~~
 
 VII – no caso do inciso XI do artigo 5º, o valor da operação acrescido do valor dos impostos de importação e sobre produtos industrializados e de todas as despesas cobradas ou debitadas ao adquirente; (redação dada pela Lei nº 244/99) Redação original
 
-VII - quanto aos serviços aludidos nos incisos IX e X, o respectivo preço.
+~~VII - quanto aos serviços aludidos nos incisos IX e X, o respectivo preço.~~
 
 VIII – na hipótese do inciso XII do artigo 5º, o valor da operação de que decorrer a entrada; (inciso acrescentado pela Lei nº 244/99).
 
@@ -578,7 +580,7 @@ a) o valor da operação ou prestação no Estado de origem, para o cálculo do 
 
 b) o valor da operação ou prestação no Estado de destino, para o cálculo do imposto devido a esse Estado. Redação anterior
 
-IX – no caso do inciso XIII do artigo 5º, o valor da prestação no Estado de origem; (acrescentado pela Lei nº 244/99).
+~~IX – no caso do inciso XIII do artigo 5º, o valor da prestação no Estado de origem; (acrescentado pela Lei nº 244/99).~~
 
 X – na hipótese do inciso XIV do artigo 5º, o valor sobre o qual foi cobrado o imposto no Estado de origem; (acrescentado pela Lei nº 244/99).
 
@@ -590,7 +592,7 @@ XIII - nas hipóteses dos incisos XX e XXI do art. 5º desta Lei, o valor da ope
 
 **§ 1º** No caso do inciso X, o imposto a pagar será o valor resultante da aplicação do percentual equivalente à diferença entre a alíquota interna e a interestadual, sobre o valor ali previsto. (redação dada pela Lei nº 244/99). Redação original
 
-**§ 1º.** Para os fins previstos no inciso I deste artigo, entende-se como demais despesas aduaneiras aquelas efetivamente pagas à repartição alfandegária até o momento do desembaraço da mercadoria ou bem.
+~~**§ 1º.** Para os fins previstos no inciso I deste artigo, entende-se como demais despesas aduaneiras aquelas efetivamente pagas à repartição alfandegária até o momento do desembaraço da mercadoria ou bem.~~
 
 **§ 2º** Quando a mercadoria adquirida para fins de industrialização ou comercialização for, posteriormente, destinada ao consumo ou ao ativo fixo do estabelecimento, acrescentar-se-á, na base de cálculo, o valor do Imposto sobre Produtos Industrializados - IPI cobrado na operação de que decorreu a entrada.
 
@@ -620,55 +622,55 @@ II - a alíquota prevista para a operação ou prestação interna, para estabel
 
 **Art. 12.** Integra a base de cálculo do imposto, inclusive nas hipóteses dos incisos V, IX e XIII do artigo 11: (redação dada pela Lei nº 1.608/2021) Redação anterior
 
-**Art. 12.** Integra a base de cálculo do imposto, inclusive na hipótese do inciso V do artigo 11: (redação dada pela Lei nº 358/02) Redação anterior
+~~**Art. 12.** Integra a base de cálculo do imposto, inclusive na hipótese do inciso V do artigo 11: (redação dada pela Lei nº 358/02) Redação anterior~~
 
-**Art. 12.** Integra a base de cálculo do imposto: (redação dada pela Lei nº 244/99) Redação original:
+~~**Art. 12.** Integra a base de cálculo do imposto: (redação dada pela Lei nº 244/99) Redação original:~~
 
-**Art. 12.** Integram a base de cálculo do imposto:
+~~**Art. 12.** Integram a base de cálculo do imposto:~~
 
-I – O montante do próprio imposto, constituindo o respectivo destaque mera indicação para fins de controle; (redação dada pela Lei nº 244/99) Redação original
+I – O montante do próprio imposto, constituindo o respectivo destaque mera indicação para fins de controle; (redação dada pela Lei nº 244/99) ~~Redação original~~
 
-I - todas as importâncias, despesas acessórias, seguros, juros, acréscimos, bonificações ou outras vantagens a qualquer título recebidas pelo contribuinte, excluídos os descontos ou abatimentos concedidos incondicionalmente;
+~~I - todas as importâncias, despesas acessórias, seguros, juros, acréscimos, bonificações ou outras vantagens a qualquer título recebidas pelo contribuinte, excluídos os descontos ou abatimentos concedidos incondicionalmente;~~
 
 II – o valor correspondente a:
 
 a) seguros, juros e demais importâncias pagas, recebidas ou debitadas, bem como descontos concedidos sob condição; (redação acrescentada pela Lei nº 244/99)
 
-b) frete, caso o transporte seja efetuado pelo próprio remetente ou por sua conta e ordem e seja cobrado em separado; (alínea acrescentada pela Lei n° 244/99 e alterada pela Lei nº 277/00) Redação anterior
+b) frete, caso o transporte seja efetuado pelo próprio remetente ou por sua conta e ordem e seja cobrado em separado; (alínea acrescentada pela Lei n° 244/99 e alterada pela Lei nº 277/00) ~~Redação anterior~~
 
-b) frete e, caso o transporte seja efetuado pelo próprio remetente ou por sua conta e ordem, seja cobrado em separado; Redação original
+~~b) frete e, caso o transporte seja efetuado pelo próprio remetente ou por sua conta e ordem, seja cobrado em separado; Redação original~~
 
-II - o frete, quando o transporte for de responsabilidade do remetente.
+~~II - o frete, quando o transporte for de responsabilidade do remetente.~~
 
-III - as despesas financeiras de qualquer origem, para concessão de crédito nas operações de venda a prazo, ainda que cobradas em separado; (redação dada pela Lei nº 244/99) Redação original
+III - as despesas financeiras de qualquer origem, para concessão de crédito nas operações de venda a prazo, ainda que cobradas em separado; (redação dada pela Lei nº 244/99) ~~Redação original~~
 
-III - o montante dos tributos, contribuições e demais importâncias cobradas ou debitadas ao adquirente e realizadas até o embarque, inclusive, na saída de mercadoria para o exterior;
+~~III - o montante dos tributos, contribuições e demais importâncias cobradas ou debitadas ao adquirente e realizadas até o embarque, inclusive, na saída de mercadoria para o exterior;~~
 
-IV – o valor da industrialização acrescido do preço das mercadorias empregadas pelo executor da encomenda, nas saídas das mercadorias em retorno ao estabelecimento que as remeteu para industrialização. (redação dada pela Lei nº 244/99). Redação original
+IV – o valor da industrialização acrescido do preço das mercadorias empregadas pelo executor da encomenda, nas saídas das mercadorias em retorno ao estabelecimento que as remeteu para industrialização. (redação dada pela Lei nº 244/99). ~~Redação original~~
 
-IV - as despesas financeiras de qualquer origem, para concessão de crédito nas operações de venda a prazo, ainda que cobradas em separado;
+~~IV - as despesas financeiras de qualquer origem, para concessão de crédito nas operações de venda a prazo, ainda que cobradas em separado;~~
 
-V – (revogado pelo artigo 3º da Lei n.º 244/99) Redação original
+~~V – (revogado pelo artigo 3º da Lei n.º 244/99) Redação original~~
 
-V - o valor da industrialização acrescido do preço das mercadorias empregadas pelo executor da encomenda, nas saídas de mercadorias em retorno ao estabelecimento que as remeteu para industrialização; e
+~~V - o valor da industrialização acrescido do preço das mercadorias empregadas pelo executor da encomenda, nas saídas de mercadorias em retorno ao estabelecimento que as remeteu para industrialização; e~~
 
-VI – (revogado pelo artigo 3º da Lei n.º 244/99) Redação original
+~~VI – (revogado pelo artigo 3º da Lei n.º 244/99) Redação original~~
 
-VI - o montante do Imposto sobre Produtos Industrializados, salvo quando a operação, realizada entre contribuintes e relativa a produtos destinados à industrialização ou a comercialização, configure fato gerador de ambos os impostos.
+~~VI - o montante do Imposto sobre Produtos Industrializados, salvo quando a operação, realizada entre contribuintes e relativa a produtos destinados à industrialização ou a comercialização, configure fato gerador de ambos os impostos.~~
 
-**Art. 13.** Não integra a base de cálculo do ICMS o montante do Imposto Sobre Produtos Industrializados, quando a operação, realizada entre contribuintes e relativa a produto destinado a industrialização ou comercialização, configurar fato gerador de ambos os impostos. (redação dada pela Lei nº 244/99) Redação original:
+**Art. 13.** Não integra a base de cálculo do ICMS o montante do Imposto Sobre Produtos Industrializados, quando a operação, realizada entre contribuintes e relativa a produto destinado a industrialização ou comercialização, configurar fato gerador de ambos os impostos. (redação dada pela Lei nº 244/99) ~~Redação original:~~
 
-**Art. 13.** Não integra a base de cálculo de ICMS o montante do:
+~~**Art. 13.** Não integra a base de cálculo de ICMS o montante do:~~
 
-I – (revogado pelo artigo 3º da Lei nº 244/99) Redação original:
+~~I – (revogado pelo artigo 3º da Lei nº 244/99) Redação original:~~
 
 13
 
-I - imposto federal, sobre produtos industrializados, quando a operação realizada entre contribuintes é relativa a produto destinado a industrialização ou comercialização configure fato gerador de ambos os impostos; e
+~~I - imposto federal, sobre produtos industrializados, quando a operação realizada entre contribuintes é relativa a produto destinado a industrialização ou comercialização configure fato gerador de ambos os impostos; e~~
 
-II - (revogado pelo artigo 3º da Lei nº 244/99) Redação original:
+~~II - (revogado pelo artigo 3º da Lei nº 244/99) Redação original:~~
 
-II - imposto municipal sobre vendas e varejo de combustíveis líquido e gasosos.
+~~II - imposto municipal sobre vendas e varejo de combustíveis líquido e gasosos.~~
 
 **Art. 14.** Na saída de mercadorias para estabelecimento localizado em outra Unidade da Federação, pertencente ao mesmo titular, a base de cálculo do imposto é:
 
@@ -676,77 +678,77 @@ I – o valor correspondente à entrada mais recente da mercadoria;
 
 II – o custo da mercadoria produzida, assim entendida a soma do custo da matéria-prima, material secundário, mão-de-obra e acondicionamento;
 
-III - tratando-se de mercadorias não industrializadas, o seu preço corrente no mercado atacadista do estabelecimento remetente. (redação dada pela Lei nº 244/99) Redação original:
+III - tratando-se de mercadorias não industrializadas, o seu preço corrente no mercado atacadista do estabelecimento remetente. (redação dada pela Lei nº 244/99) ~~Redação original:~~
 
-**Art. 14.** Na saída de mercadorias para estabelecimento do mesmo titular, localizado em outra Unidade da Federação, a base de cálculo do imposto é:
+~~**Art. 14.** Na saída de mercadorias para estabelecimento do mesmo titular, localizado em outra Unidade da Federação, a base de cálculo do imposto é:~~
 
-I - o preço de aquisição mais recente, quando o remetente for estabelecimento comercial; e
+~~I - o preço de aquisição mais recente, quando o remetente for estabelecimento comercial; e~~
 
-II - o valor de custo da mercadoria produzida, assim entendido a soma da matéria prima, material secundário, mão de obra e acondicionamento, quando o remetente for estabelecimento industrial.
+~~II - o valor de custo da mercadoria produzida, assim entendido a soma da matéria prima, material secundário, mão de obra e acondicionamento, quando o remetente for estabelecimento industrial.~~
 
-**Parágrafo único.** (revogado pelo artigo 3º da Lei nº 244/99) Redação original:
+~~**Parágrafo único.** (revogado pelo artigo 3º da Lei nº 244/99) Redação original:~~
 
-**Parágrafo único.** O disposto neste artigo não se aplica às operações com produtos primários, caso em que será utilizada, no que couber, a norma do Art. 16.
+~~**Parágrafo único.** O disposto neste artigo não se aplica às operações com produtos primários, caso em que será utilizada, no que couber, a norma do Art. 16.~~
 
-**Art. 15.** O preço de importação expresso em moeda estrangeira será convertido em moeda nacional pela mesma taxa de câmbio utilizada no cálculo do Imposto de Importação, sem qualquer acréscimo ou devolução posterior se houver variação da taxa de câmbio até o pagamento efetivo do preço. (redação dada pela Lei nº 244/99) Redação original:
+**Art. 15.** O preço de importação expresso em moeda estrangeira será convertido em moeda nacional pela mesma taxa de câmbio utilizada no cálculo do Imposto de Importação, sem qualquer acréscimo ou devolução posterior se houver variação da taxa de câmbio até o pagamento efetivo do preço. (redação dada pela Lei nº 244/99) ~~Redação original:~~
 
-**Art. 15.** Na saída de mercadoria para estabelecimento do mesmo titular, localizado neste Estado o contribuinte deve atribuir à mercadoria para efeito de fixação da base de cálculo valor compreendido entre os seguintes limites:
+~~**Art. 15.** Na saída de mercadoria para estabelecimento do mesmo titular, localizado neste Estado o contribuinte deve atribuir à mercadoria para efeito de fixação da base de cálculo valor compreendido entre os seguintes limites:~~
 
-I – (revogado pelo artigo 3º da Lei nº 244/99)
+~~I – (revogado pelo artigo 3º da Lei nº 244/99)~~
 
-II – (revogado pelo artigo 3º da Lei nº 244/99) Redação original
+~~II – (revogado pelo artigo 3º da Lei nº 244/99) Redação original~~
 
-I - não inferior ao preço de aquisição ou de produção mais recente; e
+~~I - não inferior ao preço de aquisição ou de produção mais recente; e~~
 
-II - não superior ao preço de venda a varejo.
+~~II - não superior ao preço de venda a varejo.~~
 
-**Parágrafo único.** O valor fixado pela autoridade aduaneira para base de cálculo do Imposto de Importação, nos termos da lei aplicável, substituirá o preço declarado. (redação dada pela Lei nº 244/99) Redação original:
+**Parágrafo único.** O valor fixado pela autoridade aduaneira para base de cálculo do Imposto de Importação, nos termos da lei aplicável, substituirá o preço declarado. (redação dada pela Lei nº 244/99) ~~Redação original:~~
 
-**Parágrafo único.** O disposto neste artigo, aplica-se ao auto-consumo ou a integração ao ativo fixo de que trata o § 1º do Art. 5º, incluindo-se na base de cálculo o valor do IPI cobrado na operação de que decorreu a entrada.
+~~**Parágrafo único.** O disposto neste artigo, aplica-se ao auto-consumo ou a integração ao ativo fixo de que trata o § 1º do Art. 5º, incluindo-se na base de cálculo o valor do IPI cobrado na operação de que decorreu a entrada.~~
 
-**Art. 16.** Na falta do valor a que se referem os incisos I e VIII do artigo 11, a base de cálculo do imposto é: (redação dada pela Lei nº 244/99) Redação original
+**Art. 16.** Na falta do valor a que se referem os incisos I e VIII do artigo 11, a base de cálculo do imposto é: (redação dada pela Lei nº 244/99) ~~Redação original~~
 
-**Art. 16.** Na falta do valor a que se refere o inciso IV do artigo 11, ressalvado o disposto no artigo 14, a base de cálculo do imposto é:
+~~**Art. 16.** Na falta do valor a que se refere o inciso IV do artigo 11, ressalvado o disposto no artigo 14, a base de cálculo do imposto é:~~
 
-I – o preço corrente da mercadoria, ou de seu similar, no mercado atacadista do local da operação ou, na sua falta, no mercado atacadista regional, caso o remetente seja produtor, extrator ou gerador, inclusive de energia; (redação dada pela Lei nº 244/99) Redação original
+I – o preço corrente da mercadoria, ou de seu similar, no mercado atacadista do local da operação ou, na sua falta, no mercado atacadista regional, caso o remetente seja produtor, extrator ou gerador, inclusive de energia; (redação dada pela Lei nº 244/99) ~~Redação original~~
 
-I – o preço corrente da mercadoria, ou de sua similar, no mercado atacadista do local da operação, caso o remetente seja produtor, extrator ou gerador, inclusive de energia;
+~~I – o preço corrente da mercadoria, ou de sua similar, no mercado atacadista do local da operação, caso o remetente seja produtor, extrator ou gerador, inclusive de energia;~~
 
-II – o preço FOB estabelecimento industrial à vista, caso o remetente seja industrial; (redação dada pela Lei nº 244/99) Redação original
+II – o preço FOB estabelecimento industrial à vista, caso o remetente seja industrial; (redação dada pela Lei nº 244/99) ~~Redação original~~
 
-II – o preço FOB estabelecimento industrial à vista, caso o remetente seja industrial; e
+~~II – o preço FOB estabelecimento industrial à vista, caso o remetente seja industrial; e~~
 
 III – o preço FOB estabelecimento comercial à vista, na venda a outros comerciantes ou industriais, caso o remetente seja comerciante. (redação dada pela Lei nº 244/99) 14
 
-Redação original
+~~Redação original~~
 
-III – o preço FOB estabelecimento comercial à vista nas vendas a outros comerciantes ou industriais, caso o remetente seja comerciante.
+~~III – o preço FOB estabelecimento comercial à vista nas vendas a outros comerciantes ou industriais, caso o remetente seja comerciante.~~
 
 **§ 1º** Para aplicação dos incisos II e III do “caput”, adotar-se-á, sucessivamente:
 
 I – o preço efetivamente cobrado pelo estabelecimento remetente na operação mais recente;
 
-II – caso o remetente não tenha efetuado venda de mercadoria, o preço corrente da mercadoria ou de seu similar no mercado atacadista do local da operação ou, na falta deste, no mercado atacadista regional. (redação dada pela Lei nº 244/99) Redação original
+II – caso o remetente não tenha efetuado venda de mercadoria, o preço corrente da mercadoria ou de seu similar no mercado atacadista do local da operação ou, na falta deste, no mercado atacadista regional. (redação dada pela Lei nº 244/99) ~~Redação original~~
 
-**§ 1º** Para aplicação dos incisos II e III, adotar-se-á o preço efetivamente cobrado pelo estabelecimento remetente na operação mais recente.
+~~**§ 1º** Para aplicação dos incisos II e III, adotar-se-á o preço efetivamente cobrado pelo estabelecimento remetente na operação mais recente.~~
 
-**§ 2º** Na hipótese do inciso III do “caput”, caso o estabelecimento remetente não efetue vendas a outros comerciantes ou industriais ou, em qualquer caso, se não houver mercadoria similar, a base de cálculo será equivalente a 75% (setenta e cinco por cento) do preço de venda corrente no varejo. (redação dada pela Lei nº 244/99) Redação original
+**§ 2º** Na hipótese do inciso III do “caput”, caso o estabelecimento remetente não efetue vendas a outros comerciantes ou industriais ou, em qualquer caso, se não houver mercadoria similar, a base de cálculo será equivalente a 75% (setenta e cinco por cento) do preço de venda corrente no varejo. (redação dada pela Lei nº 244/99) ~~Redação original~~
 
-**§ 2º** Na hipótese do inciso III, caso o estabelecimento remetente não efetue venda a outros comerciantes ou industriais, a base de cálculo deve ser equivalente a 75% (setenta e cinco por cento) do preço de venda no varejo, observado o disposto no parágrafo anterior.
+~~**§ 2º** Na hipótese do inciso III, caso o estabelecimento remetente não efetue venda a outros comerciantes ou industriais, a base de cálculo deve ser equivalente a 75% (setenta e cinco por cento) do preço de venda no varejo, observado o disposto no parágrafo anterior.~~
 
-**§ 3º** (revogado pelo artigo 3º da Lei nº 244/99) Redação original:
+~~**§ 3º** (revogado pelo artigo 3º da Lei nº 244/99) Redação original:~~
 
-**§ 3º** Nas hipóteses deste artigo, caso o estabelecimento remetente não tenha efetuado operações de vendas da mercadoria objeto da operação, aplica-se a regra contida no artigo 14.
+~~**§ 3º** Nas hipóteses deste artigo, caso o estabelecimento remetente não tenha efetuado operações de vendas da mercadoria objeto da operação, aplica-se a regra contida no artigo 14.~~
 
-**§ 4º** (revogado pelo artigo 3º da Lei nº 244/99) Redação original:
+~~**§ 4º** (revogado pelo artigo 3º da Lei nº 244/99) Redação original:~~
 
-**§ 4º** Nas saídas para estabelecimento situado neste Estado, pertencente ao mesmo titular, em substituição aos preços previstos nos incisos I a III, poderá o estabelecimento remetente atribuir à operação outro valor, desde que não inferior ao custo das mercadorias.
+~~**§ 4º** Nas saídas para estabelecimento situado neste Estado, pertencente ao mesmo titular, em substituição aos preços previstos nos incisos I a III, poderá o estabelecimento remetente atribuir à operação outro valor, desde que não inferior ao custo das mercadorias.~~
 
-**Art. 17.** Nas prestações sem preço determinado, a base de cálculo do imposto é o valor corrente do serviço, no local da prestação. (redação dada pela Lei nº 277/00). Redação anterior
+**Art. 17.** Nas prestações sem preço determinado, a base de cálculo do imposto é o valor corrente do serviço, no local da prestação. (redação dada pela Lei nº 277/00). ~~Redação anterior~~
 
-**Art. 17.** Nas prestações sem preço determinado, a base de cálculo do imposto é o valor corrente do serviço, no local da prestação. (redação dada pela Lei nº 244/99) Redação original:
+~~**Art. 17.** Nas prestações sem preço determinado, a base de cálculo do imposto é o valor corrente do serviço, no local da prestação. (redação dada pela Lei nº 244/99) Redação original:~~
 
-**Art. 17.** Nas prestações sem preço determinado, a base de cálculo do imposto é o preço corrente do serviço.
+~~**Art. 17.** Nas prestações sem preço determinado, a base de cálculo do imposto é o preço corrente do serviço.~~
 
 **Art. 18.** Nas operações ou prestações interestaduais entre estabelecimentos de contribuintes diferentes, quando houver reajuste do valor depois da remessa ou da prestação, a diferença ficará sujeita ao imposto no estabelecimento de origem.
 
@@ -760,27 +762,27 @@ II - ocorrer operações que envolvam produtos primários e outros indicados no 
 
 **§ 2º** Nas operações ou prestações interestaduais, a aplicação do disposto neste artigo dependerá da celebração de acordo entre as Unidades da Federação envolvidas, para estabelecer os critérios de fixação dos valores.
 
-**Art. 20.** Quando o cálculo do tributo tenha por base, ou tome em consideração, o valor ou o preço de mercadorias, bens, serviços ou direitos, a autoridade lançadora, mediante processo regular, arbitrará aquele valor ou preço, sempre que sejam omissos ou não mereçam fé as declarações ou os esclarecimentos prestados, ou os documentos expedidos pelo sujeito passivo ou terceiro legalmente obrigado, ressalvado, em caso de contestações, avaliação contraditória, administrativa ou judicial. (redação dada pela Lei nº 244/99). Redação original:
+**Art. 20.** Quando o cálculo do tributo tenha por base, ou tome em consideração, o valor ou o preço de mercadorias, bens, serviços ou direitos, a autoridade lançadora, mediante processo regular, arbitrará aquele valor ou preço, sempre que sejam omissos ou não mereçam fé as declarações ou os esclarecimentos prestados, ou os documentos expedidos pelo sujeito passivo ou terceiro legalmente obrigado, ressalvado, em caso de contestações, avaliação contraditória, administrativa ou judicial. (redação dada pela Lei nº 244/99). ~~Redação original:~~
 
-**Art. 20.** O valor da operação ou da prestação poderá ser arbitrado pela autoridade fiscal nas seguintes hipóteses, sem prejuízo da aplicação das penalidades cabíveis:
+~~**Art. 20.** O valor da operação ou da prestação poderá ser arbitrado pela autoridade fiscal nas seguintes hipóteses, sem prejuízo da aplicação das penalidades cabíveis:~~
 
-I - não exibição, ao fisco, dos elementos necessários à comprovação do valor da operação ou prestação, inclusive nos casos de perda ou extravio de livros ou documentos fiscais;
+~~I - não exibição, ao fisco, dos elementos necessários à comprovação do valor da operação ou prestação, inclusive nos casos de perda ou extravio de livros ou documentos fiscais;~~
 
-II - fundada suspeita de que os documentos fiscais ou contábeis não refletem o preço real da operação
+~~II - fundada suspeita de que os documentos fiscais ou contábeis não refletem o preço real da operação~~
 
 15
 
-ou prestação;
+~~ou prestação;~~
 
-III - declaração, nos documentos fiscais, de valores notoriamente inferiores ao preço corrente da mercadoria ou do serviço;
+~~III - declaração, nos documentos fiscais, de valores notoriamente inferiores ao preço corrente da mercadoria ou do serviço;~~
 
-IV - transporte, posse ou detenção de mercadoria desacompanhada de documento fiscal;
+~~IV - transporte, posse ou detenção de mercadoria desacompanhada de documento fiscal;~~
 
-V - constatação de que o estabelecimento está operando sem a devida inscrição na repartição estadual competente;
+~~V - constatação de que o estabelecimento está operando sem a devida inscrição na repartição estadual competente;~~
 
-VI - constatação de que o contribuinte usa máquina registradora não autorizada ou que não corresponda às exigências do Regulamento do imposto; e
+~~VI - constatação de que o contribuinte usa máquina registradora não autorizada ou que não corresponda às exigências do Regulamento do imposto; e~~
 
-VII - comprovação de que o contribuinte não está emitindo regularmente documentação fiscal relativa às operações ou prestações que promove.
+~~VII - comprovação de que o contribuinte não está emitindo regularmente documentação fiscal relativa às operações ou prestações que promove.~~
 
 **Art. 21.** O valor da operação ou prestação poderá ser ainda arbitrado pela autoridade fiscal, nas seguintes hipóteses, sem prejuízo da aplicação das penalidades cabíveis:
 
@@ -794,9 +796,9 @@ IV – constatação de que o estabelecimento está operando sem a devida inscri
 
 V – constatação de que o contribuinte usa Máquina Registradora, Terminal Ponto de Venda, ou qualquer outro Equipamento Emissor de Cupom Fiscal, não autorizado ou que não corresponda às exigências da legislação pertinente;
 
-VI – comprovação de que o contribuinte não está emitindo regularmente documentação fiscal relativa às operações ou prestações que promove. (redação dada pela Lei nº 244/99) Redação original:
+VI – comprovação de que o contribuinte não está emitindo regularmente documentação fiscal relativa às operações ou prestações que promove. (redação dada pela Lei nº 244/99) ~~Redação original:~~
 
-**Art. 21.** Nas hipóteses dos artigos 19 e 20, havendo discordância em relação ao valor fixado ou arbitrado, caberá ao contribuinte ou responsável comprovar a exatidão do valor por ele declarado, que prevalecerá como base de cálculo.
+~~**Art. 21.** Nas hipóteses dos artigos 19 e 20, havendo discordância em relação ao valor fixado ou arbitrado, caberá ao contribuinte ou responsável comprovar a exatidão do valor por ele declarado, que prevalecerá como base de cálculo.~~
 
 **Art. 22.** Quando o frete for cobrado por estabelecimento pertencente ao mesmo titular da mercadoria ou por outro estabelecimento de empresa que com aquele mantenha relação de interdependência, na hipótese de o valor do frete exceder os níveis normais de preços em vigor, no mercado local, para serviço semelhante, constantes de tabelas elaboradas pelos órgãos competentes, o valor excedente será havido como parte do preço da mercadoria.
 
@@ -806,9 +808,9 @@ I - uma delas, por si, seus sócios ou acionistas, e respectivos cônjuges e fil
 
 II - uma mesma pessoa fizer parte de ambas, na qualidade de diretor, ou sócio com funções de gerência, ainda que exercidas sob outra denominação.
 
-**Art. 23.** Na hipótese do inciso V do artigo 11, quando na data da ocorrência do fato gerador for desconhecida a taxa cambial, deverá ser utilizada para efeito da determinação da base de cálculo, a taxa empregada pela repartição aduaneira para fins de cálculo do Imposto de Importação. (redação dada pela Lei nº 244/99). Redação original
+**Art. 23.** Na hipótese do inciso V do artigo 11, quando na data da ocorrência do fato gerador for desconhecida a taxa cambial, deverá ser utilizada para efeito da determinação da base de cálculo, a taxa empregada pela repartição aduaneira para fins de cálculo do Imposto de Importação. (redação dada pela Lei nº 244/99). ~~Redação original~~
 
-**Art. 23.** Na hipótese do inciso I do artigo 11, quando na data da ocorrência do fato gerador for desconhecida a taxa cambial, deverá ser utilizada, para efeito da determinação da base de cálculo, a taxa empregada pela repartição aduaneira para fins de cálculo do Imposto de Importação.
+~~**Art. 23.** Na hipótese do inciso I do artigo 11, quando na data da ocorrência do fato gerador for desconhecida a taxa cambial, deverá ser utilizada, para efeito da determinação da base de cálculo, a taxa empregada pela repartição aduaneira para fins de cálculo do Imposto de Importação.~~
 
 **Parágrafo único.** No caso deste artigo, deverá o importador, quando tomar conhecimento da taxa cambial definitiva, caso esta seja superior à que serviu de base de cálculo, recolher a diferença do imposto, sendo tal procedimento dispensado se a mercadoria destinar-se à comercialização ou outra operação tributada.
 
@@ -822,25 +824,25 @@ II - uma mesma pessoa fizer parte de ambas, na qualidade de diretor, ou sócio c
 
 **§ 4º** Presumem-se destinadas a este Estado as mercadorias provenientes de outra Unidade da Federação sem documentação que comprove seu destino.
 
-**Art. 25.** O imposto é não cumulativo, compensando-se o que for devido em cada operação relativa à circulação de mercadorias ou prestação de serviços de transporte interestadual e intermunicipal e de comunicação, com o montante cobrado nas anteriores por este ou por outro Estado. (redação dada pela Lei nº 244/99). Redação original
+**Art. 25.** O imposto é não cumulativo, compensando-se o que for devido em cada operação relativa à circulação de mercadorias ou prestação de serviços de transporte interestadual e intermunicipal e de comunicação, com o montante cobrado nas anteriores por este ou por outro Estado. (redação dada pela Lei nº 244/99). ~~Redação original~~
 
-**Art. 25.** Para efeito do inciso I do artigo 6º, a base de cálculo é o valor das mercadorias que compõem o estoque final avaliadas pela última entrada, acrescido da margem de lucro bruto de 30% (trinta por cento).
+~~**Art. 25.** Para efeito do inciso I do artigo 6º, a base de cálculo é o valor das mercadorias que compõem o estoque final avaliadas pela última entrada, acrescido da margem de lucro bruto de 30% (trinta por cento).~~
 
 **Art. 26.** A base de cálculo do imposto devido pelas empresas distribuidoras de energia elétrica, responsáveis pelo pagamento do imposto relativamente às operações anteriores e posteriores, na condição de contribuintes substitutos, é o valor da operação da qual decorra a entrega do produto ao consumidor.
 
-**Art. 27.** Em função do porte ou da atividade do estabelecimento, o imposto poderá ser pago em parcelas periódicas e calculado por estimativa, para um determinado período, assegurado ao sujeito passivo o direito de impugná-la e instaurar processo contraditório. (redação dada pela Lei nº 244/99) Redação original:
+**Art. 27.** Em função do porte ou da atividade do estabelecimento, o imposto poderá ser pago em parcelas periódicas e calculado por estimativa, para um determinado período, assegurado ao sujeito passivo o direito de impugná-la e instaurar processo contraditório. (redação dada pela Lei nº 244/99) ~~Redação original:~~
 
-**Art. 27.** O imposto devido pelo contribuinte, em determinado período, pode ser calculado por estimativa, nas hipóteses e condições determinadas pelo Poder Executivo, e aprovado através de processo administrativo apropriado.
+~~**Art. 27.** O imposto devido pelo contribuinte, em determinado período, pode ser calculado por estimativa, nas hipóteses e condições determinadas pelo Poder Executivo, e aprovado através de processo administrativo apropriado.~~
 
-**Parágrafo único.** O imposto devido por contribuintes de pequeno porte, definido em Lei, cujo volume ou modalidade de negócio recomende tratamento tributário mais simples, será calculado por estimativa, conforme se dispuser em Regulamento.
+~~**Parágrafo único.** O imposto devido por contribuintes de pequeno porte, definido em Lei, cujo volume ou modalidade de negócio recomende tratamento tributário mais simples, será calculado por estimativa, conforme se dispuser em Regulamento.~~
 
 **§ 1º.** Na hipótese deste artigo, ao fim do período, será feito o ajuste com base na escrituração regular do contribuinte, que pagará a diferença apurada, se positivo; caso contrário, a diferença será compensada com o pagamento referente ao período ou períodos imediatamente seguintes. (acrescido pela Lei nº 244/99)
 
 **§ 2º.** A inclusão de estabelecimento no regime de que trata este artigo não dispensa o sujeito passivo do cumprimento de obrigações acessórias. (acrescido pela Lei nº 244/99)
 
-**Art. 28.** A base de cálculo, para fins de substituição tributária será: (redação dada pela Lei nº 244/99) Redação original
+**Art. 28.** A base de cálculo, para fins de substituição tributária será: (redação dada pela Lei nº 244/99) ~~Redação original~~
 
-**Art. 28.** Para efeito de cobrança do imposto sob o regime de substituição tributária, a base de cálculo é o preço máximo ou único, de venda do contribuinte substituído, fixado pelo fabricante ou pela autoridade competente, ou na falta desse preço, o valor da operação praticado pelo substituto, incluídos os valores correspondentes a fretes e carretos, seguros, impostos, e outros encargos transferíveis ao varejista, acrescido de percentual de margem de lucro fixado no Regulamento.
+~~**Art. 28.** Para efeito de cobrança do imposto sob o regime de substituição tributária, a base de cálculo é o preço máximo ou único, de venda do contribuinte substituído, fixado pelo fabricante ou pela autoridade competente, ou na falta desse preço, o valor da operação praticado pelo substituto, incluídos os valores correspondentes a fretes e carretos, seguros, impostos, e outros encargos transferíveis ao varejista, acrescido de percentual de margem de lucro fixado no Regulamento.~~
 
 I – em relação às operações ou prestações antecedentes ou concomitantes, o valor da operação ou prestação praticado pelo contribuinte substituído; (inciso acrescentado pela Lei nº 244/99)
 
@@ -884,9 +886,9 @@ III – ocorrer qualquer saída ou evento que impossibilite a ocorrência do fat
 
 **§ 6º.** Em substituição ao disposto no inciso II do caput, a base de cálculo em relação às operações ou prestações subsequentes poderá ser o preço a consumidor final usualmente praticado no mercado considerado, relativamente ao serviço, à mercadoria ou sua similar, em condições de livre concorrência, adotando-se para sua apuração as regras estabelecidas no § 1º deste artigo. (parágrafo acrescentado pela Lei n° 358/02)
 
-**Art. 29.** Para a compensação a que se refere o artigo 25, é assegurado ao sujeito passivo o direito de creditar-se do imposto anteriormente cobrado em operações de que tenha resultado a entrada de mercadoria real ou simbólica, no estabelecimento, inclusive a destinada ao seu uso ou consumo ou ao ativo permanente, ou o recebimento de serviços de transporte interestadual e intermunicipal ou de comunicação. (redação dada pela Lei n° 244/99) Redação original
+**Art. 29.** Para a compensação a que se refere o artigo 25, é assegurado ao sujeito passivo o direito de creditar-se do imposto anteriormente cobrado em operações de que tenha resultado a entrada de mercadoria real ou simbólica, no estabelecimento, inclusive a destinada ao seu uso ou consumo ou ao ativo permanente, ou o recebimento de serviços de transporte interestadual e intermunicipal ou de comunicação. (redação dada pela Lei n° 244/99) ~~Redação original~~
 
-**Art. 29.** Sempre que o valor da operação ou prestação estiver expresso em moeda estrangeira, far-seá a sua conversão em moeda nacional ao câmbio do dia da ocorrência do fato gerador.
+~~**Art. 29.** Sempre que o valor da operação ou prestação estiver expresso em moeda estrangeira, far-seá a sua conversão em moeda nacional ao câmbio do dia da ocorrência do fato gerador.~~
 
 **§ 1º** Não dão direito a crédito as entradas de mercadorias ou utilização dos serviços resultantes de operações ou prestações isentas ou não tributadas, ou que se refiram as mercadorias ou serviços alheios à atividade do estabelecimento. (parágrafo acrescentado pela Lei n° 244/99)
 
@@ -912,9 +914,9 @@ V - na hipótese de alienação dos bens do ativo permanente, antes de decorrido
 
 VI – serão objeto de outro lançamento, além do lançamento em conjunto com os demais créditos, para efeito da compensação prevista neste artigo e no artigo 25, em livro próprio ou de outra forma que o dispuser o Regulamento determinar, para aplicação do disposto nos incisos I a V deste parágrafo; e
 
-VII – ao final do quadragésimo oitavo mês contado da data da entrada do bem no estabelecimento, o saldo remanescente do crédito será cancelado. (redação dada pela Lei nº 277/00) Redação anterior
+VII – ao final do quadragésimo oitavo mês contado da data da entrada do bem no estabelecimento, o saldo remanescente do crédito será cancelado. (redação dada pela Lei nº 277/00) ~~Redação anterior~~
 
-**§ 4º** Além do lançamento em conjunto com os demais créditos, para efeito da compensação prevista neste artigo e no artigo 25, os créditos resultantes de operações de que decorra entrada de mercadorias destinadas ao ativo permanente serão objeto de outro lançamento, em livro próprio ou de outra forma que o Regulamento determinar, para a aplicação do disposto no artigo 30, §§ 5º, 6º e 7º. (parágrafo acrescentado pela Lei n° 244/99)
+~~**§ 4º** Além do lançamento em conjunto com os demais créditos, para efeito da compensação prevista neste artigo e no artigo 25, os créditos resultantes de operações de que decorra entrada de mercadorias destinadas ao ativo permanente serão objeto de outro lançamento, em livro próprio ou de outra forma que o Regulamento determinar, para a aplicação do disposto no artigo 30, §§ 5º, 6º e 7º. (parágrafo acrescentado pela Lei n° 244/99)~~
 
 **§ 5º.** Operações tributadas, posteriores às saídas de que trata o § 3º, dão ao estabelecimento que as praticar direito a creditar-se do imposto cobrado nas operações anteriores às isentas ou não tributadas sempre que a saída isenta ou não tributada seja relativa a:
 
@@ -924,9 +926,9 @@ II – outras mercadorias, quando autorizado em lei estadual. (parágrafo acresc
 
 **§ 6º.** Na aplicação do caput deste artigo observar-se-á o seguinte:
 
-I – somente darão direito de crédito as mercadorias destinadas ao uso ou consumo do estabelecimento, nele entradas a partir de 1º de janeiro de 2033. (redação dada pela Lei n° 1.426/2020) Redação anteiror
+I – somente darão direito de crédito as mercadorias destinadas ao uso ou consumo do estabelecimento, nele entradas a partir de 1º de janeiro de 2033. (redação dada pela Lei n° 1.426/2020) ~~Redação anteiror~~
 
-I – somente darão direito de crédito as mercadorias destinadas ao uso ou consumo do estabelecimento, nele entradas a partir de 1º de janeiro de 2020. (redação dada pela Lei n° 854/12) Redação anterior I somente darão direito de crédito as mercadorias destinadas ao uso ou consumo do estabelecimento, nele entradas a partir de 1º de janeiro de 2011. (redação dada pela Lei n° 596/07) Redação anterior I somente darão direito de crédito as mercadorias destinadas ao uso ou consumo do estabelecimento, nele entradas a partir de 1º de janeiro de 2007. (redação dada pela Lei n° 358/02) Redação original I somente darão direito de crédito as mercadorias ou bens destinados ao uso e consumo do estabelecimento, nele entradas a partir de 1º de janeiro de 2003.
+~~I – somente darão direito de crédito as mercadorias destinadas ao uso ou consumo do estabelecimento, nele entradas a partir de 1º de janeiro de 2020. (redação dada pela Lei n° 854/12) Redação anterior I somente darão direito de crédito as mercadorias destinadas ao uso ou consumo do estabelecimento, nele entradas a partir de 1º de janeiro de 2011. (redação dada pela Lei n° 596/07) Redação anterior I somente darão direito de crédito as mercadorias destinadas ao uso ou consumo do estabelecimento, nele entradas a partir de 1º de janeiro de 2007. (redação dada pela Lei n° 358/02) Redação original I somente darão direito de crédito as mercadorias ou bens destinados ao uso e consumo do estabelecimento, nele entradas a partir de 1º de janeiro de 2003.~~
 
 II – somente dará direito a crédito a entrada de energia elétrica no estabelecimento:
 
@@ -938,13 +940,13 @@ c) quando seu consumo resultar em operação de saída ou prestação para o ext
 
 d) a partir de 1º de janeiro de 2033, nos demais hipóteses; (redação dada pela Lei n° 1.426/2020) redação anterior
 
-d) a partir de 1º de janeiro de 2020, nos demais hipóteses; (redação dada pela Lei n° 854/12) redação anterior
+d) a partir de 1º de janeiro de 2020, nos demais hipóteses; (redação dada pela Lei n° 854/12) ~~redação anterior~~
 
-d) a partir de 1º de janeiro de 2011, nos demais hipóteses; (redação dada pela Lei n° 596/07) Redação anterior
+~~d) a partir de 1º de janeiro de 2011, nos demais hipóteses; (redação dada pela Lei n° 596/07) Redação anterior~~
 
-d) a partir de 1º de janeiro de 2007, nos demais casos; (redação dada pela Lei n° 358/02) Redação original
+~~d) a partir de 1º de janeiro de 2007, nos demais casos; (redação dada pela Lei n° 358/02) Redação original~~
 
-d) a partir de 1º de janeiro de 2003, nos demais casos;
+~~d) a partir de 1º de janeiro de 2003, nos demais casos;~~
 
 19
 
@@ -954,21 +956,21 @@ a) ao qual tenham sido prestados na execução de serviços da mesma natureza;
 
 b) quando sua utilização resultar em operação de saída ou prestação para o exterior, na proporção desta sobre as saídas ou prestações totais;
 
-c) a partir de 1º de janeiro de 2033, nos demais hipóteses. (redação dada pela Lei n° 1.426/2020) redação anterior
+c) a partir de 1º de janeiro de 2033, nos demais hipóteses. (redação dada pela Lei n° 1.426/2020) ~~redação anterior~~
 
-c) a partir de 1º de janeiro de 2020, nos demais hipóteses. (redação dada pela Lei n° 854/12) redação anterior
+~~c) a partir de 1º de janeiro de 2020, nos demais hipóteses. (redação dada pela Lei n° 854/12) redação anterior~~
 
-c) a partir de 1º de janeiro de 2011, nos demais hipóteses. (redação dada pela Lei n° 596/07) Redação anterior
+~~c) a partir de 1º de janeiro de 2011, nos demais hipóteses. (redação dada pela Lei n° 596/07) Redação anterior~~
 
-c) a partir de 1º de janeiro de 2007, nos demais hipóteses. (redação dada pela Lei n° 358/02) Redação original
+~~c) a partir de 1º de janeiro de 2007, nos demais hipóteses. (redação dada pela Lei n° 358/02) Redação original~~
 
-c) a partir de 1º de janeiro de 2003, nos demais hipóteses. (parágrafo acrescentado pela Lei nº 277/00)
+~~c) a partir de 1º de janeiro de 2003, nos demais hipóteses. (parágrafo acrescentado pela Lei nº 277/00)~~
 
 **Art. 29-A.** Nas hipóteses dos incisos XX e XXI do art. 5º, o crédito relativo às operações e prestações anteriores deve ser deduzido apenas do débito correspondente ao imposto devido à unidade federada de origem. (acrescentado pela Lei n° 1.608/2021)
 
 **Art. 30.** O sujeito passivo deverá efetuar o estorno do imposto de que se tiver creditado sempre que o serviço tomado ou a mercadoria entrada no estabelecimento: (redação dada pela Lei n° 244/99) Redação original
 
-**Art. 30** - O montante do imposto integra sua própria base de cálculo, constituindo o respectivo destaque mera indicação para fins de controle.
+~~**Art. 30** - O montante do imposto integra sua própria base de cálculo, constituindo o respectivo destaque mera indicação para fins de controle.~~
 
 I – for por objeto de saída ou prestação de serviço não tributada ou isenta, sendo esta circunstância imprevisível na data da entrada da mercadoria ou da utilização do serviço; (inciso acrescentado pela Lei n° 244/99)
 
@@ -976,7 +978,7 @@ II – for integrada ou consumida em processo de industrialização, quando a sa
 
 III – vier a ser utilizada em fins alheios à atividade do estabelecimento; (redação dada pela Lei nº 277/00) Redação anterior
 
-III – vier ser utilizada em fim alheio à atividade do estabelecimento; (redação dada pela Lei n° 244/99)
+~~III – vier ser utilizada em fim alheio à atividade do estabelecimento; (redação dada pela Lei n° 244/99)~~
 
 IV – vier a perecer, deteriorar-se ou extraviar-se. (inciso acrescentado pela Lei nº 244/99)
 
@@ -988,33 +990,33 @@ IV – vier a perecer, deteriorar-se ou extraviar-se. (inciso acrescentado pela 
 
 **§ 4º** (Revogado pela Lei nº 277/00) Redação anterior
 
-**§ 4º** Em qualquer período de apuração do imposto, se bens do ativo permanente forem utilizados para produção de mercadorias cuja saída resulte de operações isentas ou não tributadas ou para prestação de serviços isentos ou não tributados, haverá estorno dos créditos escriturados conforme o § 4º do artigo 29.(parágrafo acrescentado pela Lei n° 244/99)
+~~**§ 4º** Em qualquer período de apuração do imposto, se bens do ativo permanente forem utilizados para produção de mercadorias cuja saída resulte de operações isentas ou não tributadas ou para prestação de serviços isentos ou não tributados, haverá estorno dos créditos escriturados conforme o § 4º do artigo 29.(parágrafo acrescentado pela Lei n° 244/99)~~
 
-**§ 5º** (Revogado pela Lei nº 277/00) Redação anterior
+~~**§ 5º** (Revogado pela Lei nº 277/00)~~ Redação anterior
 
-**§ 5º** Em cada período, o montante do estorno previsto no parágrafo anterior será o que se obtiver multiplicando-se o respectivo crédito pelo fator igual a 1/60 (um sessenta avos) da relação entre a soma das saídas e prestações isentas e não tributadas, excetuadas as que não se destinam ao exterior e o total das saídas e prestações no mesmo período. (parágrafo acrescentado pela Lei n° 244/99)
+~~**§ 5º** Em cada período, o montante do estorno previsto no parágrafo anterior será o que se obtiver multiplicando-se o respectivo crédito pelo fator igual a 1/60 (um sessenta avos) da relação entre a soma das saídas e prestações isentas e não tributadas, excetuadas as que não se destinam ao exterior e o total das saídas e prestações no mesmo período. (parágrafo acrescentado pela Lei n° 244/99)~~
 
-**§ 6º** (Revogado pela Lei nº 277/00) Redação anterior
+~~**§ 6º** (Revogado pela Lei nº 277/00)~~ Redação anterior
 
-**§ 6º** O quociente de 1/60 (um sessenta avos) será proporcionalmente aumentado ou diminuído, “pro rata die”, caso o período de apuração seja superior ou inferior a um mês. (parágrafo acrescentado pela Lei n° 244/99)
+~~**§ 6º** O quociente de 1/60 (um sessenta avos) será proporcionalmente aumentado ou diminuído, “pro rata die”, caso o período de apuração seja superior ou inferior a um mês. (parágrafo acrescentado pela Lei n° 244/99)~~
 
-**§ 7º** (Revogado pela Lei nº 277/00)
+~~**§ 7º** (Revogado pela Lei nº 277/00)~~
 
 20
 
 Redação anterior
 
-**§ 7º.** O montante que resultar da aplicação dos §§ 4º, 5º e 6º deste artigo será lançado no livro próprio como estorno de crédito. § 7º. O montante que resultar da aplicação dos §§ 4º, 5º e 6º deste artigo será lançado no livro próprio como estorno de crédito. (parágrafo acrescentado pela Lei n° 244/99)
+~~**§ 7º.** O montante que resultar da aplicação dos §§ 4º, 5º e 6º deste artigo será lançado no livro próprio como estorno de crédito. § 7º. O montante que resultar da aplicação dos §§ 4º, 5º e 6º deste artigo será lançado no livro próprio como estorno de crédito. (parágrafo acrescentado pela Lei n° 244/99)~~
 
-**§ 8º** (Revogado pela Lei nº 277/00) Redação anterior
+~~**§ 8º** (Revogado pela Lei nº 277/00)~~ Redação anterior
 
-**§ 8º** Ao fim do quinto ano contado da data do lançamento a que se refere o § 4º do artigo 29, o saldo remanescente do crédito será cancelado de modo a não mais ocasionar estornos. (parágrafo acrescentado pela Lei n° 244/99)
+~~**§ 8º** Ao fim do quinto ano contado da data do lançamento a que se refere o § 4º do artigo 29, o saldo remanescente do crédito será cancelado de modo a não mais ocasionar estornos. (parágrafo acrescentado pela Lei n° 244/99)~~
 
 **§ 4º** Havendo mais de uma operação ou prestação no período e sendo impossível determinar a qual delas corresponde a mercadoria ou serviço, o imposto a estornar será calculado mediante a aplicação da alíquota vigente na época da data do estorno, sobre o preço de aquisição ou prestação mais recente. (renumerado o § 9º para § 4º pela Lei nº 277/00)
 
 **Art. 31.** O direito de crédito, para efeito de compensação com débito do imposto, reconhecido ao estabelecimento que tenha recebido as mercadorias ou para o qual tenham sido prestados os serviços, está condicionado à idoneidade da documentação e, se for o caso, à escrituração nos prazos e condições estabelecidas no Regulamento. (redação dada pela Lei nº 244/99). Redação original
 
-**Art. 31.** Quando o imposto for exigido por antecipação, a base de cálculo é o valor da mercadoria ou da prestação, acrescido do percentual de margem de lucro fixado em Regulamento, que não poderá ser superior a 30% (trinta por cento), ou não superior à fixada pelo Governo Federal para os mesmos produtos.
+~~**Art. 31.** Quando o imposto for exigido por antecipação, a base de cálculo é o valor da mercadoria ou da prestação, acrescido do percentual de margem de lucro fixado em Regulamento, que não poderá ser superior a 30% (trinta por cento), ou não superior à fixada pelo Governo Federal para os mesmos produtos.~~
 
 **Parágrafo único.** O direito de utilizar o crédito extingue-se depois de decorridos cinco anos contados da data da emissão do documento. (parágrafo acrescentado pela Lei n° 244/99)
 
@@ -1028,21 +1030,21 @@ a) 25% (vinte e cinco por cento) para: 1 - armas e munições; 2 - fogos de arti
 
 b) 12% (doze por cento) para as seguintes mercadorias: 1 - arroz; 2 - feijão; 3 - farinha de mandioca; 4 - fécula de mandioca; 5 - frutas regionais; 6 - hortícolas em estado natural; 7 - leite “in natura”; 8 - milho; 9 - fubá de milho; 10 - ovos; 11 - peixes de água doce; 12 - soja; 13 - frango, verde ou resfriado; 14 - gado bovino, bufalino, suíno, ovino e caprino e produtos comestíveis resultantes de sua matança, em estado natural, resfriados ou congelados; (redação dada pela Lei nº 710/09) 21
 
-Redação anterior 14 - carne bovina, suína, caprina e ovina, verde ou resfriada;
+~~Redação anterior 14 - carne bovina, suína, caprina e ovina, verde ou resfriada;~~
 
-15 - produtos cerâmicos artesanais; 16 - insumos modernos, defensivos agropecuários, bem como ferramentas agrícolas; 17 – (revogado pelo artigo 3º da Lei n.º 244/99, que revogou a Lei n.º 105/95) Redação anterior 17 – farinha de trigo; (item acrescentado pela Lei nº 105/95)
+15 - produtos cerâmicos artesanais; 16 - insumos modernos, defensivos agropecuários, bem como ferramentas agrícolas; 17 – (revogado pelo artigo 3º da Lei n.º 244/99, que revogou a Lei n.º 105/95) Redação anterior ~~17 – farinha de trigo; (item acrescentado pela Lei nº 105/95)~~
 
 18 – veículos automotores novos; (item acrescentado pela Lei nº 349/02) 19 - querosene de aviação. (item acrescentado pela Lei nº 710/09) 20 - gás liquefeito de petróleo. (item acrescentado pela Lei nº 1.513/2021)
 
 c) gasolina, álcool anidro e hidratado para fins combustíveis: (redação dada pela Lei nº 1.653/2022) 1 - 23% (vinte e três por cento) para o Exercício de 2022; 2 - 21,50% (vinte e um inteiros e cinquenta centésimos por cento) para o Exercício de 2023; 3 - 20% (vinte por cento) para o Exercício de 2024; 4 - 18,50% (dezoito inteiros e cinquenta centésimos por cento) para o Exercício de 2025; (item 4 revogado pela Lei nº 1.767/2022); 5 - 17% (dezessete por cento) a partir do Exercício de 2026. (item 5 revogado pela Lei nº 1.767/2022); Redação anterior
 
-c) 25% (vinte e cinco por cento) para: gasolina, álcool anidro e hidratado para fins combustíveis; (redação dada pela Lei nº 710/09) redação anterior
+~~c) 25% (vinte e cinco por cento) para: gasolina, álcool anidro e hidratado para fins combustíveis; (redação dada pela Lei nº 710/09)~~ redação anterior
 
-c) 25% (vinte e cinco por cento) para: gasolina, querosene de aviação, álcool anidro e hidratado para fins combustíveis; (redação dada pela Lei nº 472, DE 29/12/04) Redação anterior
+~~c) 25% (vinte e cinco por cento) para: gasolina, querosene de aviação, álcool anidro e hidratado para fins combustíveis; (redação dada pela Lei nº 472, DE 29/12/04)~~ Redação anterior
 
-c) 20% (vinte por cento) para: gasolina, querosene de aviação, álcool anidro e hidratado para fins combustíveis; (redação dada pela Lei nº 244/99) Redação original
+~~c) 20% (vinte por cento) para: gasolina, querosene de aviação, álcool anidro e hidratado para fins combustíveis; (redação dada pela Lei nº 244/99)~~ Redação original
 
-c) 17% (dezessete por cento) para as demais mercadorias e serviços;
+~~c) 17% (dezessete por cento) para as demais mercadorias e serviços;~~
 
 d) 20% (vinte por cento) para as demais mercadorias e serviços; (redação dada pela Lei nº 1.767/2022, com efeitos a partir de 30 de março de 2023)
 
@@ -1052,7 +1054,7 @@ d) 17% (dezessete por cento) para as demais mercadorias e serviços; (alínea ac
 
 II – nas operações e prestações interestaduais, aquelas fixadas pelo Senado Federal. (redação dada pela Lei nº 244/99). Redação original
 
-II - nas operações e prestações interestaduais e de exportação, aquelas estabelecidas pelo Senado Federal.
+~~II - nas operações e prestações interestaduais e de exportação, aquelas estabelecidas pelo Senado Federal.~~
 
 III - em relação às operações e prestações que destinem bens ou serviços a consumidor final localizado em outro Estado, adotar-se-á:
 
@@ -1070,7 +1072,7 @@ SEÇÃO I Do Contribuinte 22
 
 **Art. 33.** Contribuinte é qualquer pessoa física ou jurídica, que realize, com habitualidade ou em volume que caracterize intuito comercial, operações de circulação de mercadorias ou prestação de serviços de transporte interestadual e intermunicipal, e de comunicação, ainda que as operações e as prestações se iniciem no exterior. (redação dada pela Lei nº 244/99). Redação original
 
-**Art. 33.** Contribuinte do imposto é qualquer pessoa, natural ou jurídica, que realize operações relativas à circulação de mercadorias ou preste serviços de transporte interestadual ou intermunicipal ou de comunicação, descritos como fato gerador do imposto.
+~~**Art. 33.** Contribuinte do imposto é qualquer pessoa, natural ou jurídica, que realize operações relativas à circulação de mercadorias ou preste serviços de transporte interestadual ou intermunicipal ou de comunicação, descritos como fato gerador do imposto.~~
 
 **§ 1º** Incluem-se entre os contribuintes do imposto: (transformado pela Lei n° 244/99 o parágrafo único em
 
@@ -1078,53 +1080,53 @@ SEÇÃO I Do Contribuinte 22
 
 I – o industrial, o produtor, o extrator, o comerciante, o gerador e o importador; (redação dada Lei nº 277/00) Redação anterior
 
-I – o industrial, o produtor, o extrator, o comerciante, o gerador e o importador; (redação dada pela Lei nº 244/99) Redação original 1 - o industrial, o produtor, o extrator, o comerciante e o gerador;
+~~I – o industrial, o produtor, o extrator, o comerciante, o gerador e o importador; (redação dada pela Lei nº 244/99)~~ Redação original ~~1 - o industrial, o produtor, o extrator, o comerciante e o gerador;~~
 
-II – a cooperativa; (redação dada pela Lei nº 244/99) Redação original 2 - o importador, o arrematante ou o adquirente;
+~~II – a cooperativa; (redação dada pela Lei nº 244/99)~~ Redação original ~~2 - o importador, o arrematante ou o adquirente;~~
 
-III – a instituição financeira e a seguradora; (redação dada pela Lei nº 244/99) Redação original 3 - o prestador de serviços de trans-porte interestadual, intermunicipal e de comunicação;
+III – a instituição financeira e a seguradora; (redação dada pela Lei nº 244/99) Redação original ~~3 - o prestador de serviços de trans-porte interestadual, intermunicipal e de comunicação;~~
 
-IV – a sociedade civil de fim econômico; (redação dada pela Lei nº 244/99) Redação original 4 - a cooperativa;
+IV – a sociedade civil de fim econômico; (redação dada pela Lei nº 244/99) Redação original ~~4 - a cooperativa;~~
 
-V – a sociedade civil de fim não econômico que explore estabelecimento de extração de substância mineral ou fóssil, de produção agropecuária, industrial ou que comercialize mercadorias para esse fim adquirida ou produzida; (redação dada pela Lei nº 244/99) Redação original 5 - a instituição financeira e a seguradora;
+V – a sociedade civil de fim não econômico que explore estabelecimento de extração de substância mineral ou fóssil, de produção agropecuária, industrial ou que comercialize mercadorias para esse fim adquirida ou produzida; (redação dada pela Lei nº 244/99) Redação original ~~5 - a instituição financeira e a seguradora;~~
 
-VI – os órgãos da administração pública, as entidades da administração indireta e as fundações instituídas e mantidas pelo Poder Público, que vendam, ainda que apenas a um comprador de determinada categoria profissional ou funcional, mercadoria que, para esse fim adquirirem ou produzirem; (redação dada pela Lei nº 244/99) Redação original 6 - a sociedade civil de fim econômico;
+VI – os órgãos da administração pública, as entidades da administração indireta e as fundações instituídas e mantidas pelo Poder Público, que vendam, ainda que apenas a um comprador de determinada categoria profissional ou funcional, mercadoria que, para esse fim adquirirem ou produzirem; (redação dada pela Lei nº 244/99) Redação original ~~6 - a sociedade civil de fim econômico;~~
 
-VII – a concessionária ou permissionária de serviço público de transporte interestadual e intermunicipal, de comunicação e de energia elétrica; (redação dada pela Lei nº 244/99) Redação original 7 - a sociedade civil e de fim não econômico que explore estabelecimento de extração de substância mineral ou fóssil, de produção agropecuária, industrial ou que comercialize mercadorias para esse fim adquirida ou produzida;
+VII – a concessionária ou permissionária de serviço público de transporte interestadual e intermunicipal, de comunicação e de energia elétrica; (redação dada pela Lei nº 244/99) Redação original ~~7 - a sociedade civil e de fim não econômico que explore estabelecimento de extração de substância mineral ou fóssil, de produção agropecuária, industrial ou que comercialize mercadorias para esse fim adquirida ou produzida;~~
 
 VIII – o prestador de serviços não compreendidos na competência tributária dos Municípios, e que envolvam fornecimento de mercadorias ressalvadas em lei complementar; (redação dada pela Lei nº 277/00) Redação anterior
 
-VIII – o prestador de serviços não compreendidos na competência tributária dos Municípios, e que envolvam fornecimento de mercadorias ressalvadas em lei complementar; (redação dada pela Lei nº 244/99) Redação original 8 - os órgãos da administração pública, as entidades da administração indireta e as fundações instituídas e mantidas pelo Poder Público, que vendam, ainda que apenas a um comprador de determinada categoria profissional ou funcional, mercadoria que, para esse fim adquirirem ou produzirem.
+~~VIII – o prestador de serviços não compreendidos na competência tributária dos Municípios, e que envolvam fornecimento de mercadorias ressalvadas em lei complementar; (redação dada pela Lei nº 244/99)~~ Redação original ~~8 - os órgãos da administração pública, as entidades da administração indireta e as fundações instituídas e mantidas pelo Poder Público, que vendam, ainda que apenas a um comprador de determinada categoria profissional ou funcional, mercadoria que, para esse fim adquirirem ou produzirem.~~
 
-IX – o prestador de serviços compreendidos na competência tributária dos Municípios, e que envolvam fornecimento de mercadorias ressalvadas em lei complementar; (redação dada pela Lei nº 244/99) Redação original 9 - a concessionária ou permissionária de serviço público de transporte interestadual e intermunicipal, de comunicação e de energia elétrica;
+IX – o prestador de serviços compreendidos na competência tributária dos Municípios, e que envolvam fornecimento de mercadorias ressalvadas em lei complementar; (redação dada pela Lei nº 244/99) Redação original ~~9 - a concessionária ou permissionária de serviço público de transporte interestadual e intermunicipal, de comunicação e de energia elétrica;~~
 
 23
 
-X – o fornecedor de alimentação, bebida e outras mercadorias e dos serviços que lhe sejam inerentes, em qualquer estabelecimento; (redação dada pela Lei nº 244/99) Redação original 10 - o prestador de serviços não compreendidos na competência tributária dos Municípios, e que envolvam fornecimento de mercadorias;
+X – o fornecedor de alimentação, bebida e outras mercadorias e dos serviços que lhe sejam inerentes, em qualquer estabelecimento; (redação dada pela Lei nº 244/99) Redação original ~~10 - o prestador de serviços não compreendidos na competência tributária dos Municípios, e que envolvam fornecimento de mercadorias;~~
 
-XI – qualquer pessoa indicada nos itens anteriores que, na condição de consumidor final, adquira bens ou serviços em operações ou prestações interestaduais; (redação dada pela Lei nº 244/99) Redação original 11 - o prestador de serviços compreendidos na competência tributária dos Municípios, e que envolvam fornecimento de mercadorias ressalvadas em Lei Complementar;
+XI – qualquer pessoa indicada nos itens anteriores que, na condição de consumidor final, adquira bens ou serviços em operações ou prestações interestaduais; (redação dada pela Lei nº 244/99) ~~Redação original 11 - o prestador de serviços compreendidos na competência tributária dos Municípios, e que envolvam fornecimento de mercadorias ressalvadas em Lei Complementar;~~
 
-XII – os templos de qualquer culto, entidades sindicais de trabalhadores, os partidos políticos e suas fundações, instituições de educação e de assistência social sem fins lucrativos que realizarem operações ou prestações não relacionadas com suas finalidades essenciais. (redação dada pela Lei nº 244/99) Redação original 12 - o fornecedor de alimentação, bebidas e outras mercadorias e dos serviços que lhes sejam inerentes, em qualquer estabelecimento; Redação original 13 - qualquer pessoa indicada nos itens anteriores que, na condição de consumidor final, adquira bens ou serviços em operações ou prestações interestaduais; e Redação original 14 - os templos de qualquer culto, entidades sindicais dos trabalhadores, os partidos políticos e suas fundações, instituições de educação e de assistência social, sem fins lucrativos que realizarem operações ou prestações não relacionadas com suas finalidades essenciais.
+XII – os templos de qualquer culto, entidades sindicais de trabalhadores, os partidos políticos e suas fundações, instituições de educação e de assistência social sem fins lucrativos que realizarem operações ou prestações não relacionadas com suas finalidades essenciais. (redação dada pela Lei nº 244/99) ~~Redação original 12 - o fornecedor de alimentação, bebidas e outras mercadorias e dos serviços que lhes sejam inerentes, em qualquer estabelecimento;~~ Redação original ~~13 - qualquer pessoa indicada nos itens anteriores que, na condição de consumidor final, adquira bens ou serviços em operações ou prestações interestaduais; e~~ Redação original ~~14 - os templos de qualquer culto, entidades sindicais dos trabalhadores, os partidos políticos e suas fundações, instituições de educação e de assistência social, sem fins lucrativos que realizarem operações ou prestações não relacionadas com suas finalidades essenciais.~~
 
 **§ 2º.** É também contribuinte a pessoa física ou jurídica que, mesmo sem habitualidade ou intuito comercial: Redação anterior
 
-**§ 2º.** É também contribuinte a pessoa física ou jurídica que, mesmo sem habitualidade: (parágrafo acrescentado pela Lei n° 244/99)
+~~**§ 2º.** É também contribuinte a pessoa física ou jurídica que, mesmo sem habitualidade: (parágrafo acrescentado pela Lei n° 244/99)~~
 
 I – importe mercadorias ou bens do exterior, qualquer que seja a sua finalidade; (redação dada pela Lei n.º 358/02) Redação anterior
 
-I – importe mercadorias do exterior, ainda que as destine a consumo ou ao ativo permanente do estabelecimento; (redação dada pela Lei nº 277/00) Redação anterior
+~~I – importe mercadorias do exterior, ainda que as destine a consumo ou ao ativo permanente do estabelecimento; (redação dada pela Lei nº 277/00)~~ Redação anterior
 
-I – importe mercadorias do exterior, ainda que as destine a consumo ou ao ativo permanente do estabelecimento; (redação dada pela Lei n.º 244/99)
+~~I – importe mercadorias do exterior, ainda que as destine a consumo ou ao ativo permanente do estabelecimento; (redação dada pela Lei n.º 244/99)~~
 
 II – seja destinatária de serviço prestado no exterior ou cuja prestação se tenha iniciado no exterior;
 
 III – adquira em licitação, mercadorias ou bens apreendidos ou abandonados; (redação dada pela Lei n.º 358/02) Redação anterior
 
-III - adquira em licitação, mercadorias apreendidas ou abandonadas;
+~~III - adquira em licitação, mercadorias apreendidas ou abandonadas;~~
 
 IV - adquira lubrificantes e combustíveis líquidos e gasosos derivados de petróleo e energia elétrica oriundos de outro Estado, quando não destinados à comercialização ou à industrialização. (redação dada pela Lei nº 277/00) Redação anterior
 
-IV – adquira lubrificante e combustíveis líquidos e gasosos derivados de petróleo oriundos de outras Unidades da Federação, quando não destinados à comercialização. (redação dada pela Lei n.º 244/99)
+~~IV – adquira lubrificante e combustíveis líquidos e gasosos derivados de petróleo oriundos de outras Unidades da Federação, quando não destinados à comercialização. (redação dada pela Lei n.º 244/99)~~
 
 **§ 3º** É ainda contribuinte do imposto nas operações ou prestações que destinem mercadorias, bens e serviços a consumidor final domiciliado ou estabelecido em outro estado, em relação à diferença entre a alíquota interna do estado de destino e a alíquota interestadual: (acrescentado pela Lei nº 1.608/2021)
 
@@ -1214,19 +1216,19 @@ SEÇÃO III Do Substituto
 
 I – industrial, comerciante ou outra categoria de contribuinte; (redação dada pela Lei nº 244/99) Redação original
 
-I - industrial, comerciante ou outra categoria de contribuinte, pelo pagamento do imposto devido na operação ou operações anteriores
+~~I - industrial, comerciante ou outra categoria de contribuinte, pelo pagamento do imposto devido na operação ou operações anteriores~~
 
 II – produtor, extrator e distribuidor; (redação dada pela Lei nº 244/99) Redação original
 
-II - produtor, extrator, gerador, inclusive de energia, industrial, distribuidor ou comerciante, pelo pagamento do imposto devido nas operações subsequentes;
+~~II - produtor, extrator, gerador, inclusive de energia, industrial, distribuidor ou comerciante, pelo pagamento do imposto devido nas operações subsequentes;~~
 
 III – depositário, a qualquer título, em relação à mercadoria depositada por contribuinte; (redação dada pela Lei nº 244/99) Redação original
 
-III - depositário, a qualquer título, em relação à mercadoria depositada por contribuinte; e
+~~III - depositário, a qualquer título, em relação à mercadoria depositada por contribuinte; e~~
 
 IV – contratante de serviços ou terceiro que participe de prestação de serviços de transporte interestadual e intermunicipal e de comunicação; (redação dada pela Lei nº 244/99) Redação original
 
-IV - contratante de serviço ou terceiro que participe da prestação de serviços de transporte interestadual e intermunicipal e de comunicação.
+~~IV - contratante de serviço ou terceiro que participe da prestação de serviços de transporte interestadual e intermunicipal e de comunicação.~~
 
 V – contribuinte que realizar operações com petróleo, inclusive lubrificantes e combustíveis líquidos e gasosos dele derivados; (inciso acrescentado pela Lei nº 244/99)
 
@@ -1234,47 +1236,47 @@ VI – gerador, importador ou distribuidor de energia elétrica. (inciso acresce
 
 **§ 1º** A condição de substituto tributário de que trata este artigo abrange as operações ou prestações antecedentes, concomitantes ou subsequentes, inclusive em relação ao valor decorrente da diferença entre alíquota interna e interestadual, nas operações e prestações que destinem bens e serviços a consumidor final, contribuinte do imposto, localizado em outra Unidade da Federação. (redação dada pela Lei nº 244/99) Redação original
 
-**§ 1º** O regime de substituição tributária nas operações interestaduais dependerá de acordo entre este Estado e as demais Unidades da Federação interessadas.
+~~**§ 1º** O regime de substituição tributária nas operações interestaduais dependerá de acordo entre este Estado e as demais Unidades da Federação interessadas.~~
 
 **§ 2º** Para efeito de exigência do imposto por substituição inclui-se também como fato gerador do imposto, a entrada de mercadorias ou bens no estabelecimento do adquirente ou em outro por ele indicado. (redação dada pela Lei nº 244/99) Redação original
 
-**§ 2º** Nos serviços de transporte e de comunicação, quando a prestação for efetuada por mais de uma empresa, a responsabilidade pelo pagamento do imposto será daquela que promover a cobrança integral do respectivo valor diretamente do usuário do serviço.
+~~**§ 2º** Nos serviços de transporte e de comunicação, quando a prestação for efetuada por mais de uma empresa, a responsabilidade pelo pagamento do imposto será daquela que promover a cobrança integral do respectivo valor diretamente do usuário do serviço.~~
 
 26
 
 **§ 3º** O regime de substituição tributária nas operações interestaduais dependerá de acordo entre este Estado e as demais Unidades da Federação interessadas. (redação dada pela Lei nº 244/99) Redação original
 
-**§ 3º** A responsabilidade pelo imposto devido nas operações entre o associado e a cooperativa de produtores de que faça parte, situada neste Estado, fica transferida para a destinatária.
+~~**§ 3º** A responsabilidade pelo imposto devido nas operações entre o associado e a cooperativa de produtores de que faça parte, situada neste Estado, fica transferida para a destinatária.~~
 
 **§ 4º** Nos serviços de transporte e de comunicação, quando a prestação for efetuada por mais de uma empresa, a responsabilidade pelo pagamento do imposto será daquela que promover a cobrança integral do respectivo valor diretamente do usuário do serviço. (redação dada pela Lei nº 244/99) Redação original
 
-**§ 4º** O disposto no parágrafo anterior é aplicável às mercadorias remetidas pelo estabelecimento de cooperativa de produtores para estabelecimento, neste Estado, da própria cooperativa, da cooperativa central ou de federação de cooperativas de que a cooperativa remetente faça parte.
+~~**§ 4º** O disposto no parágrafo anterior é aplicável às mercadorias remetidas pelo estabelecimento de cooperativa de produtores para estabelecimento, neste Estado, da própria cooperativa, da cooperativa central ou de federação de cooperativas de que a cooperativa remetente faça parte.~~
 
 **§ 5º** A responsabilidade pelo imposto devido nas operações entre o associado e a cooperativa de produtores de que faça parte, situada neste Estado, fica transferida para a destinatária. (redação dada pela Lei nº 244/99) Redação original
 
-**§ 5º** O imposto devido pelas saídas mencionadas nos parágrafos 3º e 4º deste artigo será recolhido pela destinatária quando da saída subsequente, esteja está sujeita ou não ao pagamento do imposto.
+~~**§ 5º** O imposto devido pelas saídas mencionadas nos parágrafos 3º e 4º deste artigo será recolhido pela destinatária quando da saída subsequente, esteja está sujeita ou não ao pagamento do imposto.~~
 
 **§ 6º** O disposto no parágrafo anterior aplica-se às mercadorias remetidas pelo estabelecimento de cooperativa de produtores para estabelecimento, neste Estado, da própria cooperativa, de cooperativa central ou de federações de cooperativas de que a cooperativa remetente faça parte. (redação dada pela Lei nº 244/99) Redação original
 
-**§ 6º** A aplicação do disposto neste artigo, em relação a cada situação, mercadoria, bem ou serviço, dependerá de normas fixadas no Regulamento do imposto.
+~~**§ 6º** A aplicação do disposto neste artigo, em relação a cada situação, mercadoria, bem ou serviço, dependerá de normas fixadas no Regulamento do imposto.~~
 
 **§ 7º** O imposto devido pelas saídas mencionadas nos parágrafos 5º e 6º deste artigo será recolhido pela destinatária quando da saída subsequente, esteja está sujeita ou não ao pagamento do imposto. (redação dada pela Lei nº 244/99) Redação original
 
-**§ 7º** A substituição tributária não exclui a responsabilidade supletiva do contribuinte substituído, no caso de descumprimento total ou parcial da obrigação pelo contribuinte substituto.
+~~**§ 7º** A substituição tributária não exclui a responsabilidade supletiva do contribuinte substituído, no caso de descumprimento total ou parcial da obrigação pelo contribuinte substituto.~~
 
 **§ 8º** Nas operações interestaduais com as mercadorias de que tratam os incisos V e VI deste artigo, que tenham como destinatários consumidores finais, o imposto incidente nas operações será devido à Unidade da Federação onde estiver localizado o adquirente e será pago pelo remetente. (redação dada pela Lei nº 244/99) Redação original
 
-**§ 8º.** Sem prejuízo da aplicação das penalidades cabíveis, a autoridade fazendária competente poderá, a qualquer momento, suspender a aplicação do regime de substituição tributária em razão do descredenciamento do contribuinte substituto, determinado por motivo de inadimplemento deste em relação ao imposto retido e não recolhido nos prazos regulamentares.
+~~**§ 8º.** Sem prejuízo da aplicação das penalidades cabíveis, a autoridade fazendária competente poderá, a qualquer momento, suspender a aplicação do regime de substituição tributária em razão do descredenciamento do contribuinte substituto, determinado por motivo de inadimplemento deste em relação ao imposto retido e não recolhido nos prazos regulamentares.~~
 
 **§ 9º** A substituição tributária não exclui a responsabilidade supletiva do contribuinte substituído, no caso de descumprimento total ou parcial pelo contribuinte substituto. (redação dada pela Lei nº 244/99) Redação original
 
-**§ 9º.** A responsabilidade pelo recolhimento do imposto, a partir das operações ou prestações subsequentes ao descredenciamento, ficará transferida para o adquirente da mercadoria ou o contratante do serviço, conforme se dispuser em Regulamento.
+~~**§ 9º.** A responsabilidade pelo recolhimento do imposto, a partir das operações ou prestações subsequentes ao descredenciamento, ficará transferida para o adquirente da mercadoria ou o contratante do serviço, conforme se dispuser em Regulamento.~~
 
 **§ 10.** Sem prejuízo da aplicação das penalidades cabíveis, a autoridade fazendária competente poderá, a qualquer momento, suspender a aplicação do regime de substituição tributária em razão do descredenciamento do contribuinte substituto, determinado por motivo de inadimplência deste em relação ao imposto retido e não recolhido nos prazos regulamentares. (parágrafo acrescentado pela Lei nº 244/99)
 
 **§ 11.** A responsabilidade pelo recolhimento do imposto, a partir das operações ou prestações subsequentes ao descredenciamento, de que trata o parágrafo anterior, ficará transferida para o adquirente da mercadoria ou o contratante do serviço, conforme dispuser o Regulamento; (redação dada pela Lei nº 277/00) Redação anterior
 
-**§ 11.** A responsabilidade pelo recolhimento do imposto, a partir das operações ou prestações subsequentes ao descredenciamento, ficará transferida para o adquirente da mercadoria ou o contratante do serviço, conforme dispuser o Regulamento. (parágrafo acrescentado pela Lei 244/99)
+~~**§ 11.** A responsabilidade pelo recolhimento do imposto, a partir das operações ou prestações subsequentes ao descredenciamento, ficará transferida para o adquirente da mercadoria ou o contratante do serviço, conforme dispuser o Regulamento. (parágrafo acrescentado pela Lei 244/99)~~
 
 27
 
@@ -1296,7 +1298,7 @@ CAPÍTULO VII DO ESTABELECIMENTO
 
 **Art. 37.** Para os efeitos desta lei, estabelecimento é o local privado ou público, edificado ou não, próprio ou de terceiros, onde pessoas físicas ou jurídicas exerçam suas atividades em caráter temporário ou permanente, bem como onde se encontrem armazenadas mercadorias, observado ainda, o seguinte: (redação dada pela Lei nº 244/99) Redação original
 
-**Art. 37.** Para aos efeitos desta Lei, considera-se estabelecimento o local, privado ou público, edificado ou não, onde pessoas físicas ou jurídicas exercem suas atividades em caráter permanente ou temporário, bem como o local onde se encontram armazenadas mercadorias, ainda que o local pertença a terceiros.
+~~**Art. 37.** Para aos efeitos desta Lei, considera-se estabelecimento o local, privado ou público, edificado ou não, onde pessoas físicas ou jurídicas exercem suas atividades em caráter permanente ou temporário, bem como o local onde se encontram armazenadas mercadorias, ainda que o local pertença a terceiros.~~
 
 I – na impossibilidade de determinação o estabelecimento, considera-se como tal o local em que tenha sido efetuada a operação ou prestação, encontrada a mercadoria ou constatada a prestação; (redação dada pela Lei nº 244/99)
 
@@ -1304,41 +1306,41 @@ II – é autônomo cada estabelecimento do mesmo titular; (redação dada pela 
 
 III – considera-se também estabelecimento autônomo o veículo usado no comércio ambulante e na captura de pescado; (redação dada pela Lei nº 277/00) Redação anterior
 
-III – considera-se também estabelecimento autônomo o veículo usado no comércio ambulante e na captura de pescado; (redação dada pela Lei nº 244/99) Redação original:
+~~III – considera-se também estabelecimento autônomo o veículo usado no comércio ambulante e na captura de pescado; (redação dada pela Lei nº 244/99) Redação original:~~
 
-III – considera-se também estabelecimento autônomo o veículo usado no comércio ambulante e na captura de pescado;
+~~III – considera-se também estabelecimento autônomo o veículo usado no comércio ambulante e na captura de pescado;~~
 
 IV – respondem pelo crédito tributário todos os estabelecimentos do mesmo titular. (redação dada pela Lei nº 244/99)
 
 **Parágrafo único.** Considera-se comerciante ambulante a pessoa natural que exerça, pessoalmente, por sua conta e riscos, atividade comercial sem estabelecimento fixo, conforme dispuser o Regulamento. (o § 1º foi transformado em parágrafo único pela Lei nº 244/99). Redação original
 
-**§ 1º.** Na impossibilidade de determinação do estabelecimento, nos termos deste artigo, considera-se como tal o local em que tenha sido efetuada a operação ou prestação ou encontrada a mercadoria
+~~**§ 1º.** Na impossibilidade de determinação do estabelecimento, nos termos deste artigo, considera-se como tal o local em que tenha sido efetuada a operação ou prestação ou encontrada a mercadoria~~
 
-**§ 2º.** (Revogado pela Lei nº 244/99) Redação original
+~~**§ 2º.** (Revogado pela Lei nº 244/99)~~ Redação original
 
-**§ 2º.** Considera-se como estabelecimento autônomo, em relação ao estabelecimento beneficiador, industrial, comercial ou cooperativa, ainda que do mesmo titular, cada local de produção agropecuária ou extrativa vegetal ou mineral, de geração, inclusive de energia, de captura pesqueira ou de prestação de serviço, situados na mesma área ou em áreas diversas do referido estabelecimento.
+~~**§ 2º.** Considera-se como estabelecimento autônomo, em relação ao estabelecimento beneficiador, industrial, comercial ou cooperativa, ainda que do mesmo titular, cada local de produção agropecuária ou extrativa vegetal ou mineral, de geração, inclusive de energia, de captura pesqueira ou de prestação de serviço, situados na mesma área ou em áreas diversas do referido estabelecimento.~~
 
-**§ 3º.** (Revogado pela Lei nº 244/99) Redação original
+~~**§ 3º.** (Revogado pela Lei nº 244/99)~~ Redação original
 
-**§ 3º** Equipara-se a estabelecimento autônomo:
+~~**§ 3º** Equipara-se a estabelecimento autônomo:~~
 
-I - o veículo utilizado no comércio ambulante e na captura de pescado; e
+~~I - o veículo utilizado no comércio ambulante e na captura de pescado; e~~
 
 28
 
-II - cada um dos estabelecimentos do mesmo titular.
+~~II - cada um dos estabelecimentos do mesmo titular.~~
 
-**§ 4º.** (Revogado pela Lei nº 244/99) Redação original
+~~**§ 4º.** (Revogado pela Lei nº 244/99)~~ Redação original
 
-**§ 4º.** Todos os estabelecimentos do mesmo titular serão considerados em conjunto para efeito de responder por débito do imposto, correção monetária, multas e acréscimos de qualquer natureza.
+~~**§ 4º.** Todos os estabelecimentos do mesmo titular serão considerados em conjunto para efeito de responder por débito do imposto, correção monetária, multas e acréscimos de qualquer natureza.~~
 
-**§ 5º.** (Revogado pela Lei nº 244/99). Redação original
+~~**§ 5º.** (Revogado pela Lei nº 244/99).~~ Redação original
 
-**§ 5º.** As obrigações tributárias que a legislação atribuir a cada estabelecimento são de responsabilidade do respectivo titular.
+~~**§ 5º.** As obrigações tributárias que a legislação atribuir a cada estabelecimento são de responsabilidade do respectivo titular.~~
 
-**§ 6º.** (Revogado pela Lei nº 244/99). Redação original
+~~**§ 6º.** (Revogado pela Lei nº 244/99).~~ Redação original
 
-**§ 6º.** Considera-se comerciante ambulante a pessoa natural que exerça, pessoalmente, por sua própria conta e a seus riscos, atividade comercial, sem estabelecimento fixo, conforme dispuser o Regulamento.
+~~**§ 6º.** Considera-se comerciante ambulante a pessoa natural que exerça, pessoalmente, por sua própria conta e a seus riscos, atividade comercial, sem estabelecimento fixo, conforme dispuser o Regulamento.~~
 
 CAPÍTULO VIII DA OBRIGAÇÃO TRIBUTÁRIA PRINCIPAL
 
@@ -1346,47 +1348,47 @@ SEÇÃO I Do Local da Operação e da Prestação
 
 **Art. 38.** O local da operação ou da prestação, para os efeitos da cobrança do imposto e definição do estabelecimento responsável, é: (redação dada pela Lei nº 244/99) Redação original
 
-**Art. 38.** O local da operação ou da prestação, para os efeitos de cobrança do imposto e definição do estabelecimento responsável, é:
+~~**Art. 38.** O local da operação ou da prestação, para os efeitos de cobrança do imposto e definição do estabelecimento responsável, é:~~
 
 I – tratando-se de mercadoria ou bem: (redação dada pela Lei 244/99) Redação original
 
-I - tratando-se de mercadoria:
+~~I - tratando-se de mercadoria:~~
 
 a) o do estabelecimento onde se encontre, no momento da ocorrência do fato gerador; (redação dada pela Lei nº 244/99) Redação original
 
-a) o do estabelecimento onde se encontre, no momento da ocorrência do fato gerador;
+~~a) o do estabelecimento onde se encontre, no momento da ocorrência do fato gerador;~~
 
 b) onde se encontre, quando em situação irregular pela falta de documentação fiscal ou quando acompanhado de documentação fiscal inidônea, como dispuser o Regulamento; (redação dada pela Lei nº 277/00) Redação anterior
 
-b) onde se encontra, quando em situação irregular pela falta de documentação idônea, como dispuser o Regulamento; (redação dada pela Lei 244/99) Redação original
+~~b) onde se encontra, quando em situação irregular pela falta de documentação idônea, como dispuser o Regulamento; (redação dada pela Lei 244/99)~~ Redação original
 
-b) o do estabelecimento em que se realize cada atividade de produção, extração, industrialização ou comercialização, na hipótese de atividades integradas;
+~~b) o do estabelecimento em que se realize cada atividade de produção, extração, industrialização ou comercialização, na hipótese de atividades integradas;~~
 
 c) o do estabelecimento que transfira a propriedade ou o título que a represente, de mercadoria por ele adquirida no País e que por ele não tenha transitado; (redação dada pela Lei nº 244/99) Redação original:
 
-c) onde se encontre, quando em situação fiscal irregular, na forma disposta no Regulamento do imposto;
+~~c) onde se encontre, quando em situação fiscal irregular, na forma disposta no Regulamento do imposto;~~
 
 d) importado do exterior, o do estabelecimento onde ocorra a entrada física ou o domicílio do adquirente, quando não estabelecido; (redação dada pela Lei nº 244/99) Redação original:
 
-d) o do estabelecimento destinatário ou, na falta deste, o do domicílio do adquirente, quando importada do exterior, ainda que se trate de bens destinados a uso, consumo ou a ativo fixo do importador;
+~~d) o do estabelecimento destinatário ou, na falta deste, o do domicílio do adquirente, quando importada do exterior, ainda que se trate de bens destinados a uso, consumo ou a ativo fixo do importador;~~
 
 e) aquele onde seja realizada a licitação, no caso de arrematação de mercadoria importada do exterior e apreendida; (redação dada pela Lei nº 244/99) Redação original:
 
-e) aquele em que seja realizada a licitação, no caso de arrematação de mercadoria ou bens importados do exterior e apreendidos;
+~~e) aquele em que seja realizada a licitação, no caso de arrematação de mercadoria ou bens importados do exterior e apreendidos;~~
 
 f) o da Unidade da Federação onde estiver localizado o adquirente, inclusive consumidor final, nas operações interestaduais com energia elétrica e petróleo lubrificantes e combustíveis dele derivados, quando não destinados à industrialização ou à comercialização; (redação dada pela Lei nº 244/99) 29
 
 Redação original:
 
-f) onde seja realizado o leilão ou arrematação judicial;
+~~f) onde seja realizado o leilão ou arrematação judicial;~~
 
 g) o da Unidade da Federação de onde o ouro tenha sido extraído, quando não considerado como ativo financeiro ou instrumento cambial; (redação dada pela Lei nº 244/99) Redação original:
 
-g) o de desembarque de produto, na hipótese de captura de peixes, crustáceos e moluscos; e
+~~g) o de desembarque de produto, na hipótese de captura de peixes, crustáceos e moluscos; e~~
 
 h) o de desembarque do produto, na hipótese de captura de peixes, crustáceos e moluscos; (redação dada pela Lei nº 244/99) Redação original:
 
-h) o da extração do ouro, em relação à operação em que deixe de ser considerada ativo financeiro ou instrumento cambial.
+~~h) o da extração do ouro, em relação à operação em que deixe de ser considerada ativo financeiro ou instrumento cambial.~~
 
 i) o do estabelecimento do adquirente da mercadoria, na hipótese do inciso XIV do artigo 5º; (alínea acrescentada pela Lei nº 244/99)
 
@@ -1394,51 +1396,51 @@ j) onde seja realizado o leilão ou a arrematação na hipótese do inciso XVI d
 
 II – tratando-se de prestação de serviços de transporte: (redação dada pela Lei nº 44/99) Redação original
 
-II - tratando-se de prestação de serviço de transporte:
+~~II - tratando-se de prestação de serviço de transporte:~~
 
 a) onde tenha início a prestação; (redação dada pela Lei nº 277/00) Redação anterior
 
-a) onde tenha se iniciado a prestação; (redação dada pela Lei 244/99) Redação original
+~~a) onde tenha se iniciado a prestação; (redação dada pela Lei 244/99)~~ Redação original
 
-a) o do estabelecimento destinatário do serviço, na hipótese e para os efeitos do inciso III do artigo 5º desta Lei; e
+~~a) o do estabelecimento destinatário do serviço, na hipótese e para os efeitos do inciso III do artigo 5º desta Lei; e~~
 
 b) onde se encontre o transportador, quando em situação irregular pela falta de documentação fiscal ou quando acompanhada de documentação inidônea, como dispuser o Regulamento; (redação dada pela Lei nº 244/99) Redação original
 
-b) onde tenha início a prestação, nos demais casos.
+~~b) onde tenha início a prestação, nos demais casos.~~
 
 c) o do estabelecimento destinatário do serviço, na hipótese do inciso XIII do artigo 5º; (alínea acrescentada pela Lei nº 244/99) (revogado pela Lei nº 1.608/2021)
 
 III – tratando-se de prestação onerosa de serviço de comunicação: (redação dada pela Lei nº 244/99) Redação original
 
-III - tratando-se de prestação de serviço de comunicação:
+~~III - tratando-se de prestação de serviço de comunicação:~~
 
 a) o da prestação de serviço de radiodifusão sonora e de som e imagem, assim entendido o da geração, emissão, transmissão e retransmissão, repetição, ampliação e recepção; (redação dada pela Lei nº 244/99) Redação original
 
-a) o da prestação de serviço de radiodifusão sonora e de televisão, assim entendido o da geração, emissão, transmissão e retransmissão, repetição, ampliação e recepção;
+~~a) o da prestação de serviço de radiodifusão sonora e de televisão, assim entendido o da geração, emissão, transmissão e retransmissão, repetição, ampliação e recepção;~~
 
 b) o do estabelecimento da concessionária ou da permissionária que forneça ficha, cartão, ou assemelhados com que o serviço é pago; (redação dada pela Lei nº 244/99) Redação original
 
-b) o do estabelecimento da concessionária ou permissionária que forneça ficha, cartão ou assemelhados, necessários à prestação do serviço; BB
+~~b) o do estabelecimento da concessionária ou permissionária que forneça ficha, cartão ou assemelhados, necessários à prestação do serviço; BB~~
 
 c) o do estabelecimento destinatário do serviço, na hipótese e para os efeitos do inciso XIII do artigo 5º desta lei; (redação dada pela Lei nº 244/99) Redação original
 
-c) o do estabelecimento destinatário do serviço, neste Estado, na hipótese e para os efeitos do inciso III do artigo 5º desta Lei; e
+~~c) o do estabelecimento destinatário do serviço, neste Estado, na hipótese e para os efeitos do inciso III do artigo 5º desta Lei; e~~
 
 d) o do estabelecimento ou domicílio do tomador do serviço, quando prestado por meio de satélite; (redação dada pela Lei nº 277/00) Redação anterior
 
-d) onde seja cobrado o serviço, nos demais casos; (redação dada pela Lei nº 244/99)
+~~d) onde seja cobrado o serviço, nos demais casos; (redação dada pela Lei nº 244/99)~~
 
 30
 
 Redação original
 
-d) onde seja cobrado o serviço, nos demais casos.
+~~d) onde seja cobrado o serviço, nos demais casos.~~
 
 e) onde seja cobrado o serviço nos demais casos; (acrescentada pela Lei nº 277/00)
 
 IV – tratando-se de serviços prestados ou iniciados no exterior, o do estabelecimento ou do domicílio do destinatário; (redação dada pela Lei nº 244/99) Redação original
 
-IV - tratando-se de serviço prestado ou iniciado no exterior, o do estabelecimento encomendante.
+~~IV - tratando-se de serviço prestado ou iniciado no exterior, o do estabelecimento encomendante.~~
 
 V – o do estabelecimento do contribuinte que não comprove a saída da mercadoria com destino a outra Unidade da Federação ou para o exterior; (inciso acrescentado pela Lei nº 244/99)
 
@@ -1452,27 +1454,27 @@ b) o do estabelecimento do remetente ou onde tiver início a prestação, quando
 
 **§ 1º.** O disposto na alínea “c” do inciso I, não se aplica às mercadorias recebidas em regime de depósito de contribuinte de Unidade da Federação que não a do depositário. (redação dada pela Lei nº 244/99) Redação original
 
-**§ 1º.** Presume-se interna a operação quando o contribuinte não comprovar a saída da mercadoria do Estado de Roraima com destino a outra Unidade da Federação ou para o exterior.
+~~**§ 1º.** Presume-se interna a operação quando o contribuinte não comprovar a saída da mercadoria do Estado de Roraima com destino a outra Unidade da Federação ou para o exterior.~~
 
 **§ 2º.** Para efeito da alínea “g” do inciso I, o ouro, quando definido como ativo financeiro ou instrumento cambial, deve ter sua origem identificada. (redação dada pela Lei nº 277/00) Redação anterior
 
-**§ 2º.** Para os efeitos da alínea “c“ do inciso I, o ouro, quando definido como ativo financeiro ou instrumento cambial, deve ter sua origem identificada. (redação dada pela Lei 244/ 99) Redação original
+~~**§ 2º.** Para os efeitos da alínea “c“ do inciso I, o ouro, quando definido como ativo financeiro ou instrumento cambial, deve ter sua origem identificada. (redação dada pela Lei 244/ 99)~~ Redação original
 
-**§ 2º.** Quando a mercadoria for reme-tida para armazém geral ou para depósito fechado do próprio contribuinte, neste Estado, a posterior saída considerar-se-á ocorrida no estabelecimento do depositante, salvo se para retornar ao estabelecimento remetente.
+~~**§ 2º.** Quando a mercadoria for reme-tida para armazém geral ou para depósito fechado do próprio contribuinte, neste Estado, a posterior saída considerar-se-á ocorrida no estabelecimento do depositante, salvo se para retornar ao estabelecimento remetente.~~
 
 **§ 3º.** Quando o imóvel estiver situado em território de mais de um Município deste Estado, considera-se o contribuinte jurisdicionado no Município em que se encontrar localizada a sede da propriedade, ou na ausência desta, naquela onde se situar a maior área da propriedade. (redação dada pela Lei nº 244/99). Redação original
 
-**§ 3º** Considera-se, também, local da operação o do estabelecimento que transfira a propriedade, ou o título que a represente, de mercadoria que por ele não tenha transitado e que se ache em poder de terceiros, sendo irrelevante o local onde se encontre.
+~~**§ 3º** Considera-se, também, local da operação o do estabelecimento que transfira a propriedade, ou o título que a represente, de mercadoria que por ele não tenha transitado e que se ache em poder de terceiros, sendo irrelevante o local onde se encontre.~~
 
 **§ 4º** Na hipótese do inciso III deste artigo, tratando-se de serviços não medidos, que envolvam localidades situadas em diferentes \Unidades da Federação ou cujo preço seja cobrado por período definidos, o imposto devido será recolhido em partes iguais para as unidades da Federação onde estiverem localizados o prestador e o tomador. (restaurado o § 4º com nova redação dada pela Lei nº 277/00).
 
 **§ 4º.** (Revogado pela Lei n.º 244/99) Redação original
 
-**§ 4º.** O disposto no parágrafo anterior não se aplica às mercadorias recebidas de contribuintes de Estado diverso do depositário, mantidas em regime de depósito.
+~~**§ 4º.** O disposto no parágrafo anterior não se aplica às mercadorias recebidas de contribuintes de Estado diverso do depositário, mantidas em regime de depósito.~~
 
-**§ 5º.** (Revogado pela Lei n.º 244/99) Redação original
+~~**§ 5º.** (Revogado pela Lei n.º 244/99)~~ Redação original
 
-**§ 5º.** Quando o imóvel estiver situado em território de mais de um município deste Estado, considerase o contribuinte jurisdicionado no município em que se encontra localizada a sede da propriedade, ou, na ausência desta, naquele onde se situar a maior área da propriedade.
+~~**§ 5º.** Quando o imóvel estiver situado em território de mais de um município deste Estado, considerase o contribuinte jurisdicionado no município em que se encontra localizada a sede da propriedade, ou, na ausência desta, naquele onde se situar a maior área da propriedade.~~
 
 31
 
@@ -1500,49 +1502,49 @@ SEÇÃO III Do Valor a Recolher
 
 **Art. 43.** O valor do imposto a recolher corresponde à diferença, a maior, entre o imposto devido nas operações ou prestações tributadas e o cobrado nas operações e prestações anteriores, na forma que dispuser o Regulamento. (redação dada pela Lei nº 244/99) Redação original
 
-**Art. 43.** O imposto é não-cumulativo, compensando-se o que for devido em cada operação ou prestação com o montante cobrado nas anteriores por esta ou por outra Unidade da Federação, relativamente à mercadoria entrada ou à prestação de serviço recebida.
+~~**Art. 43.** O imposto é não-cumulativo, compensando-se o que for devido em cada operação ou prestação com o montante cobrado nas anteriores por esta ou por outra Unidade da Federação, relativamente à mercadoria entrada ou à prestação de serviço recebida.~~
 
 **Parágrafo único.** O Regulamento, por razões de ordem econômica relevante e no interesse de simplificar e melhor controlar a arrecadação, poderá estabelecer outras formas de apuração e recolhimento do imposto. (acrescentado pela Lei nº 244/99)
 
 **Art. 44.** O período de apuração do imposto é mensal e as obrigações consideram-se vencidas na data em que termina o período de apuração e são liquidadas por compensação ou mediante pagamento em dinheiro, como disposto neste artigo: (redação dada pela Lei nº 244/99) Redação original
 
-**Art. 44.** O valor do imposto a recolher corresponde à diferença, a maior, entre o imposto devido nas operações ou prestações tributadas e o cobrado nas operações e prestações anteriores, na forma que dispuser o Regulamento, podendo ser apurado:
+~~**Art. 44.** O valor do imposto a recolher corresponde à diferença, a maior, entre o imposto devido nas operações ou prestações tributadas e o cobrado nas operações e prestações anteriores, na forma que dispuser o Regulamento, podendo ser apurado:~~
 
 I – as obrigações consideram-se liquidadas por compensação até o montante dos créditos escriturados no mesmo período, mais o saldo credor do período ou períodos anteriores, se for o caso; (redação dada pela Lei nº 244/99) Redação original
 
-I - por período;
+~~I - por período;~~
 
 II – se o montante dos débitos do período superar o dos créditos, a diferença será liquidada dentro do prazo fixado pelo Regulamento; (redação dada pela Lei nº 244/99) 32
 
 Redação original
 
-II - por mercadoria ou serviço dentro de determinado período; e
+~~II - por mercadoria ou serviço dentro de determinado período; e~~
 
 III – se o montante dos créditos superar o dos débitos, a diferença será transportada para o período seguinte. (redação dada pela Lei nº 244/99) Redação original
 
-III - por mercadoria ou serviço, em função de cada operação ou prestação.
+~~III - por mercadoria ou serviço, em função de cada operação ou prestação.~~
 
 **Parágrafo único.** Para efeito de aplicação do disposto neste artigo, os débitos e créditos devem ser apurados em cada estabelecimento, compensando-se os saldos credores e devedores entre os estabelecimentos do mesmo sujeito passivo localizados no Estado. (redação dada pela Lei nº 277/00) Redação anterior
 
-**Parágrafo único.** Para efeito da aplicação deste artigo, os débitos e créditos devem ser apurados em cada estabelecimento do sujeito passivo, vedada a apuração conjunta, ressalvadas as hipóteses de inscrição única ou centralizada. (redação dada pela Lei 244/99) Redação original
+~~**Parágrafo único.** Para efeito da aplicação deste artigo, os débitos e créditos devem ser apurados em cada estabelecimento do sujeito passivo, vedada a apuração conjunta, ressalvadas as hipóteses de inscrição única ou centralizada. (redação dada pela Lei 244/99)~~ Redação original
 
-**§ 1º.** O Regulamento, por razões de ordem econômica relevantes e no interes-se de simplificar ou melhor controlar a arrecadação, poderá estabelecer outras formas de apuração e recolhimento do imposto.
+~~**§ 1º.** O Regulamento, por razões de ordem econômica relevantes e no interes-se de simplificar ou melhor controlar a arrecadação, poderá estabelecer outras formas de apuração e recolhimento do imposto.~~
 
-**§ 2º** .(revogado pela Lei nº 244/99) Redação original
+~~**§ 2º** .(revogado pela Lei nº 244/99)~~ Redação original
 
-**§ 2º.** O Estado poderá, mediante Convênio com outras Unidades da Federação, facultar a opção pelo abatimento de percentagem fixa a título de montante do imposto cobrado nas operações e prestações anteriores.
+~~**§ 2º.** O Estado poderá, mediante Convênio com outras Unidades da Federação, facultar a opção pelo abatimento de percentagem fixa a título de montante do imposto cobrado nas operações e prestações anteriores.~~
 
-**§ 3º.** (revogado pela Lei nº 244/99) Redação original
+~~**§ 3º.** (revogado pela Lei nº 244/99)~~ Redação original
 
-**§ 3º.** Na hipótese do Art. 27, fica assegurado ao Estado e ao contribuinte, conforme o caso, a Complementação ou a restituição das quantias pagas com insuficiência ou em excesso, respectivamente.
+~~**§ 3º.** Na hipótese do Art. 27, fica assegurado ao Estado e ao contribuinte, conforme o caso, a Complementação ou a restituição das quantias pagas com insuficiência ou em excesso, respectivamente.~~
 
-**§ 4º.** (revogado pela Lei nº 244/99) Redação original
+~~**§ 4º.** (revogado pela Lei nº 244/99)~~ Redação original
 
-**§ 4º.** O saldo do imposto verificado a favor do contribuinte (saldo credor), apurado em cada período ou com base em quaisquer dos critérios estabelecidos neste artigo, ou em Regulamento, será transferido para o período ou períodos seguintes, segundo a respectiva forma de apuração. (Nova redação dada ao Art. 45 pela Lei n.º 244, de 29.12.99)
+~~**§ 4º.** O saldo do imposto verificado a favor do contribuinte (saldo credor), apurado em cada período ou com base em quaisquer dos critérios estabelecidos neste artigo, ou em Regulamento, será transferido para o período ou períodos seguintes, segundo a respectiva forma de apuração.~~ (Nova redação dada ao Art. 45 pela Lei n.º 244, de 29.12.99)
 
 **Art. 45.** Em substituição ao regime de que trata o artigo anterior, poderá ser permitido na forma estabelecida no Regulamento: Redação original
 
-**Art. 45.** O direito ao crédito, para efeito de compensação com o débito do imposto, está condicionado à idoneidade da documentação relativa às operações ou prestações anteriores, e, se for o caso, à escrituração, nos prazos e condições estabelecidos no Regulamento.
+~~**Art. 45.** O direito ao crédito, para efeito de compensação com o débito do imposto, está condicionado à idoneidade da documentação relativa às operações ou prestações anteriores, e, se for o caso, à escrituração, nos prazos e condições estabelecidos no Regulamento.~~
 
 I – que o cotejo entre créditos e débitos se faça por mercadoria ou serviço dentro de determinado período;
 
@@ -1552,11 +1554,11 @@ III – que o cotejo entre débitos e créditos se faça por mercadoria ou servi
 
 **Art. 46.** Saldos credores acumulados por estabelecimento que realizem operações e prestações de que tratam o inciso II do artigo 7º e seu Parágrafo único podem ser, na proporção que estas saídas representem do total das saídas realizadas pelo estabelecimento: (redação dada pela Lei nº 244/99) Redação original
 
-**Art. 46.** Não implica crédito para compensação com o montante do imposto devido nas operações ou prestações seguintes:
+~~**Art. 46.** Não implica crédito para compensação com o montante do imposto devido nas operações ou prestações seguintes:~~
 
 I – imputados pelo contribuinte a qualquer estabelecimento seu neste Estado; (redação dada pela Lei nº 244/99) Redação original
 
-I – a operação ou prestação beneficiada por isenção ou não incidência, salvo determinação em contrário da legislação
+~~I – a operação ou prestação beneficiada por isenção ou não incidência, salvo determinação em contrário da legislação~~
 
 II – havendo saldo remanescente, transferido a outros contribuintes neste Estado, mediante emissão, 33
 
@@ -1564,11 +1566,11 @@ pela autoridade competente, de documento que reconheça o crédito, na forma que
 
 III – (Revogado pela Lei 244/99) Redação original
 
-III - a entrada de mercadorias ou produtos que, utilizados no processo industrial, não sejam nele consumidos ou não integrem o produto final na condição de elemento indispensável à sua composição; e
+~~III - a entrada de mercadorias ou produtos que, utilizados no processo industrial, não sejam nele consumidos ou não integrem o produto final na condição de elemento indispensável à sua composição; e~~
 
 IV – (Revogado pela Lei 244/99) Redação original
 
-IV - os serviços de transportes e de comunicação, salvo se utilizados pelo estabelecimento ao qual tenham sido prestados na execução de serviço da mesma natureza, na comercialização de mercadorias ou em processo de produção, extração, industrialização ou geração, inclusive de energia.
+~~IV - os serviços de transportes e de comunicação, salvo se utilizados pelo estabelecimento ao qual tenham sido prestados na execução de serviço da mesma natureza, na comercialização de mercadorias ou em processo de produção, extração, industrialização ou geração, inclusive de energia.~~
 
 **Parágrafo único.** Os saldos credores acumulados de que trata este artigo, existentes em 31 de dezembro de 1999 e ainda não compensados ou transferidos até a data de entrada em vigor desta Lei, podem ser, a requerimento do sujeito passivo, transferidos a outros contribuintes deste Estado, para compensação parcelada, mediante a emissão, pela autoridade competente, de documento que reconheça o crédito. (parágrafo acrescentado pela Lei nº 277/00)
 
@@ -1584,7 +1586,7 @@ IV - outras hipóteses estabelecidas em Regulamento.
 
 **Art. 48.** Nos demais casos de saldos credores acumulados, conforme dispuser o Regulamento, será permitido que: (redação dada pela Lei nº 244/99) Redação original
 
-**Art. 48.** Havendo mais de uma operação ou prestação no período e sendo impossível determinar a qual delas corresponde a mercadoria ou serviço, o imposto a estornar será calculado mediante a aplicação da alíquota vigente na data do estorno sobre o preço da aquisição ou prestação mais recente.
+~~**Art. 48.** Havendo mais de uma operação ou prestação no período e sendo impossível determinar a qual delas corresponde a mercadoria ou serviço, o imposto a estornar será calculado mediante a aplicação da alíquota vigente na data do estorno sobre o preço da aquisição ou prestação mais recente.~~
 
 I – sejam imputados pelo contribuinte a qualquer estabelecimento seu neste Estado;
 
@@ -1592,17 +1594,17 @@ II – sejam transferidos a outros contribuintes deste Estado, mediante ato decl
 
 **Art. 49.** É vedada a devolução do crédito para a origem ou a sua transferência para terceiros. (redação dada pela Lei nº 244/99) Redação original
 
-**Art. 49.** Não se exigirá a anulação do crédito relativamente às entradas que corresponderem às operações de que trata o inciso II do artigo 7º, bem como nas saídas para o exterior dos produtos industrializados constantes de lista definida em Lei Complementar ou em Convênio celebrado entre os Estados e o Distrito Federal.
+~~**Art. 49.** Não se exigirá a anulação do crédito relativamente às entradas que corresponderem às operações de que trata o inciso II do artigo 7º, bem como nas saídas para o exterior dos produtos industrializados constantes de lista definida em Lei Complementar ou em Convênio celebrado entre os Estados e o Distrito Federal.~~
 
-**Art. 50.** Revogado pela Lei n.º 244/99). Redação original
+~~**Art. 50.** Revogado pela Lei n.º 244/99~~). Redação original
 
-**Art. 50.** Ressalvadas as hipóteses expressamente previstas em Regulamento, é vedada a transferência de crédito de um para outro estabelecimento, ainda que do mesmo titular.
+~~**Art. 50.** Ressalvadas as hipóteses expressamente previstas em Regulamento, é vedada a transferência de crédito de um para outro estabelecimento, ainda que do mesmo titular.~~
 
 **Art. 51.** É vedada a restituição, por qualquer forma, do valor do imposto que tenha sido utilizado como crédito pelo estabelecimento destinatário, bem como do saldo de crédito existente na data de encerramento das atividades do estabelecimento.
 
 **§ 1º** Na hipótese de encerramento de atividades o saldo credor escriturado será utilizado para abatimento do débito a ser lançado, nos termos do inciso I do artigo 6º. (redação dada pela Lei nº 244/99). Redação original
 
-**§ 1º.** Na hipótese de encerramento de atividades o saldo credor escriturado será utilizado para abatimento do débito a ser lançado, nos termos do inciso I do Art. 6º e Art. 25.
+~~**§ 1º.** Na hipótese de encerramento de atividades o saldo credor escriturado será utilizado para abatimento do débito a ser lançado, nos termos do inciso I do Art. 6º e Art. 25.~~
 
 **§ 2º.** Havendo ainda, saldo credor, este será objeto de processo administrativo tendente a verificar a efetiva destinação da mercadoria e possibilidade de devolução em espécie do saldo credor, se for o caso. (Revogada pela Lei nº 710/09)
 
@@ -1610,17 +1612,17 @@ SEÇÃO IV Da Forma e dos Prazos de Pagamento 34
 
 **Art. 52.** O imposto será recolhido na forma e nos prazos estabelecidos pelo Regulamento, ficando o Chefe do Poder Executivo autorizado a alterá-los em função de categorias, grupos de mercadorias ou setores de atividade econômica, não podendo ser antes do dia 20 (vinte) do mês subsequente ao fato gerador, nem incidir correção no período, exceto nos casos de substituição tributária e antecipação do imposto. (redação dada pela Lei nº 277/00) Redação anterior
 
-**Art. 52.** O imposto será recolhido na forma e nos prazos estabelecidos pelo Regulamento, ficando o Chefe do Poder Executivo autorizado a alterá-los em função de categorias, grupos de mercadorias ou setores de atividade econômica, não podendo ser antes do dia 20 (vinte) do mês subsequente ao fato gerador, nem incidir correção no período, exceto caso de substituição tributária (redação dada pela Lei n.º 244/99) Redação original:
+~~**Art. 52.** O imposto será recolhido na forma e nos prazos estabelecidos pelo Regulamento, ficando o Chefe do Poder Executivo autorizado a alterá-los em função de categorias, grupos de mercadorias ou setores de atividade econômica, não podendo ser antes do dia 20 (vinte) do mês subsequente ao fato gerador, nem incidir correção no período, exceto caso de substituição tributária (redação dada pela Lei n.º 244/99)~~ Redação original:
 
-**Art. 52.** O imposto será recolhido na forma e nos prazos estabelecidos no Regulamento, ficando o Poder Executivo autorizado a alterá-los, quando conveniente, em função de categorias, grupos de mercadorias ou setores de atividades econômicas, não podendo ser antes do dia 20 do mês subsequente nem incidindo correção no período, exceto caso de substituição tributária.
+~~**Art. 52.** O imposto será recolhido na forma e nos prazos estabelecidos no Regulamento, ficando o Poder Executivo autorizado a alterá-los, quando conveniente, em função de categorias, grupos de mercadorias ou setores de atividades econômicas, não podendo ser antes do dia 20 do mês subsequente nem incidindo correção no período, exceto caso de substituição tributária.~~
 
-**§ 1º.** (Revogado pela Lei n.º 244/99). Redação original
+~~**§ 1º.** (Revogado pela Lei n.º 244/99).~~ Redação original
 
-**§ 1º.** A título de incentivo para instalação, ampliação e modernização, de indústria do Estado de Roraima, o Secretário de Estado da Fazenda fixará o prazo de recolhimento do ICMS das empresas a se instalar, ampliar ou modernizar, protegendo-as entre seis meses a um ano, sem correção monetária, diferenciando o prazo por tipo de incentivo, atividade e investimento, quanto maior o investimento e quanto mais interesse tiver o Estado na atividade a ser instalada, ampliada ou modernizada, tanto maior será o prazo de recolhimento do ICMS.
+~~**§ 1º.** A título de incentivo para instalação, ampliação e modernização, de indústria do Estado de Roraima, o Secretário de Estado da Fazenda fixará o prazo de recolhimento do ICMS das empresas a se instalar, ampliar ou modernizar, protegendo-as entre seis meses a um ano, sem correção monetária, diferenciando o prazo por tipo de incentivo, atividade e investimento, quanto maior o investimento e quanto mais interesse tiver o Estado na atividade a ser instalada, ampliada ou modernizada, tanto maior será o prazo de recolhimento do ICMS.~~
 
-**§ 2º** (Revogado pela Lei n.º 244/99). Redação original
+~~**§ 2º** (Revogado pela Lei n.º 244/99).~~ Redação original
 
-**§ 2º.** O benefício de que trata o parágrafo anterior, será definido em Regulamento.
+~~**§ 2º.** O benefício de que trata o parágrafo anterior, será definido em Regulamento.~~
 
 **§ 3º.** Em casos especiais e tendo em vista facilitar aos contribuintes o cumprimento das obrigações tributárias, será permitida a adoção de regime especial para o pagamento do imposto bem como para emissão de documentos e escrituração de livros previstos no Capítulo seguinte. (acrescentado pela Lei n.º 244/99).
 
@@ -1660,7 +1662,7 @@ operações ou prestações efetuadas e atender às demais exigências decorrent
 
 **Art. 58.** Os documentos, os impressos, os livros da escrita fiscal e comercial, as faturas, as duplicatas, as guias, os recibos, os programas, os arquivos magnéticos e os demais documentos que servirem de base à sua escrituração serão conservados durante o prazo de 5 (cinco) anos, nos próprios estabelecimentos, para serem exibidos à fiscalização, quando exigidos. (redação dada pela Lei nº 244/99). Redação original
 
-**Art. 58.** Os documentos, os impressos, os livros da escrita fiscal e comercial, as faturas, as duplicatas, as guias, os recibos, os programas e os demais documentos que servirem de base à sua escrituração serão conservados durante o prazo de 5 (cinco) anos nos próprios estabelecimentos, para serem exibidos à fiscalização, quando exigidos.
+~~**Art. 58.** Os documentos, os impressos, os livros da escrita fiscal e comercial, as faturas, as duplicatas, as guias, os recibos, os programas e os demais documentos que servirem de base à sua escrituração serão conservados durante o prazo de 5 (cinco) anos nos próprios estabelecimentos, para serem exibidos à fiscalização, quando exigidos.~~
 
 **§ 1º.** O prazo previsto neste artigo interrompe-se por qualquer exigência fiscal relacionada com as operações ou prestações a que se refiram os livros ou os documentos, hipótese em que deverão ser conservados até a solução definitiva do litígio respectivo, ou, se for o caso, até que ocorra a prescrição do crédito tributário decorrente das operações ou prestações questionadas.
 
@@ -1690,11 +1692,11 @@ V - exposta à venda ou armazenada para formação de estoque, ou ocultada ao fi
 
 sua destinação.
 
-**§ 2º.** Na hipótese do inciso I do parágrafo anterior, o trânsito irregular de mercadoria não se corrige com a ulterior emissão ou apresentação do documento fiscal. (redação dada pela Lei nº 277/00) Redação anterior
+**§ 2º.** Na hipótese do inciso I do parágrafo anterior, o trânsito irregular de mercadoria não se corrige com a ulterior emissão ou apresentação do documento fiscal. (redação dada pela Lei nº 277/00) ~~Redação anterior~~
 
-**§ 2º.** Na hipótese do inciso I, do § 1 o, o trânsito irregular da mercadoria não se corrige com a ulterior emissão ou apresentação do documento fiscal. (redação dada pela Lei n.º 244/99) Redação original
+~~**§ 2º.** Na hipótese do inciso I, do § 1 o, o trânsito irregular da mercadoria não se corrige com a ulterior emissão ou apresentação do documento fiscal. (redação dada pela Lei n.º 244/99) Redação original~~
 
-**§ 2º.** Na hipótese do inciso I, o trânsito irregular da mercadoria não se corrige com a ulterior emissão da documentação fiscal.
+~~**§ 2º.** Na hipótese do inciso I, o trânsito irregular da mercadoria não se corrige com a ulterior emissão da documentação fiscal.~~
 
 **§ 3º.** Havendo prova ou fundada suspeita de que o bem ou mercadoria, que objetive a comprovação da infração, se encontre em residência particular ou em outro local a que a fiscalização não tenha livre acesso, será promovida judicialmente a busca e apreensão, se o morador ou detentor, pessoalmente intimado, recusarse a fazer sua entrega, sem prejuízo das medidas necessárias para evitar sua remoção sem anuência do fisco.
 
@@ -1762,11 +1764,11 @@ b) deixar de reter o imposto nas hipóteses de substituição tributária previs
 
 c) falta de recolhimento, no todo ou em parte, do imposto de responsabilidade do contribuinte substituto que o houver retido - multa de100% (cem por cento) do valor do imposto retido e não recolhido; (alterado pela Lei nº 1.953/2024) Redação original
 
-c) falta de recolhimento, no todo ou em parte, do imposto de responsabilidade do contribuinte substituto que o houver retido - multa de 300% (trezentos por cento) do valor do imposto retido e não recolhido;
+~~c) falta de recolhimento, no todo ou em parte, do imposto de responsabilidade do contribuinte substituto que o houver retido - multa de 300% (trezentos por cento) do valor do imposto retido e não recolhido;~~
 
 d) falta de recolhimento, no todo ou em parte, quando evidenciados casos de sonegação, fraude ou conluio - multa de 100% (cem por cento) do valor do imposto; (alterado pela Lei nº 1.953/2024) Redação original
 
-d) falta de recolhimento, no todo ou em parte, quando evidenciados casos de sonegação, fraude ou conluio - multa de 300% (trezentos por cento) do valor do imposto;
+~~d) falta de recolhimento, no todo ou em parte, quando evidenciados casos de sonegação, fraude ou conluio - multa de 300% (trezentos por cento) do valor do imposto;~~
 
 e) falta de recolhimento quando, indicada zona franca como destino da mercadoria, por qualquer motivo seu ingresso não tiver sido comprovado, a mercadoria não tiver chegado ao destino certo ou tiver sido reintroduzida no mercado interno - multa de 100% (cem por cento) do valor do imposto;
 
@@ -1786,11 +1788,11 @@ c) crédito de imposto decorrente de documento fiscal falso ou adulterado - mult
 
 d) transferência de crédito nos casos não previstos na legislação, ou sem atender às exigências nela estabelecidas, ou, ainda, em montante superior aos limites permitidos - multa de 100% (cem por cento) do valor do crédito irregularmente transferido; (alterado pela Lei nº 1.953/2024) Redação original
 
-d) transferência de crédito nos casos não previstos na legislação, ou sem atender às exigências nela estabelecidas, ou, ainda, em montante superior aos limites permitidos - multa de 200% (duzentos por cento) do valor do crédito irregularmente transferido;
+~~d) transferência de crédito nos casos não previstos na legislação, ou sem atender às exigências nela estabelecidas, ou, ainda, em montante superior aos limites permitidos - multa de 200% (duzentos por cento) do valor do crédito irregularmente transferido;~~
 
 e) crédito indevido proveniente da hipótese prevista na alínea anterior -multa de 100% (cem por cento) do valor do crédito irregularmente recebido, observado o disposto na parte final da alínea “a” deste inciso; (alterado pela Lei nº 1.953/2024) Redação original
 
-e) crédito indevido proveniente da hipótese prevista na alínea anterior - multa de 200% (duzentos por cento) do valor do crédito irregularmente recebido, observado o disposto na parte final da alínea “a” deste inciso;
+~~e) crédito indevido proveniente da hipótese prevista na alínea anterior - multa de 200% (duzentos por cento) do valor do crédito irregularmente recebido, observado o disposto na parte final da alínea “a” deste inciso;~~
 
 f) aproveitamento antecipado de crédito - multa de 50% (cinquenta por cento) do valor do crédito antecipadamente aproveitado;
 
@@ -1802,11 +1804,11 @@ III - infrações relativas à documentação fiscal:
 
 a) entregar, transportar, receber, estocar, depositar ou promover a saída de mercadoria sem documento fiscal, ou com documento fiscal inidôneo; multa de 40% (quarenta por cento) do valor da operação, sem prejuízo da cobrança do imposto; (redação dada pela Lei nº 244/99). Redação original
 
-a) entregar, transportar, receber, remeter, estocar ou depositar mercadoria desacompanhada de documento fiscal, ou sendo este inidôneo, - multa de 200% (duzentos por cento) do valor do imposto;
+~~a) entregar, transportar, receber, remeter, estocar ou depositar mercadoria desacompanhada de documento fiscal, ou sendo este inidôneo, - multa de 200% (duzentos por cento) do valor do imposto;~~
 
 b) prestar ou receber serviço desacobertado de documentação fiscal, ou sendo esta inidônea - multa de 100% (cem por cento) do valor do imposto; (alterado pela Lei nº 1.953/2024) Redação original
 
-b) prestar ou receber serviço desacobertado de documentação fiscal, ou sendo esta inidônea - multa de 200% (duzentos por cento) do valor do imposto;
+~~b) prestar ou receber serviço desacobertado de documentação fiscal, ou sendo esta inidônea - multa de 200% (duzentos por cento) do valor do imposto;~~
 
 c) transportar mercadoria ou prestar serviço acompanhados de documento fiscal com prazo de validade vencido - multa de 100% (cem por cento) do valor do imposto;
 
@@ -1814,23 +1816,23 @@ d) acobertar mais de uma vez o trânsito de mercadoria ou serviços com o mesmo 
 
 Redação original
 
-d) acobertar mais de uma vez o trânsito de mercadoria ou serviços com o mesmo documento fiscal multa equivalente a 200% (duzentos por cento) do valor do imposto;
+~~d) acobertar mais de uma vez o trânsito de mercadoria ou serviços com o mesmo documento fiscal multa equivalente a 200% (duzentos por cento) do valor do imposto;~~
 
 e) emitir documento fiscal consignando importância diversa do valor da operação ou prestação ou valores diferentes nas respectivas vias - multa de100% (cem por cento) do imposto devido sobre a diferença apurada; (alterado pela Lei nº 1.953/2024) Redação original
 
-e) emitir documento fiscal consignando importância diversa do valor da operação ou prestação ou valores diferentes nas respectivas vias - multa de 200% (duzentos por cento) do imposto devido sobre a diferença apurada;
+~~e) emitir documento fiscal consignando importância diversa do valor da operação ou prestação ou valores diferentes nas respectivas vias - multa de 200% (duzentos por cento) do imposto devido sobre a diferença apurada;~~
 
 f) adulterar, falsificar ou rasurar documento fiscal com o propósito de obter, para si ou para outrem, redução ou não pagamento do imposto -multa de 100% (cem por cento) do valor do imposto; (alterado pela Lei nº 1.953/2024) Redação original
 
-f) adulterar, falsificar ou rasurar documento fiscal com o propósito de obter, para si ou para outrem, redução ou não pagamento do imposto - multa de 300% (trezentos por cento) do valor do imposto;
+~~f) adulterar, falsificar ou rasurar documento fiscal com o propósito de obter, para si ou para outrem, redução ou não pagamento do imposto - multa de 300% (trezentos por cento) do valor do imposto;~~
 
 g) efetuar entrega ou remessa de mercadoria depositada por terceiros a pessoa ou estabelecimento diverso do depositante, quando este não tenha emitido o documento fiscal correspondente - multa de 100% (cem por cento) do valor do imposto, aplicável ao depositário; (alterado pela Lei nº 1.953/2024) Redação original
 
-g) efetuar entrega ou remessa de mercadoria depositada por terceiros a pessoa ou estabelecimento diverso do depositante, quando este não tenha emitido o documento fiscal correspondente - multa de 200% (duzentos por cento) do valor do imposto, aplicável ao depositário;
+~~g) efetuar entrega ou remessa de mercadoria depositada por terceiros a pessoa ou estabelecimento diverso do depositante, quando este não tenha emitido o documento fiscal correspondente - multa de 200% (duzentos por cento) do valor do imposto, aplicável ao depositário;~~
 
 h) emitir documentação fiscal com numeração e seriação em duplicidade, com o propósito de obter, para si ou para terceiros, redução ou não pagamento do imposto - multa de 100% (cem por cento) do valor do imposto; (alterado pela Lei nº 1.953/2024) Redação original
 
-h) emitir documentação fiscal com numeração e seriação em duplicidade, com o propósito de obter, para si ou para terceiros, redução ou não pagamento do imposto - multa de 300% (trezentos por cento) do valor do imposto;
+~~h) emitir documentação fiscal com numeração e seriação em duplicidade, com o propósito de obter, para si ou para terceiros, redução ou não pagamento do imposto - multa de 300% (trezentos por cento) do valor do imposto;~~
 
 i) entregar mercadoria ou prestar serviço a destinatário diverso do indicado no documento fiscal multa equivalente a 20% (vinte por cento) do valor da operação ou prestação;
 
@@ -1838,7 +1840,7 @@ j) emitir documento fiscal para contribuinte não identificado - multa equivalen
 
 l) emitir documento fiscal com preço da mercadoria ou do serviço deliberadamente inferior ao que alcançaria, na mesma época, mercadoria ou serviço similar, no mercado do domicílio do emitente, sem motivo devidamente justificado - multa de 100% (cem por cento) do valor do imposto devido, calculado sobre a diferença entre o preço corrente de mercado e o consignado no documento fiscal; (alterado pela Lei nº 1.953/2024) Redação original
 
-l) emitir documento fiscal com preço da mercadoria ou do serviço deliberadamente inferior ao que alcançaria, na mesma época, mercadoria ou serviço similar, no mercado do domicílio do emitente, sem motivo devidamente justificado - multa de 200% (duzentos por cento) do valor do imposto devido, calculado sobre a diferença entre o preço corrente de mercado e o consignado no documento fiscal; e
+~~l) emitir documento fiscal com preço da mercadoria ou do serviço deliberadamente inferior ao que alcançaria, na mesma época, mercadoria ou serviço similar, no mercado do domicílio do emitente, sem motivo devidamente justificado - multa de 200% (duzentos por cento) do valor do imposto devido, calculado sobre a diferença entre o preço corrente de mercado e o consignado no documento fiscal; e~~
 
 m) emitir documento fiscal com destaque do imposto em operação ou prestação isenta ou não tributada - multa equivalente a 10% (dez por cento) da UFERR, por documento, salvo se o valor do imposto destacado tiver sido pago ou debitado pelo emitente.
 
@@ -1862,7 +1864,7 @@ g) fornecer ou possuir documento fiscal falso ou que tenha sido confeccionado po
 
 h) quando as empresas de transportes omitirem no manifesto de carga quaisquer mercadorias, bens, valores ou serviços por elas conduzidos – multa equivalente a 5% (cinco por cento) da UFERR, por documento omitido; (redação dada pela Lei nº 726/09) redação original
 
-h) quando as empresas de transportes omitirem no manifesto de carga qualquer mercadoria, bens, valores ou serviços, por estas conduzidos - multa equivalente a 5 (cinco) UFERR s por mercadoria ou serviço;
+~~h) quando as empresas de transportes omitirem no manifesto de carga qualquer mercadoria, bens, valores ou serviços, por estas conduzidos - multa equivalente a 5 (cinco) UFERR s por mercadoria ou serviço;~~
 
 i) emitir documento fiscal consignando declaração falsa quanto ao estabelecimento de origem ou de destino da mercadoria ou do serviço com o propósito de obter vantagens para si ou para terceiros - multa de 5% (cinco por cento) da UFERR, por documento; e
 
@@ -1874,7 +1876,7 @@ a) atraso de escrituração dos livros fiscais - multa de 1 (uma) UFERR, por per
 
 b) adulterar, rasurar ou falsificar livros fiscais, com o propósito de obter, para si ou para terceiros, redução ou não pagamento do imposto - multa de100% (cem por cento) do valor do imposto; (alterado pela Lei nº 1.953/2024) Redação original
 
-b) adulterar, rasurar ou falsificar livros fiscais, com o propósito de obter, para si ou para terceiros, redução ou não pagamento do imposto - multa de 300% (trezentos por cento) do valor do imposto;
+~~b) adulterar, rasurar ou falsificar livros fiscais, com o propósito de obter, para si ou para terceiros, redução ou não pagamento do imposto - multa de 300% (trezentos por cento) do valor do imposto;~~
 
 c) deixar de escriturar o livro Registro de Inventário - multa de 20 (vinte) UFERR s, por período;
 
@@ -1946,19 +1948,19 @@ g) 100 (cem) UFERR’s, ao desenvolvedor do Programa Aplicativo Fiscal - PAF par
 
 h) 100 (cem) UFERR’s, ao credenciado que: (inciso acrescentado pela Lei nº 710/09) 1 - fornecer, a qualquer título, ECF-IF, ECF-MR ou ECF-PDV, ou outro equipamento que cumpra função análoga, de uso fiscal, com teclas, funções ou aplicativos vedados pela legislação, inclusive interligação a computador ou a outro periférico, em desacordo com a legislação pertinente; 2 - promover ou patrocinar o bloqueio ou alteração de função de ECFIF, ECF-MR ou ECF-PDV, inclusive com o emprego de “software”, cuja utilização esteja vedada pela legislação; 3 - remover o credenciado ou seu preposto, dispositivo assegurador da inviolabilidade de ECF-IF, ECF-MR ou ECF-PDV, sem autorização do fisco. Redação original
 
-VIII - infrações relativas ao uso de Máquina Registradora e Terminal Ponto de Venda - PDV:
+~~VIII - infrações relativas ao uso de Máquina Registradora e Terminal Ponto de Venda - PDV:~~
 
-a) usar máquina registradora ou Terminal Ponto de Venda - PDV, para fins fiscais, sem prévia autorização do fisco - multa de 10 (dez) UFERR s, por equipamento não autorizado, sem prejuízo do pagamento do imposto referente aos valores acumulados no totalizador;
+~~a) usar máquina registradora ou Terminal Ponto de Venda - PDV, para fins fiscais, sem prévia autorização do fisco - multa de 10 (dez) UFERR s, por equipamento não autorizado, sem prejuízo do pagamento do imposto referente aos valores acumulados no totalizador;~~
 
-b) utilizar, para fins fiscais, máquina registradora ou PDV sem o lacre obrigatório ou com o lacre violado ou irregular - multa de 10 (dez) UFERR’s, por equipa-mento;
+~~b) utilizar, para fins fiscais, máquina registradora ou PDV sem o lacre obrigatório ou com o lacre violado ou irregular - multa de 10 (dez) UFERR’s, por equipa-mento;~~
 
-c) intervenção em máquina registradora ou em PDV por pessoas físicas ou jurídicas não credenciadas pelo fabricante ou não autorizadas pelo fisco, como previsto na legislação - multa de 10 (dez) UFERR s, aplicável tanto ao usuário como ao interventor;
+~~c) intervenção em máquina registradora ou em PDV por pessoas físicas ou jurídicas não credenciadas pelo fabricante ou não autorizadas pelo fisco, como previsto na legislação - multa de 10 (dez) UFERR s, aplicável tanto ao usuário como ao interventor;~~
 
-d) remessa de máquina registradora ou de PDV para conserto, manutenção ou redução de totalizador sem prévia autorização do fisco ou, ainda, a permanência desses equipamentos fora do estabelecimento, em poder de pessoas ou empresas não habilitadas, ou que estejam em desacordo com os requisitos exigidos pela legislação - multa de 10 (dez) UFERR s, aplicável tanto ao usuário quanto às pessoas ou empresas não habilitadas;
+~~d) remessa de máquina registradora ou de PDV para conserto, manutenção ou redução de totalizador sem prévia autorização do fisco ou, ainda, a permanência desses equipamentos fora do estabelecimento, em poder de pessoas ou empresas não habilitadas, ou que estejam em desacordo com os requisitos exigidos pela legislação - multa de 10 (dez) UFERR s, aplicável tanto ao usuário quanto às pessoas ou empresas não habilitadas;~~
 
-e) emitir cupom por máquina registradora de fins não fiscais - multa de 10 (dez) UFERR s; e
+~~e) emitir cupom por máquina registradora de fins não fiscais - multa de 10 (dez) UFERR s; e~~
 
-f) utilizar, para fins fiscais, máquina registradora ou PDV em desacordo com as normas regulamentares - multa de 10 (dez) UFERR’s, por equipamento.
+~~f) utilizar, para fins fiscais, máquina registradora ou PDV em desacordo com as normas regulamentares - multa de 10 (dez) UFERR’s, por equipamento.~~
 
 IX - infração por embargo à fiscalização:
 
@@ -2034,13 +2036,13 @@ II - substituídas por 5% (cinco por cento) do valor da operação ou prestaçã
 
 **§ 3º.** (Revogado pela Lei n.º 244/99). Redação original
 
-**§ 3º.** As penalidades previstas neste artigo, quando aplicadas pela primeira vez ao contribuinte ou responsável, serão deduzida em 30% (trinta por cento) cumulativamente com as reduções previstas no
+~~**§ 3º.** As penalidades previstas neste artigo, quando aplicadas pela primeira vez ao contribuinte ou responsável, serão deduzida em 30% (trinta por cento) cumulativamente com as reduções previstas no~~
 
-**Art. 174** desta Lei.
+~~**Art. 174** desta Lei.~~
 
 **§ 4º.** (Revogado pela Lei n.º 244/99) Redação original
 
-**§ 4º.** O disposto no § 3º, não se aplica às penalidades previstas na alínea “c” do inciso II e alínea “f” do inciso III deste artigo.
+~~**§ 4º.** O disposto no § 3º, não se aplica às penalidades previstas na alínea “c” do inciso II e alínea “f” do inciso III deste artigo.~~
 
 **Art. 69-A.** Em nenhuma hipótese, a penalidade aplicada poderá superar o valor do imposto devido ou não recolhido. (acrescentado pela Lei nº 1.953/2024)
 
@@ -2262,7 +2264,7 @@ IV - os que não cumprirem as obrigações impostas pelo artigo 91.
 
 **Art. 87.** Será aplicada a multa de 0,5% (meio por cento) sobre o valor do imposto “causa mortis” quando o inventário ou arrolamento não for aberto até 60 (sessenta) dias após o óbito. (redação dada pela Lei nº 964/14) Redação anterior
 
-**Art. 87.** Será aplicada a multa de 10% (dez por cento) sobre o valor do imposto “causa mortis” quando o inventário ou arrolamento não for aberto até 30 (trinta) dias após o óbito.
+~~**Art. 87.** Será aplicada a multa de 10% (dez por cento) sobre o valor do imposto “causa mortis” quando o inventário ou arrolamento não for aberto até 30 (trinta) dias após o óbito.~~
 
 **Art. 88.** Nas apresentações espontâneas para recolhimento do imposto, fora do prazo legal e antes de qualquer manifestação oficial, o contribuinte ou responsável ficará sujeito apenas aos acréscimos moratórios, sem prejuízo da atualização monetária do débito. 50
 
@@ -2330,21 +2332,21 @@ a) encerre a imunidade ou a isenção anteriormente concedida ao proprietário o
 
 b) ocorra a transmissão da propriedade ou da posse de veículo de pessoa imune ou isenta para pessoa que não goze do benefício da imunidade ou da isenção. (redação dada pela Lei nº 244/99) Redação original:
 
-**§ 1º.** Nos casos de transferência de propriedade, o documento de arrecadação, devidamente homologado pela repartição fazendária, será entregue ao novo proprietário para efeito de registro junto ao Departamento de Trânsito deste Estado.
+~~**§ 1º.** Nos casos de transferência de propriedade, o documento de arrecadação, devidamente homologado pela repartição fazendária, será entregue ao novo proprietário para efeito de registro junto ao Departamento de Trânsito deste Estado.~~
 
 **§ 2º** Para efeito do disposto no inciso I, quando o veículo for adquirido em outra Unidade da Federação, cujo emplacamento deva realizar-se neste Estado, considera-se ocorrido o fato gerador na data da primeira entrada do veículo no território roraimense, comprovada através de chancela da repartição fazendária no documento fiscal de origem. (redação dada pela Lei nº 244/99) Redação original
 
-**§ 2º.** Não será exigido novo pagamento do imposto nos casos de transferência de propriedade de veículos registrados e licenciados em outra Unidade da Federação, desde que o interessado apresente prova documental de que o imposto foi integralmente pago na Unidade Federada de origem.
+~~**§ 2º.** Não será exigido novo pagamento do imposto nos casos de transferência de propriedade de veículos registrados e licenciados em outra Unidade da Federação, desde que o interessado apresente prova documental de que o imposto foi integralmente pago na Unidade Federada de origem.~~
 
 **§ 3º** Nos casos de transferência de propriedade, o documento de arrecadação, devidamente homologado pela repartição fazendária, será entregue ao novo proprietário para efeito de registro junto ao Departamento de Trânsito do Estado, e não será exigido novo pagamento do imposto, mesmo que efetivado em outra Unidade da Federação. (redação dada pela Lei nº 244/99) Redação original
 
-**§ 3º.** Para efeito do parágrafo anterior, será considerado o prazo de validade do imposto recolhido anteriormente.
+~~**§ 3º.** Para efeito do parágrafo anterior, será considerado o prazo de validade do imposto recolhido anteriormente.~~
 
 **§ 4º** O imposto previsto no caput deste artigo, quando relativo a veículo usado, poderá ser pago em até l0 (dez) parcelas mensais e consecutivas, nos termos previstos no Regulamento. (redação dada pela Lei nº 1.965, 15/04/2024) Redação anterior
 
-**§ 4º** O imposto previsto no “caput” deste artigo, quando relativo a veículo usado, poderá ser pago em até 3 (três) parcelas mensais e consecutivas, nos termos previstos no Regulamento. (redação dada pela Lei nº 244/99) Redação original
+~~**§ 4º** O imposto previsto no “caput” deste artigo, quando relativo a veículo usado, poderá ser pago em até 3 (três) parcelas mensais e consecutivas, nos termos previstos no Regulamento. (redação dada pela Lei nº 244/99)~~ Redação original
 
-**§ 4º.** O imposto previsto no “caput” deste artigo, poderá ser quitado integral ou parceladamente em até 3 (três) vezes, corrigidos pela UFIR.
+~~**§ 4º.** O imposto previsto no “caput” deste artigo, poderá ser quitado integral ou parceladamente em até 3 (três) vezes, corrigidos pela UFIR.~~
 
 CAPÍTULO II NÃO-INCIDÊNCIA
 
@@ -2362,7 +2364,7 @@ IV – das instituições religiosas de qualquer culto. (inciso acrescentado pel
 
 **§ 2º** Nos casos dos incisos II a IV do “caput“ deste artigo, a não incidência será declarada através de ato administrativo expedido pelo Diretor do Departamento da Receita da Secretaria de Estado da Fazenda mediante requerimento do interessado, e valerá para os exercícios seguintes, desde que o beneficiado observe os seguintes requisitos: (redação dada pela Lei nº 244/99). Redação original
 
-**§ 2º.** Nos casos dos incisos II e III deste artigo, a não incidência será declarada através de ato administrativo expedido pelo Diretor do Departamento da Receita da Secretaria da Fazenda, mediante requerimento do interessado, e valerá para os exercícios seguintes, desde que o beneficiado cumpra os requisitos legais.
+~~**§ 2º.** Nos casos dos incisos II e III deste artigo, a não incidência será declarada através de ato administrativo expedido pelo Diretor do Departamento da Receita da Secretaria da Fazenda, mediante requerimento do interessado, e valerá para os exercícios seguintes, desde que o beneficiado cumpra os requisitos legais.~~
 
 52
 
@@ -2384,7 +2386,7 @@ b) a não incidência seja requerida pelo interessado, acompanhada dos documento
 
 II - veículo apreendido pelo Poder Público, no período compreendido entre a data da apreensão e a data da devolução ou arrematação, exceto nos casos de apreensão por infração à legislação brasileira de trânsito. (redação dada pela Lei nº 710/09). Redação anterior
 
-II – veículo apreendido, quando adquirido em leilão promovido pelo Poder Público, no período compreendido entre a data da sua apreensão e a data da arrematação;
+~~II – veículo apreendido, quando adquirido em leilão promovido pelo Poder Público, no período compreendido entre a data da sua apreensão e a data da arrematação;~~
 
 III – embarcações de pequeno porte, desde que seu proprietário seja pescador profissional e a utilize em sua atividade pesqueira. (parágrafo acrescentado pela Lei nº 244/99)
 
@@ -2414,7 +2416,7 @@ II - as ambulâncias de entidades sem fins lucrativos;
 
 III – veículos de propriedade do representante legal ou de pessoas portadoras de deficiências físicas, visual, mental severa ou profunda, ou autistas, adaptados ou não, para possibilitar sua utilização pelo deficiente, limitado a um veículo por proprietário. (NR) (redação dada pela Lei nº 497/05) Redação original
 
-III - triciclos motorizados de uso exclusivo dos paraplégicos;
+~~III - triciclos motorizados de uso exclusivo dos paraplégicos;~~
 
 IV - os veículos devidamente equipados para o serviço de extinção de incêndios;
 
@@ -2422,13 +2424,13 @@ V - os veículos pertencentes ao patrimônio de repartições consulares e dos o
 
 VI – táxis.(redação dada pela Lei n.º 244/99). Redação original
 
-VI - táxis e ônibus urbanos; e
+~~VI - táxis e ônibus urbanos; e~~
 
 53
 
-VII – Revogado pela Lei n.º 244/99). Redação original
+~~VII – Revogado pela Lei n.º 244/99~~). Redação original
 
-VII - utilitários de propriedade das instituições filantrópicas.
+~~VII - utilitários de propriedade das instituições filantrópicas.~~
 
 VIII - as motocicletas, motonetas e ciclomotores com potência de até 160 cilindradas. (acrescentado pela Lei Complementar nº 278/19) (ver ADI 6303)
 
@@ -2440,13 +2442,13 @@ IX - os automóveis e motocicletas movidos a motor elétrico, inclusive os denom
 
 **§ 3º** Para efeito de reconhecimento da isenção mencionada no inciso III deste artigo, o interessado deverá apresentar laudo de perícia medica ou de avaliação, emitida por clinica credenciada pelo DETRAN ou por unidade de saúde cadastrada no SUS, que ateste sua deficiência física ou mental. (§ 3º acrescentado pela Lei nº 497/05 e alterado pela Lei n.º 542, de 28 de abril de 2006) Redação original
 
-**§ 3º** Para efeito de reconhecimento da deficiência física mencionada no inciso III deste artigo, o interessado deverá apresentar laudo de perícia medica ou de avaliação, emitida por clinica credenciada pelo DETRAN ou por unidade de saúde cadastrada no SUS, que ateste sua incapacidade para dirigir veículos. (AC)
+~~**§ 3º** Para efeito de reconhecimento da deficiência física mencionada no inciso III deste artigo, o interessado deverá apresentar laudo de perícia medica ou de avaliação, emitida por clinica credenciada pelo DETRAN ou por unidade de saúde cadastrada no SUS, que ateste sua incapacidade para dirigir veículos. (AC)~~
 
 **§ 4º** A condição de pessoa portadora de deficiência mental severa ou profunda, bem como, de autista será atestada conforme critérios e requisitos definidos pelo Poder Executivo. (§4º acrescentado pela Lei nº 497/05)
 
 **§5º** O direito à aquisição do veículo com benefício da isenção por portador de deficiência física, só poderá ser exercida apenas 01 (uma) vez a cada 02 (dois) anos. (redação dada pela Lei nº 710/09) Redação anterior
 
-**§ 5º** O direito à aquisição do veículo com benefício da isenção de que trata esta Lei poderá ser exercido apenas uma vez a cada 05 (cinco) anos. (§5º acrescentado pela Lei nº 497/05)
+~~**§ 5º** O direito à aquisição do veículo com benefício da isenção de que trata esta Lei poderá ser exercido apenas uma vez a cada 05 (cinco) anos. (§5º acrescentado pela Lei nº 497/05)~~
 
 **§ 6º** No ato da apresentação dos documentos para fruição da isenção, os portadores de deficiência física, mental severa ou profunda ou os autistas deverão apresentar, por intermédio de representante legal, requerimento anexando o atestado ou laudo pericial fornecido nos termos do § 4º, no qual deverá ser indicado o ato de credenciamento junto ao DETRAN ou ao SUS. (§6º acrescentado pela Lei n.º 497/05)
 
@@ -2574,77 +2576,77 @@ VII - nos cartórios.
 
 **Art. 110.** O disposto nesta Lei não dispensa o contribuinte das obrigações dispostas nas normas legais e administrativas que regulam o registro, o licenciamento e o tráfego de veículos automotores terrestres, aeroviários e hidroviários em geral. 56
 
-(Revogado pela Lei n.º 244/99) Redação original: TÍTULO VI DO ADICIONAL DO IMPOSTO SOBRE A RENDA E PROVENTOS DE QUALQUER NATUREZA - AIR
+(Revogado pela Lei n.º 244/99) ~~Redação original: TÍTULO VI DO ADICIONAL DO IMPOSTO SOBRE A RENDA E PROVENTOS DE QUALQUER NATUREZA - AIR~~
 
-CAPÍTULO I DA INCIDÊNCIA
+~~CAPÍTULO I DA INCIDÊNCIA~~
 
-**Art. 111.** O Adicional do Imposto sobre a Renda e Proventos de Qualquer Natureza - AIR, previsto no inciso II do artigo 155, da Constituição Federal, incide sobre lucros, ganhos e rendimentos de capital, percebidos por pessoas físicas ou jurídicas domiciliadas no Estado de Roraima.
+~~**Art. 111.** O Adicional do Imposto sobre a Renda e Proventos de Qualquer Natureza - AIR, previsto no inciso II do artigo 155, da Constituição Federal, incide sobre lucros, ganhos e rendimentos de capital, percebidos por pessoas físicas ou jurídicas domiciliadas no Estado de Roraima.~~
 
-**Art. 112.** O fato gerador do AIR é o pagamento, à União, do Imposto sobre a Renda e Proventos de Qualquer Natureza, incidente sobre lucros, ganhos e rendimentos de capital.
+~~**Art. 112.** O fato gerador do AIR é o pagamento, à União, do Imposto sobre a Renda e Proventos de Qualquer Natureza, incidente sobre lucros, ganhos e rendimentos de capital.~~
 
-CAPÍTULO II DA BASE DE CÁLCULO E DA ALÍQUOTA
+~~CAPÍTULO II DA BASE DE CÁLCULO E DA ALÍQUOTA~~
 
-**Art. 113.** O AIR tem por base de cálculo o valor do Imposto sobre Renda e Proventos de Qualquer Natureza devido à União, e será calculado mediante a aplicação da alíquota de 3% (três por cento).
+~~**Art. 113.** O AIR tem por base de cálculo o valor do Imposto sobre Renda e Proventos de Qualquer Natureza devido à União, e será calculado mediante a aplicação da alíquota de 3% (três por cento).~~
 
-CAPÍTULO III DO SUJEITO PASSIVO
+~~CAPÍTULO III DO SUJEITO PASSIVO~~
 
-SEÇÃO I Do Contribuinte
+~~SEÇÃO I Do Contribuinte~~
 
-**Art. 114.** Contribuinte do AIR é a pessoa, física ou jurídica, domiciliada no Estado de Roraima, que paga à União o Imposto sobre a Renda e Proventos de Qualquer Natureza incidente sobre lucros, ganhos e rendimentos de capital.
+~~**Art. 114.** Contribuinte do AIR é a pessoa, física ou jurídica, domiciliada no Estado de Roraima, que paga à União o Imposto sobre a Renda e Proventos de Qualquer Natureza incidente sobre lucros, ganhos e rendimentos de capital.~~
 
-**Parágrafo único.** Para efeito do AIR, equipara-se à pessoa física ou jurídica:
+~~**Parágrafo único.** Para efeito do AIR, equipara-se à pessoa física ou jurídica:~~
 
-I - o espólio;
+~~I - o espólio;~~
 
-II - a massa falida;
+~~II - a massa falida;~~
 
-III - o condomínio;
+~~III - o condomínio;~~
 
-IV - as cooperativas;
+~~IV - as cooperativas;~~
 
-V - as firmas individuais;
+~~V - as firmas individuais;~~
 
-VI - as entidades educacionais, sociais ou esportivas, ou similares, com finalidade lucrativa; e
+~~VI - as entidades educacionais, sociais ou esportivas, ou similares, com finalidade lucrativa; e~~
 
-VII - toda e qualquer pessoa física ou jurídica considerada contribuinte, pela legislação federal, do Imposto de Renda.
+~~VII - toda e qualquer pessoa física ou jurídica considerada contribuinte, pela legislação federal, do Imposto de Renda.~~
 
-SEÇÃO II Do Responsável
+~~SEÇÃO II Do Responsável~~
 
-**Art. 115.** São solidariamente responsáveis pelo pagamento do AIR devido pelo contribuinte:
+~~**Art. 115.** São solidariamente responsáveis pelo pagamento do AIR devido pelo contribuinte:~~
 
-I - as fontes pagadoras do imposto sobre a renda e proventos de qualquer natureza; e
+~~I - as fontes pagadoras do imposto sobre a renda e proventos de qualquer natureza; e~~
 
-II - toda e qualquer pessoa física ou jurídica obrigada à retenção do imposto sobre a Renda, de competência da União.
+~~II - toda e qualquer pessoa física ou jurídica obrigada à retenção do imposto sobre a Renda, de competência da União.~~
 
-**§ 1º.** As fontes pagadoras de que trata este artigo serão obrigadas a recolher o AIR juntamente com o imposto de competência da União, incidente sobre os lucros, ganhos e rendimentos de capital.
+~~**§ 1º.** As fontes pagadoras de que trata este artigo serão obrigadas a recolher o AIR juntamente com o imposto de competência da União, incidente sobre os lucros, ganhos e rendimentos de capital.~~
 
-**§ 2º.** A fonte pagadora é obrigada ao recolhimento do AIR, ainda que não o tenha retido.
+~~**§ 2º.** A fonte pagadora é obrigada ao recolhimento do AIR, ainda que não o tenha retido.~~
 
-CAPÍTULO IV DO PAGAMENTO DO AIR
+~~CAPÍTULO IV DO PAGAMENTO DO AIR~~
 
-**Art. 116.** O AIR será recolhido toda vez que o Imposto de Renda, incidente sobre os lucros, ganhos ou rendimentos de capital, for pago à União, seja sob a forma de antecipação, duodécimo ou cota, ou na data do recolhimento do imposto retido na fonte.
+~~**Art. 116.** O AIR será recolhido toda vez que o Imposto de Renda, incidente sobre os lucros, ganhos ou rendimentos de capital, for pago à União, seja sob a forma de antecipação, duodécimo ou cota, ou na data do recolhimento do imposto retido na fonte.~~
 
-**Art. 117.** O AIR será lançado por homologação, cabendo ao sujeito passivo, na forma que dispuser o Regulamento, antecipar o pagamento sem prévio exame da autoridade.
+~~**Art. 117.** O AIR será lançado por homologação, cabendo ao sujeito passivo, na forma que dispuser o Regulamento, antecipar o pagamento sem prévio exame da autoridade.~~
 
-**Art. 118.** O Adicional será recolhido nos mesmos prazos fixados pela União para o pagamento do imposto sobre a renda e proventos de qualquer natureza.
+~~**Art. 118.** O Adicional será recolhido nos mesmos prazos fixados pela União para o pagamento do imposto sobre a renda e proventos de qualquer natureza.~~
 
-**Art. 119.** O Regulamento disporá sobre o local e a forma de recolhimento, bem como sobre as demais obrigações tributárias acessórias.
+~~**Art. 119.** O Regulamento disporá sobre o local e a forma de recolhimento, bem como sobre as demais obrigações tributárias acessórias.~~
 
-**Parágrafo único.** Na falta de disposição regulamentar, aplicar-se-á, em caráter supletivo ou complementar, a legislação do Imposto de Renda.
+~~**Parágrafo único.** Na falta de disposição regulamentar, aplicar-se-á, em caráter supletivo ou complementar, a legislação do Imposto de Renda.~~
 
-CAPÍTULO V DAS PENALIDADES
+~~CAPÍTULO V DAS PENALIDADES~~
 
-**Art. 120.** O não pagamento do AIR, dentro do prazo legal, sujeitará o contribuinte ou responsável às seguintes multas:
+~~**Art. 120.** O não pagamento do AIR, dentro do prazo legal, sujeitará o contribuinte ou responsável às seguintes multas:~~
 
-I - 50% (cinquenta por cento) do valor do AIR, devidamente corrigido, quando apurado em processo fiscal administrativo; e
+~~I - 50% (cinquenta por cento) do valor do AIR, devidamente corrigido, quando apurado em processo fiscal administrativo; e~~
 
-II - 100% (cem por cento) do valor do AIR, devidamente corrigido, nos casos de sonegação, fraude ou conluio.
+~~II - 100% (cem por cento) do valor do AIR, devidamente corrigido, nos casos de sonegação, fraude ou conluio.~~
 
-CAPÍTULO VI DAS DISPOSIÇÕES ESPECIAIS
+~~CAPÍTULO VI DAS DISPOSIÇÕES ESPECIAIS~~
 
-**Art. 121.** Para fins de fiscalização e arrecadação do AIR, serão aplicadas, no que couber, as regras procedimentais da legislação do ICMS pertinentes à matéria.
+~~**Art. 121.** Para fins de fiscalização e arrecadação do AIR, serão aplicadas, no que couber, as regras procedimentais da legislação do ICMS pertinentes à matéria.~~
 
-**Art. 122.** Fica o Poder Executivo autorizado a celebrar Convênios com a União, de forma isolada ou em conjunto com outras Unidades da Federação, com vistas à arrecadação e à fiscalização do AIR.
+~~**Art. 122.** Fica o Poder Executivo autorizado a celebrar Convênios com a União, de forma isolada ou em conjunto com outras Unidades da Federação, com vistas à arrecadação e à fiscalização do AIR.~~
 
 57
 
@@ -2756,11 +2758,11 @@ CAPÍTULO V DO CÁLCULO E DA COBRANÇA
 
 **Art. 134.** As taxas serão calculadas tomando-se por base o valor da Unidade Fiscal de Referência – UFIR, vigente na data da ocorrência do fato gerador, ou outro indexador que venha a substituí-la, considerando os coeficientes constantes das tabelas de lançamento e cobrança baixadas conforme o caso. (redação dada pela Lei 277/00) Redação original
 
-**Art. 134.** As taxas serão calculadas tomando-se por base o valor da Unidade Fiscal do Estado de Roraima - UFERR, vigente na data da ocorrência do fato gerador, considerados os coeficientes constantes das tabelas de lançamento e cobrança baixadas, conforme o caso:
+~~**Art. 134.** As taxas serão calculadas tomando-se por base o valor da Unidade Fiscal do Estado de Roraima - UFERR, vigente na data da ocorrência do fato gerador, considerados os coeficientes constantes das tabelas de lançamento e cobrança baixadas, conforme o caso:~~
 
 I – nos termos dos Anexos desta Lei, quanto ás taxas a se referem os artigos 126, 128 e 129; (redação dada pela Lei nº 277/00) Redação original
 
-I - pelo Poder Executivo, quanto às taxas a que se referem os artigos 126, 128 e 129;
+~~I - pelo Poder Executivo, quanto às taxas a que se referem os artigos 126, 128 e 129;~~
 
 II - pelo Poder Judiciário, quanto à taxa a que se refere o artigo 127; e
 
@@ -2954,7 +2956,7 @@ I – amigável, através da Secretaria de Estado da Fazenda;
 
 II – judicial, através do órgão jurídico próprio do Governo do Estado de Roraima. (redação dada pela Lei nº 244/99). Redação original
 
-**Art. 154.** A dívida ativa será cobrada, por procedimento amigável ou judicial, através do órgão jurídico próprio do Governo do Estado de Roraima.
+~~**Art. 154.** A dívida ativa será cobrada, por procedimento amigável ou judicial, através do órgão jurídico próprio do Governo do Estado de Roraima.~~
 
 CAPÍTULO III DA CERTIDÃO NEGATIVA
 
@@ -2964,15 +2966,15 @@ CAPÍTULO III DA CERTIDÃO NEGATIVA
 
 **§ 2º.** A certidão de que trata este artigo terá o prazo de 90 (noventa) dias, improrrogável e deverá ser fornecida em uma única via original, vedado sua reprodução. (redação dada pela Lei nº 244/99). Redação original
 
-**§ 2º.** A certidão de que trata este artigo terá o prazo de validade de 60 (sessenta) dias, improrrogável, e deverá ser fornecida em uma única via original, vedada sua reprodução.
+~~**§ 2º.** A certidão de que trata este artigo terá o prazo de validade de 60 (sessenta) dias, improrrogável, e deverá ser fornecida em uma única via original, vedada sua reprodução.~~
 
 **§ 3º.** A expedição de certidão negativa não impede a cobrança de débito anterior, posteriormente apurado.
 
 **§ 4º.** Nenhum órgão da Administração Pública Estadual, ou suas autarquias celebrará contrato, aceitará proposta em concorrência pública ou efetuará pagamento sem que o contratante ou credor faça prova de quitação de todos os tributos devidos à Fazenda Pública Estadual conforme dispõe o artigo 193 do Código Tributário Nacional. (redação dada pela Lei nº 277/00). Redação anterior
 
-**§ 4º.** Nenhum órgão da Administração Pública Estadual, ou suas autarquias celebrará contrato ou aceitará proposta em concorrência pública sem que o contratante ou proponente faça prova de quitação de todos os tributos devidos à Fazenda Pública Estadual, conforme dispõe o artigo 193, do Código Tributário Nacional. (redação dada pela Lei n.º 244/99) Redação original
+~~**§ 4º.** Nenhum órgão da Administração Pública Estadual, ou suas autarquias celebrará contrato ou aceitará proposta em concorrência pública sem que o contratante ou proponente faça prova de quitação de todos os tributos devidos à Fazenda Pública Estadual, conforme dispõe o artigo 193, do Código Tributário Nacional. (redação dada pela Lei n.º 244/99) Redação original~~
 
-**§ 4º.** A certidão negativa é a prova hábil para os fins do disposto no artigo 193 do Código Tributário Nacional.
+~~**§ 4º.** A certidão negativa é a prova hábil para os fins do disposto no artigo 193 do Código Tributário Nacional.~~
 
 **§ 5º.** Tem os mesmos efeitos previstos no “caput” deste artigo a certidão de que consta a existência de crédito não vencido, em curso de cobrança executiva em que tenha sido efetivada a penhora, ou cuja exigibilidade esteja suspensa. (parágrafo acrescentado pela Lei nº 244/99).
 
@@ -2996,11 +2998,11 @@ SEÇÃO I Do Recolhimento
 
 **Art. 158.** O crédito tributário será recolhido em estabelecimento bancário autorizado ou na rede própria dos órgãos da Fazenda Estadual, através do Documento de Arrecadação da Receita Estadual, de acordo com as normas dispostas no Regulamento e nos atos baixados pelo Secretário da Fazenda. (redação dada pela Lei n.º 244/99). Redação original
 
-**Art. 158.** Os tributos serão recolhidos em estabelecimento bancário autorizado ou repartição arrecadadora, mediante guias preenchidas pelo contribuinte, de acordo com as normas dispostas no Regulamento.
+~~**Art. 158.** Os tributos serão recolhidos em estabelecimento bancário autorizado ou repartição arrecadadora, mediante guias preenchidas pelo contribuinte, de acordo com as normas dispostas no Regulamento.~~
 
 **Art. 159.** É facultado ao Poder Executivo determinar que o crédito tributário seja recolhido em local diferente daquele onde ocorrer o fato gerador. (redação dada pela Lei n.º 244/99). Redação original
 
-**Art. 159.** É facultado ao Poder Executivo determinar que o imposto seja recolhido em local diferente daquele onde ocorrer o fato gerador, ressalvados, nestes casos, o direito do Município à participação na arrecadação do imposto.
+~~**Art. 159.** É facultado ao Poder Executivo determinar que o imposto seja recolhido em local diferente daquele onde ocorrer o fato gerador, ressalvados, nestes casos, o direito do Município à participação na arrecadação do imposto.~~
 
 SEÇÃO II Da Atualização Monetária e dos Acréscimos Moratórios SUB-SEÇÃO I Da Atualização Monetária
 
@@ -3014,39 +3016,39 @@ II – 6% (seis por cento) se o recolhimento for efetuado de 31 (trinta e um) a 
 
 III – 9% (nove por cento) se o recolhimento for efetuado após 60 (sessenta) dias da data prevista para pagamento. (redação dada pela Lei n.º 244/99). Redação anterior
 
-**Art. 161** – O tributo recolhido espontaneamente, fora dos prazos regulamentares e antes de qualquer procedimento de fiscalização, ficará sujeito às seguintes multas, por dia de atraso, sem prejuízo, se for o caso, da atualização monetária:
+~~**Art. 161** – O tributo recolhido espontaneamente, fora dos prazos regulamentares e antes de qualquer procedimento de fiscalização, ficará sujeito às seguintes multas, por dia de atraso, sem prejuízo, se for o caso, da atualização monetária:~~
 
-I – 0,1% ( zero virgula um por cento) se o recolhimento for efetuado até o último dia útil do mês do vencimento;
+~~I – 0,1% ( zero virgula um por cento) se o recolhimento for efetuado até o último dia útil do mês do vencimento;~~
 
 65
 
-II – 0,2% ( zero virgula dois por cento) se o recolhimento for efetuado a partir do 1º dia do mês seguinte ao do vencimento, até o limite de 20% ( vinte por cento). (redação dada pela Lei n.º 188/98) Redação original
+~~II – 0,2% ( zero virgula dois por cento) se o recolhimento for efetuado a partir do 1º dia do mês seguinte ao do vencimento, até o limite de 20% ( vinte por cento). (redação dada pela Lei n.º 188/98)~~ Redação original
 
-**Art. 161.** O pagamento espontâneo do tributo, fora dos prazos regulamentares e antes de qualquer procedimento do Fisco, ficará sujeito aos seguintes acréscimos moratórios, sem prejuízo, se for o caso, da correção monetária:
+~~**Art. 161.** O pagamento espontâneo do tributo, fora dos prazos regulamentares e antes de qualquer procedimento do Fisco, ficará sujeito aos seguintes acréscimos moratórios, sem prejuízo, se for o caso, da correção monetária:~~
 
-I - 10% (dez por cento), até 15 (quinze) dias da data prevista para o pagamento;
+~~I - 10% (dez por cento), até 15 (quinze) dias da data prevista para o pagamento;~~
 
-II - 15% (quinze por cento), de 16 (dezesseis) a 45 (quarenta e cinco) dias; e
+~~II - 15% (quinze por cento), de 16 (dezesseis) a 45 (quarenta e cinco) dias; e~~
 
-III - 20% (vinte por cento), depois de 45 (quarenta e cinco) dias.
+~~III - 20% (vinte por cento), depois de 45 (quarenta e cinco) dias.~~
 
 **Art. 162.** O crédito tributário não pago no vencimento, será acrescido de juros de mora de 1% (um por cento) ao mês ou fração de mês, calculados a partir do dia seguinte ao do vencimento, sem prejuízo da atualização monetária e dos penalidades cabíveis. (redação dada pela Lei n.º 244/99). Redação anterior
 
-**Art. 162.** O crédito tributário, atualizado monetariamente, será acrescido de juros de mora de 1% (um por cento) ao mês ou fração, calculados a partir do dia seguinte ao do vencimento, sem prejuízo das penalidades cabíveis. (redação dada pela Lei n.º 188/98) Redação original
+~~**Art. 162.** O crédito tributário, atualizado monetariamente, será acrescido de juros de mora de 1% (um por cento) ao mês ou fração, calculados a partir do dia seguinte ao do vencimento, sem prejuízo das penalidades cabíveis. (redação dada pela Lei n.º 188/98)~~ Redação original
 
-**Art. 162.** O crédito tributário, corrigido monetariamente, será acrescido de 1% (um por cento) de juro de mora por mês ou fração de mês.
+~~**Art. 162.** O crédito tributário, corrigido monetariamente, será acrescido de 1% (um por cento) de juro de mora por mês ou fração de mês.~~
 
-Parágrafo único.(revogado pela Lei n.º 244/99). Redação original
+~~Parágrafo único.(revogado pela Lei n.º 244/99).~~ Redação original
 
-**Parágrafo único.** No caso de pagamento espontâneo, o juro só será cobrado a partir do término do prazo previsto no inciso III do artigo anterior.
+~~**Parágrafo único.** No caso de pagamento espontâneo, o juro só será cobrado a partir do término do prazo previsto no inciso III do artigo anterior.~~
 
 SEÇÃO III Do Parcelamento
 
 **Art. 163.** O pagamento do crédito tributário poderá ser parcelado, salvo cobrança de pequeno valor definida em regulamento. (redação dada pela Lei nº 1.864/23, com efeitos a partir do dia 31/12/2023) Redação anterior
 
-**Art. 163.** Na forma e nos casos permitidos no Regulamento, o pagamento do crédito tributário em atraso poderá ser parcelado.
+~~**Art. 163.** Na forma e nos casos permitidos no Regulamento, o pagamento do crédito tributário em atraso poderá ser parcelado.~~
 
-**Parágrafo único.** O pedido de parcelamento importa em confissão irretratável do crédito tributário e renúncia à impugnação ou recurso administrativo ou judicial, bem como em desistência dos já interpostos.
+~~**Parágrafo único.** O pedido de parcelamento importa em confissão irretratável do crédito tributário e renúncia à impugnação ou recurso administrativo ou judicial, bem como em desistência dos já interpostos.~~
 
 SEÇÃO IV Da Restituição
 
@@ -3078,13 +3080,13 @@ I - acompanhada do pagamento do tributo devido e dos acréscimos moratórios, em
 
 II – antes de qualquer procedimento fiscal, o sujeito passivo procure a repartição fazendária de seu domicílio para sanar irregularidades relacionadas com o descumprimento de obrigação acessória. (redação dada ao inciso pela Lei nº 244/99). Redação original
 
-II - a irregularidade seja sanada no prazo de 10 (dez) dias, contado da data da denúncia espontânea, quando relacionada com o descumprimento de obrigação acessória.
+~~II - a irregularidade seja sanada no prazo de 10 (dez) dias, contado da data da denúncia espontânea, quando relacionada com o descumprimento de obrigação acessória.~~
 
 **§ 3º.** Não se considera espontânea a denúncia apresentada após o início de qualquer procedimento administrativo ou medida de fiscalização, relacionados com a infração.
 
 **§ 4º.** O sujeito passivo que formalizar a espontaneidade de que trata o inciso II do § 2º deste artigo, com a lavratura do termo de ocorrência descrevendo a irregularidade e com a obtenção do visto da autoridade competente, e esta seja sanada em até 10 (dez) dias, contados da data de denúncia, fica dispensado do pagamento das penalidades aplicáveis pelo descumprimento das obrigações acessórias. (redação dada pela Lei 277/00) Redação anterior
 
-**§ 4º.** O sujeito passivo que formalizar a espontaneidade de que trata o inciso II deste artigo, com a lavratura do termo de ocorrência descrevendo a irregularidade e com a obtenção do visto da autoridade competente, e esta seja sanada em até 10 dias, contados da data da denúncia, fica dispensado do pagamento das penalidades aplicáveis pelo descumprimento das obrigações acessórias. (parágrafo acrescentado pela Lei n.º 244/99)
+~~**§ 4º.** O sujeito passivo que formalizar a espontaneidade de que trata o inciso II deste artigo, com a lavratura do termo de ocorrência descrevendo a irregularidade e com a obtenção do visto da autoridade competente, e esta seja sanada em até 10 dias, contados da data da denúncia, fica dispensado do pagamento das penalidades aplicáveis pelo descumprimento das obrigações acessórias. (parágrafo acrescentado pela Lei n.º 244/99)~~
 
 **Art. 169.** As infrações serão apuradas, processadas e julgadas de acordo com as normas que regem o processo administrativo-tributário, sem prejuízo, quando for o caso, das providências necessárias à instauração da ação penal e das demais sanções administrativas cabíveis.
 
@@ -3112,7 +3114,7 @@ III - no cancelamento de todos os benefícios fiscais que, porventura, goze o co
 
 **Parágrafo único.** O regime de que trata este artigo será adotado com prazo certo de duração, sem prejuízo das penalidades aplicáveis às faltas que motivarem a sua adoção.(redação dada pela Lei nº 244/99). Redação original
 
-**Parágrafo único.** O regime de que trata este artigo será adotado sem prejuízo das penalidades aplicáveis às faltas que motivaram a sua adoção.
+~~**Parágrafo único.** O regime de que trata este artigo será adotado sem prejuízo das penalidades aplicáveis às faltas que motivaram a sua adoção.~~
 
 67
 
@@ -3124,41 +3126,41 @@ II – de 60% (sessenta por cento), se renunciar ao recurso para segunda instân
 
 III – de 50% (cinquenta por cento), se pagar o débito no prazo de liquidação fixado na intimação da decisão condenatória de segunda instância. Redação anterior
 
-**Art. 174.** Conceder-se-á os seguintes descontos no pagamento da multa, desde que recolhida com o principal, se este houver:
+~~**Art. 174.** Conceder-se-á os seguintes descontos no pagamento da multa, desde que recolhida com o principal, se este houver:~~
 
-I - de 50% (cinquenta por cento) se o contribuinte ou responsável renunciar à defesa e pagar o débito no prazo desta;
+~~I - de 50% (cinquenta por cento) se o contribuinte ou responsável renunciar à defesa e pagar o débito no prazo desta;~~
 
-II – de 40% (quarenta por cento) se renunciar ao recurso para segunda instância administrativa e pagar o débito no prazo deste; e (redação dada pela Lei nº 244/99). Redação original
+~~II – de 40% (quarenta por cento) se renunciar ao recurso para segunda instância administrativa e pagar o débito no prazo deste; e (redação dada pela Lei nº 244/99).~~ Redação original
 
-II - de 30% (trinta por cento) se renunciar ao recurso para segunda instância administrativa e pagar o débito no prazo deste; e
+~~II - de 30% (trinta por cento) se renunciar ao recurso para segunda instância administrativa e pagar o débito no prazo deste; e~~
 
-III – de 30% (trinta por cento) se pagar o débito no prazo de liquidação fixado na intimação da decisão condenatória de segunda instância. (redação dada pela Lei nº 244/99). Redação original
+~~III – de 30% (trinta por cento) se pagar o débito no prazo de liquidação fixado na intimação da decisão condenatória de segunda instância. (redação dada pela Lei nº 244/99).~~ Redação original
 
-III - de 20% (vinte por cento) se pagar o débito no prazo de liquidação fixado na intimação da decisão condenatória de segunda instância.
+~~III - de 20% (vinte por cento) se pagar o débito no prazo de liquidação fixado na intimação da decisão condenatória de segunda instância.~~
 
 **Art. 175.** Ocorrendo confissão da dívida através do pedido de parcelamento, será concedido um desconto de 40% (quarenta por cento) do valor total da multa, em qualquer fase de cobrança administrativa do débito e independentemente do número de parcelas (o art. 175 foi alterado pela Lei nº 726/09) Redação anterior
 
-**Art. 175.** Ocorrendo confissão da dívida através do pedido de parcelamento, será concedido um desconto de 20% (vinte por cento) do valor total da multa, em qualquer fase de cobrança administrativa do débito e independentemente do número de parcelas. (redação dada pela Lei nº 244/99). Redação original
+~~**Art. 175.** Ocorrendo confissão da dívida através do pedido de parcelamento, será concedido um desconto de 20% (vinte por cento) do valor total da multa, em qualquer fase de cobrança administrativa do débito e independentemente do número de parcelas. (redação dada pela Lei nº 244/99).~~ Redação original
 
-**Art. 175.** Ocorrendo o pagamento do débito pela modalidade de parcelamento, a aplicação dos descontos far-se-á da seguinte forma:
+~~**Art. 175.** Ocorrendo o pagamento do débito pela modalidade de parcelamento, a aplicação dos descontos far-se-á da seguinte forma:~~
 
-I - quando o devedor requerer o parcelamento e pagar a primeira prestação no prazo de defesa:
+~~I - quando o devedor requerer o parcelamento e pagar a primeira prestação no prazo de defesa:~~
 
-a) 50% (cinquenta por cento) da multa inclusa na primeira prestação do débito parcelado; e
+~~a) 50% (cinquenta por cento) da multa inclusa na primeira prestação do débito parcelado; e~~
 
-b) 30% (trinta por cento) da multa inclusa nas prestações seguintes.
+~~b) 30% (trinta por cento) da multa inclusa nas prestações seguintes.~~
 
-II - quando o devedor requerer o parcelamento e pagar a primeira prestação no prazo de recurso:
+~~II - quando o devedor requerer o parcelamento e pagar a primeira prestação no prazo de recurso:~~
 
-a) 30% (trinta por cento) da multa inclusa na primeira prestação do débito parcelado; e
+~~a) 30% (trinta por cento) da multa inclusa na primeira prestação do débito parcelado; e~~
 
-b) 20% (vinte por cento) da multa inclusa nas prestações seguintes.
+~~b) 20% (vinte por cento) da multa inclusa nas prestações seguintes.~~
 
-III - quando, esgotadas as instâncias administrativas, o contribuinte requerer o parcelamento e pagar a primeira prestação no prazo de liquidação fixado na intimação da decisão condenatória de segunda instância:
+~~III - quando, esgotadas as instâncias administrativas, o contribuinte requerer o parcelamento e pagar a primeira prestação no prazo de liquidação fixado na intimação da decisão condenatória de segunda instância:~~
 
-a) 20% (vinte por cento) da multa inclusa na primeira prestação do débito parcelado; e
+~~a) 20% (vinte por cento) da multa inclusa na primeira prestação do débito parcelado; e~~
 
-b) 10% (dez por cento) da multa inclusa nas prestações seguintes.
+~~b) 10% (dez por cento) da multa inclusa nas prestações seguintes.~~
 
 68
 
@@ -3347,147 +3349,147 @@ TAXA DE SEGURANÇA PÚBLICA
 | 3.5.10 | Credenciamento anual de oficina para desmonte | 179,78 |
 | 3.5.11 | Credenciamento anual para transporte escolar | 114,00 |
 
-| Redação Anterior Item 3 com redação dada pela Lei n.º 356, de 23 de dezembro de 2002 VALORES EXPRESSOS EM REAL |  |  |
+| ~~Redação Anterior Item 3 com redação dada pela Lei n.º 356, de 23 de dezembro de 2002 VALORES EXPRESSOS EM REAL~~ |  |  |
 | --- | --- | --- |
-| 3. | TAXA DE SEGURANÇA DESTINADA INTEGRALMENTE AO DEPARTAMENTO ESTADUAL DE TRÂNSITO (DETRAN). |  |
-| 3.1. | Serviços Normais |  |
-| 3.1.1. | Primeiro Emplacamento sem Alienação | 45,92 |
-| 3.1.2. | Primeiro Emplacamento com Alienação | 51,38 |
-| 3.1.3. | Licenciamento Anual | 29,52 |
-| 3.1.4. | Licenciamento Anual em atraso | 38,27 |
-| 3.1.5. | Segunda Via de CRV – DUT | 88,39 |
-| 3.1.6. | Segunda Via de CRV – DUAL | 34,99 |
-| 3.1.7. | Transferência de Propriedade Normal | 34,99 |
-| 3.1.8. | Transferência de Propriedade c/ Inclusão de Restrição | 40,45 |
-| 3.1.9. | Transferência de Propriedade c/ Baixa de Restrição | 40,45 |
-| 3.1.10. | Transferência de Jurisdição | 40,45 |
-| 3.2. | Serviços Eventuais |  |
-| 3.2.1. | Implantação de Restrição Administrativa | 5,92 |
-| 3.2.2. | Baixa de Restrição Administrativa | 5,92 |
-| 3.2.3. | Autorização de fabricação de Placa | 10,94 |
-| 3.2.4. | Mudança da Categoria de Veículo | 24,06 |
-| 3.2.5. | Mudança de Característica de Veículo | 24,06 |
-| 3.2.6. | Transferência de Propriedade após 30 dias | 88,39 |
-| 3.2.7. | Mudança de Característica s/ Autorização | 141,79 |
-| 3.3. | Serviços Diversos |  |
-| 3.3.1. | Extrato de Cadastro de Veículo | 10,94 |
-| 3.3.2. | Licença Interestadual | 16,40 |
-| 3.3.3. | Autorização para Regravação de Chassi | 24,06 |
-| 3.3.4. | Autorização para Tráfego no Exterior | 16,40 |
-| 3.3.5. | Baixa de Registro de Veículo | 5,46 |
-| 3.3.6. | Certidão Negativa de Multa | 10,94 |
-| 3.3.7. | Reposição de Lacre de Placa | 10,34 |
-| 3.3.8. | Pesquisa em Arquivo Morto | 14,99 |
-| 3.3.9. | Laudo de vistoria em Veículo Local | 5,46 |
+| ~~3.~~ | ~~TAXA DE SEGURANÇA DESTINADA INTEGRALMENTE AO DEPARTAMENTO ESTADUAL DE TRÂNSITO (DETRAN).~~ |  |
+| ~~3.1.~~ | ~~Serviços Normais~~ |  |
+| ~~3.1.1.~~ | ~~Primeiro Emplacamento sem Alienação~~ | ~~45,92~~ |
+| ~~3.1.2.~~ | ~~Primeiro Emplacamento com Alienação~~ | ~~51,38~~ |
+| ~~3.1.3.~~ | ~~Licenciamento Anual~~ | ~~29,52~~ |
+| ~~3.1.4.~~ | ~~Licenciamento Anual em atraso~~ | ~~38,27~~ |
+| ~~3.1.5.~~ | ~~Segunda Via de CRV – DUT~~ | ~~88,39~~ |
+| ~~3.1.6.~~ | ~~Segunda Via de CRV – DUAL~~ | ~~34,99~~ |
+| ~~3.1.7.~~ | ~~Transferência de Propriedade Normal~~ | ~~34,99~~ |
+| ~~3.1.8.~~ | ~~Transferência de Propriedade c/ Inclusão de Restrição~~ | ~~40,45~~ |
+| ~~3.1.9.~~ | ~~Transferência de Propriedade c/ Baixa de Restrição~~ | ~~40,45~~ |
+| ~~3.1.10.~~ | ~~Transferência de Jurisdição~~ | ~~40,45~~ |
+| ~~3.2.~~ | ~~Serviços Eventuais~~ |  |
+| ~~3.2.1.~~ | ~~Implantação de Restrição Administrativa~~ | ~~5,92~~ |
+| ~~3.2.2.~~ | ~~Baixa de Restrição Administrativa~~ | ~~5,92~~ |
+| ~~3.2.3.~~ | ~~Autorização de fabricação de Placa~~ | ~~10,94~~ |
+| ~~3.2.4.~~ | ~~Mudança da Categoria de Veículo~~ | ~~24,06~~ |
+| ~~3.2.5.~~ | ~~Mudança de Característica de Veículo~~ | ~~24,06~~ |
+| ~~3.2.6.~~ | ~~Transferência de Propriedade após 30 dias~~ | ~~88,39~~ |
+| ~~3.2.7.~~ | ~~Mudança de Característica s/ Autorização~~ | ~~141,79~~ |
+| ~~3.3.~~ | ~~Serviços Diversos~~ |  |
+| ~~3.3.1.~~ | ~~Extrato de Cadastro de Veículo~~ | ~~10,94~~ |
+| ~~3.3.2.~~ | ~~Licença Interestadual~~ | ~~16,40~~ |
+| ~~3.3.3.~~ | ~~Autorização para Regravação de Chassi~~ | ~~24,06~~ |
+| ~~3.3.4.~~ | ~~Autorização para Tráfego no Exterior~~ | ~~16,40~~ |
+| ~~3.3.5.~~ | ~~Baixa de Registro de Veículo~~ | ~~5,46~~ |
+| ~~3.3.6.~~ | ~~Certidão Negativa de Multa~~ | ~~10,94~~ |
+| ~~3.3.7.~~ | ~~Reposição de Lacre de Placa~~ | ~~10,34~~ |
+| ~~3.3.8.~~ | ~~Pesquisa em Arquivo Morto~~ | ~~14,99~~ |
+| ~~3.3.9.~~ | ~~Laudo de vistoria em Veículo Local~~ | ~~5,46~~ |
 
 74
 
-| 3.3.10. | Laudo de Vistoria de Veículo de Outra UF | 16,39 |
+| ~~3.3.10.~~ | ~~Laudo de Vistoria de Veículo de Outra UF~~ | ~~16,39~~ |
 | --- | --- | --- |
-| 3.3.11. | Laudo de vistoria em Domicílio | 10,93 |
-| 3.3.12. | Serviço de Guincho de Veículo Pesado | 75,00 |
-| 3.3.13. | Serviço de Guincho de Veículo Leve de quatro Rodas | 50,00 |
-| 3.3.14. | Serviço de Guincho de Veículo de Duas Rodas | 25,00 |
-| 3.3.15. | Escolha de Placa | 5,46 |
-| 3.4. | Habilitação |  |
-| 3.4.1. | Primeira Habilitação – Categoria “A” | 45,29 |
-| 3.4.2. | Primeira Habilitação – Categoria “B” | 61,55 |
-| 3.4.3. | Primeira Habilitação – Categoria “AB” | 70,38 |
-| 3.4.4. | Reabilitação – Categoria “A” | 45,29 |
-| 3.4.5. | Reabilitação – Categoria “B” | 61,55 |
-| 3.4.6. | Reabilitação – Categoria “AB” | 70,38 |
-| 3.4.7. | Registro de Militar Art. 152 – Categoria “A” | 45,29 |
-| 3.4.8. | Registro de Militar Art. 152 – Categoria “B” | 61,55 |
-| 3.4.9. | Registro de Militar Art. 152 – Categoria “AB” | 70,38 |
-| 3.4.10. | Remarcação de Exame Pratico | 12,36 |
-| 3.4.11. | Remarcação de Exame de Legislação | 12,36 |
-| 3.4.12. | Renovação de LADV | 12,36 |
-| 3.4.13. | Mudança de Categoria “C”, “D”, “E” | 36,95 |
-| 3.4.14. | Mudança de Categoria + Adição | 50,89 |
-| 3.4.15. | Mudança de Categoria de outra UF “C”, “D”, “E” | 49,31 |
-| 3.4.16. | Mudança de Categoria + Adição de Outra UF | 73,25 |
-| 3.4.17. | Mudança de Categoria Art. 152: “C”, “D”, “E” | 36,95 |
-| 3.4.18. | Mudança de Categoria + Adição Art. 152 | 50,89 |
-| 3.4.19. | Mudança de Categoria de Outra UF Art. 152: “C”, “D”, “E” | 49,31 |
-| 3.4.20. | Mudança de Categoria + Adição Outra UF Art. 152 | 73,25 |
-| 3.4.21. | Renovação de CNH | 36,95 |
-| 3.4.22. | Renovação de CNH de Outra UF | 49,96 |
-| 3.4.23. | Segunda via da CNH | 43,07 |
-| 3.4.24. | Segunda via da CNH de Outra UF | 55,43 |
-| 3.4.25. | CNH Definitiva | 18,47 |
-| 3.4.26. | CNH Definitiva de Outra UF | 30,83 |
-| 3.4.27. | CNH Internacional | 61,55 |
-| 3.4.28 | Registro de Etrangeiro | 61,55 |
-| 3.4.29. | Transferência de Candidato de Outra UF | 12,36 |
-| 3.4.30. | Emissão de Nada Consta de CNH | 12,36 |
-| 3.5. | Credenciamento |  |
-| 3.5.1. | Credencial Anual de Instrutor/Diretor de C.F.C. | 49,99 |
-| 3.5.2. | Credenciamento Anual de Despachante | 133,47 |
-| 3.5.3. | Credenciamento Anual de C.F.C. | 133,47 |
-| 3.5.4. | Credenciamento Anual de Médico/Psicólogo | 108,44 |
-| 3.5.5. | Credenciamento Anual de Oficina p/ Reg. de Chassi | 133,47 |
+| ~~3.3.11.~~ | ~~Laudo de vistoria em Domicílio~~ | ~~10,93~~ |
+| ~~3.3.12.~~ | ~~Serviço de Guincho de Veículo Pesado~~ | ~~75,00~~ |
+| ~~3.3.13.~~ | ~~Serviço de Guincho de Veículo Leve de quatro Rodas~~ | ~~50,00~~ |
+| ~~3.3.14.~~ | ~~Serviço de Guincho de Veículo de Duas Rodas~~ | ~~25,00~~ |
+| ~~3.3.15.~~ | ~~Escolha de Placa~~ | ~~5,46~~ |
+| ~~3.4.~~ | ~~Habilitação~~ |  |
+| ~~3.4.1.~~ | ~~Primeira Habilitação – Categoria “A”~~ | ~~45,29~~ |
+| ~~3.4.2.~~ | ~~Primeira Habilitação – Categoria “B”~~ | ~~61,55~~ |
+| ~~3.4.3.~~ | ~~Primeira Habilitação – Categoria “AB”~~ | ~~70,38~~ |
+| ~~3.4.4.~~ | ~~Reabilitação – Categoria “A”~~ | ~~45,29~~ |
+| ~~3.4.5.~~ | ~~Reabilitação – Categoria “B”~~ | ~~61,55~~ |
+| ~~3.4.6.~~ | ~~Reabilitação – Categoria “AB”~~ | ~~70,38~~ |
+| ~~3.4.7.~~ | ~~Registro de Militar Art. 152 – Categoria “A”~~ | ~~45,29~~ |
+| ~~3.4.8.~~ | ~~Registro de Militar Art. 152 – Categoria “B”~~ | ~~61,55~~ |
+| ~~3.4.9.~~ | ~~Registro de Militar Art. 152 – Categoria “AB”~~ | ~~70,38~~ |
+| ~~3.4.10.~~ | ~~Remarcação de Exame Pratico~~ | ~~12,36~~ |
+| ~~3.4.11.~~ | ~~Remarcação de Exame de Legislação~~ | ~~12,36~~ |
+| ~~3.4.12.~~ | ~~Renovação de LADV~~ | ~~12,36~~ |
+| ~~3.4.13.~~ | ~~Mudança de Categoria “C”, “D”, “E”~~ | ~~36,95~~ |
+| ~~3.4.14.~~ | ~~Mudança de Categoria + Adição~~ | ~~50,89~~ |
+| ~~3.4.15.~~ | ~~Mudança de Categoria de outra UF “C”, “D”, “E”~~ | ~~49,31~~ |
+| ~~3.4.16.~~ | ~~Mudança de Categoria + Adição de Outra UF~~ | ~~73,25~~ |
+| ~~3.4.17.~~ | ~~Mudança de Categoria Art. 152: “C”, “D”, “E”~~ | ~~36,95~~ |
+| ~~3.4.18.~~ | ~~Mudança de Categoria + Adição Art. 152~~ | ~~50,89~~ |
+| ~~3.4.19.~~ | ~~Mudança de Categoria de Outra UF Art. 152: “C”, “D”, “E”~~ | ~~49,31~~ |
+| ~~3.4.20.~~ | ~~Mudança de Categoria + Adição Outra UF Art. 152~~ | ~~73,25~~ |
+| ~~3.4.21.~~ | ~~Renovação de CNH~~ | ~~36,95~~ |
+| ~~3.4.22.~~ | ~~Renovação de CNH de Outra UF~~ | ~~49,96~~ |
+| ~~3.4.23.~~ | ~~Segunda via da CNH~~ | ~~43,07~~ |
+| ~~3.4.24.~~ | ~~Segunda via da CNH de Outra UF~~ | ~~55,43~~ |
+| ~~3.4.25.~~ | ~~CNH Definitiva~~ | ~~18,47~~ |
+| ~~3.4.26.~~ | ~~CNH Definitiva de Outra UF~~ | ~~30,83~~ |
+| ~~3.4.27.~~ | ~~CNH Internacional~~ | ~~61,55~~ |
+| ~~3.4.28~~ | ~~Registro de Etrangeiro~~ | ~~61,55~~ |
+| ~~3.4.29.~~ | ~~Transferência de Candidato de Outra UF~~ | ~~12,36~~ |
+| ~~3.4.30.~~ | ~~Emissão de Nada Consta de CNH~~ | ~~12,36~~ |
+| ~~3.5.~~ | ~~Credenciamento~~ |  |
+| ~~3.5.1.~~ | ~~Credencial Anual de Instrutor/Diretor de C.F.C.~~ | ~~49,99~~ |
+| ~~3.5.2.~~ | ~~Credenciamento Anual de Despachante~~ | ~~133,47~~ |
+| ~~3.5.3.~~ | ~~Credenciamento Anual de C.F.C.~~ | ~~133,47~~ |
+| ~~3.5.4.~~ | ~~Credenciamento Anual de Médico/Psicólogo~~ | ~~108,44~~ |
+| ~~3.5.5.~~ | ~~Credenciamento Anual de Oficina p/ Reg. de Chassi~~ | ~~133,47~~ |
 
 75
 
-| 3.5.6. | Credenciamento Anual de Oficina p/ Desmonte | 133,47 |
+| ~~3.5.6.~~ | ~~Credenciamento Anual de Oficina p/ Desmonte~~ | ~~133,47~~ |
 | --- | --- | --- |
-| Redação Original |  |  |
-| 3. | TAXA DE SEGURANÇA DESTINADA INTEGRALMENTE AO DEPARTAMENTO ESTADUAL DE TRÂNSITO (DETRAN). |  |
-| 3.1. | Primeira Habilitação | 52,11 |
-| 3.2. | Renovação da CNH | 31,28 |
-| 3.3. | Segunda via da CNH | 36,47 |
-| 3.4. | Mudança da Categoria | 31,28 |
-| 3.5. | Solicitação ou Emissão de Prontuário de CNH | 10,46 |
-| 3.6. | Taxa Reteste | 10,46 |
-| 3.7. | Carteira Internacional | 52,11 |
-| 3.8. | Carteira Estrangeira | 52,11 |
-| 3.9. | Alteração de Dados da CNH | 31,28 |
-| 3.10 | Reboque ou guincho de veículos automotores: a) carros de passeios na zona urbana; b) caminhões, ônibus, assemelhados na zona urbana; c) carros de passeios fora da zona urbana; d) caminhões, ônibus e outros utilitários, fora da zona urbana. | 31,28 52,11 104,10 104,10 |
-| 3.11 | Primeiro emplacamento sem alienação | 38,86 |
-| 3.12 | Primeiro emplacamento com alienação | 43,48 |
-| 3.13 | Aquisição sem licenciamento | 29,60 |
-| 3.14 | Aquisição com licenciamento | 38,96 |
-| 3.15 | Aquisição com licenciamento em atraso | 46,26 |
-| 3.16 | Licenciamento anual | 24,98 |
-| 3.17 | Licenciamento anual em atraso | 32,38 |
-| 3.18 | Segunda via de CRV-DUT | 29,60 |
-| 3.19 | Segunda via CRV-DUT em atraso | 37,01 |
-| 3.20 | Segunda via de CRLV –DUAL | 29,60 |
-| 3.21 | Segunda via de CRLV –DUAL em atraso | 37,01 |
-| 3.22 | Implantação de alguma restrição | 20,35 |
-| 3.23 | Transferência de jurisdição | 38,86 |
-| 3.24 | Baixa de alguma restrição | 46,26 |
-| 3.25 | Placa de carro (nova) | 51,81 |
-| 3.26 | Placa de motocicleta (nova) | 9,25 |
-| 3.27 | Mudança de categoria | 46,26 |
-| 3.28 | Mudança de característica | 46,26 |
-| 3.29 | Mudança de placa | 9,25 |
-| 3.30 | Alteração de dados | 46,26 |
-| 3.31 | Estatística | 46,26 |
-| 3.32 | Informação de dados | 46,26 |
-| 3.33 | Autenticação de documentos | 18,50 |
-| 3.34 | Licença para Tráfego Estadual | 18,50 |
-| 3.35 | Licença Interestadual | 13,87 |
+| ~~Redação Original~~ |  |  |
+| ~~3.~~ | ~~TAXA DE SEGURANÇA DESTINADA INTEGRALMENTE AO DEPARTAMENTO ESTADUAL DE TRÂNSITO (DETRAN).~~ |  |
+| ~~3.1.~~ | ~~Primeira Habilitação~~ | ~~52,11~~ |
+| ~~3.2.~~ | ~~Renovação da CNH~~ | ~~31,28~~ |
+| ~~3.3.~~ | ~~Segunda via da CNH~~ | ~~36,47~~ |
+| ~~3.4.~~ | ~~Mudança da Categoria~~ | ~~31,28~~ |
+| ~~3.5.~~ | ~~Solicitação ou Emissão de Prontuário de CNH~~ | ~~10,46~~ |
+| ~~3.6.~~ | ~~Taxa Reteste~~ | ~~10,46~~ |
+| ~~3.7.~~ | ~~Carteira Internacional~~ | ~~52,11~~ |
+| ~~3.8.~~ | ~~Carteira Estrangeira~~ | ~~52,11~~ |
+| ~~3.9.~~ | ~~Alteração de Dados da CNH~~ | ~~31,28~~ |
+| ~~3.10~~ | ~~Reboque ou guincho de veículos automotores: a) carros de passeios na zona urbana; b) caminhões, ônibus, assemelhados na zona urbana; c) carros de passeios fora da zona urbana; d) caminhões, ônibus e outros utilitários, fora da zona urbana.~~ | ~~31,28 52,11 104,10 104,10~~ |
+| ~~3.11~~ | ~~Primeiro emplacamento sem alienação~~ | ~~38,86~~ |
+| ~~3.12~~ | ~~Primeiro emplacamento com alienação~~ | ~~43,48~~ |
+| ~~3.13~~ | ~~Aquisição sem licenciamento~~ | ~~29,60~~ |
+| ~~3.14~~ | ~~Aquisição com licenciamento~~ | ~~38,96~~ |
+| ~~3.15~~ | ~~Aquisição com licenciamento em atraso~~ | ~~46,26~~ |
+| ~~3.16~~ | ~~Licenciamento anual~~ | ~~24,98~~ |
+| ~~3.17~~ | ~~Licenciamento anual em atraso~~ | ~~32,38~~ |
+| ~~3.18~~ | ~~Segunda via de CRV-DUT~~ | ~~29,60~~ |
+| ~~3.19~~ | ~~Segunda via CRV-DUT em atraso~~ | ~~37,01~~ |
+| ~~3.20~~ | ~~Segunda via de CRLV –DUAL~~ | ~~29,60~~ |
+| ~~3.21~~ | ~~Segunda via de CRLV –DUAL em atraso~~ | ~~37,01~~ |
+| ~~3.22~~ | ~~Implantação de alguma restrição~~ | ~~20,35~~ |
+| ~~3.23~~ | ~~Transferência de jurisdição~~ | ~~38,86~~ |
+| ~~3.24~~ | ~~Baixa de alguma restrição~~ | ~~46,26~~ |
+| ~~3.25~~ | ~~Placa de carro (nova)~~ | ~~51,81~~ |
+| ~~3.26~~ | ~~Placa de motocicleta (nova)~~ | ~~9,25~~ |
+| ~~3.27~~ | ~~Mudança de categoria~~ | ~~46,26~~ |
+| ~~3.28~~ | ~~Mudança de característica~~ | ~~46,26~~ |
+| ~~3.29~~ | ~~Mudança de placa~~ | ~~9,25~~ |
+| ~~3.30~~ | ~~Alteração de dados~~ | ~~46,26~~ |
+| ~~3.31~~ | ~~Estatística~~ | ~~46,26~~ |
+| ~~3.32~~ | ~~Informação de dados~~ | ~~46,26~~ |
+| ~~3.33~~ | ~~Autenticação de documentos~~ | ~~18,50~~ |
+| ~~3.34~~ | ~~Licença para Tráfego Estadual~~ | ~~18,50~~ |
+| ~~3.35~~ | ~~Licença Interestadual~~ | ~~13,87~~ |
 
 76
 
-| 3.36 | Autorização para regravar chassi | 9,25 |
+| ~~3.36~~ | ~~Autorização para regravar chassi~~ | ~~9,25~~ |
 | --- | --- | --- |
-| 3.37 | Autorização para tráfego no exterior | 13,87 |
-| 3.38 | Autorização para confecção de placas | 9,25 |
-| 3.39 | Fotocópias de documentos | 1,85 |
-| 3.40 | Cópia de prontuário para seguradora | 1,85 |
-| 3.41 | Baixas de veículos | 46,26 |
-| 3.42 | Restrição administrativa | 46,26 |
-| 3.43 | Restrição venda | 46,26 |
-| 3.44 | Certidão negativa de multa | 46,26 |
-| 3.45 | Reposição de lacre de placa | 46,26 |
-| 3.46 | Pesquisa em arquivo morto | 51,81 |
-| 3.47 | Certidões diversas | 46,26 |
-| 3.48 | Laudo de vistoria | 9,25 |
-| 3.49 | Estadia (diária) | 1,85 |
-| 3.50 | Averbação | 23,13 |
-| 3.51 | Consulta Tele-RENAVAN | 9,25 |
+| ~~3.37~~ | ~~Autorização para tráfego no exterior~~ | ~~13,87~~ |
+| ~~3.38~~ | ~~Autorização para confecção de placas~~ | ~~9,25~~ |
+| ~~3.39~~ | ~~Fotocópias de documentos~~ | ~~1,85~~ |
+| ~~3.40~~ | ~~Cópia de prontuário para seguradora~~ | ~~1,85~~ |
+| ~~3.41~~ | ~~Baixas de veículos~~ | ~~46,26~~ |
+| ~~3.42~~ | ~~Restrição administrativa~~ | ~~46,26~~ |
+| ~~3.43~~ | ~~Restrição venda~~ | ~~46,26~~ |
+| ~~3.44~~ | ~~Certidão negativa de multa~~ | ~~46,26~~ |
+| ~~3.45~~ | ~~Reposição de lacre de placa~~ | ~~46,26~~ |
+| ~~3.46~~ | ~~Pesquisa em arquivo morto~~ | ~~51,81~~ |
+| ~~3.47~~ | ~~Certidões diversas~~ | ~~46,26~~ |
+| ~~3.48~~ | ~~Laudo de vistoria~~ | ~~9,25~~ |
+| ~~3.49~~ | ~~Estadia (diária)~~ | ~~1,85~~ |
+| ~~3.50~~ | ~~Averbação~~ | ~~23,13~~ |
+| ~~3.51~~ | ~~Consulta Tele-RENAVAN~~ | ~~9,25~~ |
 
 | 4. | TAXA DE SEGURANÇA REFERENTES AOS SERVIÇOS DO CORPO DE BOMBEIRO |  |
 | --- | --- | --- |

@@ -21,6 +21,8 @@ palavras_chave:
 
 # Decreto (regulamento do Codigo Tributario, inclui ISS) nº 1.667, de 2018-12-06 (palmas-to)
 
+> **Texto riscado.** O que o PDF original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 27/12/2026 comparando com o PDF. Parte não foi localizada no texto (página 51): está na lista do fim.
+
 PREFEITURA DE PALMAS CASA CIVIL DO MUNICÍPIO DE PALMAS DECRETO Nº 1.667, DE 6 DE DEZEMBRO DE 2018. (Alterado pelo Decreto nº 1.740, de 17 de maio de 2019.)
 
 Aprova o novo Regulamento do Código Tributário do Município de Palmas e adota outras providências. A PREFEITA DE PALMAS, no uso da atribuição que lhe confere o art. 71, inciso III, da Lei Orgânica do Município, combinado com o art. 149 da Lei Complementar nº 285, de 31 de outubro de 2013, D E C R E T A:
@@ -172,7 +174,7 @@ V - leis complementares e ordinárias do município de Palmas que tratam de mat�
 
 **Parágrafo único.** Para fins do caput, define-se sistema tributário do município de Palmas como o conjunto de princípios, regras, institutos e práticas que incidam direta ou indiretamente sobre fatos ou atos jurídicos de natureza tributária relacionados com os tributos municipais e com as relações jurídicas tributárias deles decorrentes.
 
-**Art. 2º** Aplicam-se aos optantes pelo Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte-Simples Nacional e pelo Sistema de Recolhimentos em Valores Fixos Mensais dos Tributos abrangidos pelo Simples Nacional para os Microempreendedores Individuais-SIMEI, previstos na Lei Complementar Federal nº 123, de 14 de dezembro de 2006, prioritariamente, as normas determinadas pelo Comitê Gestor do Simples Nacional-CGSN.
+~~**Art. 2º** Aplicam-se aos optantes pelo Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte-Simples Nacional e pelo Sistema de Recolhimentos em Valores Fixos Mensais dos Tributos abrangidos pelo Simples Nacional para os Microempreendedores Individuais-SIMEI, previstos na Lei Complementar Federal nº 123, de 14 de dezembro de 2006, prioritariamente, as normas determinadas pelo Comitê Gestor do Simples Nacional-CGSN.~~
 
 **Art. 2°** Aplicam-se aos optantes pelo Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidas pelas Microempresas e Empresas de Pequeno Porte-Simples Nacional e pelo Sistema de Recolhimentos em Valores Fixos Mensais dos Tributos abrangidos pelo Simples Nacional para os Microempreendedores Individuais-SIMEI, previstos na Lei Complementar nº 123, de 14 de dezembro de 2006, prioritariamente, as normas determinadas pelo Comitê Gestor do Simples Nacional (CGSN) e pelo Comitê para Gestão da Rede Nacional para a Simplificação do Registro e da Legalização de Empresas e Negócios (CGSIM). (Alterado pelo Decreto n° 2.165, de 24 de fevereiro de 2022.)
 
@@ -992,9 +994,9 @@ II - a publicação no Diário Oficial do Município, quando realizada de ofíci
 
 I - a emissão do cartão de inscrição municipal para o contribuinte sem estabelecimento, pessoa física ou jurídica, que deve ser renovado anualmente;
 
-II - para o contribuinte com estabelecimento, o encaminhamento ao Órgão de Desenvolvimento Urbano do Município, responsável pela fiscalização das posturas municipais, para a expedição da autorização ou licença para localização e funcionamento.
+~~II - para o contribuinte com estabelecimento, o encaminhamento ao Órgão de Desenvolvimento Urbano do Município, responsável pela fiscalização das posturas municipais, para a expedição da autorização ou licença para localização e funcionamento.~~
 
-II - para o contribuinte com estabelecimento, o encaminhamento ao Órgão de Desenvolvimento Econômico e Emprego do Município, responsável pela fiscalização das posturas municipais, para a expedição da autorização ou licença para localização e funcionamento.(Alterado pelo Decreto nº 1.711, de 11 de março de 2019)
+~~II - para o contribuinte com estabelecimento, o encaminhamento ao Órgão de Desenvolvimento Econômico e Emprego do Município, responsável pela fiscalização das posturas municipais, para a expedição da autorização ou licença para localização e funcionamento.(Alterado pelo Decreto nº 1.711, de 11 de março de 2019)~~
 
 II - para o contribuinte com estabelecimento, o encaminhamento ao Órgão de Desenvolvimento Urbano do Município, responsável pela fiscalização das posturas municipais, para a expedição da autorização ou licença para localização e funcionamento. (Redação dada pelo Decreto n° 1.916, 23 de junho de 2020)
 
@@ -1006,7 +1008,7 @@ II - a licença ambiental;
 
 III - qualquer outro licenciamento inerente à atividade, previsto em legislação própria.
 
-**§ 2º** A autorização provisória poderá ser emitida para as atividades de baixo risco sanitário e/ou ambiental, no prazo limite de 90 (noventa) dias, para que o interessado promova as adequações necessárias, consignadas em termo de ajuste.
+~~**§ 2º** A autorização provisória poderá ser emitida para as atividades de baixo risco sanitário e/ou ambiental, no prazo limite de 90 (noventa) dias, para que o interessado promova as adequações necessárias, consignadas em termo de ajuste.~~
 
 **§ 2º** Os microempreendedores individuais são dispensados de licença para localização e para funcionamento, nos termos do § 6º do art. 1º, combinado com os incisos I e II do § 1º, e inciso I do art. 3º, todos da Lei n° 13.874, de 20 de 31
 
@@ -1456,13 +1458,13 @@ I - a cooperativa esteja regularmente constituída na forma da legislação espe
 
 II - não for caracterizada fraude à legislação trabalhista mediante a dissimulação de relação de emprego entre a cooperativa e seus cooperados;
 
-III - estejam os cooperados, quando prestadores de serviços, regularmente inscritos no Cades. Subseção VII Da Dedução de Materiais nas Obras e Serviços de Engenharia
+III - estejam os cooperados, quando prestadores de serviços, regularmente inscritos no Cades. ~~Subseção VII Da Dedução de Materiais nas Obras e Serviços de Engenharia~~
 
 46
 
 PREFEITURA DE PALMAS CASA CIVIL DO MUNICÍPIO DE PALMAS Subseção VII Da Exclusão de Materiais Fornecidos pelo Próprio Prestador (Redação dada pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-**Art. 126.** O valor dos materiais fornecidos pelo prestador dos serviços previstos nos subitens 7.02 e 7.05 da lista de serviços tributáveis do ISS poderá ser deduzido da base de cálculo do ISS, conforme esta Subseção.
+~~**Art. 126.** O valor dos materiais fornecidos pelo prestador dos serviços previstos nos subitens 7.02 e 7.05 da lista de serviços tributáveis do ISS poderá ser deduzido da base de cálculo do ISS, conforme esta Subseção.~~
 
 **Art. 126.** Não se inclui na base de cálculo do Imposto Sobre Serviços de Qualquer Natureza (ISS) o valor dos materiais fornecidos pelo próprio prestador dos serviços previstos nos subitens 7.02 e 7.05 da lista constante do Anexo II à Lei Complementar nº 285, de 31 de outubro de 2013. (Redação dada pelo Decreto 2.787, de 20 de outubro de 2025.)
 
@@ -1474,141 +1476,141 @@ I - nota fiscal de serviços eletrônica (NFS-e), relativa à parcela referente 
 
 II - nota fiscal de venda de mercadoria, relativa à parcela referente ao fornecimento dos materiais. (Incluído pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-**Art. 127.** Fica o prestador de serviços obrigado ao cadastramento das obras e serviços de engenharia, relativamente aos serviços prestados correspondentes aos itens 7.02 e 7.05 da lista de serviços tributáveis do ISS, no Sistema Registro Eletrônico de Construtoras, Obras e Materiais (Recom), disponibilizado pela Secretaria Municipal de Finanças. (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~**Art. 127.** Fica o prestador de serviços obrigado ao cadastramento das obras e serviços de engenharia, relativamente aos serviços prestados correspondentes aos itens 7.02 e 7.05 da lista de serviços tributáveis do ISS, no Sistema Registro Eletrônico de Construtoras, Obras e Materiais (Recom), disponibilizado pela Secretaria Municipal de Finanças.~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-**§ 1º** O Sistema Recom aplica-se a toda execução de obras de construção civil, hidráulica ou elétrica ocorrida no Município de Palmas, sendo obrigatório para efeito da dedução do valor de materiais adquiridos de terceiros e incorporados nas obras e do valor das mercadorias produzidas pelo próprio prestador fora do local da obra e sujeitas ao ICMS. (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~**§ 1º** O Sistema Recom aplica-se a toda execução de obras de construção civil, hidráulica ou elétrica ocorrida no Município de Palmas, sendo obrigatório para efeito da dedução do valor de materiais adquiridos de terceiros e incorporados nas obras e do valor das mercadorias produzidas pelo próprio prestador fora do local da obra e sujeitas ao ICMS.~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
 47
 
 PREFEITURA DE PALMAS CASA CIVIL DO MUNICÍPIO DE PALMAS
 
-**§ 2º** O Recom é de preenchimento obrigatório pelas empresas prestadores dos serviços dos itens 7.02 e 7.05 da lista de serviços tributáveis do ISS, e o seu não preenchimento impedirá qualquer dedução da base de cálculo do imposto. (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~**§ 2º** O Recom é de preenchimento obrigatório pelas empresas prestadores dos serviços dos itens 7.02 e 7.05 da lista de serviços tributáveis do ISS, e o seu não preenchimento impedirá qualquer dedução da base de cálculo do imposto.~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-**§ 3º** Sem prejuízo da exigência de outras informações do interesse do Fisco, as obras e serviços de engenharia deverão ser cadastradas no Recom com, no mínimo, as seguintes informações: (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~**§ 3º** Sem prejuízo da exigência de outras informações do interesse do Fisco, as obras e serviços de engenharia deverão ser cadastradas no Recom com, no mínimo, as seguintes informações:~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-I - identificação do declarante; (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~I - identificação do declarante;~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-II - dados da construtora responsável; (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~II - dados da construtora responsável;~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-III - dados do responsável técnico da obra; (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~III - dados do responsável técnico da obra;~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-IV - data de início da obra e previsão de término; (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~IV - data de início da obra e previsão de término;~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-V - tipologia de obra: construção ou reforma; (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~V - tipologia de obra: construção ou reforma;~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-VI - endereço da obra; (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~VI - endereço da obra;~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-VII - número da inscrição no Cadif; (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~VII - número da inscrição no Cadif;~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-VIII - número da matrícula no Cadastro Específico do Instituto Nacional do Seguro Social (CEI); (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~VIII - número da matrícula no Cadastro Específico do Instituto Nacional do Seguro Social (CEI);~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-IX - número do processo administrativo que solicitou o Alvará de Construção ou de Reforma. (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~IX - número do processo administrativo que solicitou o Alvará de Construção ou de Reforma.~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-**§ 4º** A inscrição da obra no Sistema Recom deverá ser realizada por uma das seguintes pessoas: (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~**§ 4º** A inscrição da obra no Sistema Recom deverá ser realizada por uma das seguintes pessoas:~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-I - responsável pela obra; (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~I - responsável pela obra;~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-II - sujeito passivo do IPTU referente ao imóvel objeto do serviço. (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~II - sujeito passivo do IPTU referente ao imóvel objeto do serviço.~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-**§ 5º** O acesso ao Sistema Recom poderá ser realizado por meio de senha web fornecida para emissão de NFS-e, conforme art. 195, ou por certificado digital. (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~**§ 5º** O acesso ao Sistema Recom poderá ser realizado por meio de senha web fornecida para emissão de NFS-e, conforme art. 195, ou por certificado digital.~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
 48
 
 PREFEITURA DE PALMAS CASA CIVIL DO MUNICÍPIO DE PALMAS
 
-**§ 6º** Os prestadores de serviços de que tratam os itens 7.02 e 7.05 da lista de serviços tributáveis do ISS, que não sejam estabelecidos neste Município, mas que prestem tais serviços, também devem cadastrar a obra no Sistema Recom previamente à emissão da Nota Fiscal de Serviços e, ainda, emitir o Registro Auxiliar de Nota Fiscal de Serviços (Ranfs), de que trata a Seção VII do Capítulo II do Título IV, sob pena de impossibilidade de dedução da base de cálculo de que trata esta Subseção. (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~**§ 6º** Os prestadores de serviços de que tratam os itens 7.02 e 7.05 da lista de serviços tributáveis do ISS, que não sejam estabelecidos neste Município, mas que prestem tais serviços, também devem cadastrar a obra no Sistema Recom previamente à emissão da Nota Fiscal de Serviços e, ainda, emitir o Registro Auxiliar de Nota Fiscal de Serviços (Ranfs), de que trata a Seção VII do Capítulo II do Título IV, sob pena de impossibilidade de dedução da base de cálculo de que trata esta Subseção.~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-**§ 7º** O Sistema Recom estará disponível em link no serviço de Nota Fiscal Eletrônica da Secretaria Municipal de Finanças. (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~**§ 7º** O Sistema Recom estará disponível em link no serviço de Nota Fiscal Eletrônica da Secretaria Municipal de Finanças.~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-**Art. 128.** O prestador de serviços deverá optar no início de cada obra ou serviço de engenharia, via Recom, por um dos seguintes regimes: (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~**Art. 128.** O prestador de serviços deverá optar no início de cada obra ou serviço de engenharia, via Recom, por um dos seguintes regimes:~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-I - comprovação dos materiais aplicados; (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~I - comprovação dos materiais aplicados;~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-II - estimativa de dedução de materiais. (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~II - estimativa de dedução de materiais.~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-**§ 1º** A opção tratada no caput deste artigo deverá ser realizada antes da emissão da primeira nota fiscal relativa à obra ou serviço de engenharia cadastrado, e terá caráter irretratável, sem possibilidade de alteração. (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~**§ 1º** A opção tratada no caput deste artigo deverá ser realizada antes da emissão da primeira nota fiscal relativa à obra ou serviço de engenharia cadastrado, e terá caráter irretratável, sem possibilidade de alteração.~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-**§ 2º** Não se sujeitam ao regime estimativo de dedução de materiais os serviços prestados exclusivamente com o fornecimento de mão de obra ou utilização de equipamentos. (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~**§ 2º** Não se sujeitam ao regime estimativo de dedução de materiais os serviços prestados exclusivamente com o fornecimento de mão de obra ou utilização de equipamentos.~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-**§ 3º** Para a dedução de materiais, deverá ser emitida a nota fiscal por obra, sendo vedado constar dados referentes a mais de uma obra na mesma nota ou Anotação de Responsabilidade Técnica (ART) emitida pelo órgão competente. (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~**§ 3º** Para a dedução de materiais, deverá ser emitida a nota fiscal por obra, sendo vedado constar dados referentes a mais de uma obra na mesma nota ou Anotação de Responsabilidade Técnica (ART) emitida pelo órgão competente.~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-**Art. 129.** No regime de comprovação dos materiais aplicados, obriga-se o prestador de serviços a declarar os materiais adquiridos no Sistema Recom, relativos à obra ou serviço de engenharia, para fins de dedução do respectivo preço. (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~**Art. 129.** No regime de comprovação dos materiais aplicados, obriga-se o prestador de serviços a declarar os materiais adquiridos no Sistema Recom, relativos à obra ou serviço de engenharia, para fins de dedução do respectivo preço.~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-**§ 1º** As deduções realizadas pelas empresas prestadoras de serviços registradas devem corresponder a documentos fiscais exclusivamente em formato eletrônico, em arquivo xml, e se referirem: (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~**§ 1º** As deduções realizadas pelas empresas prestadoras de serviços registradas devem corresponder a documentos fiscais exclusivamente em formato eletrônico, em arquivo xml, e se referirem:~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
 49
 
 PREFEITURA DE PALMAS CASA CIVIL DO MUNICÍPIO DE PALMAS
 
-I - aos materiais incorporados à obra, sejam eles produzidos pelo prestador fora do local da obra e sujeitos ao ICMS, ou adquiridos de terceiros; (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~I - aos materiais incorporados à obra, sejam eles produzidos pelo prestador fora do local da obra e sujeitos ao ICMS, ou adquiridos de terceiros;~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-II - ao concreto, quando adquiridos de terceiros e produzidos fora da obra, desde que tenha sido recolhido o respectivo ISS. (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~II - ao concreto, quando adquiridos de terceiros e produzidos fora da obra, desde que tenha sido recolhido o respectivo ISS.~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-**§ 2º** A nota fiscal eletrônica de compra de materiais deverá ser registrada no Sistema Recom previamente à emissão da NFS-e a que se pretende deduzir a base de cálculo, e sua apresentação será exclusivamente em arquivo no formato xml, emitida através de Sistema de NF-e do Estado do Tocantins ou qualquer outro Estado da Federação, e a mercadoria deverá ter como endereço de entrega a obra previamente cadastrada pelo contribuinte. (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~**§ 2º** A nota fiscal eletrônica de compra de materiais deverá ser registrada no Sistema Recom previamente à emissão da NFS-e a que se pretende deduzir a base de cálculo, e sua apresentação será exclusivamente em arquivo no formato xml, emitida através de Sistema de NF-e do Estado do Tocantins ou qualquer outro Estado da Federação, e a mercadoria deverá ter como endereço de entrega a obra previamente cadastrada pelo contribuinte.~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-**§ 3º** O arquivo xml referido no § 2º deste artigo somente poderá ser importado e registrado no Sistema Recom até o prazo de 150 (cento e cinquenta) dias após a emissão da nota fiscal eletrônica de compra de material de terceiro, ou de materiais produzidos pelo prestador fora do canteiro de obra, sendo que após este prazo não haverá nenhum direito à dedução. (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~**§ 3º** O arquivo xml referido no § 2º deste artigo somente poderá ser importado e registrado no Sistema Recom até o prazo de 150 (cento e cinquenta) dias após a emissão da nota fiscal eletrônica de compra de material de terceiro, ou de materiais produzidos pelo prestador fora do canteiro de obra, sendo que após este prazo não haverá nenhum direito à dedução.~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-**§ 4º** Poderá ser transferido material entre obras do mesmo prestador de serviços, inclusive depósitos, desde que haja emissão de NF-e. (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~**§ 4º** Poderá ser transferido material entre obras do mesmo prestador de serviços, inclusive depósitos, desde que haja emissão de NF-e.~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-**§ 5º** A dedução somente será possível, desde que observado, ainda, que: (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~**§ 5º** A dedução somente será possível, desde que observado, ainda, que:~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-I - a NF-e deve estar emitida em nome do CNPJ do contribuinte; (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~I - a NF-e deve estar emitida em nome do CNPJ do contribuinte;~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-II - na NF-e deve estar devidamente preenchido o destinatário com o CNPJ do contribuinte; (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~II - na NF-e deve estar devidamente preenchido o destinatário com o CNPJ do contribuinte;~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-III - na NF-e deve estar preenchido o CEP no destinatário e/ou endereço de entrega, exatamente conforme definido no cadastro da obra; (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~III - na NF-e deve estar preenchido o CEP no destinatário e/ou endereço de entrega, exatamente conforme definido no cadastro da obra;~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-IV - em caso de NF-e de transferência ou de simples remessa, é obrigatório que o código CFOP seja correspondente a esta operação e o CNPJ do emissor e do destinatário estejam cadastrados nas obras envolvidas e, ainda, que os endereços de origem e destino também sejam os dos cadastros das obras ou depósitos envolvidos. (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~IV - em caso de NF-e de transferência ou de simples remessa, é obrigatório que o código CFOP seja correspondente a esta operação e o CNPJ do emissor e do destinatário estejam cadastrados nas obras envolvidas e, ainda, que os endereços de origem e destino também sejam os dos cadastros das obras ou depósitos envolvidos.~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-**§ 6º** O prestador de serviços deverá manter o registro em seus livros contábeis por centro de custo, assim como todos os originais dos contratos, 50
+~~**§ 6º** O prestador de serviços deverá manter o registro em seus livros contábeis por centro de custo, assim como todos os originais dos contratos,~~ 50
 
-PREFEITURA DE PALMAS CASA CIVIL DO MUNICÍPIO DE PALMAS planilhas de orçamento e medições, além das notas fiscais de aquisição de materiais que forem importadas para o Sistema Recom, referentes às obras ou serviços das quais foram feitas as deduções, de forma a possibilitar a conferência pelo Fisco. (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+PREFEITURA DE PALMAS CASA CIVIL DO MUNICÍPIO DE PALMAS ~~planilhas de orçamento e medições, além das notas fiscais de aquisição de materiais que forem importadas para o Sistema Recom, referentes às obras ou serviços das quais foram feitas as deduções, de forma a possibilitar a conferência pelo Fisco.~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-**§ 7º** Compete ao prestador de serviços declarar o que deve ser deduzido em cada emissão da nota fiscal de serviços, limitado ao volume de materiais adquiridos, transferidos ou remetidos à obra ou serviço. (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~**§ 7º** Compete ao prestador de serviços declarar o que deve ser deduzido em cada emissão da nota fiscal de serviços, limitado ao volume de materiais adquiridos, transferidos ou remetidos à obra ou serviço.~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-**Art. 130.** Não serão deduzidos da base de cálculo os materiais que não se incorporarem à obra ou serviço de engenharia, perdendo sua identidade física no ato da incorporação, em especial: (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~**Art. 130.** Não serão deduzidos da base de cálculo os materiais que não se incorporarem à obra ou serviço de engenharia, perdendo sua identidade física no ato da incorporação, em especial:~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-I - materiais possíveis de remoção da obra, tais como: (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~I - materiais possíveis de remoção da obra, tais como:~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-a) placa da obra; (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~a) placa da obra;~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-b) barracões, alojamento de empregados e respectivos utensílios; (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~b) barracões, alojamento de empregados e respectivos utensílios;~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-c) madeiras e ferragens, pregos, instalações elétricas e similares utilizados na confecção de tapumes, andaimes, formas, escoras, torres e similares; (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~c) madeiras e ferragens, pregos, instalações elétricas e similares utilizados na confecção de tapumes, andaimes, formas, escoras, torres e similares;~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-II - equipamentos como forma de concreto, ferramentas, máquinas, motores, veículos, bombas, guindastes, balancins, equipamento de segurança, móveis, materiais de decoração e congêneres; (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~II - equipamentos como forma de concreto, ferramentas, máquinas, motores, veículos, bombas, guindastes, balancins, equipamento de segurança, móveis, materiais de decoração e congêneres;~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-III - combustíveis e lubrificantes utilizados equipamentos; (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~III - combustíveis e lubrificantes utilizados equipamentos;~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
 nas
 
 máquinas
 
-IV - ferramentas e apetrechos utilizados na prestação de serviços; (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~IV - ferramentas e apetrechos utilizados na prestação de serviços;~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-V - refeições e outros alimentos; (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~V - refeições e outros alimentos;~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-VI - quaisquer outros materiais e equipamentos utilizados na construção e que não se integram à mesma. (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~VI - quaisquer outros materiais e equipamentos utilizados na construção e que não se integram à mesma.~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-**Parágrafo único.** Também não poderão ser deduzidos da base de cálculo: (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~**Parágrafo único.** Também não poderão ser deduzidos da base de cálculo:~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
 51
 
 PREFEITURA DE PALMAS CASA CIVIL DO MUNICÍPIO DE PALMAS
 
-I - materiais adquiridos para a formação de estoque ou armazenagem fora dos canteiros de obras antes de sua efetiva utilização; (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~I - materiais adquiridos para a formação de estoque ou armazenagem fora dos canteiros de obras antes de sua efetiva utilização;~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-II - materiais recebidos na obra, após a concessão do respectivo Habitese; (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~II - materiais recebidos na obra, após a concessão do respectivo Habitese;~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-III - materiais adquiridos com documento fiscal irregular, por recibos, nota fiscal de venda sem identificação do consumidor ou em que não conste o local da obra; (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~III - materiais adquiridos com documento fiscal irregular, por recibos, nota fiscal de venda sem identificação do consumidor ou em que não conste o local da obra;~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-IV - quaisquer subempreitadas. (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~IV - quaisquer subempreitadas.~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-**Art. 131.** No regime estimativo de dedução de materiais, conforme opção prévia no Sistema Recom, a nota fiscal de serviços poderá ser emitida com até 30% (trinta por cento) de dedução da base de cálculo. (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~**Art. 131.** No regime estimativo de dedução de materiais, conforme opção prévia no Sistema Recom, a nota fiscal de serviços poderá ser emitida com até 30% (trinta por cento) de dedução da base de cálculo.~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-**Parágrafo único.** A opção pelo regime estimativo de dedução de materiais impede qualquer outra dedução da base de cálculo do ISS. (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~**Parágrafo único.** A opção pelo regime estimativo de dedução de materiais impede qualquer outra dedução da base de cálculo do ISS.~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-**Art. 132.** O prestador de serviços deverá informar, no corpo da nota fiscal, o valor das deduções da base de cálculo, regularmente apurado, quando o imposto a ser recolhido pelo prestador ou retido pelo tomador será calculado mediante aplicação da alíquota da operação sobre a diferença entre o preço do serviço e o valor das deduções devidamente declarado. (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
+~~**Art. 132.** O prestador de serviços deverá informar, no corpo da nota fiscal, o valor das deduções da base de cálculo, regularmente apurado, quando o imposto a ser recolhido pelo prestador ou retido pelo tomador será calculado mediante aplicação da alíquota da operação sobre a diferença entre o preço do serviço e o valor das deduções devidamente declarado.~~ (Revogado pelo Decreto 2.787, de 20 de outubro de 2025.)
 
 **Art. 133.** Para os efeitos de tributação do ISS, consideram-se obras e serviços de engenharia:
 
@@ -2418,7 +2420,7 @@ II - ao tomador de serviços;
 
 III - ao valor dos serviços, objetivando sua diminuição. (Incluído pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-**Parágrafo único.** Quando houver substituição de NFS-e de forma sucessiva, o prazo previsto no caput do art. 225 será contado em relação à data de emissão da primeira nota substituída.
+~~**Parágrafo único.** Quando houver substituição de NFS-e de forma sucessiva, o prazo previsto no caput do art. 225 será contado em relação à data de emissão da primeira nota substituída.~~
 
 **§ 1º** Quando houver substituição de NFS-e de forma sucessiva, o prazo previsto no caput do art. 225 deste Regulamento será contado em relação à data de emissão da primeira nota substituída. (Incluído pelo Decreto 2.787, de 20 de outubro de 2025.)
 
@@ -2434,7 +2436,7 @@ II - divergência do tomador;
 
 III - duplicidade de emissão para o mesmo fato gerador do serviço;
 
-IV - competência incorreta.
+~~IV - competência incorreta.~~
 
 IV - competência incorreta; (Redação dada pelo Decreto 2.787, de 20 de outubro de 2025.)
 
@@ -2450,11 +2452,11 @@ PREFEITURA DE PALMAS CASA CIVIL DO MUNICÍPIO DE PALMAS
 
 **§ 3º** No cancelamento de NFS-e por duplicidade de emissão para o mesmo fato gerador do serviço, o prestador deverá informar a NFS-e emitida incorretamente e apresentar declaração, assinada pelo tomador, que confirme a duplicidade da emissão do documento para o mesmo serviço.
 
-**§ 4º** No cancelamento de NFS-e pela emissão em competência incorreta, o prestador deverá apresentar a nova NFS-e emitida na competência correta e apresentar declaração, assinada pelo tomador, que confirme a necessidade de alteração da competência.
+~~**§ 4º** No cancelamento de NFS-e pela emissão em competência incorreta, o prestador deverá apresentar a nova NFS-e emitida na competência correta e apresentar declaração, assinada pelo tomador, que confirme a necessidade de alteração da competência.~~
 
 § 4ºA. No cancelamento de NFS-e por diminuição do valor dos serviços, o prestador deverá indicar a nova nota fiscal emitida com valor correto e apresentar declaração, assinada pelo tomador, que confirme a necessidade de modificação do valor, acompanhada, sempre que possível, do contrato de prestação de serviços. (Redação dada pelo Decreto 2.787, de 20 de outubro de 2025.)
 
-**§ 5º** As declarações indicadas nos §§ 1º, 2º, 3º e 4º deste artigo deverão ser emitidas:
+~~**§ 5º** As declarações indicadas nos §§ 1º, 2º, 3º e 4º deste artigo deverão ser emitidas:~~
 
 **§ 5º** As declarações indicadas nos §§ 1º, 2º, 3º, 4º e 4º-A deste artigo deverão ser emitidas: (Redação dada pelo Decreto 2.787, de 20 de outubro de 2025.)
 
@@ -2514,7 +2516,7 @@ III - guarda da DES-IF, juntamente com o protocolo de entrega em meio digital, p
 
 **Art. 233.** A DES-IF é um documento fiscal exclusivamente digital, constituído dos seguintes módulos:
 
-I - Módulo 1 - Demonstrativo Contábil, que deverá ser entregue anualmente ao Fisco até o dia 5 (cinco) do mês de julho do ano seguinte ao ano de competência dos dados declarados, contendo:
+~~I - Módulo 1 - Demonstrativo Contábil, que deverá ser entregue anualmente ao Fisco até o dia 5 (cinco) do mês de julho do ano seguinte ao ano de competência dos dados declarados, contendo:~~
 
 I - Módulo 1 - Demonstrativo Contábil, que deverá ser entregue semestralmente ao Fisco até o dia 30 (trinta) do mês de outubro de cada ano, para o balancete do primeiro semestre, e até o dia 30 (trinta) do mês de março do 82
 
@@ -2522,13 +2524,13 @@ PREFEITURA DE PALMAS CASA CIVIL DO MUNICÍPIO DE PALMAS exercício seguinte, par
 
 a) os balancetes analíticos mensais;
 
-b) o demonstrativo de rateio de resultados internos;
+~~b) o demonstrativo de rateio de resultados internos;~~
 
 b) o demonstrativo das partidas dos lançamentos contábeis; (Alterado pelo Decreto nº 1.740, de 17 de maio de 2019.)
 
 II - Módulo 2 - Apuração Mensal do ISS, que deverá ser gerado mensalmente e entregue ao Fisco até o dia 5 (cinco) do mês seguinte ao de competência dos dados declarados, contendo:
 
-a) o demonstrativo da apuração da receita tributável e do ISS mensal devido por subtítulo;
+~~a) o demonstrativo da apuração da receita tributável e do ISS mensal devido por subtítulo;~~
 
 a) o demonstrativo da apuração da receita tributável e do ISSQN mensal devido por subtítulo, que deverá informar todos os subtítulos sujeitos a incidência do ISSQN, inclusive aqueles sem movimentação no período; (Alterado pelo Decreto nº 1.740, de 17 de maio de 2019.)
 
@@ -2536,23 +2538,23 @@ b) o demonstrativo do ISS mensal a recolher;
 
 c) a informação, se for o caso, de ausência de movimento, por dependência ou por instituição;
 
-III - Módulo 3 - Informações Comuns ao Município, que deverá ser entregue anualmente ao Fisco até o dia 5 (cinco) do mês de fevereiro do ano seguinte ao ano de competência dos dados declarados ou por ocasião das alterações surgidas, contendo:
+~~III - Módulo 3 - Informações Comuns ao Município, que deverá ser entregue anualmente ao Fisco até o dia 5 (cinco) do mês de fevereiro do ano seguinte ao ano de competência dos dados declarados ou por ocasião das alterações surgidas, contendo:~~
 
 III - Módulo 3 - Informações Comuns aos Municípios, que deverá ser entregue ao Fisco até o dia 5 (cinco) do mês de fevereiro relativo ao ano civil corrente, ou por ocasião de alterações das informações enviadas, contendo: (Alterado pelo Decreto nº 1.740, de 17 de maio de 2019.)
 
 a) o Plano Geral de Contas Comentado (PGCC);
 
-b) a tabela de tarifas de serviços da instituição;
+~~b) a tabela de tarifas de serviços da instituição;~~
 
 b) a tabela de tarifas bancárias; (Alterado pelo Decreto nº 1.740, de 17 de maio de 2019.)
 
-c) a tabela de identificação de serviços de remuneração variável;
+~~c) a tabela de identificação de serviços de remuneração variável;~~
 
 c) a tabela de identificação de outros produtos e serviços; (Alterado pelo Decreto nº 1.740, de 17 de maio de 2019.) 83
 
 PREFEITURA DE PALMAS CASA CIVIL DO MUNICÍPIO DE PALMAS
 
-IV - Módulo 4 - Demonstrativo das Partidas dos Lançamentos Contábeis, que deverá ser gerado anualmente até o dia 5 (cinco) do mês de julho do ano seguinte ao de competência dos dados declarados ou por solicitação do Fisco, contendo as informações das partidas dos lançamentos contábeis.
+~~IV - Módulo 4 - Demonstrativo das Partidas dos Lançamentos Contábeis, que deverá ser gerado anualmente até o dia 5 (cinco) do mês de julho do ano seguinte ao de competência dos dados declarados ou por solicitação do Fisco, contendo as informações das partidas dos lançamentos contábeis.~~
 
 IV - Módulo 4 - Demonstrativo das Partidas dos Lançamentos Contábeis, que deverá ser gerado por solicitação expressa do Fisco, contendo as informações das partidas dos Lançamentos Contábeis. (Alterado pelo Decreto nº 1.740, de 17 de maio de 2019.)
 
@@ -3656,3 +3658,7 @@ PREFEITURA DE PALMAS CASA CIVIL DO MUNICÍPIO DE PALMAS ELEMENTOS NOTA FISCAL DE
 > j) valor total da nota;
 > XVI - outras informações;
 > O número da NFS-e será gerado pelo sistema, em ordem crescente sequencial sendo específico para cada estabelecimento do prestador de serviços.
+
+## Texto riscado no PDF e não localizado acima
+
+- página 51: nas máquinas e

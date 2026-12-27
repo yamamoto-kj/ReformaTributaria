@@ -23,6 +23,8 @@ palavras_chave:
 
 # COMUNICADO SEFIN Nº 08/2026 – Reforma Tributária sobre o Consumo (RTC) – Importação de NFS-e do ADN para a EFS-e no ISS Fortaleza e faixas de utilização da série da DPS
 
+> **Texto riscado.** O que o PDF original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 27/12/2026 comparando com o PDF.
+
 <!-- página 1 -->
 SECRETARIA MUNICIPAL DAS FINANÇAS 
 RUA GENERAL BEZERRIL, 755 • CENTRO • 60055-100 • FORTALEZA - CEARÁ, BRASIL. 
@@ -35,7 +37,7 @@ COMUNICADO SEFIN Nº 08/2026 – Reforma Tributária sobre o Consumo (RTC)
 IMPORTAÇÃO DE NFS-e DO ADN PARA A EFS-e NO ISS FORTALEZA E 
 FAIXAS DE UTILIZAÇÃO DA SÉRIE DA DPS 
 A Secretaria Municipal das Finanças de Fortaleza (SEFIN) informa aos contribuintes que está 
-trabalhando para que, a partir de 12 de novembro de 2026, **até o dia 24 de novembro de 
+trabalhando para que, ~~a partir de 12 de novembro de 2026,~~ **até o dia 24 de novembro de 
 2026 sejam importadas para a Escrituração Fiscal de Serviços Eletrônica (EFS-e) do ISS 
 Fortaleza as Notas Fiscais de Serviços eletrônicas (NFS-e) relativas à competência novembro 
 de 2026 que estiverem disponíveis no Ambiente de Dados Nacional (ADN). 
