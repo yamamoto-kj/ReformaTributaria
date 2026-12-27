@@ -4,6 +4,8 @@
 
 > **Tabelas: leia no PDF.** Na conversão, linhas de tabela se partiram ou células se juntaram (páginas 2 e 33): a linha com o código pode trazer só o começo da regra, e a exceção, a condição ou o valor fica nas linhas de baixo, sem o código. Tabela sem linhas desenhadas, que a verificação não enxerga por inteiro: páginas 9, 27, 28, 36 e 37. Páginas contadas pelo arquivo PDF; verificado em 26/12/2026.
 
+> **Texto riscado sem marca.** O que o PDF risca foi retirado e não vale. Na conversão, parte desse texto ficou sem a marca ~~assim~~ (página 47) e parece vigente. Confira na linha "Riscado no original", no fim da página: ela traz o que o PDF risca ali. Na dúvida, vale o PDF. Páginas contadas pelo arquivo PDF; verificado em 26/12/2026.
+
 <!-- página 1 -->
 
 DANFE NFC-e QR-Code – Versões 2.00 e 3.00

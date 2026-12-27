@@ -257,13 +257,13 @@ Projeto Nota Fiscal Eletrônica NT 2018.004
 | P31-46 | - Chave de Acesso da NF-e Substituta com CNPJ/CPF divergente da Chave de Acesso da NF-e a ser cancelada Nota: Considerar a Série para determinar se CNPJ/CPF na Chave de Acesso. CNPJ: Série=[0-909], CPF: Série&lt;&gt;[0-909] | Obrig. | 911 | Rejeição: Chave de Acesso NF-e Substituta incorreta (CNPJ/CPF) |
 | P31-52 | - Chave de Acesso da NF-e Substituta com Modelo divergente da Chave de Acesso da NF-e a ser cancelada | Obrig. | 911 | Rejeição: Chave de Acesso NF-e Substituta incorreta (Modelo) |
 | *** Banco de Dados: Emitente |  |  |  |  |
-| 1P10-10 | Acesso ao Cadastro de Contribuintes (Chave: CNPJ do Autor): - Verificar se Emitente não autorizado a emitir NFe | Obrig. | 203 | Rejeição: Emissor não habilitado para emissão de NF-e |
+| 1P10-10 | Acesso ao Cadastro de Contribuintes (Chave: CNPJ do Autor): - Verificar se Emitente não autorizado a emitir NF-e | Obrig. | 203 | Rejeição: Emissor não habilitado para emissão de NF-e |
 | 1P10-20 | - Verificar situação fiscal do emitente | Obrig. | 240 | Rejeição: Irregularidade fiscal do emitente |
 | *** Banco de Dados: NF-e |  |  |  |  |
 | 2P12-10 | Acesso BD NFE (Chave: CNPJ/CPF da Chave de Acesso, Modelo, Série e Número): - Chave Acesso inexistente para o tpEvento que exige a existência da NF-e (*1) Nota: Caso exista no banco de dados uma NF-e com Chave de Acesso divergente, opcionalmente, deverá ser concatenado a Chave de Acesso existente na descrição do erro, caso o CNPJ/CPF do Autor do Evento seja o mesmo CNPJ/CPF da Chave de Acesso. | Obrig. | 494 | Rejeição: Chave de Acesso Inexistente (chNFe:999...999] |
 | 2P12-14 | - Se tpEvento=110111 (Cancelamento Normal): - Se modelo=55 (NF-e) e NF autorizada há mais de 24 horas; - Se modelo=65 (NFC-e) e NF autorizada há mais de 30 minutos. Nota: Considera a exceção de prazo definida em legislação estadual | Obrig. | 501 | Rejeição: Prazo de cancelamento superior ao previsto na Legislação |
 | 2P12-18 | - Se tpEvento=110112 (Cancelamento por Substituição): verificar se NF-e autorizada há mais de 7 dias (168 horas). Nota: Considera a exceção de prazo definida em legislação estadual | Obrig. | 501 | Rejeição: Prazo de cancelamento superior ao previsto na Legislação |
-| 2P12-22 | - Verificar se NF-e está denegada ou cancelada | Obrig. | 580 | Rejeição: Evento exige uma NFe autorizada |
+| 2P12-22 | - Verificar se NF-e está denegada ou cancelada | Obrig. | 580 | Rejeição: Evento exige uma NF-e autorizada |
 
 Página 9 / 12
 
@@ -303,9 +303,9 @@ Projeto Nota Fiscal Eletrônica NT 2018.004
 | 5P31-14 | - Situação da NF-e = Denegada ou Cancelada | Obrig. | 913 | Rejeição: NF-e Substituta Denegada ou Cancelada |
 | 5P31-20 | - Data de emissão da NF-e substituta (chNFeRef) maior que 2 horas da data de emissão da NF-e a ser cancelada (chNFe) | Obrig. | 914 | Rejeição: Data de emissão da NF-e Substituta maior que 2 horas da data de emissão da NF-e a ser cancelada |
 | 5P31-24 | - Valor total da NF-e substituta (chNFeRef) difere do valor total da NF-e a ser cancelada (chNFe) | Obrig. | 915 | Rejeição: Valor total da NF-e Substituta difere do valor da NF-e a ser cancelada |
-| 5P31-28 | - Valor total do ICMS da NF-e substituta (chNFeRef) difere do valor total do ICMS da NFe a ser cancelada (chNFe) | Obrig. | 916 | Rejeição: Valor total do ICMS da NF-e Substituta difere do valor da NF-e a ser cancelada |
+| 5P31-28 | - Valor total do ICMS da NF-e substituta (chNFeRef) difere do valor total do ICMS da NF-e a ser cancelada (chNFe) | Obrig. | 916 | Rejeição: Valor total do ICMS da NF-e Substituta difere do valor da NF-e a ser cancelada |
 | 5P31-32 | - Se foi identificado o destinatário na NF-e original (CNPJ/CPF/ID Estrangeiro): - Identificação do destinatário (CNPJ/CPF/ID Estrangeiro, IE) da NF-e substituta (chNFeRef) difere da identificação do destinatário da NF-e a ser cancelada (chNFe). | Obrig. | 917 | Rejeição: Identificação do destinatário da NF-e Substituta difere da identificação do destinatário da NF-e a ser cancelada. |
-| 5P31-36 | - Quantidade de Itens da NF-e substituta (chNFeRef) difere da quantidade de itens da NFe a ser cancelada (chNFe). | Obrig. | 918 | Rejeição: Quantidade de itens da NF-e Substituta difere da quantidade de itens da NF-e a ser cancelada. |
+| 5P31-36 | - Quantidade de Itens da NF-e substituta (chNFeRef) difere da quantidade de itens da NF-e a ser cancelada (chNFe). | Obrig. | 918 | Rejeição: Quantidade de itens da NF-e Substituta difere da quantidade de itens da NF-e a ser cancelada. |
 | 5P31-40 | - Verificar se o item da NF-e substituta (chNFeRef) difere do respectivo item da NF-e a ser cancelada (chNFe). Nota: Verificar divergência para os campos cProd, cEAN, xProd, NCM, CFOP, uCom, qCom, vUnCom, vProd, indTot | Obrig. | 919 | Rejeição: Item da NF-e Substituta difere do mesmo item da NF-e a ser cancelada. |
 
 Nota: (*1) Validações genéricas do Registro de Evento.
@@ -345,7 +345,7 @@ Projeto Nota Fiscal Eletrônica NT 2018.004
 | 911 | Rejeição: Chave de Acesso NF-e Substituta incorreta (&lt;nome do campo&gt;) |
 | 912 | Rejeição: NF-e Substituta inexistente |
 | 913 | Rejeição: NF-e Substituta Denegada ou Cancelada |
-| 914 | Rejeição: Data de emissão da NF-e Substituta maior que 2 horas da data de emissão da NFe a ser cancelada |
+| 914 | Rejeição: Data de emissão da NF-e Substituta maior que 2 horas da data de emissão da NF-e a ser cancelada |
 | 915 | Rejeição: Valor total da NF-e Substituta difere do valor da NF-e a ser cancelada |
 | 916 | Rejeição: Valor total do ICMS da NF-e Substituta difere do valor da NF-e a ser cancelada |
 | 917 | Rejeição: Identificação do destinatário da NF-e Substituta difere da identificação do destinatário da NF-e a ser cancelada. |

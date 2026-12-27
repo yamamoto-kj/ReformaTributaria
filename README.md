@@ -529,6 +529,10 @@ As tabelas que a conversão antiga tinha desmanchado em linhas soltas foram refe
 
 Em 26/12/2026, a comparação de cada tabela com o PDF achou outro defeito em 154 documentos, 147 da pasta 05 e 7 da 16 (três já refeitos: NT 2025.002, NT 2026.011 e NT 2018.004): a linha com o código traz só o começo da regra, e a exceção, a condição ou o valor fica nas linhas de baixo. Nenhuma palavra se perdeu. Cada um dos que faltam tem no alto o aviso **"Tabelas: leia no PDF"**, com as páginas; o aviso sai quando as tabelas forem refeitas. Nos refeitos, "(continuação)" depois do código marca a regra que vem da página anterior, e "Tabela dentro de" diz de qual regra é a tabela; essas palavras não estão no original. Nos CT-e e MDF-e a verificação não enxerga todas as tabelas: leia sempre no PDF; por isso, outros 5 levam o aviso sem defeito achado. A pasta `Nao vigentes/` não foi verificada.
 
+O texto que o original traz riscado foi retirado e não vale: no `.md` ele aparece ~~assim~~, e a linha "Riscado no original", no fim da página, repete o que está riscado ali. Em 52 documentos (47 da pasta 05 e 5 da 16), parte desse texto ficou sem a marca no meio da página e parece vigente. Cada um tem no alto o aviso **"Texto riscado sem marca"**, com as páginas a conferir. A pasta `Nao vigentes/` não foi verificada.
+
+As duas verificações cobrem só as pastas 05 e 16, e só enxergam o `.md` com marca de página (`<!-- página N -->`). Na pasta 05 ficaram de fora 24 documentos de `01_NOTAS_TECNICAS_E_INFORMES_TECNICOS`, com o aviso **"Conversão antiga: leia no PDF"**, porque neles o texto riscado, se houver, aparece como se valesse; e 7 atos de `02_RESOLUCOES_PORTARIAS_E_ATOS`, em que o PDF não risca nada. Também ficaram de fora 4 atos da mesma pasta sem PDF no repositório (resoluções 4, 6, 7 e 8 do CGNFS-e) e o Anexo II do MDF-e (DAMDFE v3.00b), que vem de Word.
+
 ## Pendências conhecidas
 
 - 2344 de 2865 `.md` com URL têm original; faltam 521 (ver `status` no índice).

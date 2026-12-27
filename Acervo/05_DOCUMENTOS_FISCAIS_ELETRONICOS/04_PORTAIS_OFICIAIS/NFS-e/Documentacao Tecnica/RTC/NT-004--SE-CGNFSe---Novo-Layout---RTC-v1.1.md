@@ -4,6 +4,8 @@
 
 > **Tabelas: leia no PDF.** Na conversão, linhas de tabela se partiram ou células se juntaram (páginas 7 a 11 e 13): a linha com o código pode trazer só o começo da regra, e a exceção, a condição ou o valor fica nas linhas de baixo, sem o código. Páginas contadas pelo arquivo PDF; verificado em 26/12/2026.
 
+> **Texto riscado sem marca.** O que o PDF risca foi retirado e não vale. Na conversão, parte desse texto ficou sem a marca ~~assim~~ (páginas 2, 7, 8, 9 e 12) e parece vigente. Confira na linha "Riscado no original", no fim da página: ela traz o que o PDF risca ali. Na dúvida, vale o PDF. Páginas contadas pelo arquivo PDF; verificado em 26/12/2026.
+
 <!-- página 1 -->
 
 Projeto Reforma Tributária do Consumo –
@@ -51,7 +53,7 @@ Sumário
 
 2
 
-> **Riscado no original (texto retirado nesta versão):** .1.2 · Grupo de Informações Relat · vas ao Adquirente
+> **Riscado no original (texto retirado nesta versão):** 2.1.2 · Grupo de Informações Relativas ao Adquirente
 
 <!-- página 3 -->
 

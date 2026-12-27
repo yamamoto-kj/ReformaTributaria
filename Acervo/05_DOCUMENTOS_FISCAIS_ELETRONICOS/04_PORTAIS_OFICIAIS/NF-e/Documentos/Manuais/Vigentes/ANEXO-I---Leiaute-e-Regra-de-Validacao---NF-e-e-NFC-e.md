@@ -4,6 +4,8 @@
 
 > **Tabelas: leia no PDF.** Na conversão, linhas de tabela se partiram ou células se juntaram (páginas 5, 6, 11, 21, 23 a 25, 32, 35, 38, 40, 42, 49 a 51, 54, 56, 63 a 66, 70 e 129): a linha com o código pode trazer só o começo da regra, e a exceção, a condição ou o valor fica nas linhas de baixo, sem o código. Regra que começa numa página e continua no topo da seguinte, sem o código: páginas 56, 62 e 116. Célula mesclada, com o código ou a UF só na primeira linha: página 114. Páginas contadas pelo arquivo PDF; verificado em 26/12/2026.
 
+> **Texto riscado sem marca.** O que o PDF risca foi retirado e não vale. Na conversão, parte desse texto ficou sem a marca ~~assim~~ (páginas 8, 23, 24, 50, 91, 102, 104, 113, 133 e 153) e parece vigente. Confira na linha "Riscado no original", no fim da página: ela traz o que o PDF risca ali. Na dúvida, vale o PDF. Páginas contadas pelo arquivo PDF; verificado em 26/12/2026.
+
 > **Atenção: este Anexo I é de novembro de 2020 (MOC 7.00).** Muitas regras de validação mudaram depois. Antes de usar uma regra daqui, confira nas notas técnicas posteriores: vale a mais nova.
 
 Regras deste Anexo que já se sabe que mudaram (conferência de 26/12/2026). A lista não é completa: a falta de uma regra aqui não prova que ela continue igual.

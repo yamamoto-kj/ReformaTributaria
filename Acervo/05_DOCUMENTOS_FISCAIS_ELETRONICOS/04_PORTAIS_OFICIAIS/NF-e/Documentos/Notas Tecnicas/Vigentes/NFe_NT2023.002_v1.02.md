@@ -4,6 +4,8 @@
 
 > **Tabelas: leia no PDF.** Na conversão, linhas de tabela se partiram ou células se juntaram (páginas 4, 7, 8 e 11): a linha com o código pode trazer só o começo da regra, e a exceção, a condição ou o valor fica nas linhas de baixo, sem o código. Regra que começa numa página e continua no topo da seguinte, sem o código: página 8. Célula mesclada, com o código ou a UF só na primeira linha: página 11. Tabela sem linhas desenhadas, que a verificação não enxerga por inteiro: páginas 6 e 12. Páginas contadas pelo arquivo PDF; verificado em 26/12/2026.
 
+> **Texto riscado sem marca.** O que o PDF risca foi retirado e não vale. Na conversão, parte desse texto ficou sem a marca ~~assim~~ (página 11) e parece vigente. Confira na linha "Riscado no original", no fim da página: ela traz o que o PDF risca ali. Na dúvida, vale o PDF. Páginas contadas pelo arquivo PDF; verificado em 26/12/2026.
+
 <!-- página 1 -->
 
 Projeto Nota Fiscal Eletrônica Nota Técnica 2023.002

@@ -4,6 +4,8 @@
 
 > **Tabelas: leia no PDF.** Na conversão, linhas de tabela se partiram ou células se juntaram (páginas 4 a 6, 15 a 20, 22 a 24 e 26): a linha com o código pode trazer só o começo da regra, e a exceção, a condição ou o valor fica nas linhas de baixo, sem o código. Regra que começa numa página e continua no topo da seguinte, sem o código: páginas 18 a 20. Célula mesclada, com o código ou a UF só na primeira linha: páginas 16 a 18 e 21. Tabela sem linhas desenhadas, que a verificação não enxerga por inteiro: páginas 2, 10 e 11. Páginas contadas pelo arquivo PDF; verificado em 26/12/2026.
 
+> **Texto riscado sem marca.** O que o PDF risca foi retirado e não vale. Na conversão, parte desse texto ficou sem a marca ~~assim~~ (páginas 7, 8, 13, 16, 23 e 25) e parece vigente. Confira na linha "Riscado no original", no fim da página: ela traz o que o PDF risca ali. Na dúvida, vale o PDF. Páginas contadas pelo arquivo PDF; verificado em 26/12/2026.
+
 <!-- página 1 -->
 
 Sistema Nota Fiscal

@@ -18,6 +18,8 @@ palavras_chave:
 
 # NR-15: atividades e operações insalubres, com os anexos
 
+> **Texto riscado sem marca.** O que o PDF risca foi retirado e não vale. Na conversão, parte desse texto ficou sem a marca ~~assim~~ (página 84) e parece vigente. Confira na linha "Riscado no original", no fim da página: ela traz o que o PDF risca ali. Na dúvida, vale o PDF. Páginas contadas pelo arquivo PDF; verificado em 26/12/2026.
+
 <!-- página 1 -->
 
 NR 15 - ATIVIDADES E OPERAÇÕES INSALUBRES
