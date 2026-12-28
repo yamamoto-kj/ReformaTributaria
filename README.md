@@ -1,6 +1,6 @@
-# Reforma Tributária: fontes oficiais
+# Legislação: fontes oficiais
 
-Este repositório reúne a legislação da reforma tributária e os documentos oficiais das obrigações de pessoal (eSocial, DCTFWeb, EFD-Reinf, FGTS, registro de ponto e jornada) e da proteção de dados pessoais (LGPD e atos da ANPD). A URL exata de cada documento está no campo `fonte` do cabeçalho do próprio `.md`.
+Este repositório reúne a legislação tributária, inclusive a da reforma, e os documentos oficiais das obrigações de pessoal (eSocial, DCTFWeb, EFD-Reinf, FGTS, registro de ponto e jornada) e da proteção de dados pessoais (LGPD e atos da ANPD). A URL exata de cada documento está no campo `fonte` do cabeçalho do próprio `.md`.
 
 ## Órgãos oficiais
 

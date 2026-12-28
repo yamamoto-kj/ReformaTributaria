@@ -17,7 +17,7 @@ palavras_chave:
 
 # Lei nº 10.820/2003 (consignado em folha de pagamento)
 
-> **Texto riscado sem marca.** A página original risca cerca de 260 palavras que aqui ainda aparecem sem marca, como se valessem: em geral é redação antiga ou revogada. Antes de usar qualquer artigo, confira na página (endereço em `fonte`). Verificado em 27/12/2026.
+> **Texto riscado.** As redações que a página original risca em geral não estão aqui: foram retiradas quando o texto foi baixado. Sobraram alguns trechos antigos sem marca; na dúvida, vale a página (endereço em `fonte`).
 
 LEI nº 10.820, DE 17 DE DEZEMBRO DE 2003.
 

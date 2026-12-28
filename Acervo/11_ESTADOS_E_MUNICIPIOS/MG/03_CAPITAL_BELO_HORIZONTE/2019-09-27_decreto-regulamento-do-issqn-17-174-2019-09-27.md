@@ -20,7 +20,7 @@ palavras_chave:
 
 # Decreto (Regulamento do ISSQN) nº 17.174, de 2019-09-27 (belo-horizonte-mg)
 
-> **Texto riscado sem marca.** A página original risca cerca de 820 palavras que aqui ainda aparecem sem marca, como se valessem: em geral é redação antiga ou revogada. Antes de usar qualquer artigo, confira na página (endereço em `fonte`). Verificado em 27/12/2026.
+> **Texto riscado.** O que a página original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 28/12/2026 comparando com o original.
 
 Legislação Consolidada e Consultas Formais
 
@@ -336,7 +336,7 @@ Da Apuração do ISSQN-Próprio
 
 **Art. 7º**  A apuração do ISSQN-Próprio devido, ressalvadas as exceções previstas neste Regulamento, deverá ser efetuada no mês da ocorrência do fato gerador da obrigação tributária.
 
-**Parágrafo único**  Deverá ser apurado no mês do efetivo recebimento do preço do serviço o ISSQN-Próprio incidente sobre os serviços prestados:
+~~**Parágrafo único**  Deverá ser apurado no mês do efetivo recebimento do preço do serviço o ISSQN-Próprio incidente sobre os serviços prestados:~~
 
 **§ 1º**  Deverá ser apurado no mês do efetivo recebimento do preço do serviço o ISSQN-Próprio incidente sobre os serviços prestados:
 
@@ -358,7 +358,7 @@ V  pelas corretoras de seguros, a título de remuneração pela corretagem.
 
 redação e §§ 2º e 3º dada e acrescentados pelo Decreto nº 17.399, de 28 de julho de 2020)
 
-**Art. 8º**  Ressalvada a hipótese prevista no parágrafo único do art. 7º, compõe a base de cálculo mensal do imposto o preço dos serviços, independentemente do recebimento:
+~~**Art. 8º**  Ressalvada a hipótese prevista no parágrafo único do art. 7º, compõe a base de cálculo mensal do imposto o preço dos serviços, independentemente do recebimento:~~
 
 **Art. 8º**  Ressalvada a hipótese prevista no § 1º do art. 7º, compõe a base de cálculo mensal do imposto o preço dos serviços, independentemente do recebimento:
 
@@ -382,7 +382,7 @@ Da apuração do ISSQN-Fonte
 
 **§ 1º**  O crédito a que se refere o caput decorre de qualquer ato que implique no reconhecimento da exigibilidade do preço do serviço ou do registro contábil do valor a ser pago ao prestador do serviço.
 
-**§ 2º**  Os responsáveis tributários efetuarão a retenção do ISSQN na fonte de acordo com a alíquota informada pelo prestador do serviço no documento fiscal emitido.
+~~**§ 2º**  Os responsáveis tributários efetuarão a retenção do ISSQN na fonte de acordo com a alíquota informada pelo prestador do serviço no documento fiscal emitido.~~
 
 **§ 2º**  Os responsáveis tributários efetuarão a retenção do ISSQN na fonte de acordo com a alíquota informada pelo prestador do serviço no documento fiscal emitido, salvo quando se tratar de prestador de serviço estabelecido em outro município e o imposto for devido a Belo Horizonte, hipótese em que o tomador do serviço deverá efetuar a retenção na fonte de acordo com a alíquota prevista no art. 14 da Lei nº 8.725, de 2003.
 
@@ -404,7 +404,7 @@ Seção IV
 
 Do Recolhimento do ISSQN
 
-**Art. 13**  O ISSQN deverá ser recolhido até o dia cinco do mês subsequente ao da apuração.
+~~**Art. 13**  O ISSQN deverá ser recolhido até o dia cinco do mês subsequente ao da apuração.~~
 
 **Art. 13**  O ISSQN deverá ser recolhido até o dia 8 do mês subsequente ao da apuração.
 
@@ -412,9 +412,9 @@ Do Recolhimento do ISSQN
 
 com redação dada pelo art. 1º do Decreto nº 17.649, de 6 de julho de 2021)
 
-**Parágrafo único**  O imposto devido pelos serviços de diversão, lazer, entretenimento e congêneres prestados em local diverso do estabelecimento do prestador do serviço, situado no Município e regularmente inscrito no CMC, deverá ser recolhido até o segundo dia útil imediato ao da realização do evento, obrigando-se o sujeito passivo a identificar, na guia de recolhimento, o serviço a que se refere.
+~~**Parágrafo único**  O imposto devido pelos serviços de diversão, lazer, entretenimento e congêneres prestados em local diverso do estabelecimento do prestador do serviço, situado no Município e regularmente inscrito no CMC, deverá ser recolhido até o segundo dia útil imediato ao da realização do evento, obrigando-se o sujeito passivo a identificar, na guia de recolhimento, o serviço a que se refere.~~
 
-**Parágrafo único**  §1º - O imposto devido pelos serviços de diversão, lazer, entretenimento e congêneres prestados no Município por prestadores de serviços estabelecidos em outros municípios deverá ser recolhido até o segundo dia útil imediato ao da realização do evento, obrigando-se o sujeito passivo a identificar, na guia de recolhimento, o serviço a que se refere.
+~~**Parágrafo único**~~  §1º - O imposto devido pelos serviços de diversão, lazer, entretenimento e congêneres prestados no Município por prestadores de serviços estabelecidos em outros municípios deverá ser recolhido até o segundo dia útil imediato ao da realização do evento, obrigando-se o sujeito passivo a identificar, na guia de recolhimento, o serviço a que se refere.
 
 (Nova
 
@@ -474,7 +474,7 @@ DO ISSQN POR ESTIMATIVA
 
 **§ 1º**  Nos termos do caput, ficam dispensados de declarar, na DES, os serviços considerados no regime os quais não houve emissão de documento fiscal, ressalvada a obrigação de declarar os serviços tomados e os serviços prestados não incluídos na estimativa.
 
-**§ 2º**  O documento comprobatório da prestação do serviço deverá ser emitido contendo a expressão: Contribuinte em regime de estimativa, conforme despacho exarado pela Administração Tributária do Município. Dispensado da emissão de Nota Fiscal de Serviços  NFS , Nota Fiscal de Serviços Eletrônica  NFS-e  ou Ingresso Fiscal  IF.
+~~**§ 2º**  O documento comprobatório da prestação do serviço deverá ser emitido contendo a expressão: Contribuinte em regime de estimativa, conforme despacho exarado pela Administração Tributária do Município. Dispensado da emissão de Nota Fiscal de Serviços  NFS , Nota Fiscal de Serviços Eletrônica  NFS-e  ou Ingresso Fiscal  IF~~.
 
 **§ 2º**  O documento comprobatório da prestação do serviço deverá ser emitido contendo a expressão Contribuinte em regime de estimativa, conforme despacho exarado pela Administração Tributária do Município. Dispensado da emissão de Nota Fiscal de Serviços  NFS , Nota Fiscal de Serviços Eletrônica  NFS-e  ou Ingresso Fiscal  IF, exceto em caso de exigência do documento fiscal pelo tomador do serviço.
 
@@ -812,23 +812,23 @@ Seção IV
 
 Do Ingresso Fiscal  IF
 
-**Art. 68**  O IF, documento fiscal reservado exclusivamente às atividades de diversão, lazer, cultura, entretenimento e congêneres, será impresso em uma via, devendo conter:
+~~**Art. 68**  O IF, documento fiscal reservado exclusivamente às atividades de diversão, lazer, cultura, entretenimento e congêneres, será impresso em uma via, devendo conter:~~
 
-I  a denominação Ingresso Fiscal  IF;
+~~I  a denominação Ingresso Fiscal  IF~~;
 
-II  o número de ordem, a identificação e a destinação das partes do documento;
+~~II  o número de ordem, a identificação e a destinação das partes do documento;~~
 
-III  o nome, endereço, e os números da Inscrição Municipal e do CNPJ do emitente;
+~~III  o nome, endereço, e os números da Inscrição Municipal e do CNPJ do emitente;~~
 
-IV  a data de validade;
+~~IV  a data de validade;~~
 
-V  a descrição dos serviços, com os dados do evento (nome, local e duração), quando for o caso;
+~~V  a descrição dos serviços, com os dados do evento (nome, local e duração), quando for o caso;~~
 
-VI  o preço do ingresso;
+~~VI  o preço do ingresso;~~
 
-VII  o nome, o endereço, a Inscrição Municipal e o CNPJ do impressor do ingresso, a data da impressão, a quantidade de partes, o número de ordem do primeiro e do último ingresso impressos e a data e número da AIDF.
+~~VII  o nome, o endereço, a Inscrição Municipal e o CNPJ do impressor do ingresso, a data da impressão, a quantidade de partes, o número de ordem do primeiro e do último ingresso impressos e a data e número da AIDF.~~
 
-**Parágrafo único**  As indicações dos incisos I a VII serão impressas tipograficamente ou pelo sistema de off-set, igualmente nas duas partes do IF, exceto a identificação dessas partes e suas respectivas destinações, que estarão dispostas distinta e exclusivamente em cada uma delas.
+~~**Parágrafo único**  As indicações dos incisos I a VII serão impressas tipograficamente ou pelo sistema de off-set, igualmente nas duas partes do IF, exceto a identificação dessas partes e suas respectivas destinações, que estarão dispostas distinta e exclusivamente em cada uma delas.~~
 
 **Art. 68**  O IF, documento fiscal reservado exclusivamente às atividades de diversão, lazer, cultura, entretenimento e congêneres, será emitido pelo responsável por tais atividades aos usuários de seus serviços e sua impressão dependerá de prévia AIDF expedida pela ATM.
 
@@ -842,21 +842,21 @@ ser dispensada, mediante concessão de regime de estimativa da receita tributáv
 
 (Art. 68 com a redação que lhe conferiu o Decreto nº 18.708, de 13 de maio de 2024  art. 1º)
 
-**Art. 69**  O IF, não inferior a 50 mm x 100 mm, será enfeixado em talões uniformes de cinquenta jogos, ou confeccionado em jogos soltos, com, no mínimo, duas partes separadas por picote, que terão as seguintes destinações:
+~~**Art. 69**  O IF, não inferior a 50 mm x 100 mm, será enfeixado em talões uniformes de cinquenta jogos, ou confeccionado em jogos soltos, com, no mínimo, duas partes separadas por picote, que terão as seguintes destinações:~~
 
-I  primeira parte: para a ATM;
+~~I  primeira parte: para a ATM;~~
 
-II  segunda parte: para o usuário dos serviços.
+~~II  segunda parte: para o usuário dos serviços.~~
 
-**Art. 70**  A segunda parte do IF não poderá ser reutilizada, devendo os ingressos não vendidos serem arquivados intactos pelo período de seis anos após a realização do evento, para exibição à ATM, se solicitados.
+~~**Art. 70**  A segunda parte do IF não poderá ser reutilizada, devendo os ingressos não vendidos serem arquivados intactos pelo período de seis anos após a realização do evento, para exibição à ATM, se solicitados.~~
 
-**Art. 71**  O contribuinte ou responsável utilizará subséries distintas, quando, num mesmo evento, forem praticados preços diferenciados em razão da meia-entrada, do tipo de diversão oferecida, do horário ou dia da apresentação, da localização do assento, ou, sendo o caso, em virtude da existência de outros serviços agregados.
+~~**Art. 71**  O contribuinte ou responsável utilizará subséries distintas, quando, num mesmo evento, forem praticados preços diferenciados em razão da meia-entrada, do tipo de diversão oferecida, do horário ou dia da apresentação, da localização do assento, ou, sendo o caso, em virtude da existência de outros serviços agregados.~~
 
-**Parágrafo único**  O contribuinte ou responsável deverá descrever detalhadamente esta situação no IF.
+~~**Parágrafo único**  O contribuinte ou responsável deverá descrever detalhadamente esta situação no IF.~~
 
 (Arts. 69, 70 e 71 revogados pelo Decreto nº 18.708, de 13 de maio de 2024  art. 5º)
 
-**Art. 72**  São dispensados da emissão de NFS os prestadores de serviços que emitirem o IF autorizado para os serviços prestados.
+~~**Art. 72**  São dispensados da emissão de NFS os prestadores de serviços que emitirem o IF autorizado para os serviços prestados.~~
 
 **Art. 72**  São dispensados da emissão de NFS os prestadores de serviços que emitirem o IF autorizado para os serviços prestados ou que obtiverem a concessão de regime de estimativa da receita tributável nos termos do § 2º do art. 68.
 
@@ -864,59 +864,59 @@ II  segunda parte: para o usuário dos serviços.
 
 **Art. 73**  Durante o horário de funcionamento das bilheterias, postos de venda e similares, o contribuinte franqueará suas dependências aos agentes da ATM, ali mantendo, para eventual análise, todos os IF colocados à disposição do público.
 
-**Art. 74**  O promotor das atividades de diversão, lazer, entretenimento e congêneres deverá emitir IF autorizados aos usuários desse serviço.
+~~**Art. 74**  O promotor das atividades de diversão, lazer, entretenimento e congêneres deverá emitir IF autorizados aos usuários desse serviço.~~
 
-**§ 1º**  O emitente do IF responderá pela perda, extravio, deterioração, destaque ou separação dos documentos autorizados como se vendidos fossem, obrigando-se ao recolhimento do tributo devido, sem prejuízo da responsabilidade supletiva dos promotores ou patrocinadores.
+~~**§ 1º**  O emitente do IF responderá pela perda, extravio, deterioração, destaque ou separação dos documentos autorizados como se vendidos fossem, obrigando-se ao recolhimento do tributo devido, sem prejuízo da responsabilidade supletiva dos promotores ou patrocinadores.~~
 
-**§ 2º**  Mediante requisição do contribuinte, e a critério da ATM, a obrigação de que trata o caput poderá ser dispensada, mediante concessão de regime de estimativa da receita tributável.
+~~**§ 2º**  Mediante requisição do contribuinte, e a critério da ATM, a obrigação de que trata o caput poderá ser dispensada, mediante concessão de regime de estimativa da receita tributável.~~
 
 **Art. 74**  O responsável pelas atividades de diversão, lazer, entretenimento e congêneres, emitente do IF autorizado, responderá pela perda, extravio, deterioração, destaque ou separação dos documentos autorizados como se vendidos fossem, obrigando-se ao recolhimento do tributo devido, sem prejuízo da responsabilidade solidária do responsável pelo espaço onde o evento for realizado e da responsabilidade supletiva do promotor e do patrocinador.
 
 (Art. 74 com a redação que lhe conferiu o Decreto nº 18.708, de 13 de maio de 2024  art. 3º)
 
-**Art. 75**  O IF poderá ser substituído por sistema de bilhetagem eletrônica para geração dos ingressos e apuração da base de cálculo, desde que cumpridas as seguintes exigências:
+~~**Art. 75**  O IF poderá ser substituído por sistema de bilhetagem eletrônica para geração dos ingressos e apuração da base de cálculo, desde que cumpridas as seguintes exigências:~~
 
-I  solicitação prévia com apresentação do contrato de prestação de serviços firmado entre a fornecedora do software, equipamentos, bilhetes e o contribuinte;
+~~I  solicitação prévia com apresentação do contrato de prestação de serviços firmado entre a fornecedora do software, equipamentos, bilhetes e o contribuinte;~~
 
-II  utilização do software, equipamentos e bilhetes nos termos previstos no contrato de prestação de serviços;
+~~II  utilização do software, equipamentos e bilhetes nos termos previstos no contrato de prestação de serviços;~~
 
-III  apuração da base de cálculo feita com base nos ingressos gerados;
+~~III  apuração da base de cálculo feita com base nos ingressos gerados;~~
 
-IV  ingressos emitidos ou validados eletronicamente pelo requerente no ato da venda, numerados sequencialmente e contendo informações distintivas do evento;
+~~IV  ingressos emitidos ou validados eletronicamente pelo requerente no ato da venda, numerados sequencialmente e contendo informações distintivas do evento;~~
 
-V  emissão, por meio eletrônico, de borderô contendo as seguintes informações:
+~~V  emissão, por meio eletrônico, de borderô contendo as seguintes informações:~~
 
-a) identificação e data do evento;
+~~a) identificação e data do evento;~~
 
-b) data e hora da emissão do relatório;
+~~b) data e hora da emissão do relatório;~~
 
-c) indicação dos setores do local do evento disponíveis, com respectivos preços e tipos de bilhetes;
+~~c) indicação dos setores do local do evento disponíveis, com respectivos preços e tipos de bilhetes;~~
 
-d) total de bilhetes vendidos e cortesias por ponto de venda (filial, telefone, internet e bilheteria), discriminados por tipo, quantidade vendida por setor, número de cortesias distribuídas e o valor total arrecadado em cada ponto de venda;
+~~d) total de bilhetes vendidos e cortesias por ponto de venda (filial, telefone, internet e bilheteria), discriminados por tipo, quantidade vendida por setor, número de cortesias distribuídas e o valor total arrecadado em cada ponto de venda;~~
 
-e) total geral de bilhetes vendidos e cortesias do evento, discriminados por tipo, quantidade vendida por setor, número de cortesias distribuídas e o valor total arrecadado no evento;
+~~e) total geral de bilhetes vendidos e cortesias do evento, discriminados por tipo, quantidade vendida por setor, número de cortesias distribuídas e o valor total arrecadado no evento;~~
 
-f) quantidade de bilhetes não vendidos por setor;
+~~f) quantidade de bilhetes não vendidos por setor;~~
 
-g) capacidade total do local do evento por setor;
+~~g) capacidade total do local do evento por setor;~~
 
-VI  disponibilização à ATM de acesso on line, em tempo real, das informações dos borderôs, por meio de link enviado por e-mail, contendo usuário e senha de acesso, antes do início das vendas;
+~~VI  disponibilização à ATM de acesso on line, em tempo real, das informações dos borderôs, por meio de link enviado por e-mail, contendo usuário e senha de acesso, antes do início das vendas;~~
 
-VII  apresentação impressa de borderôs e demais documentos à ATM, quando solicitados;
+~~VII  apresentação impressa de borderôs e demais documentos à ATM, quando solicitados;~~
 
-VIII  acesso on line disponibilizado
+~~VIII  acesso on line disponibilizado~~
 
-antes do início das vendas e disponível à ATM por um prazo mínimo de cento e oitenta dias após a realização do evento;
+~~antes do início das vendas e disponível à ATM por um prazo mínimo de cento e oitenta dias após a realização do evento;~~
 
-IX  arquivamento pelo contribuinte, dos seguintes documentos, separadamente, por seis anos:
+~~IX  arquivamento pelo contribuinte, dos seguintes documentos, separadamente, por seis anos:~~
 
-a) borderô previsto no inciso V;
+~~a) borderô previsto no inciso V;~~
 
-b) relatório do controle de entrada, discriminando os ingressos efetivamente utilizados;
+~~b) relatório do controle de entrada, discriminando os ingressos efetivamente utilizados;~~
 
-X  cumprimento, pelo contribuinte, das demais obrigações acessórias previstas na Legislação Municipal, em especial quanto à Declaração Eletrônica de Serviços  DES.
+~~X  cumprimento, pelo contribuinte, das demais obrigações acessórias previstas na Legislação Municipal, em especial quanto à Declaração Eletrônica de Serviços  DES.~~
 
-**Parágrafo único**  A solicitação de que trata o inciso I deverá anteceder o início da venda de ingressos para o evento.
+~~**Parágrafo único**  A solicitação de que trata o inciso I deverá anteceder o início da venda de ingressos para o evento.~~
 
 **Art. 75**  O IF poderá ser substituído por sistema de bilhetagem eletrônica para geração dos ingressos e apuração da base de cálculo, desde que cumpridas as seguintes exigências:
 
@@ -992,7 +992,7 @@ III  a importância a ser deduzida do valor bruto da operação, consignado no
 
 **Parágrafo único**  As informações mencionadas nos incisos deverão ser obrigatoriamente prestadas na DES pelo terceiro vinculado à respectiva prestação de serviço.
 
-**Art. 80**  Deverão ser registradas mensalmente na DES  as informações cadastrais do respectivo declarante:
+~~**Art. 80**  Deverão ser registradas mensalmente na DES  as informações cadastrais do respectivo declarante:~~
 
 **Art. 80**  Deverão ser registradas mensalmente na DES:
 

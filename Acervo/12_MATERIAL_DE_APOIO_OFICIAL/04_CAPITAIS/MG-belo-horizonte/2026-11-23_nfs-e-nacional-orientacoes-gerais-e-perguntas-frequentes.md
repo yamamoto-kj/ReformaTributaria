@@ -23,7 +23,7 @@ palavras_chave:
 
 # NFS-e Nacional: orientações gerais e perguntas frequentes
 
-> **Texto riscado sem marca.** O PDF original risca cerca de 27 palavras que aqui ainda aparecem sem marca: é o trecho retirado das normas que o texto cita. Antes de usar a citação, confira no PDF (endereço em `fonte`). Verificado em 27/12/2026.
+> **Texto riscado.** O que o PDF original risca é trecho retirado das normas que o texto cita; aqui aparece ~~assim~~. Marcado em 28/12/2026 comparando com o original.
 
 <!-- página 1 -->
 1 
@@ -685,9 +685,9 @@ disponível
 em https://www.nfse.gov.br/EmissorNacional, ou via API, caso atendidas, cumulativamente, as 
 seguintes condições: 
 I – a emissão da NFS-e cancelada tenha ocorrido, no máximo, há 730 (setecentos e trinta) dias; 
-II – o CPF ou CNPJ do tomador do respectivo serviço tenha sido informado no documento fiscal 
-cancelado; (Revogado pela Portaria SMFA nº 88/2025 – art. 3º) 
-III – a ATM não tenha bloqueado o cancelamento automatizado pelo contribuinte. 
+~~II – o CPF ou CNPJ do tomador do respectivo serviço tenha sido informado no documento fiscal~~ 
+~~cancelado;~~ (Revogado pela Portaria SMFA nº 88/2025 – art. 3º) 
+~~III – a ATM não tenha bloqueado o cancelamento automatizado pelo contribuinte.~~ 
 II – a ATM não tenha bloqueado o cancelamento automatizado pelo contribuinte. (Renumerado 
 pela Portaria SMFA nº 88/2025 – art. 3º) 
 § 2º - A substituição de NFS-e gerada pelo Emissor Nacional somente poderá ser realizada no 

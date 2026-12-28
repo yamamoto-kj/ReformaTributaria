@@ -20,7 +20,7 @@ palavras_chave:
 
 # Decreto (Regulamento do ISS, RISQN) nº 2154/2003, de 2003-11-28 (florianopolis-sc)
 
-> **Texto riscado sem marca.** O arquivo original risca cerca de 5.800 palavras que aqui ainda aparecem sem marca, como se valessem: em geral é redação antiga ou revogada. Antes de usar qualquer artigo, confira no arquivo (endereço em `fonte`). Verificado em 27/12/2026.
+> **Texto riscado.** O que o arquivo original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 28/12/2026 comparando com o original.
 
 DECRETO Nº 2154/2003
 
@@ -206,61 +206,61 @@ SEÇÃO III
 
 DAS ALÍQUOTAS
 
-**Art. 10** O imposto será calculado mediante a aplicação das alíquotas estabelecidas na tabela abaixo, exceto quanto aos serviços descritos nos subitens 07.10, 10.09, 11.02, 17.04, 17.05 e 17.12 da lista de serviços constante do Anexo I, que serão calculados mediante a aplicação da alíquota de 2,5% (dois e meio por cento), e os serviços descritos nos subitens 08.01 e 10.05, que serão calculados com a aplicação da alíquota de 2% (dois por cento):
+~~**Art. 10** O imposto será calculado mediante a aplicação das alíquotas estabelecidas na tabela abaixo, exceto quanto aos serviços descritos nos subitens 07.10, 10.09, 11.02, 17.04, 17.05 e 17.12 da lista de serviços constante do Anexo I, que serão calculados mediante a aplicação da alíquota de 2,5% (dois e meio por cento), e os serviços descritos nos subitens 08.01 e 10.05, que serão calculados com a aplicação da alíquota de 2% (dois por cento):~~
 
-SERVIÇOS AGRUPADOS POR ITEM
+~~SERVIÇOS AGRUPADOS POR ITEM~~
 
-ITENS DA LISTA
+~~ITENS DA LISTA~~
 
-ALÍQUOTAS %
+~~ALÍQUOTAS~~ %
 
-I - Serviços de saúde, assistência médica e congêneres.
+~~I - Serviços de saúde, assistência médica e congêneres.~~
 
-04
+~~04~~
 
-2,00%
+~~2,00%~~
 
-II - Serviços de transporte de natureza municipal.
+~~II - Serviços de transporte de natureza municipal.~~
 
-16
+~~16~~
 
-2,00%
+~~2,00%~~
 
-III - Serviços relativos à hospedagem, turismo,viagens e congêneres.
+~~III - Serviços relativos à hospedagem, turismo,viagens e congêneres.~~
 
-09
+~~09~~
 
-2,50%
+~~2,50%~~
 
-IV - Serviços relativos à engenharia, arquitetura, geologia, urbanismo, construção civil, manutenção, limpeza, meio ambiente, saneamento e congêneres.
+~~IV - Serviços relativos à engenharia, arquitetura, geologia, urbanismo, construção civil, manutenção, limpeza, meio ambiente, saneamento e congêneres.~~
 
-Serviços de Intermediação e congêneres.
+~~Serviços de Intermediação e congêneres.~~
 
-07 e 10
+~~07 e 10~~
 
-3,00%
+~~3,00%~~
 
-V - Serviços de educação, ensino, orientação pedagógica e educacional, instrução, treinamento e avaliação pessoal de qualquer grau ou natureza.
+~~V - Serviços de educação, ensino, orientação pedagógica e educacional, instrução, treinamento e avaliação pessoal de qualquer grau ou natureza.~~
 
-08
+~~08~~
 
-3,00%
+~~3,00%~~
 
-VI - Demais serviços
+~~VI - Demais serviços~~
 
-01; 02; 03; 05; 06; 11; 12; 13; 14; 15; 17; 18; 19; 20; 21; 22; 23; 24; 25; 26; 27; 28; 29; 30; 31; 32; 33; 34; 35; 36; 37; 38; 39; 40.
+~~01; 02; 03; 05; 06; 11; 12; 13; 14; 15; 17; 18; 19; 20; 21; 22; 23; 24; 25; 26; 27; 28; 29; 30; 31; 32; 33; 34; 35; 36; 37; 38; 39; 40.~~
 
-5,00%
+~~5,00%~~
 
 **Art. 10** O Imposto será calculado mediante aplicação das seguintes alíquotas: (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2005/DPMF/DEC3524_05.doc" \t "_blank" Decreto nº 3524/2005)
 
-I - 2% (dois por cento) para os serviços previstos nos itens 04 e 16 e nos subitens 08.01 e 10.05; (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2005/DPMF/DEC3524_05.doc" \t "_blank" Decreto nº 3524/2005)
+~~I - 2% (dois por cento) para os serviços previstos nos itens 04 e 16 e nos subitens 08.01 e 10.05;~~ (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2005/DPMF/DEC3524_05.doc" \t "_blank" Decreto nº 3524/2005)
 
-II - 2,5% (dois inteiros e cinqüenta centésimos por cento) para os serviços previstos no item 09 e nos subitens 07.10; 10.08; 10.09; 11.02; 17.04; 17.05; 17.06; 17.12 e 17.19; (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2005/DPMF/DEC3524_05.doc" \t "_blank" Decreto nº 3524/2005)
+~~II - 2,5% (dois inteiros e cinqüenta centésimos por cento) para os serviços previstos no item 09 e nos subitens 07.10; 10.08; 10.09; 11.02; 17.04; 17.05; 17.06; 17.12 e 17.19;~~ (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2005/DPMF/DEC3524_05.doc" \t "_blank" Decreto nº 3524/2005)
 
-III - 3% (três por cento) para os serviços previstos nos itens 07, 08 e 10, exceto os serviços previstos nos subitens mencionados nos incisos I e II; (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2005/DPMF/DEC3524_05.doc" \t "_blank" Decreto nº 3524/2005)
+~~III - 3% (três por cento) para os serviços previstos nos itens 07, 08 e 10, exceto os serviços previstos nos subitens mencionados nos incisos I e II;~~ (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2005/DPMF/DEC3524_05.doc" \t "_blank" Decreto nº 3524/2005)
 
-IV - 5% (cinco por cento) para os demais serviços. (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2005/DPMF/DEC3524_05.doc" \t "_blank" Decreto nº 3524/2005)
+~~IV - 5% (cinco por cento) para os demais serviços.~~ (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2005/DPMF/DEC3524_05.doc" \t "_blank" Decreto nº 3524/2005)
 
 I - 2% (dois por cento) para os serviços previstos nos itens 01, 04 e 16 e nos subitens 03.03, 08.01, 10.05, 12.08, 12.11 e 12.13; (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2016/DPMF/DEC16856_16.doc" \t "_blank" Decreto nº 16856/2016 – DOEM Edição nº 1827 de 22/11/2016, com republicação no DOEM Edição nº 1838 de 07/12/2016)
 
@@ -298,7 +298,7 @@ III - Ensino Fundamental e Outros
 
 **§ 2º** Não descaracteriza o serviço pessoal o auxílio ou ajuda de quem não colabora para a produção do serviço.
 
-**§ 3º** O pagamento do imposto no prazo regulamentar implicar num desconto de 10% (dez por cento) dos valores constantes da Tabela acima.
+~~**§ 3º** O pagamento do imposto no prazo regulamentar implicar num desconto de 10% (dez por cento) dos valores constantes da Tabela acima.~~
 
 **§ 3º** O pagamento do imposto no prazo de seu vencimento implicará num desconto de 10% (dez por cento) dos valores constantes da Tabela acima. (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2005/DPMF/DEC3524_05.doc" \t "_blank" Decreto nº 3524/2005)
 
@@ -306,17 +306,17 @@ III - Ensino Fundamental e Outros
 
 **Art. 12** Quando os serviços forem prestados por sociedades simples, porém, realizados de forma pessoal, estas ficarão sujeitas ao pagamento do imposto na forma do artigo anterior, calculado em relação a cada profissional habilitado, sócio, empregado ou não, que preste serviço em nome da sociedade, embora assumindo responsabilidade pessoal, nos termos da lei aplicável.
 
-Parágrafo Único § 1º - As sociedades a que se refere este artigo são aquelas formadas por pessoas físicas, devidamente habilitadas para o exercício de todas as atividades consignadas em seus objetos sociais. (Parágrafo Único transformado em § 1º pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2010/DPMF/DEC8076_10.doc" \t "_blank" Decreto nº 8076/2010)
+~~Parágrafo Único~~ § 1º - As sociedades a que se refere este artigo são aquelas formadas por pessoas físicas, devidamente habilitadas para o exercício de todas as atividades consignadas em seus objetos sociais. (Parágrafo Único transformado em § 1º pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2010/DPMF/DEC8076_10.doc" \t "_blank" Decreto nº 8076/2010)
 
 **§ 2º** Nos casos de início e encerramento de atividade, o imposto devido na forma deste artigo será proporcional ao número de meses de efetivo exercício das atividades, computando-se como inteira a fração do mês. (Redação acrescida pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2010/DPMF/DEC8076_10.doc" \t "_blank" Decreto nº 8076/2010)
 
-**Art. 13** Em substituição dos valores lançados nos termos do artigo 11, poderão os prestadores de serviço, pessoas físicas e as sociedades simples, que os prestem sob a forma de trabalho pessoal, optar pela apuração e pagamento do imposto com base na receita bruta mensal, descontando o valor da remuneração do próprio trabalho.
+~~**Art. 13** Em substituição dos valores lançados nos termos do artigo 11, poderão os prestadores de serviço, pessoas físicas e as sociedades simples, que os prestem sob a forma de trabalho pessoal, optar pela apuração e pagamento do imposto com base na receita bruta mensal, descontando o valor da remuneração do próprio trabalho.~~
 
-**§ 1º** Entende-se como remuneração do próprio trabalho, para os efeitos da opção de que trata o "caput" o salário profissional da categoria e, na sua ausência, o equivalente a 1,5 (um e meio) salário mínimo.
+~~**§ 1º** Entende-se como remuneração do próprio trabalho, para os efeitos da opção de que trata o "caput" o salário profissional da categoria e, na sua ausência, o equivalente a 1,5 (um e meio) salário mínimo.~~
 
-**§ 2º** No mês em que a remuneração do trabalho exceder a receita, o saldo será creditado para descontos no mês ou meses subsequentes, dentro do mesmo exercício financeiro. § 3º A opção a que se refere este artigo é sempre anual, não podendo ser adotado outro sistema de apuração do imposto no mesmo exercício.
+~~**§ 2º** No mês em que a remuneração do trabalho exceder a receita, o saldo será creditado para descontos no mês ou meses subsequentes, dentro do mesmo exercício financeiro. § 3º A opção a que se refere este artigo é sempre anual, não podendo ser adotado outro sistema de apuração do imposto no mesmo exercício.~~
 
-**§ 4º** Até o dia 31 de Janeiro de cada exercício financeiro o contribuinte que tenha optado pelo pagamento do imposto na forma deste artigo deverá apresentar à Divisão de Fiscalização - DF da Secretaria Municipal de Finanças - SEFIN cópia do livro caixa, consignando as receitas e despesas mensais. (REVOGADO pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2010/DPMF/DEC8076_10.doc" \t "_blank" Decreto nº 8076/2010)
+~~**§ 4º** Até o dia 31 de Janeiro de cada exercício financeiro o contribuinte que tenha optado pelo pagamento do imposto na forma deste artigo deverá apresentar à Divisão de Fiscalização - DF da Secretaria Municipal de Finanças - SEFIN cópia do livro caixa, consignando as receitas e despesas mensais.~~ (REVOGADO pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2010/DPMF/DEC8076_10.doc" \t "_blank" Decreto nº 8076/2010)
 
 CAPÍTULO III
 
@@ -330,7 +330,7 @@ DA APURAÇÃO
 
 I - Mensalmente, quando proporcional à receita bruta;
 
-II - Anualmente, quando fixo ou devido por estimativa.
+~~II - Anualmente, quando fixo ou devido por estimativa.~~
 
 II - Anualmente, até o 15º (décimo quinto) dia do mês de janeiro, quando fixo ou devido por estimativa. (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2007/DPMF/DEC5278_07.doc" \t "_blank" Decreto nº 5278/2007)
 
@@ -500,17 +500,17 @@ DO PAGAMENTO
 
 I - Por ocasião da prestação do serviço, quando o prestador e o contratante não estiverem inscritos no Cadastro Municipal de Contribuintes - CMC;
 
-II - Quando fixo, até o 20º (vigésimo) dia após o encerramento do período a que se refere o artigo 12 ou, a critério do contribuinte, em até 12 (doze) parcelas mensais e consecutivas;
+~~II - Quando fixo, até o 20º (vigésimo) dia após o encerramento do período a que se refere o artigo 12 ou, a critério do contribuinte, em até 12 (doze) parcelas mensais e consecutivas;~~
 
 II - Quando fixo, até o 20º (vigésimo) dia do mês de janeiro de cada ano ou, a critério do contribuinte, em até 12 (doze) parcelas mensais e consecutivas; (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2007/DPMF/DEC5278_07.doc" \t "_blank" Decreto nº 5278/2007)
 
 III - Quando calculado e pago por estimativa, a até o 20º (vigésimo) dia do mês, enquanto esta vigorar;
 
-IV - Quando proporcional à receita de prestação de serviços, até o 10º (décimo) dia após o encerramento do período de apuração.
+~~IV - Quando proporcional à receita de prestação de serviços, até o 10º (décimo) dia após o encerramento do período de apuração.~~
 
 IV - Quando proporcional à receita de prestação de serviços, até o décimo quinto (15º) dia após o encerramento do período de apuração. (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2006/DPMF/DEC3937_06.doc" \t "_blank" Decreto nº 3937/2006)
 
-Parágrafo Único. Poderá ser autorizado, em caráter especial e mediante despacho do Diretor do Departamento de Tributos Municipais da SEFIN, que os estabelecimentos temporários e os contribuintes estabelecidos em outros Estados ou Municípios que prestem serviços dentro dos limites territoriais de Florianópolis, recolham o imposto devido no prazo e na forma definidos no respectivo despacho.
+~~Parágrafo Único. Poderá ser autorizado, em caráter especial e mediante despacho do Diretor do Departamento de Tributos Municipais da SEFIN, que os estabelecimentos temporários e os contribuintes estabelecidos em outros Estados ou Municípios que prestem serviços dentro dos limites territoriais de Florianópolis, recolham o imposto devido no prazo e na forma definidos no respectivo despacho.~~
 
 **§ 1º.** O Diretor do Sistema de Receitas e Tributos Municipais da Secretaria Municipal da Fazenda poderá, por meio de despacho devidamente fundamentado, autorizar, por tempo determinado, que certos contribuintes, em razão da natureza das suas atividades, escriturem, apurem e paguem o imposto na forma e condições que estipular. (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2017/DPMF/DEC18253_17.doc" \t "_blank" Decreto nº 18253/2017 – DOEM Edição nº 2095 de 27/12/2017)
 
@@ -796,13 +796,13 @@ CAPÍTULO XII
 
 DAS DISPOSIÇÕES FINAIS
 
-**Art. 57** Os valores estabelecidos neste Regulamento, expressos em reais, serão atualizados, anualmente, de acordo com a variação nominal do Índice de Preços ao Consumidor Ampliado - IPCA, publicado pelo Instituto Brasileiro de Geografia e Estatística - IBGE.
+~~**Art. 57** Os valores estabelecidos neste Regulamento, expressos em reais, serão atualizados, anualmente, de acordo com a variação nominal do Índice de Preços ao Consumidor Ampliado - IPCA, publicado pelo Instituto Brasileiro de Geografia e Estatística - IBGE.~~
 
 **Art. 57.** Os valores estabelecidos neste Regulamento, expressos em Reais, serão atualizados anualmente, de acordo com a variação nominal do Índice de Preços ao Consumidor Ampliado (IPCA-A) publicado pelo Instituto Brasileiro de Geografia e Estatística (IBGE). (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2016/DPMF/DEC16856_16.doc" \t "_blank" Decreto nº 16856/2016 – DOEM Edição nº 1827 de 22/11/2016, com republicação no DOEM Edição nº 1838 de 07/12/2016)
 
 **Parágrafo único.** Para os efeitos deste artigo, a variação nominal do IPCA-A corresponderá àquela verificada nos últimos 12 meses, contados a partir do mês de novembro de cada ano, inclusive, para vigorar no ano seguinte. (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2016/DPMF/DEC16856_16.doc" \t "_blank" Decreto nº 16856/2016 – DOEM Edição nº 1827 de 22/11/2016, com republicação no DOEM Edição nº 1838 de 07/12/2016)
 
-**Art. 58** O imposto disciplinado neste Regulamento não será objeto de concessão de isenções, incentivos e benefícios fiscais, que resultem, direta ou indiretamente na redução da alíquota a percentual inferior à alíquota mínima de 2% (dois por cento) prevista no artigo 10.
+~~**Art. 58** O imposto disciplinado neste Regulamento não será objeto de concessão de isenções, incentivos e benefícios fiscais, que resultem, direta ou indiretamente na redução da alíquota a percentual inferior à alíquota mínima de 2% (dois por cento) prevista no artigo 10.~~
 
 **Art. 58.** O Imposto Sobre Serviços de Qualquer Natureza não será objeto de concessão de isenções, incentivos e benefícios fiscais que resultem, direta ou indiretamente, na redução da alíquota a percentual inferior ao da alíquota mínima de 2% (dois por cento) prevista no artigo 10, excetuando-se o subitem 16.01, quando se tratar de tarifas do Sistema de Transporte Coletivo Municipal, cuja alíquota é fixada em 0,01% (zero vírgula zero um por cento). (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2016/DPMF/DEC16856_16.doc" \t "_blank" Decreto nº 16856/2016 – DOEM Edição nº 1827 de 22/11/2016, com republicação no DOEM Edição nº 1838 de 07/12/2016)
 
@@ -1780,11 +1780,11 @@ SEÇÃO I
 
 DAS ATIVIDADES ARTÍSTICAS E ARTESANAIS
 
-**Art. 1º** Fica isenta do imposto a prestação de serviço:
+~~**Art. 1º** Fica isenta do imposto a prestação de serviço:~~
 
-I - Realizada pelo artista, artífice ou artesão que exerça a sua atividade em sua residência e sem o auxílio de terceiros;
+~~I - Realizada pelo artista, artífice ou artesão que exerça a sua atividade em sua residência e sem o auxílio de terceiros;~~
 
-II - Concernente a atividades teatrais, inclusive concertos e recitais.
+~~II - Concernente a atividades teatrais, inclusive concertos e recitais.~~
 
 (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2005/DPMF/DEC3524_05.doc" \t "_blank" Decreto nº 3524/2005)
 
@@ -1844,13 +1844,13 @@ I - Nota Fiscal de Prestação de Serviço, modelo - I, que terá seriação exp
 
 II - Nota Fiscal de Entrada, modelo - I, que terá seriação expressa em algarismos arábicos, em ordem crescente a partir de 01 (um).
 
-Parágrafo Único. Relativamente aos documentos fiscais, é permitido:
+~~Parágrafo Único. Relativamente aos documentos fiscais, é permitido:~~
 
-I - O acréscimo de indicações necessárias ao controle de tributos federais ou estaduais, desde que atendidas as normas da legislação de cada tributo;
+~~I - O acréscimo de indicações necessárias ao controle de tributos federais ou estaduais, desde que atendidas as normas da legislação de cada tributo;~~
 
-II - O acréscimo de indicações de interesse do emitente que não lhes prejudiquem a clareza, observado o disposto no artigo 13, § 10;
+~~II - O acréscimo de indicações de interesse do emitente que não lhes prejudiquem a clareza, observado o disposto no artigo 13, § 10;~~
 
-III - A alteração na disposição e no tamanho dos diversos campos, desde que não lhes prejudiquem a clareza e o objetivo.
+~~III - A alteração na disposição e no tamanho dos diversos campos, desde que não lhes prejudiquem a clareza e o objetivo.~~
 
 (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2005/DPMF/DEC3525_05.doc" \t "_blank" Decreto nº 3525/2005)
 
@@ -1860,7 +1860,7 @@ III - A alteração na disposição e no tamanho dos diversos campos, desde que 
 
 I. o acréscimo de indicações necessárias ao controle de tributos federais ou estaduais, desde que atendidas as normas da legislação de cada tributo;
 
-II. o acréscimo de indicações de interesse do emitente que não lhe prejudiquem a clareza, observado o disposto no artigo 13, § 10;
+~~II. o acréscimo de indicações de interesse do emitente que não lhe prejudiquem a clareza, observado o disposto no artigo 13, § 10;~~
 
 II - O acréscimo de indicações de interesse do emitente que não lhes prejudique à clareza, observado o disposto no Artigo 18, § 12; (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2007/DPMF/DEC5278_07.doc" \t "_blank" Decreto nº 5278/2007)
 
@@ -1870,15 +1870,15 @@ o acréscimo de indicações necessárias ao controle de tributos federais ou es
 
 o acréscimo de indicações de interesse do emitente que não lhe prejudiquem a clareza, observado do disposto no artigo 13, § 10; III. A alteração na disposição e no tamanho dos diversos campos, desde que não lhes prejudiquem a clareza e o objetivo.
 
-**Art. 2º** Deverão ser adotadas séries distintas da Nota Fiscal de Prestação de Serviço, modelo - I:
+~~**Art. 2º** Deverão ser adotadas séries distintas da Nota Fiscal de Prestação de Serviço, modelo - I:~~
 
-I - No caso de uso concomitante de Nota Fiscal de Prestação de Serviço e de Nota Fiscal-Fatura de Prestação de Serviço, referida no artigo 13, § 5º;
+~~I - No caso de uso concomitante de Nota Fiscal de Prestação de Serviço e de Nota Fiscal-Fatura de Prestação de Serviço, referida no artigo 13, § 5º;~~
 
-II - Sempre que o contribuinte utilizar, simultaneamente:
+~~II - Sempre que o contribuinte utilizar, simultaneamente:~~
 
-a) Documentos fiscais em formulários contínuos e outros em jogos soltos ou enfeixados em blocos;
+~~a) Documentos fiscais em formulários contínuos e outros em jogos soltos ou enfeixados em blocos;~~
 
-b) Documentos fiscais gerados por sistema eletrônico de processamento de dados e outros emitidos por qualquer meio ou processo.
+~~b) Documentos fiscais gerados por sistema eletrônico de processamento de dados e outros emitidos por qualquer meio ou processo.~~
 
 **Art. 2º** Nos casos de utilização concomitante, simultânea e conjugada de Notas Fiscais de Prestação de Serviço - Modelo - I, serão adotadas:
 
@@ -1974,19 +1974,19 @@ DOS DOCUMENTOS ELETRÔNICOS
 
 (Redação acrescida pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2006/DPMF/DEC3937_06.doc" \t "_blank" Decreto nº 3937/2006 – arts. 11 ao 15 com renumeração subsequente)
 
-**Art. 11** A geração e a emissão dos documentos fiscais a seguir enumerados, por meio de sistema eletrônico de processamento de dados, far-se-á de acordo com as disposições contidas nesta Seção:
+~~**Art. 11** A geração e a emissão dos documentos fiscais a seguir enumerados, por meio de sistema eletrônico de processamento de dados, far-se-á de acordo com as disposições contidas nesta Seção:~~
 
-I - Nota Fiscal de Prestação de Serviços - modelo I; e
+~~I - Nota Fiscal de Prestação de Serviços - modelo I; e~~
 
-II - Nota Fiscal-Fatura de Prestação de Serviço.
+~~II - Nota Fiscal-Fatura de Prestação de Serviço.~~
 
 (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2006/DPMF/DEC4446_06.doc" \t "_blank" Decreto nº 4446/2006, sendo posteriormente REVOGADO pelo HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2007/DPMF/DEC4452_07.doc" \t "_blank"Decreto nº 4452/2007)
 
-**Art. 11** A geração e a emissão dos documentos fiscais a seguir enumerados, por meio sistema eletrônico de processamento de dados, far-se-á de acordo com as disposições contidas nesta Seção:
+~~**Art. 11** A geração e a emissão dos documentos fiscais a seguir enumerados, por meio sistema eletrônico de processamento de dados, far-se-á de acordo com as disposições contidas nesta Seção:~~
 
-I - Nota Fiscal de Prestação de Serviços - NF-e;
+~~I - Nota Fiscal de Prestação de Serviços - NF-e;~~
 
-II - Nota Fiscal-Fatura de Prestação de Serviço - NFF-e.
+~~II - Nota Fiscal-Fatura de Prestação de Serviço - NFF-e.~~
 
 **Art. 11** A geração e a emissão dos documentos fiscais a seguir enumerados, por meio sistema eletrônico de processamento de dados, far-se-á de acordo com as disposições contidas nesta Seção:
 
@@ -1996,163 +1996,163 @@ II - Nota Fiscal-Fatura de Prestação de Serviço - NFF-e. (Redação dada pelo
 
 (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2006/DPMF/DEC4446_06.doc" \t "_blank" Decreto nº 4446/2006, sendo posteriormente REVOGADO pelo HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2007/DPMF/DEC4452_07.doc" \t "_blank"Decreto nº 4452/2007)
 
-**Art. 12** Os documentos fiscais a que se refere o artigo anterior, gerados por meio de sistema eletrônico de processamento de dados, na forma de arquivos digitais, deverão possuir os seguintes atributos de segurança:
+~~**Art. 12** Os documentos fiscais a que se refere o artigo anterior, gerados por meio de sistema eletrônico de processamento de dados, na forma de arquivos digitais, deverão possuir os seguintes atributos de segurança:~~
 
-I - autenticidade;
+~~I - autenticidade;~~
 
-II - integridade;
+~~II - integridade;~~
 
-III - não-repudio; e
+~~III - não-repudio; e~~
 
-IV - irretroatividade.
+~~IV - irretroatividade.~~
 
-**§ 1º** Para garantir os atributos de segurança previstos no caput deste artigo, os documentos fiscais previstos no artigo 11, deverão ser gerados e emitidos por processo de assinatura e datação digitais, utilizando-se para tal fim certificados digitais, vinculados a pares de chaves criptográficas assimétricas, emitidas aos respectivos titulares.
+~~**§ 1º** Para garantir os atributos de segurança previstos no caput deste artigo, os documentos fiscais previstos no artigo 11, deverão ser gerados e emitidos por processo de assinatura e datação digitais, utilizando-se para tal fim certificados digitais, vinculados a pares de chaves criptográficas assimétricas, emitidas aos respectivos titulares.~~
 
-**§ 2º** A certificação digital deverá estar em conformidade às disposições da Medida Provisória nº 2.200-2, de 24 de agosto de 2001.
+~~**§ 2º** A certificação digital deverá estar em conformidade às disposições da Medida Provisória nº 2.200-2, de 24 de agosto de 2001.~~
 
-**§ 3º** Os documentos fiscais, gerados e emitidos de forma eletrônica, nos termos do parágrafo 2º deste artigo, são considerados dotados de segurança jurídica para fins de constituírem prova plena em juízo e, conforme a finalidade a que se destinam, poderão ser utilizados como documentos públicos ou particulares, válidos para todos os fins de direito.
+~~**§ 3º** Os documentos fiscais, gerados e emitidos de forma eletrônica, nos termos do parágrafo 2º deste artigo, são considerados dotados de segurança jurídica para fins de constituírem prova plena em juízo e, conforme a finalidade a que se destinam, poderão ser utilizados como documentos públicos ou particulares, válidos para todos os fins de direito.~~
 
-**§ 4º** As declarações fiscais prestadas por meio de documento eletrônico, gerado com os atributos de segurança previstos neste artigo, presumem-se verdadeiras em relação aos seus signatários, na forma prevista no artigo 219, da Lei 10.406, de janeiro de 2002 - Código Civil Brasileiro.
+~~**§ 4º** As declarações fiscais prestadas por meio de documento eletrônico, gerado com os atributos de segurança previstos neste artigo, presumem-se verdadeiras em relação aos seus signatários, na forma prevista no artigo 219, da Lei 10.406, de janeiro de 2002 - Código Civil Brasileiro.~~
 
 (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2006/DPMF/DEC4446_06.doc" \t "_blank" Decreto nº 4446/2006, sendo posteriormente REVOGADO pelo HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2007/DPMF/DEC4452_07.doc" \t "_blank"Decreto nº 4452/2007)
 
-**Art. 12** Os documentos fiscais a que se refere o artigo anterior, gerados por meio de sistema eletrônico de processamento de dados, na forma de arquivos digitais, deverão possuir os seguintes atributos de segurança:
+~~**Art. 12** Os documentos fiscais a que se refere o artigo anterior, gerados por meio de sistema eletrônico de processamento de dados, na forma de arquivos digitais, deverão possuir os seguintes atributos de segurança:~~
 
-I - autenticidade;
+~~I - autenticidade;~~
 
-II - integridade;
+~~II - integridade;~~
 
-III - não-repudio; e
+~~III - não-repudio; e~~
 
-IV - irretroatividade.
+~~IV - irretroatividade.~~
 
-**§ 1º** Para garantir os atributos de segurança previstos neste artigo, os documentos fiscais enumerados no artigo anterior, deverão ser gerados e emitidos por meio do Sistema de Autorização de Emissão de Documentos Fiscais Eletrônicos - AEDF-e, instalado no estabelecimento do próprio contribuinte ou, por critério de conveniência, em instalações de terceiros para utilização em conjunto com outros prestadores.
+~~**§ 1º** Para garantir os atributos de segurança previstos neste artigo, os documentos fiscais enumerados no artigo anterior, deverão ser gerados e emitidos por meio do Sistema de Autorização de Emissão de Documentos Fiscais Eletrônicos - AEDF-e, instalado no estabelecimento do próprio contribuinte ou, por critério de conveniência, em instalações de terceiros para utilização em conjunto com outros prestadores.~~
 
-**§ 2º** O Sistema de Autorização de Emissão de Documentos Fiscais Eletrônicos - AEDF-e constitui-se em um protocolo de autorização digital, emitido toda vez que o contribuinte decidir por gerar um dos documentos fiscais relacionados no art. 11.
+~~**§ 2º** O Sistema de Autorização de Emissão de Documentos Fiscais Eletrônicos - AEDF-e constitui-se em um protocolo de autorização digital, emitido toda vez que o contribuinte decidir por gerar um dos documentos fiscais relacionados no art. 11.~~
 
-**§ 3º** A nota fiscal eletrônica e o protocolo de autorização AEDF-e deverão ser armazenados durante o período de cinco anos;
+~~**§ 3º** A nota fiscal eletrônica e o protocolo de autorização AEDF-e deverão ser armazenados durante o período de cinco anos;~~
 
-**§ 4º** O formato do documento fiscal será aprovado através de Portaria do Secretário Municipal da Receita;
+~~**§ 4º** O formato do documento fiscal será aprovado através de Portaria do Secretário Municipal da Receita;~~
 
-**§ 5º** A operacionalização do Sistema de Autorização de Emissão de Documentos Fiscais Eletrônicos - AEDF-e se dará mediante o envio, pela Autoridade de Registro (AR) da Secretaria Municipal da Receita - SMR, de Certificado Digital Específico, um para cada sistema emissor, que poderá ser revogado, a qualquer momento, sempre que o contribuinte deixar de observar requisito essencial para o funcionamento do sistema.
+~~**§ 5º** A operacionalização do Sistema de Autorização de Emissão de Documentos Fiscais Eletrônicos - AEDF-e se dará mediante o envio, pela Autoridade de Registro (AR) da Secretaria Municipal da Receita - SMR, de Certificado Digital Específico, um para cada sistema emissor, que poderá ser revogado, a qualquer momento, sempre que o contribuinte deixar de observar requisito essencial para o funcionamento do sistema.~~
 
-**§ 6º** Em razão dos atributos de segurança relacionados neste artigo, o Sistema de Autorização de Emissão de Documentos Fiscais Eletrônicos AEDF-e deverá atender as seguintes exigências:
+~~**§ 6º** Em razão dos atributos de segurança relacionados neste artigo, o Sistema de Autorização de Emissão de Documentos Fiscais Eletrônicos AEDF-e deverá atender as seguintes exigências:~~
 
-I - deverá emitir os protocolos de autorização AEDF-e na mesma ordem em que são recebidas as respectivas requisições;
+~~I - deverá emitir os protocolos de autorização AEDF-e na mesma ordem em que são recebidas as respectivas requisições;~~
 
-II - o protocolo de autorização corresponderá a um único documento fiscal (NF-e) e deverá ser numerado sequencialmente;
+~~II - o protocolo de autorização corresponderá a um único documento fiscal (NF-e) e deverá ser numerado sequencialmente;~~
 
-III - o sistema AEDF-e deverá manter, por meio do protocolo NTP - Network Time Protocol, sincronismo de seu relógio com, pelo menos, 05 (cinco) fontes confiáveis de tempo externas;
+~~III - o sistema AEDF-e deverá manter, por meio do protocolo NTP - Network Time Protocol, sincronismo de seu relógio com, pelo menos, 05 (cinco) fontes confiáveis de tempo externas;~~
 
-IV - deverá emitir os protocolos de autorização somente se o seu relógio estiver de acordo com a exatidão de 1 segundo em relação às fontes confiáveis de tempo externas;
+~~IV - deverá emitir os protocolos de autorização somente se o seu relógio estiver de acordo com a exatidão de 1 segundo em relação às fontes confiáveis de tempo externas;~~
 
-V - deverá gerar protocolos de autorização com data e hora (no formato de tempo universal coordenado - UTC) em conformidade com a escala de tempo adotada como padrão de Tempo Oficial Internacional, utilizada pelo sistema de Metrologia Internacional, Convenção do Metro, determinada pelo Bureau International des Poids et Mesures - BIPM, França;
+~~V - deverá gerar protocolos de autorização com data e hora (no formato de tempo universal coordenado - UTC) em conformidade com a escala de tempo adotada como padrão de Tempo Oficial Internacional, utilizada pelo sistema de Metrologia Internacional, Convenção do Metro, determinada pelo Bureau International des Poids et Mesures - BIPM, França;~~
 
-VI - deverá garantir que a emissão do protocolo de autorização está em conformidade com o tempo de seu relógio e com a ordem de recebimento das respectivas requisições, de forma a garantir a irretroatividade na emissão de protocolos de autorização;
+~~VI - deverá garantir que a emissão do protocolo de autorização está em conformidade com o tempo de seu relógio e com a ordem de recebimento das respectivas requisições, de forma a garantir a irretroatividade na emissão de protocolos de autorização;~~
 
-VII - deverá armazenar todos os registros dos protocolos de autorização emitidos, de forma a permitir a rastreabilidade e auditoria fiscal dos mesmos;
+~~VII - deverá armazenar todos os registros dos protocolos de autorização emitidos, de forma a permitir a rastreabilidade e auditoria fiscal dos mesmos;~~
 
-VIII - a requisição de protocolos de autorização deverá estar de conformidade com o publicado na RFC 3161 (Request for comments 3161) da Internet Engineering Task Force - IETF;
+~~VIII - a requisição de protocolos de autorização deverá estar de conformidade com o publicado na RFC 3161 (Request for comments 3161) da Internet Engineering Task Force - IETF;~~
 
-IX - as aplicações clientes que requerem o protocolo de autorização devem autenticar-se perante o sistema AEDF-e através do uso de certificado digital;
+~~IX - as aplicações clientes que requerem o protocolo de autorização devem autenticar-se perante o sistema AEDF-e através do uso de certificado digital;~~
 
-X - o protocolo de autorização deverá estar de conformidade com o publicado na RFC 3161(Request for comments 3161) da Internet Engineering Task Force - IETF, com assinatura digital no formato PKCS#7, sendo a assinatura digital dos mesmos condicionada a verificação previa da Lista de Certificados Revogados;
+~~X - o protocolo de autorização deverá estar de conformidade com o publicado na RFC 3161(Request for comments 3161) da Internet Engineering Task Force - IETF, com assinatura digital no formato PKCS#7, sendo a assinatura digital dos mesmos condicionada a verificação previa da Lista de Certificados Revogados;~~
 
-XI - a chave privada, utilizada para assinar os protocolos de autorização, deverá ser armazenada em um repositório de hardware seguro, em conformidade com o padrão FIPS 140-2, no mínimo nível 2, assegurando a suspensão da emissão do protocolo de autorização e a eliminação da chave privada, em caso de abertura ou violação física do hardware onde está armazenada;
+~~XI - a chave privada, utilizada para assinar os protocolos de autorização, deverá ser armazenada em um repositório de hardware seguro, em conformidade com o padrão FIPS 140-2, no mínimo nível 2, assegurando a suspensão da emissão do protocolo de autorização e a eliminação da chave privada, em caso de abertura ou violação física do hardware onde está armazenada;~~
 
-XII - deverá utilizar algoritmo de resumo criptográfico de conformidade com o publicado na RFC 3174 (US Secure Hash Algorithm 1 (SHA1)) da Internet Engineering Task Force - IETF;
+~~XII - deverá utilizar algoritmo de resumo criptográfico de conformidade com o publicado na RFC 3174 (US Secure Hash Algorithm 1 (SHA1)) da Internet Engineering Task Force - IETF;~~
 
-XIII - a assinatura digital do protocolo de autorização da AEDF-e deverá utilizar o algoritmo criptográfico RSA;
+~~XIII - a assinatura digital do protocolo de autorização da AEDF-e deverá utilizar o algoritmo criptográfico RSA;~~
 
-XIV - o tamanho das chaves criptográficas assimétricas, utilizadas para assinatura dos protocolos de autorização, deverá ser de, no mínimo, 1024 (um mil e vinte e quatro) bits;
+~~XIV - o tamanho das chaves criptográficas assimétricas, utilizadas para assinatura dos protocolos de autorização, deverá ser de, no mínimo, 1024 (um mil e vinte e quatro) bits;~~
 
-XV - deverá possuir mecanismo para o gerenciamento completo do ciclo de vida da chave privada da identidade digital do sistema AEDF-e (geração, instalação e exclusão), através da interface administrativa;
+~~XV - deverá possuir mecanismo para o gerenciamento completo do ciclo de vida da chave privada da identidade digital do sistema AEDF-e (geração, instalação e exclusão), através da interface administrativa;~~
 
-XVI - deverá utilizar método que possibilite o encadeamento criptográfico dos protocolos de autorização, através do uso de função de resumo criptográfico (hash);
+~~XVI - deverá utilizar método que possibilite o encadeamento criptográfico dos protocolos de autorização, através do uso de função de resumo criptográfico (hash);~~
 
-XVII - o método de encadeamento de protocolos de autorização utilizado deverá possuir:
+~~XVII - o método de encadeamento de protocolos de autorização utilizado deverá possuir:~~
 
-a) ponto de confiança: é o resumo criptográfico que faz parte da cadeia de protocolos de autorização que é publicado para efeito de garantir a auditoria e rastreabilidade do sistema de encadeamento;
+~~a) ponto de confiança: é o resumo criptográfico que faz parte da cadeia de protocolos de autorização que é publicado para efeito de garantir a auditoria e rastreabilidade do sistema de encadeamento;~~
 
-b) sistema de auditoria do banco de dados onde estão armazenados os protocolos de autorização que permita verificar, pelo acompanhamento dos cálculos, se todos os protocolos de autorização fazem parte do encadeamento;
+~~b) sistema de auditoria do banco de dados onde estão armazenados os protocolos de autorização que permita verificar, pelo acompanhamento dos cálculos, se todos os protocolos de autorização fazem parte do encadeamento;~~
 
-XVIII - cada protocolo de autorização gerado pelo sistema AEDF-e deve ser registrado em banco de dados próprio do sistema;
+~~XVIII - cada protocolo de autorização gerado pelo sistema AEDF-e deve ser registrado em banco de dados próprio do sistema;~~
 
-XIX - este banco de dados deverá contemplar a data/hora de emissão do protocolo de autorização, número serial, hash da NF-e, e informação sobre o encadeamento dos protocolos de autorização;
+~~XIX - este banco de dados deverá contemplar a data/hora de emissão do protocolo de autorização, número serial, hash da NF-e, e informação sobre o encadeamento dos protocolos de autorização;~~
 
-XX - deverá possuir funcionalidade para exportar o banco de dados que contém os registros dos protocolos de autorização emitidos. O próprio arquivo de exportação do banco de dados constitui um documento eletrônico para o qual deve-se gerar um protocolo de autorização no sistema AEDF-e a fim de garantir a continuidade do encadeamento;
+~~XX - deverá possuir funcionalidade para exportar o banco de dados que contém os registros dos protocolos de autorização emitidos. O próprio arquivo de exportação do banco de dados constitui um documento eletrônico para o qual deve-se gerar um protocolo de autorização no sistema AEDF-e a fim de garantir a continuidade do encadeamento;~~
 
-XXI - o controle de acesso lógico a interface administrativa do sistema AEDF-e deverá possuir as seguintes características:
+~~XXI - o controle de acesso lógico a interface administrativa do sistema AEDF-e deverá possuir as seguintes características:~~
 
-a) impedir que um usuário obtenha os direitos de acesso de outro usuário;
+~~a) impedir que um usuário obtenha os direitos de acesso de outro usuário;~~
 
-b) implementar autenticação individual através do uso de certificado digital;
+~~b) implementar autenticação individual através do uso de certificado digital;~~
 
-c) dispor de controle para encerrar sessões de autenticação, caso a autenticação seja mal sucedida;
+~~c) dispor de controle para encerrar sessões de autenticação, caso a autenticação seja mal sucedida;~~
 
-d) prover mecanismo de segurança em nível lógico através de uma camada de filtro (firewall) que restrinja o acesso de IP não habilitado.
+~~d) prover mecanismo de segurança em nível lógico através de uma camada de filtro (firewall) que restrinja o acesso de IP não habilitado.~~
 
-XXII - o sistema AEDF-e deverá manter o registro dos seguintes eventos:
+~~XXII - o sistema AEDF-e deverá manter o registro dos seguintes eventos:~~
 
-a) tentativas de definir senhas, criar, remover ou mudar privilégios e autorizações de acesso aos sistemas;
+~~a) tentativas de definir senhas, criar, remover ou mudar privilégios e autorizações de acesso aos sistemas;~~
 
-b) mudanças nas configurações ou nas suas chaves;
+~~b) mudanças nas configurações ou nas suas chaves;~~
 
-c) mudanças nas políticas de emissão de protocolos de autorização;
+~~c) mudanças nas políticas de emissão de protocolos de autorização;~~
 
-d) tentativas de entrada (login) ou de saída do sistema (logout);
+~~d) tentativas de entrada (login) ou de saída do sistema (logout);~~
 
-e) geração das chaves e demais eventos relacionados com o ciclo de vida destas;
+~~e) geração das chaves e demais eventos relacionados com o ciclo de vida destas;~~
 
-f) instalação dos certificados de chaves públicas e demais eventos relacionados com o ciclo de vida destes;
+~~f) instalação dos certificados de chaves públicas e demais eventos relacionados com o ciclo de vida destes;~~
 
-g) emissão de protocolo de autorização, armazenando em banco de dados a data/hora da emissão e número serial;
+~~g) emissão de protocolo de autorização, armazenando em banco de dados a data/hora da emissão e número serial;~~
 
-h) tentativas de iniciar, remover, habilitar ou desabilitar usuários do sistema e de atualizar ou recuperar suas senhas ou chaves;
+~~h) tentativas de iniciar, remover, habilitar ou desabilitar usuários do sistema e de atualizar ou recuperar suas senhas ou chaves;~~
 
-i) operações mal-sucedidas de leitura e escrita;
+~~i) operações mal-sucedidas de leitura e escrita;~~
 
-j) todos os eventos relacionados à sincronização do relógio.
+~~j) todos os eventos relacionados à sincronização do relógio.~~
 
-**§ 7º** Os contribuintes do ISS que optarem por gerar e emitir os seus documentos fiscais, na forma prevista nesta Seção, deverão disponibiliza-los aos Fiscais de Tributos Municipais da Gerência de Tributos Mobiliários:
+~~**§ 7º** Os contribuintes do ISS que optarem por gerar e emitir os seus documentos fiscais, na forma prevista nesta Seção, deverão disponibiliza-los aos Fiscais de Tributos Municipais da Gerência de Tributos Mobiliários:~~
 
-I - interface Web de consulta, com autenticação de acesso por uso de certificado digital, capaz de gerar e exportar cópias dos arquivos eletrônicos dos documentos fiscais emitidos, bem como dos respectivos protocolos de autorização;
+~~I - interface Web de consulta, com autenticação de acesso por uso de certificado digital, capaz de gerar e exportar cópias dos arquivos eletrônicos dos documentos fiscais emitidos, bem como dos respectivos protocolos de autorização;~~
 
-II - filtros de pesquisa e geração de relatório, por:
+~~II - filtros de pesquisa e geração de relatório, por:~~
 
-a) período, nunca inferior a 5 (cinco) anos;
+~~a) período, nunca inferior a 5 (cinco) anos;~~
 
-b) razão social;
+~~b) razão social;~~
 
-c) CNPJ;
+~~c) CNPJ;~~
 
-d) CMC;
+~~d) CMC;~~
 
-e) número e série do documento fiscal;
+~~e) número e série do documento fiscal;~~
 
-f) CFPS;
+~~f) CFPS;~~
 
-g) nome do tomador ou destinatário;
+~~g) nome do tomador ou destinatário;~~
 
-h) CST;
+~~h) CST;~~
 
-i) valores parciais dos serviços, quando for o caso;
+~~i) valores parciais dos serviços, quando for o caso;~~
 
-j) valor total do documento.
+~~j) valor total do documento.~~
 
-**§ 8º** O Sistema de Autorização de Emissão de Documentos Fiscais Eletrônicos - AEDF-e poderá ser desenvolvido e comercializado por qualquer empresa interessada, porém a sua utilização por parte dos contribuintes do ISS dependerá de prévia autorização por parte dos técnicos da Secretaria Municipal da Receita - SMR.
+~~**§ 8º** O Sistema de Autorização de Emissão de Documentos Fiscais Eletrônicos - AEDF-e poderá ser desenvolvido e comercializado por qualquer empresa interessada, porém a sua utilização por parte dos contribuintes do ISS dependerá de prévia autorização por parte dos técnicos da Secretaria Municipal da Receita - SMR.~~
 
-**§ 9º** A comercialização do Sistema de Autorização de Emissão de Documentos Fiscais Eletrônicos - AEDF-e far-se-á acompanhada do respectivo Certificado de Especificações, que deverá consignar, no mínimo, as seguintes informações:
+~~**§ 9º** A comercialização do Sistema de Autorização de Emissão de Documentos Fiscais Eletrônicos - AEDF-e far-se-á acompanhada do respectivo Certificado de Especificações, que deverá consignar, no mínimo, as seguintes informações:~~
 
-I - a descrição das especificações mínimas do AEDF-e;
+~~I - a descrição das especificações mínimas do AEDF-e;~~
 
-II - a declaração de atendimento das especificações citadas;
+~~II - a declaração de atendimento das especificações citadas;~~
 
-III - a identificação única do AEDF-e (por exemplo: número de série);
+~~III - a identificação única do AEDF-e (por exemplo: número de série);~~
 
-IV - os dados do fabricante (no mínimo: razão social, CNPJ, endereço);
+~~IV - os dados do fabricante (no mínimo: razão social, CNPJ, endereço);~~
 
-V - a assinatura do fornecedor.
+~~V - a assinatura do fornecedor.~~
 
 **Art. 12** Os documentos fiscais a que se refere o artigo anterior, gerados por meio de sistema eletrônico de processamento de dados na rede mundial de computadores, Internet, mediante prévio requerimento e autorização pela Secretaria Municipal da Receita, na forma de arquivos digitais, deverão possuir os atributos de segurança, integridade e autenticidade, na forma prevista pela Medida Provisória nº 2.200-2, de 24 de agosto de 2001.
 
@@ -2160,59 +2160,59 @@ Parágrafo Único. Consideram-se gerados e emitidos os documentos fiscais por me
 
 (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2006/DPMF/DEC4446_06.doc" \t "_blank" Decreto nº 4446/2006, sendo posteriormente REVOGADO pelo HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2007/DPMF/DEC4452_07.doc" \t "_blank"Decreto nº 4452/2007)
 
-**Art. 13** A Secretaria Municipal da Receita - SMR, a partir de sua infra-estrutura de tecnologia da informação, mediante requerimento dos interessados, deverá prover o acesso a sistema de datação digital de documentos eletrônicos sob sua administração.
+~~**Art. 13** A Secretaria Municipal da Receita - SMR, a partir de sua infra-estrutura de tecnologia da informação, mediante requerimento dos interessados, deverá prover o acesso a sistema de datação digital de documentos eletrônicos sob sua administração.~~
 
-**Art. 13** Os contribuintes do ISS que optarem por gerar e emitir os seus documentos fiscais, na forma prevista nesta seção, deverão observar o seguinte procedimento:
+~~**Art. 13** Os contribuintes do ISS que optarem por gerar e emitir os seus documentos fiscais, na forma prevista nesta seção, deverão observar o seguinte procedimento:~~
 
-I - requer autorização de uso do Sistema de Emissão de Documentos Fiscais Eletrônicos - AEDF-e, junto à Gerência de Tributos Mobiliários - GTM da Secretaria Municipal da Receita - SMR;
+~~I - requer autorização de uso do Sistema de Emissão de Documentos Fiscais Eletrônicos - AEDF-e, junto à Gerência de Tributos Mobiliários - GTM da Secretaria Municipal da Receita - SMR;~~
 
-II - assinar termo de adesão ao uso da tecnologia que envolve a geração e emissão de documentos fiscais por meio do Sistema de Emissão de Documentos Fiscais Eletrônicos - AEDF-e, acompanhado do Certificado de Especificações emitido pelo respectivo fabricante;
+~~II - assinar termo de adesão ao uso da tecnologia que envolve a geração e emissão de documentos fiscais por meio do Sistema de Emissão de Documentos Fiscais Eletrônicos - AEDF-e, acompanhado do Certificado de Especificações emitido pelo respectivo fabricante;~~
 
-Parágrafo Único. Não havendo restrições de ordem cadastral que recomendem o indeferimento do requerido, a Autoridade Registradora (AR) da Secretaria Municipal da Receita - SMR determinará a Autoridade Certificadora que proceda a emissão do respectivo Certificado Digital, a fim de que este possa ser instalado no mencionado sistema.
+~~Parágrafo Único. Não havendo restrições de ordem cadastral que recomendem o indeferimento do requerido, a Autoridade Registradora (AR) da Secretaria Municipal da Receita - SMR determinará a Autoridade Certificadora que proceda a emissão do respectivo Certificado Digital, a fim de que este possa ser instalado no mencionado sistema.~~
 
 **Art. 13** Os contribuintes do ISSQN que optarem por gerar, emitir e conservar os seus documentos fiscais, na forma prevista nesta seção, deverão valer-se de assinatura digital baseada em certificado digital emitido na forma prevista pela Medida Provisória nº 2.200-2, de 24 de agosto de 2001, que instituiu a Infra-Estrutura de Chaves Públicas Brasileiras - ICP-Brasil. (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2009/DPMF/DEC6968_09.doc" \t "_blank" Decreto nº º 6968/2009)
 
 (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2006/DPMF/DEC4446_06.doc" \t "_blank" Decreto nº 4446/2006, sendo posteriormente REVOGADO pelo HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2007/DPMF/DEC4452_07.doc" \t "_blank"Decreto nº 4452/2007)
 
-**Art. 14** O serviço de datação digital, a que se refere o artigo anterior, também poderá ser prestado por terceiros ou executado pelo contribuinte em infra-estrutura própria.
+~~**Art. 14** O serviço de datação digital, a que se refere o artigo anterior, também poderá ser prestado por terceiros ou executado pelo contribuinte em infra-estrutura própria.~~
 
-**§ 1º** Os serviços de datação digital por carimbo de tempo, baseados em infra-estrutura própria do contribuinte ou de terceiros, deverão estar previamente credenciados pela Secretaria Municipal da Receita - SMR, o que será realizado com base na demonstração do integral atendimento às disposições da Declaração de Práticas de Carimbo de Tempo, normatizada pela Secretaria Municipal da Receita - SMR, na forma prevista pelo artigo 6º, I, da  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/1997/LCPMF/LEICOM007_97.doc" \t "_blank" Lei Complementar 007, de 06 de janeiro de 1997.
+~~**§ 1º** Os serviços de datação digital por carimbo de tempo, baseados em infra-estrutura própria do contribuinte ou de terceiros, deverão estar previamente credenciados pela Secretaria Municipal da Receita - SMR, o que será realizado com base na demonstração do integral atendimento às disposições da Declaração de Práticas de Carimbo de Tempo, normatizada pela Secretaria Municipal da Receita - SMR, na forma prevista pelo artigo 6º, I, da  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/1997/LCPMF/LEICOM007_97.doc" \t "_blank" Lei Complementar 007, de 06 de janeiro de 1997.~~
 
-**§ 2º** Nas hipóteses previstas no art. 14 deste Regulamento, a Secretaria Municipal da Receita - SMR deverá promover, periodicamente, a realização de auditorias nas infra-estruturas de datação credenciadas, a fim de verificar o cumprimento das exigências e requisitos previstos na Declaração de Práticas de Carimbo de Tempo.
+~~**§ 2º** Nas hipóteses previstas no art. 14 deste Regulamento, a Secretaria Municipal da Receita - SMR deverá promover, periodicamente, a realização de auditorias nas infra-estruturas de datação credenciadas, a fim de verificar o cumprimento das exigências e requisitos previstos na Declaração de Práticas de Carimbo de Tempo.~~
 
-**Art. 14** A certificação digital será aquela disponibilizada nos termos da Medida Provisória nº 2.200-2, de 24 de agosto de 2001, que instituiu a Infra-Estrutura de Chaves Públicas Brasileiras - ICP-Brasil.
+~~**Art. 14** A certificação digital será aquela disponibilizada nos termos da Medida Provisória nº 2.200-2, de 24 de agosto de 2001, que instituiu a Infra-Estrutura de Chaves Públicas Brasileiras - ICP-Brasil.~~
 
 **Art. 14** A Secretaria Municipal da Receita adequará o Sistema Tributário Municipal - STM, para que execute o processamento dos requerimentos eletrônicos de Autorização de Emissão de NF-e e NFF-e, fornecendo protocolo de recebimento do requerimento, através de Sistema de Autorização de Emissão de Documentos Fiscais Eletrônicos, utilizando a rede mundial de computadores. (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2009/DPMF/DEC6968_09.doc" \t "_blank" Decreto nº º 6968/2009)
 
 (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2006/DPMF/DEC4446_06.doc" \t "_blank" Decreto nº 4446/2006, sendo posteriormente REVOGADO pelo HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2007/DPMF/DEC4452_07.doc" \t "_blank"Decreto nº 4452/2007)
 
-**Art. 15** Os softwares aplicativos, geradores dos documentos a que se refere o artigo 11 deste Regulamento, deverão:
+~~**Art. 15** Os softwares aplicativos, geradores dos documentos a que se refere o artigo 11 deste Regulamento, deverão:~~
 
-I - conter uma interface de consulta capaz, inclusive, de gerar e exportar cópias dos arquivos eletrônicos dos documentos fiscais emitidos, bem como dos respectivos recibos de datação;
+~~I - conter uma interface de consulta capaz, inclusive, de gerar e exportar cópias dos arquivos eletrônicos dos documentos fiscais emitidos, bem como dos respectivos recibos de datação;~~
 
-II - conter filtros de pesquisa e geração, por:
+~~II - conter filtros de pesquisa e geração, por:~~
 
-a) período, nunca inferior a cinco anos;
+~~a) período, nunca inferior a cinco anos;~~
 
-b) razão social;
+~~b) razão social;~~
 
-c) CNPJ;
+~~c) CNPJ;~~
 
-d) CMC;
+~~d) CMC;~~
 
-e) número e série do documento fiscal;
+~~e) número e série do documento fiscal;~~
 
-f) CFPS;
+~~f) CFPS;~~
 
-g) nome do tomador ou destinatário;
+~~g) nome do tomador ou destinatário;~~
 
-h) CST;
+~~h) CST;~~
 
-i) valores parciais dos serviços, quando for o caso;
+~~i) valores parciais dos serviços, quando for o caso;~~
 
-j) valor total do documento.
+~~j) valor total do documento.~~
 
-**Art. 15** Os documentos fiscais gerados e emitidos de forma eletrônica, nos termos do artigo anterior, presumem-se verdadeiros, em relação aos seus emitentes, como prevê o art. 131 do Código Civil Brasileiro.
+~~**Art. 15** Os documentos fiscais gerados e emitidos de forma eletrônica, nos termos do artigo anterior, presumem-se verdadeiros, em relação aos seus emitentes, como prevê o art. 131 do Código Civil Brasileiro.~~
 
 **Art. 15** O Secretário Municipal da Receita, por meio de Portaria, irá normatizar os procedimentos técnicos que se fizerem necessários, com relação ao Sistema Tributário Municipal.
 
@@ -2394,25 +2394,25 @@ III - Do inciso VIII, "d" e "e".
 
 **§ 5º** A Nota Fiscal de Prestação de Serviço poderá servir como fatura, feita a inclusão dos elementos necessários no quadro Fatura, caso em que a denominação prevista no inciso I, "i" e inciso VIII, "d", passa a ser Nota Fiscal-Fatura de Prestação de Serviço.
 
-**§ 6º** Nas prestações sujeitas a mais de uma alíquota ou situação tributária, os dados do quadro Especificações do Serviço deverão ser totalizados por alíquota ou situação tributária.
+~~**§ 6º** Nas prestações sujeitas a mais de uma alíquota ou situação tributária, os dados do quadro Especificações do Serviço deverão ser totalizados por alíquota ou situação tributária.~~
 
 **§ 6º** O contribuinte que exercer, também, atividades sujeitas à tributação pelo ICMS, poderá utilizar-se da Nota Fiscal de Prestação de Serviço - Modelo I conjugada com qualquer outro modelo de Nota Fiscal autorizada pela Secretaria de Estado da Fazenda, desde que atendidas as exigências estabelecidas neste artigo. (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2007/DPMF/DEC5278_07.doc" \t "_blank" Decreto nº 5278/2007)
 
-**§ 7º** É permitida a inclusão, numa mesma Nota Fiscal de Prestação de Serviço, de prestações enquadradas em diferentes códigos fiscais, que serão indicados no campo Códigos Fiscais de Prestações de Serviço - CFPS do quadro Prestador ou Emitente e no quadro de Especificações do Serviço, na linha correspondente a cada item, após a descrição do serviço.
+~~**§ 7º** É permitida a inclusão, numa mesma Nota Fiscal de Prestação de Serviço, de prestações enquadradas em diferentes códigos fiscais, que serão indicados no campo Códigos Fiscais de Prestações de Serviço - CFPS do quadro Prestador ou Emitente e no quadro de Especificações do Serviço, na linha correspondente a cada item, após a descrição do serviço.~~
 
-**§ 7º** É permitida a inclusão, em uma mesma Nota Fiscal de Prestação de Serviço, de várias prestações, desde que destacados, após a descrição dos respectivos serviços, os seguintes códigos fiscais: (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2006/DPMF/DEC3937_06.doc" \t "_blank" Decreto nº 3937/2006)
+~~**§ 7º** É permitida a inclusão, em uma mesma Nota Fiscal de Prestação de Serviço, de várias prestações, desde que destacados, após a descrição dos respectivos serviços, os seguintes códigos fiscais:~~ (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2006/DPMF/DEC3937_06.doc" \t "_blank" Decreto nº 3937/2006)
 
-I - Código Nacional de Atividades Econômicas - CNAE-Fiscal; (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2006/DPMF/DEC3937_06.doc" \t "_blank" Decreto nº 3937/2006)
+~~I - Código Nacional de Atividades Econômicas - CNAE-Fiscal;~~ (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2006/DPMF/DEC3937_06.doc" \t "_blank" Decreto nº 3937/2006)
 
-II - Código de Situação Tributária - CST. (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2006/DPMF/DEC3937_06.doc" \t "_blank" Decreto nº 3937/2006)
+~~II - Código de Situação Tributária - CST.~~ (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2006/DPMF/DEC3937_06.doc" \t "_blank" Decreto nº 3937/2006)
 
 **§ 7º** Na hipótese prevista no parágrafo anterior, a Nota Fiscal Conjugada será identificada por meio da série ou sub-série que lhe atribua a legislação tributária do Estado de Santa Catarina, com a finalidade de distingui-la de outros modelos e séries de Notas Fiscais de Prestação de Serviço. (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2007/DPMF/DEC5278_07.doc" \t "_blank" Decreto nº 5278/2007)
 
-**§ 8º** É permitida a indicação de informações de interesse do prestador ou emitente, impressas tipograficamente no verso da Nota Fiscal de Prestação de Serviço, desde que não ultrapasse a 1/3 da área total do documento.
+~~**§ 8º** É permitida a indicação de informações de interesse do prestador ou emitente, impressas tipograficamente no verso da Nota Fiscal de Prestação de Serviço, desde que não ultrapasse a 1/3 da área total do documento.~~
 
 **§ 8º** Nas prestações sujeitas a mais de uma alíquota ou situação tributária, os dados do quadro Especificações do Serviço deverão ser totalizados por alíquota ou situação tributária. (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2007/DPMF/DEC5278_07.doc" \t "_blank" Decreto nº 5278/2007)
 
-**§ 9º** A Nota Fiscal de Prestação de Serviço emitida por processamento eletrônico de dados poderá ser impressa em tamanho diferente do estabelecido no § 1º, desde que as indicações a serem impressas quando da sua emissão sejam grafadas em, no máximo, 17 caracteres por polegada, sem prejuízo do disposto no § 2º.
+~~**§ 9º** A Nota Fiscal de Prestação de Serviço emitida por processamento eletrônico de dados poderá ser impressa em tamanho diferente do estabelecido no § 1º, desde que as indicações a serem impressas quando da sua emissão sejam grafadas em, no máximo, 17 caracteres por polegada, sem prejuízo do disposto no § 2º.~~
 
 **§ 9º** É permitida a inclusão, em uma mesma Nota Fiscal de Prestação de Serviço, de várias prestações, desde que destacados, após a descrição dos respectivos serviços, os seguintes códigos fiscais:
 
@@ -2420,29 +2420,29 @@ I - Código Nacional de Atividades Econômicas - CNAE-Fiscal; e
 
 II - Código de Situação Tributária - CST. (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2007/DPMF/DEC5278_07.doc" \t "_blank" Decreto nº 5278/2007)
 
-**§ 10.** É vedado o acréscimo de indicações, bem como a alteração na disposição e no tamanho dos diversos campos da Nota Fiscal de Prestação de Serviço, exceto quanto:
+~~**§ 10.** É vedado o acréscimo de indicações, bem como a alteração na disposição e no tamanho dos diversos campos da Nota Fiscal de Prestação de Serviço, exceto quanto:~~
 
-I - À inclusão do nome de fantasia, endereço eletrônico, número da caixa postal, no quadro Prestador ou Emitente;
+~~I - À inclusão do nome de fantasia, endereço eletrônico, número da caixa postal, no quadro Prestador ou Emitente;~~
 
-II - À inclusão, no quadro Especificações do Serviço:
+~~II - À inclusão, no quadro Especificações do Serviço:~~
 
-a) De colunas destinadas à indicação de descontos concedidos e outras informações correlatas, que complementem as indicações previstas para o referido quadro;
+~~a) De colunas destinadas à indicação de descontos concedidos e outras informações correlatas, que complementem as indicações previstas para o referido quadro;~~
 
-b) De pauta gráfica quando os documentos forem manuscritos;
+~~b) De pauta gráfica quando os documentos forem manuscritos;~~
 
-III - À inclusão, na parte inferior da Nota Fiscal de Prestação de Serviço, de indicações expressas em códigos de barras, desde que autorizadas pelo fisco;
+~~III - À inclusão, na parte inferior da Nota Fiscal de Prestação de Serviço, de indicações expressas em códigos de barras, desde que autorizadas pelo fisco;~~
 
-IV - À alteração no tamanho dos quadros e campos, respeitados os tamanhos mínimos, quando estipulados nesta Subseção;
+~~IV - À alteração no tamanho dos quadros e campos, respeitados os tamanhos mínimos, quando estipulados nesta Subseção;~~
 
-V - À inclusão de propaganda na margem esquerda, desde que haja afastamento de, no mínimo, 0,5 cm dos quadros do modelo;
+~~V - À inclusão de propaganda na margem esquerda, desde que haja afastamento de, no mínimo, 0,5 cm dos quadros do modelo;~~
 
-VI - À deslocação do comprovante de entrega e realização do serviço, na forma de canhoto destacável, para a lateral direita ou para a extremidade superior do impresso;
+~~VI - À deslocação do comprovante de entrega e realização do serviço, na forma de canhoto destacável, para a lateral direita ou para a extremidade superior do impresso;~~
 
-VII - À utilização de retícula e fundos decorativos ou personalizados, desde que não excedam aos seguintes valores da escala "europa":
+~~VII - À utilização de retícula e fundos decorativos ou personalizados, desde que não excedam aos seguintes valores da escala "europa":~~
 
-a) 10 % (dez por cento) para as cores escuras;
+~~a) 10 % (dez por cento) para as cores escuras;~~
 
-b) 20% (vinte por cento) para as cores claras; c) 30% (trinta por cento) para cores creme, rosa, azul, verde e cinza, em tintas próprias para fundos.
+~~b) 20% (vinte por cento) para as cores claras; c) 30% (trinta por cento) para cores creme, rosa, azul, verde e cinza, em tintas próprias para fundos.~~
 
 **§ 10** É permitida a indicação de informações de interesse do prestador ou emitente, impressas tipograficamente no verso da Nota Fiscal de Prestação de Serviço, desde que não ultrapasse a 1/3 da área total do documento. (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2007/DPMF/DEC5278_07.doc" \t "_blank" Decreto nº 5278/2007)
 
@@ -2666,9 +2666,9 @@ VI - O número da Autorização para Impressão de Documentos Fiscais - AIDF.
 
 **§ 4º** Após a realização do evento deverá o seu promotor encaminhar à Divisão de Fiscalização da Secretaria Municipal de Finanças - SEFIN - DF, no prazo máximo de 15 (quinze) dias, contado do encerramento do evento, para fins de inutilização, os bilhetes remanescentes.
 
-**§ 5°** As regras previstas neste artigo não se aplicam aos contribuintes que estiverem recolhendo o imposto na forma do parágrafo único do artigo 21, do Capitulo V, do Regulamento do Imposto Sobre Serviços de Qualquer Natureza - RISQN. (Redação acrescida pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2017/DPMF/DEC18253_17.doc" \t "_blank" Decreto nº 18253/2017 – DOEM Edição nº 2095 de 27/12/2017)
+~~**§ 5°** As regras previstas neste artigo não se aplicam aos contribuintes que estiverem recolhendo o imposto na forma do parágrafo único do artigo 21, do Capitulo V, do Regulamento do Imposto Sobre Serviços de Qualquer Natureza - RISQN.~~ (Redação acrescida pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2017/DPMF/DEC18253_17.doc" \t "_blank" Decreto nº 18253/2017 – DOEM Edição nº 2095 de 27/12/2017)
 
-**§5º** As regras previstas neste artigo não se aplicam aos contribuintes que estiverem recolhendo o imposto na forma do artigo 21, do Capítulo V, do Regulamento do Imposto Sobre Serviços de Qualquer Natureza – RISQN. (Redação retificada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2018/DPMF/DEC18267_18.doc" \t "_blank" Decreto nº 18267/2018 – DOEM Edição nº 2099 de 03/01/2018)
+~~**§5º** As regras previstas neste artigo não se aplicam aos contribuintes que estiverem recolhendo o imposto na forma do artigo 21, do Capítulo V, do Regulamento do Imposto Sobre Serviços de Qualquer Natureza – RISQN.~~ (Redação retificada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2018/DPMF/DEC18267_18.doc" \t "_blank" Decreto nº 18267/2018 – DOEM Edição nº 2099 de 03/01/2018)
 
 **§ 5º** As regras previstas neste artigo não se aplicam aos contribuintes que estiverem recolhendo o imposto na forma do § 1º, do artigo 21, do Capitulo V, do Regulamento do Imposto Sobre Serviços de Qualquer Natureza - RISQN. (Redação dada pelo HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2018/DPMF/DEC18345_18.doc" \t "_blank"Decreto nº 18345/2018 – DOEM Edição nº 2119 de 31/02/2018)
 
@@ -2676,61 +2676,61 @@ SUBSEÇÃO V
 
 DA NOTA FISCAL DE PRESTAÇÃO DE SERVIÇO ELETRÔNICA (Redação acrescida pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2011/DPMF/DEC8678_11.doc" \t "_blank" Decreto nº 8678/2011 – arts. 25A à 25I) (Ver  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2017/IN/IN002_17.doc" \t "_blank" Instrução Normativa nº 002/SMFPO/GAB/2017)
 
-**Art. 25** A - Fica instituída a Nota Fiscal de Prestação de Serviço Eletrônica - NFPS-e, que poderá ser utilizada por contribuinte do Imposto sobre Serviços de Qualquer Natureza - ISQN, em substituição à Nota Fiscal de Prestação de Serviço - modelo I.
+~~**Art. 25** A - Fica instituída a Nota Fiscal de Prestação de Serviço Eletrônica - NFPS-e, que poderá ser utilizada por contribuinte do Imposto sobre Serviços de Qualquer Natureza - ISQN, em substituição à Nota Fiscal de Prestação de Serviço - modelo I.~~
 
-Parágrafo Único. Considera-se Nota Fiscal de Prestação de Serviço Eletrônica - NFPS-e o documento eletrônico gerado e emitido pela Secretaria Municipal da Receita - SMR para documentar prestações de serviços, de existência exclusivamente digital, fornecido mediante requisição enviada pelo contribuinte, com validade jurídica garantida por assinatura digital. (Redação acrescida pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2011/DPMF/DEC8678_11.doc" \t "_blank" Decreto nº 8678/2011)
+~~Parágrafo Único. Considera-se Nota Fiscal de Prestação de Serviço Eletrônica - NFPS-e o documento eletrônico gerado e emitido pela Secretaria Municipal da Receita - SMR para documentar prestações de serviços, de existência exclusivamente digital, fornecido mediante requisição enviada pelo contribuinte, com validade jurídica garantida por assinatura digital.~~ (Redação acrescida pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2011/DPMF/DEC8678_11.doc" \t "_blank" Decreto nº 8678/2011)
 
-**Art. 25** B - O cronograma de implantação da Nota Fiscal de Prestação de Serviço Eletrônica - NFPS-e, será estabelecido por ato do Secretário Municipal da Receita. (Redação acrescida pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2011/DPMF/DEC8678_11.doc" \t "_blank" Decreto nº 8678/2011)
+~~**Art. 25** B - O cronograma de implantação da Nota Fiscal de Prestação de Serviço Eletrônica - NFPS-e, será estabelecido por ato do Secretário Municipal da Receita.~~ (Redação acrescida pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2011/DPMF/DEC8678_11.doc" \t "_blank" Decreto nº 8678/2011)
 
-**Art. 25** C - O contribuinte que optar por emitir e conservar os seus documentos fiscais, na forma prevista nesta Subseção, deverá:
+~~**Art. 25** C - O contribuinte que optar por emitir e conservar os seus documentos fiscais, na forma prevista nesta Subseção, deverá:~~
 
-I - valer-se de assinatura digital, baseada em certificado digital emitido na forma prevista pela Medida Provisória nº 2.200-2, de 24 de agosto de 2001, que instituiu a Infra-Estrutura de Chaves Públicas Brasileiras - ICP-Brasil;
+~~I - valer-se de assinatura digital, baseada em certificado digital emitido na forma prevista pela Medida Provisória nº 2.200-2, de 24 de agosto de 2001, que instituiu a Infra-Estrutura de Chaves Públicas Brasileiras - ICP-Brasil;~~
 
-II - obter autorização junto à Secretária Municipal da Receita - SMR, na forma prevista no art. 30 A;
+~~II - obter autorização junto à Secretária Municipal da Receita - SMR, na forma prevista no art. 30 A;~~
 
-III - manter as Notas Fiscais de Prestação de Serviço Eletrônica - NFPS-e em arquivo digital, pelo prazo estabelecido na legislação tributária.
+~~III - manter as Notas Fiscais de Prestação de Serviço Eletrônica - NFPS-e em arquivo digital, pelo prazo estabelecido na legislação tributária.~~
 
-**§ 1º** Em casos especiais, definidos em ato do Secretário Municipal da Receita, a exigência prevista no inciso I, deste artigo, poderá ser substituída pelo uso de login e senha.
+~~**§ 1º** Em casos especiais, definidos em ato do Secretário Municipal da Receita, a exigência prevista no inciso I, deste artigo, poderá ser substituída pelo uso de login e senha.~~
 
-**§ 2º** O contribuinte que optar pelo uso da Nota Fiscal de Prestação de Serviço Eletrônica - NFPS-e, não poderá usar ou manter em seu estabelecimento qualquer outro tipo de documento fiscal. (Redação acrescida pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2011/DPMF/DEC8678_11.doc" \t "_blank" Decreto nº 8678/2011)
+~~**§ 2º** O contribuinte que optar pelo uso da Nota Fiscal de Prestação de Serviço Eletrônica - NFPS-e, não poderá usar ou manter em seu estabelecimento qualquer outro tipo de documento fiscal.~~ (Redação acrescida pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2011/DPMF/DEC8678_11.doc" \t "_blank" Decreto nº 8678/2011)
 
-**Art. 25** D - O uso da Nota Fiscal de Prestação de Serviço Eletrônica - NFPS-e poderá ser exigido em caráter compulsório, por meio de ato do Secretário Municipal da Receita, hipótese em que não será exigida a autorização a que se refere o inciso I do artigo anterior. (Redação acrescida pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2011/DPMF/DEC8678_11.doc" \t "_blank" Decreto nº 8678/2011)
+~~**Art. 25** D - O uso da Nota Fiscal de Prestação de Serviço Eletrônica - NFPS-e poderá ser exigido em caráter compulsório, por meio de ato do Secretário Municipal da Receita, hipótese em que não será exigida a autorização a que se refere o inciso I do artigo anterior.~~ (Redação acrescida pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2011/DPMF/DEC8678_11.doc" \t "_blank" Decreto nº 8678/2011)
 
-**Art. 25** E - A Nota Fiscal de Prestação de Serviços Eletrônica - NFPS-e será gerada e emitida:
+~~**Art. 25** E - A Nota Fiscal de Prestação de Serviços Eletrônica - NFPS-e será gerada e emitida:~~
 
-I - com base em leiaute constante do manual de integração, aprovado por ato do Secretário Municipal da Receita.
+~~I - com base em leiaute constante do manual de integração, aprovado por ato do Secretário Municipal da Receita.~~
 
-II - mediante requisição enviada e assinada digitalmente - RNFPS.
+~~II - mediante requisição enviada e assinada digitalmente - RNFPS.~~
 
-**§ 1º** As requisições e as respectivas Notas Fiscais de Prestação de Serviço Eletrônicas - NFPS-e serão enviadas e recebidas, respectivamente, pelo contribuinte, por meio de Programa Aplicativo desenvolvido e disponibilizado pela Secretaria Municipal da Receita.
+~~**§ 1º** As requisições e as respectivas Notas Fiscais de Prestação de Serviço Eletrônicas - NFPS-e serão enviadas e recebidas, respectivamente, pelo contribuinte, por meio de Programa Aplicativo desenvolvido e disponibilizado pela Secretaria Municipal da Receita.~~
 
-**§ 2º** A numeração da Nota Fiscal de Prestação de Serviço Eletrônica - NFPS-e será seqüencial de 1 a 9.999.999, por estabelecimento, devendo ser reiniciada quando atingido esse limite;
+~~**§ 2º** A numeração da Nota Fiscal de Prestação de Serviço Eletrônica - NFPS-e será seqüencial de 1 a 9.999.999, por estabelecimento, devendo ser reiniciada quando atingido esse limite;~~
 
-**§ 3º** A Secretária Municipal da Receita poderá autorizar, por meio da expedição de AEDF-e específica, o uso da Nota Fiscal de Prestação de Serviço Eletrônica - NFPS-e, modelo fatura. (Redação acrescida pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2011/DPMF/DEC8678_11.doc" \t "_blank" Decreto nº 8678/2011)
+~~**§ 3º** A Secretária Municipal da Receita poderá autorizar, por meio da expedição de AEDF-e específica, o uso da Nota Fiscal de Prestação de Serviço Eletrônica - NFPS-e, modelo fatura.~~ (Redação acrescida pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2011/DPMF/DEC8678_11.doc" \t "_blank" Decreto nº 8678/2011)
 
-**Art. 25** F - Se em decorrência de problemas técnicos não for possível transmitir a requisição de geração e emissão de Nota Fiscal de Prestação de Serviço Eletrônica - NFPS-e, poderá o contribuinte, por meio de opção constante do Programa Aplicativo, emitir o respectivo Recibo Provisório de Prestação de Serviço - RPS. (Redação acrescida pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2011/DPMF/DEC8678_11.doc" \t "_blank" Decreto nº 8678/2011)
+~~**Art. 25** F - Se em decorrência de problemas técnicos não for possível transmitir a requisição de geração e emissão de Nota Fiscal de Prestação de Serviço Eletrônica - NFPS-e, poderá o contribuinte, por meio de opção constante do Programa Aplicativo, emitir o respectivo Recibo Provisório de Prestação de Serviço - RPS.~~ (Redação acrescida pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2011/DPMF/DEC8678_11.doc" \t "_blank" Decreto nº 8678/2011)
 
-**Art. 25** G - A Nota Fiscal de Prestação de Serviço Eletrônica - NFPS-e somente poderá ser cancelada quando os serviços não tiverem sido prestados ou quando houver sido emitida em duplicidade. (Redação acrescida pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2011/DPMF/DEC8678_11.doc" \t "_blank" Decreto nº 8678/2011)
+~~**Art. 25** G - A Nota Fiscal de Prestação de Serviço Eletrônica - NFPS-e somente poderá ser cancelada quando os serviços não tiverem sido prestados ou quando houver sido emitida em duplicidade.~~ (Redação acrescida pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2011/DPMF/DEC8678_11.doc" \t "_blank" Decreto nº 8678/2011)
 
-Parágrafo Único. O cancelamento deverá ser solicitado, por meio de opção constante do Programa Aplicativo, no prazo máximo de 168 horas, contadas a partir do seu recebimento. (Redação acrescida pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2011/DPMF/DEC8678_11.doc" \t "_blank" Decreto nº 8678/2011)
+~~Parágrafo Único. O cancelamento deverá ser solicitado, por meio de opção constante do Programa Aplicativo, no prazo máximo de 168 horas, contadas a partir do seu recebimento.~~ (Redação acrescida pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2011/DPMF/DEC8678_11.doc" \t "_blank" Decreto nº 8678/2011)
 
-**§ 1º** O cancelamento deverá ser solicitado por meio de opção constante do programa aplicativo de geração e emissão de notas fiscais eletrônicas. (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2016/DPMF/DEC16307_16.doc" \t "_blank" Decreto nº 16.307/2016)
+~~**§ 1º** O cancelamento deverá ser solicitado por meio de opção constante do programa aplicativo de geração e emissão de notas fiscais eletrônicas.~~ (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2016/DPMF/DEC16307_16.doc" \t "_blank" Decreto nº 16.307/2016)
 
-**§ 2º** Não poderá ser objeto de cancelamento a nota fiscal de prestação de serviço eletrônica - NFPS-e que já tiver sido utilizada para fins de apuração e determinação do imposto. (Redação acrescida pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2016/DPMF/DEC16307_16.doc" \t "_blank" Decreto nº 16.307/2016)
+~~**§ 2º** Não poderá ser objeto de cancelamento a nota fiscal de prestação de serviço eletrônica - NFPS-e que já tiver sido utilizada para fins de apuração e determinação do imposto.~~ (Redação acrescida pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2016/DPMF/DEC16307_16.doc" \t "_blank" Decreto nº 16.307/2016)
 
-**Art. 25** H - A Nota Fiscal de Prestação de Serviço Eletrônica - NFPS-e poderá ser substituída, sempre que se verificarem erros ou imprecisões no seu preenchimento, exceto quando relativos à base de cálculo, à alíquota, ao valor do imposto ou a identificação do tomador.
+~~**Art. 25** H - A Nota Fiscal de Prestação de Serviço Eletrônica - NFPS-e poderá ser substituída, sempre que se verificarem erros ou imprecisões no seu preenchimento, exceto quando relativos à base de cálculo, à alíquota, ao valor do imposto ou a identificação do tomador.~~
 
-**§ 1º** A substituição deverá ser solicitada, por meio de opção constante do Programa Aplicativo.
+~~**§ 1º** A substituição deverá ser solicitada, por meio de opção constante do Programa Aplicativo.~~
 
-**§ 2º** Não produzirá efeitos a substituição realizada após o início de qualquer procedimento fiscal. (Redação acrescida pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2011/DPMF/DEC8678_11.doc" \t "_blank" Decreto nº 8678/2011)
+~~**§ 2º** Não produzirá efeitos a substituição realizada após o início de qualquer procedimento fiscal.~~ (Redação acrescida pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2011/DPMF/DEC8678_11.doc" \t "_blank" Decreto nº 8678/2011)
 
-**Art. 25** I - A Secretaria Municipal da Receita, após a concessão da autorização prevista no art. 30 A, disponibilizará em sua página oficial na internet, uma opção de consulta à Nota Fiscal de Prestação de Serviço Eletrônica - NFPS-e.
+~~**Art. 25** I - A Secretaria Municipal da Receita, após a concessão da autorização prevista no art. 30 A, disponibilizará em sua página oficial na internet, uma opção de consulta à Nota Fiscal de Prestação de Serviço Eletrônica - NFPS-e.~~
 
-**§ 1º** A consulta à NFPS-e poderá ser realizada:
+~~**§ 1º** A consulta à NFPS-e poderá ser realizada:~~
 
-I - no prazo máximo de 180 (cento e oitenta) dias, contados da sua emissão; e
+~~I - no prazo máximo de 180 (cento e oitenta) dias, contados da sua emissão; e~~
 
-II - mediante a informação da respectiva “chave de acesso”. (Redação acrescida pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2011/DPMF/DEC8678_11.doc" \t "_blank" Decreto nº 8678/2011)
+~~II - mediante a informação da respectiva “chave de acesso”.~~ (Redação acrescida pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2011/DPMF/DEC8678_11.doc" \t "_blank" Decreto nº 8678/2011)
 
 (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2017/DPMF/DEC17753_17.doc" \t "_blank" Decreto nº 17753/2017 – DOEM Edição nº 2011 de 22/08/2017 – arts. 25A à 25I)
 
@@ -2898,7 +2898,7 @@ I - Registro de Entradas e Saídas de Bens ou Objetos - modelo I;
 
 II - Registro de Apuração do ISQN - modelo I;
 
-III - Registro de Hóspedes - modelo II; (REVOGADO pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2019/DPMF/DEC20630_19.doc" \t "_blank" Decreto nº 20630/2019 – DOEM Edição nº 2509 de 26/08/2019)
+~~III - Registro de Hóspedes - modelo II;~~ (REVOGADO pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2019/DPMF/DEC20630_19.doc" \t "_blank" Decreto nº 20630/2019 – DOEM Edição nº 2509 de 26/08/2019)
 
 IV - Registro de Impressão de Documentos Fiscais - modelo I;
 
@@ -2906,7 +2906,7 @@ V - Registro de Utilização de Documentos Fiscais e Termos de Ocorrência - mod
 
 **§ 1º** O Livro de Registro de Entradas e Saídas de Bens ou Objetos - modelo I, será utilizado pelos estabelecimentos obrigados a emitirem Nota Fiscal de Entrada, modelo - I;
 
-**§ 2º** O Livro de Registro de Hóspedes - modelo II, será utilizado por todos os estabelecimentos que prestarem serviços de hospedagem; (REVOGADO pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2019/DPMF/DEC20630_19.doc" \t "_blank" Decreto nº 20630/2019 – DOEM Edição nº 2509 de 26/08/2019)
+~~**§ 2º** O Livro de Registro de Hóspedes - modelo II, será utilizado por todos os estabelecimentos que prestarem serviços de hospedagem;~~ (REVOGADO pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2019/DPMF/DEC20630_19.doc" \t "_blank" Decreto nº 20630/2019 – DOEM Edição nº 2509 de 26/08/2019)
 
 **§ 3º** O Livro de Impressão de Documentos Fiscais - modelo I, será utilizado pelos estabelecimentos que confeccionarem documentos fiscais para terceiros ou para uso próprio;
 
@@ -2916,7 +2916,7 @@ V - Registro de Utilização de Documentos Fiscais e Termos de Ocorrência - mod
 
 **Art. 33** A escrituração dos livros fiscais, estabelecidos no artigo anterior, poderá ser realizada mediante sistema eletrônico de processamento de dados.
 
-**Art. 34** Os livros fiscais somente serão usados depois de autenticados pelo Chefe da Divisão de Fiscalização da Secretaria Municipal de Finanças - SEFIN - DF, ou autoridade delegada; (*ver  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2005/DPMF/DEC3525_05.doc" \t "_blank" Decreto nº 3525/2005) (REVOGADO pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2019/DPMF/DEC20630_19.doc" \t "_blank" Decreto nº 20630/2019 – DOEM Edição nº 2509 de 26/08/2019)
+~~**Art. 34** Os livros fiscais somente serão usados depois de autenticados pelo Chefe da Divisão de Fiscalização da Secretaria Municipal de Finanças - SEFIN - DF, ou autoridade delegada;~~ (*ver  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2005/DPMF/DEC3525_05.doc" \t "_blank" Decreto nº 3525/2005) (REVOGADO pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2019/DPMF/DEC20630_19.doc" \t "_blank" Decreto nº 20630/2019 – DOEM Edição nº 2509 de 26/08/2019)
 
 **§ 1º** A autenticação será aposta em seguida ao termo de abertura, lavrado e assinado pelo contribuinte ou por seu representante legal.
 
@@ -2946,27 +2946,27 @@ II - Relativos às prestações de serviço, de acordo com o artigo 11, inciso I
 
 **§ 1º** Os lançamentos serão realizados individualmente, em ordem cronológica dos acontecimentos.
 
-**§ 2º** A cada documento corresponderá um lançamento, desdobrado em tantas linhas quantas forem necessárias, segundo o Código Fiscal de Prestações de Serviço - CFPS, registrando-se:
+~~**§ 2º** A cada documento corresponderá um lançamento, desdobrado em tantas linhas quantas forem necessárias, segundo o Código Fiscal de Prestações de Serviço - CFPS, registrando-se:~~
 
 **§ 2º** A cada documento corresponderá um lançamento, desdobrado em tantas linhas quantas forem necessárias, segundo os Códigos Fiscais – CFPS e CST, registrando-se: (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2006/DPMF/DEC3937_06.doc" \t "_blank" Decreto nº 3937/2006)
 
 I - No campo relativo às Entradas de Bens ou Objetos:
 
-a) Na coluna Documento Fiscal, o número e a data da emissão da Nota Fiscal de Entrada de Bens ou Objetos - modelo I, que deverá corresponder à data da efetiva entrada no estabelecimento ou local de atividade dos bens ou objetos;
+~~a) Na coluna Documento Fiscal, o número e a data da emissão da Nota Fiscal de Entrada de Bens ou Objetos - modelo I, que deverá corresponder à data da efetiva entrada no estabelecimento ou local de atividade dos bens ou objetos;~~
 
 a) Na coluna Documento Fiscal, a data da emissão da Nota Fiscal de Entrada de Bens ou Objetos - modelo I, que deverá corresponder à data da efetiva entrada no estabelecimento ou local de atividade dos bens ou objetos, a espécie, bem como o seu respectivo número de ordem e, no caso de cancelamento o registro dessa circunstância; (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2006/DPMF/DEC3937_06.doc" \t "_blank" Decreto nº 3937/2006)
 
 b) Na coluna Código Fiscal de Prestações de Serviço - CFPS, o correspondente à entrada.
 
-II - No campo relativo às Saídas:
+~~II - No campo relativo às Saídas:~~
 
-a) Na coluna Documento Fiscal, a série, o número e a data da emissão da Nota Fiscal de Prestação de Serviço - modelo I, que deverá corresponder à data da efetiva saída do estabelecimento ou local de atividade dos bens ou objetos;
+~~a) Na coluna Documento Fiscal, a série, o número e a data da emissão da Nota Fiscal de Prestação de Serviço - modelo I, que deverá corresponder à data da efetiva saída do estabelecimento ou local de atividade dos bens ou objetos;~~
 
-b) Na coluna Código de Situação Tributária - CST, o CST respectivo;
+~~b) Na coluna Código de Situação Tributária - CST, o CST respectivo;~~
 
-c) Na coluna Código Fiscal de Prestações de Serviço - CFPS, o correspondente à prestação do serviço;
+~~c) Na coluna Código Fiscal de Prestações de Serviço - CFPS, o correspondente à prestação do serviço;~~
 
-d) Na coluna Preço do Serviço, o valor da prestação do serviço.
+~~d) Na coluna Preço do Serviço, o valor da prestação do serviço.~~
 
 II - No campo relativo às Saídas de Bens ou Objetos: (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2006/DPMF/DEC3937_06.doc" \t "_blank" Decreto nº 3937/2006)
 
@@ -2988,11 +2988,11 @@ DO LIVRO DE REGISTRO DE APURAÇÃO DO ISQN - MODELO I
 
 **Art. 41** No Livro de Registro de Apuração do ISQN - modelo I, serão escrituradas, em cada período estabelecido para a apuração do imposto:
 
-I - As prestações de serviços agrupadas segundo o Código Fiscal de Prestações de Serviço - CFPS;
+~~I - As prestações de serviços agrupadas segundo o Código Fiscal de Prestações de Serviço - CFPS;~~
 
-II - Os dados relativos a Guia de Informação Fiscal - GIF e ao recolhimento do imposto;
+~~II - Os dados relativos a Guia de Informação Fiscal - GIF e ao recolhimento do imposto;~~
 
-III - As saídas de bens ou objetos do estabelecimento ou local de atividade;
+~~III - As saídas de bens ou objetos do estabelecimento ou local de atividade;~~
 
 I. as prestações de serviços agrupadas segundo os Códigos Fiscais: (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2006/DPMF/DEC3937_06.doc" \t "_blank" Decreto nº 3937/2006)
 
@@ -3016,45 +3016,45 @@ c) da matrícula CEI. (Redação acrescida pelo  HYPERLINK "http://sistemas.sc.g
 
 **§ 2º** Na escrituração do Livro de Registro de Apuração do ISQN - modelo I, serão lançadas:
 
-I - No campo relativo às Saídas de bens ou objetos, sem prestação de serviço:
+~~I - No campo relativo às Saídas de bens ou objetos, sem prestação de serviço:~~
 
-a) Na coluna Documento Fiscal, a série, o número e a data da emissão da Nota Fiscal de Prestação de Serviço - modelo I, que deverá corresponder à data da efetiva saída do estabelecimento ou local de atividade dos bens ou objetos;
+~~a) Na coluna Documento Fiscal, a série, o número e a data da emissão da Nota Fiscal de Prestação de Serviço - modelo I, que deverá corresponder à data da efetiva saída do estabelecimento ou local de atividade dos bens ou objetos;~~
 
-b) Na coluna Código de Situação Tributária - CST, o CST respectivo;
+~~b) Na coluna Código de Situação Tributária - CST, o CST respectivo;~~
 
-c) Na coluna Código Fiscal de Prestações de Serviço - CFPS, o correspondente à prestação do serviço;
+~~c) Na coluna Código Fiscal de Prestações de Serviço - CFPS, o correspondente à prestação do serviço;~~
 
-II - No campo relativo às Prestações de Serviço:
+~~II - No campo relativo às Prestações de Serviço:~~
 
-a) na coluna documento fiscal, a série, o número e a data da emissão da nota fiscal de prestação de serviço - modelo I, que deverá corresponder à data da efetiva prestação;
+~~a) na coluna documento fiscal, a série, o número e a data da emissão da nota fiscal de prestação de serviço - modelo I, que deverá corresponder à data da efetiva prestação;~~
 
-b) na coluna valor contábil, o valor total da nota fiscal;
+~~b) na coluna valor contábil, o valor total da nota fiscal;~~
 
-c) na coluna codificações:
+~~c) na coluna codificações:~~
 
-1 - O Código Contábil utilizado pelo contribuinte em seu plano de contas;
+~~1 - O Código Contábil utilizado pelo contribuinte em seu plano de contas;~~
 
-2 - O Código Fiscal de Prestações de Serviço - CFPS correspondente à prestação.
+~~2 - O Código Fiscal de Prestações de Serviço - CFPS correspondente à prestação.~~
 
-d) nas colunas sob o título ISQN:
+~~d) nas colunas sob o título ISQN:~~
 
-1) Na coluna Valores Fiscais Relativos a Imposto Próprio:
+~~1) Na coluna Valores Fiscais Relativos a Imposto Próprio:~~
 
-a) A base de cálculo, ou seja, o valor sobre o qual incide o ISQN;
+~~a) A base de cálculo, ou seja, o valor sobre o qual incide o ISQN;~~
 
-b) A alíquota do ISQN que foi aplicada sobre a base de cálculo indicada na alínea "a".
+~~b) A alíquota do ISQN que foi aplicada sobre a base de cálculo indicada na alínea "a".~~
 
-2 - Na coluna Valores Fiscais de Imposto Retido por Substituição Tributária:
+~~2 - Na coluna Valores Fiscais de Imposto Retido por Substituição Tributária:~~
 
-a) A base de cálculo, ou seja, o valor sobre o qual incide o ISQN;
+~~a) A base de cálculo, ou seja, o valor sobre o qual incide o ISQN;~~
 
-b) A alíquota do ISQN que foi aplicada sobre a base de cálculo indicada na alínea "a".
+~~b) A alíquota do ISQN que foi aplicada sobre a base de cálculo indicada na alínea "a".~~
 
-3 - Na coluna Sem Valores Fiscais:
+~~3 - Na coluna Sem Valores Fiscais:~~
 
-a) Na coluna Isenta, o valor da prestação ou, quando for o caso, da parcela corresponde à redução da base de cálculo;
+~~a) Na coluna Isenta, o valor da prestação ou, quando for o caso, da parcela corresponde à redução da base de cálculo;~~
 
-b) Na coluna Observações, o valor sobre o qual incide o ISQN nas prestações em que o contribuinte for substituído.
+~~b) Na coluna Observações, o valor sobre o qual incide o ISQN nas prestações em que o contribuinte for substituído.~~
 
 I - no quadro relativo à apuração do ISQN como contribuinte: (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2006/DPMF/DEC3937_06.doc" \t "_blank" Decreto nº 3937/2006)
 
@@ -3088,7 +3088,7 @@ b) o resultado das operações de ajuste (-) por: (Redação dada pelo  HYPERLIN
 
 1) documento fiscal, com destaque para a data, a espécie, a série e o respectivo número; (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2006/DPMF/DEC3937_06.doc" \t "_blank" Decreto nº 3937/2006)
 
-2) os respectivos Códigos Fiscais de Prestação de Serviço - CFPS e de Situação Tributária - CST; (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2006/DPMF/DEC3937_06.doc" \t "_blank" Decreto nº 3937/2006)
+~~2) os respectivos Códigos Fiscais de Prestação de Serviço - CFPS e de Situação Tributária - CST;~~ (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2006/DPMF/DEC3937_06.doc" \t "_blank" Decreto nº 3937/2006)
 
 2) os Códigos Fiscais de Prestação de Serviço – CFPS, de Situação Tributária – CST e o número da matrícula CEI; (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2016/DPMF/DEC16856_16.doc" \t "_blank" Decreto nº 16856/2016 – DOEM Edição nº 1827 de 22/11/2016, com republicação no DOEM Edição nº 1838 de 07/12/2016)
 
@@ -3118,7 +3118,7 @@ d) nas colunas sob o título - Cálculo do Imposto: (Redação dada pelo  HYPERL
 
 3) o valor do ISQN devido por substituição tributária. (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2006/DPMF/DEC3937_06.doc" \t "_blank" Decreto nº 3937/2006)
 
-**Art. 42** Ao final do período de apuração, para fins de elaboração da Guia de Informação Fiscal - GIF e recolhimento do imposto, deverão ser totalizadas as colunas sob título ISQN, de acordo com os Códigos Fiscais de Prestação de Serviço - CFPS, bem como deduzidos os valores, efetivamente, retidos na fonte.
+~~**Art. 42** Ao final do período de apuração, para fins de elaboração da Guia de Informação Fiscal - GIF e recolhimento do imposto, deverão ser totalizadas as colunas sob título ISQN, de acordo com os Códigos Fiscais de Prestação de Serviço - CFPS, bem como deduzidos os valores, efetivamente, retidos na fonte.~~
 
 **Art. 42** Ao final do período de apuração, para fins de elaboração da Guia de Informação Fiscal - GIF e recolhimento do ISQN, deverão ser totalizadas, de acordo com os Códigos Fiscais de Prestação de Serviço - CFPS e de Situação Tributária - CST, as colunas correspondentes: (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2006/DPMF/DEC3937_06.doc" \t "_blank" Decreto nº 3937/2006)
 
@@ -3258,7 +3258,7 @@ DA GUIA DE INFORMAÇÃO FISCAL – GIF
 
 **Art. 47** As Pessoas Físicas e Jurídicas, bem como as demais entidades obrigadas, inscritas no Cadastro Municipal de Contribuintes - CMC entregarão, na Secretaria Municipal de Finanças - SEFIN: (*ver  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2006/DPMF/DEC3937_06.doc" \t "_blank" Decreto nº 3937/2006)
 
-I - No caso de contribuinte Pessoa Física ou Pessoa Jurídica constituída sob a forma de sociedade simples, até o 15º (décimo quinto) dia seguinte ao do encerramento do período de apuração do imposto, a Guia de Informação Fiscal GIF- PF ou Guia de Informação Fiscal GIF- PJ - SS, em meio magnético, com as informações relativas a seus dados cadastrais, bem como o seu enquadramento como profissional autônomo ou sociedade simples na legislação relativa ao ISQN;
+~~I - No caso de contribuinte Pessoa Física ou Pessoa Jurídica constituída sob a forma de sociedade simples, até o 15º (décimo quinto) dia seguinte ao do encerramento do período de apuração do imposto, a Guia de Informação Fiscal GIF- PF ou Guia de Informação Fiscal GIF- PJ - SS, em meio magnético, com as informações relativas a seus dados cadastrais, bem como o seu enquadramento como profissional autônomo ou sociedade simples na legislação relativa ao ISQN;~~
 
 I - No caso de contribuinte Pessoa Física ou Pessoa Jurídica constituída sob a forma de sociedade simples, até o 15º (décimo quinto) dia do mês de janeiro de cada ano, a Guia de Informação Fiscal GIF - PF ou Guia de Informação Fiscal GIF - PJ - SS, em meio magnético, com as informações relativas a seus dados cadastrais, bem como o seu enquadramento como profissional autônomo ou sociedade simples na legislação relativa ao ISQN; (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2007/DPMF/DEC5278_07.doc" \t "_blank" Decreto nº 5278/2007)
 
@@ -3270,7 +3270,7 @@ b) As informações relativas a seus dados cadastrais, se necessário ou quando 
 
 c) Outras informações de natureza socioeconômica relativas ao seu ramo de atividade, quando solicitadas.
 
-III - No caso de substituto tributário pessoa jurídica ou entidade obrigada, até o 10º (décimo) dia seguinte ao do encerramento do período de apuração do imposto, a Guia de Informação Fiscal - GIF-ST, em meio magnético, com:
+~~III - No caso de substituto tributário pessoa jurídica ou entidade obrigada, até o 10º (décimo) dia seguinte ao do encerramento do período de apuração do imposto, a Guia de Informação Fiscal - GIF-ST, em meio magnético, com:~~
 
 III - no caso de substituto tributário, pessoa jurídica ou entidade obrigada, não contribuinte, até o décimo (10º) dia seguinte ao do encerramento do período de apuração do imposto, a Guia de Informação Fiscal - GIF-PJ-ST, em meio magnético, com: (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2006/DPMF/DEC3937_06.doc" \t "_blank" Decreto nº 3937/2006)
 
@@ -3300,37 +3300,37 @@ I - Pela "internet", no endereço www.pmf.sc.gov.br./sefin, através do programa
 
 II - Pela entrega na Secretaria Municipal de Finanças - SEFIN de arquivo eletrônico gerado através do Programa Gerador de Disquete - GIF, fornecido pela SEFIN.
 
-**§ 2º** A entrega da Guia de Informação Fiscal - GIF, na forma do parágrafo anterior, poderá ser realizada pelo contabilista ou empresa contábil, credenciada pela SEFIN, observadas as disposições estabelecidas na legislação tributária.
+~~**§ 2º** A entrega da Guia de Informação Fiscal - GIF, na forma do parágrafo anterior, poderá ser realizada pelo contabilista ou empresa contábil, credenciada pela SEFIN, observadas as disposições estabelecidas na legislação tributária.~~
 
-**§ 3º** Na impossibilidade técnica de apresentar a Guia de Informação Fiscal - GIF, em meio magnético ou de enviá-la através da "internet", o contribuinte ou substituto tributário interessado poderá requerer ao Diretor do Departamento de Tributos Municipais - DTM, autorização especial para entregar a GIF em formulário, de modelo oficial, que deverá ser assinada pelo titular do estabelecimento ou seu representante legal e preenchida em duas vias, que terão a seguinte destinação:
+~~**§ 3º** Na impossibilidade técnica de apresentar a Guia de Informação Fiscal - GIF, em meio magnético ou de enviá-la através da "internet", o contribuinte ou substituto tributário interessado poderá requerer ao Diretor do Departamento de Tributos Municipais - DTM, autorização especial para entregar a GIF em formulário, de modelo oficial, que deverá ser assinada pelo titular do estabelecimento ou seu representante legal e preenchida em duas vias, que terão a seguinte destinação:~~
 
-I - A primeira via será entregue à Secretaria Municipal de Finanças - SEFIN;
+~~I - A primeira via será entregue à Secretaria Municipal de Finanças - SEFIN;~~
 
-II - A segunda via será arquivada pelo contribuinte ou substituto tributário.
+~~II - A segunda via será arquivada pelo contribuinte ou substituto tributário.~~
 
-**§ 4º** A autorização a que se refere o parágrafo anterior será:
+~~**§ 4º** A autorização a que se refere o parágrafo anterior será:~~
 
-I - Temporária e se estenderá, no máximo, até 120 (cento e vinte) dias da sua concessão;
+~~I - Temporária e se estenderá, no máximo, até 120 (cento e vinte) dias da sua concessão;~~
 
-II - Concedida à vista de requerimento distinto para cada estabelecimento e período de apuração.
+~~II - Concedida à vista de requerimento distinto para cada estabelecimento e período de apuração.~~
 
-**§ 5º** Quando se tratar de estabelecimento enquadrado em regime de estimativa fiscal, a Guia de Informação Fiscal - GIF será de ajuste e apresentada até o 15º (décimo quinto) dia seguinte ao do encerramento do período ou exercício, de acordo com o artigo 13, § 2º, inciso II, do Regulamento.
+~~**§ 5º** Quando se tratar de estabelecimento enquadrado em regime de estimativa fiscal, a Guia de Informação Fiscal - GIF será de ajuste e apresentada até o 15º (décimo quinto) dia seguinte ao do encerramento do período ou exercício, de acordo com o artigo 13, § 2º, inciso II, do Regulamento.~~
 
-**§ 6º** Os estabelecimentos de caráter temporário, enquadrados no regime de estimativa fiscal ou nos casos onde houver a antecipação do pagamento do imposto, ficam dispensados da entrega da Guia de Informação Fiscal - GIF.
+~~**§ 6º** Os estabelecimentos de caráter temporário, enquadrados no regime de estimativa fiscal ou nos casos onde houver a antecipação do pagamento do imposto, ficam dispensados da entrega da Guia de Informação Fiscal - GIF.~~
 
-**§ 7º** A Guia de Informação Fiscal - GIF poderá ser:
+~~**§ 7º** A Guia de Informação Fiscal - GIF poderá ser:~~
 
-I - Complementada, independentemente de qualquer prazo, nos casos em que o contribuinte ou substituto tributário deixar de declarar, no mês de competência, prestações de serviços tributáveis pelo imposto;
+~~I - Complementada, independentemente de qualquer prazo, nos casos em que o contribuinte ou substituto tributário deixar de declarar, no mês de competência, prestações de serviços tributáveis pelo imposto;~~
 
-II - Substituída ou retificada, até o último dia do prazo para a entrega da declaração relativa ao próximo período de apuração, sempre que for constatada qualquer divergência entre as informações constantes da Guia de Informação Fiscal - GIF e os registros consignados no Livro de Registro e Apuração do ISS.
+~~II - Substituída ou retificada, até o último dia do prazo para a entrega da declaração relativa ao próximo período de apuração, sempre que for constatada qualquer divergência entre as informações constantes da Guia de Informação Fiscal - GIF e os registros consignados no Livro de Registro e Apuração do ISS.~~
 
-II - substituída ou retificada, até 90 dias após o prazo estabelecido na legislação para sua entrega, sempre que for constatada qualquer divergência entre as informações constantes da Guia de Informação Fiscal - GIF e os registros consignados no Livro de Registro e Apuração do ISS. (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2005/DPMF/DEC3525_05.doc" \t "_blank" Decreto nº 3525/2005)
+~~II - substituída ou retificada, até 90 dias após o prazo estabelecido na legislação para sua entrega, sempre que for constatada qualquer divergência entre as informações constantes da Guia de Informação Fiscal - GIF e os registros consignados no Livro de Registro e Apuração do ISS.~~ (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2005/DPMF/DEC3525_05.doc" \t "_blank" Decreto nº 3525/2005)
 
-**§ 8º** O prazo fixado no inciso II do parágrafo anterior, não se aplica às declarações dos contribuintes sujeitos ao pagamento do imposto fixo, que será de 30 (trinta) dias após a entrega da última declaração.
+~~**§ 8º** O prazo fixado no inciso II do parágrafo anterior, não se aplica às declarações dos contribuintes sujeitos ao pagamento do imposto fixo, que será de 30 (trinta) dias após a entrega da última declaração.~~
 
-**§ 9º** A Guia de Informação Fiscal - GIF - complementar - só poderá ser apresentada antes que se tenha dado início a qualquer procedimento fiscal.
+~~**§ 9º** A Guia de Informação Fiscal - GIF - complementar - só poderá ser apresentada antes que se tenha dado início a qualquer procedimento fiscal.~~
 
-**§ 10.** Será considerada infração à legislação tributária, nos termos do artigo 44 deste Regulamento, a entrega de Guia de Informação Fiscal - GIF - sem movimento - quando, em sua escrita fiscal, o contribuinte ou substituto tributário apresentar registros de prestações de serviços tributáveis.
+~~**§ 10.** Será considerada infração à legislação tributária, nos termos do artigo 44 deste Regulamento, a entrega de Guia de Informação Fiscal - GIF - sem movimento - quando, em sua escrita fiscal, o contribuinte ou substituto tributário apresentar registros de prestações de serviços tributáveis.~~
 
 **§ 2º** A Guia de Informação Fiscal - GIF-PJ-ST, a que se refere o inciso III do artigo 47 deste Regulamento, deverá ser entregue somente em relação aos períodos em que houver a contratação de serviços tributáveis pelo imposto. (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2006/DPMF/DEC3937_06.doc" \t "_blank" Decreto nº 3937/2006)
 
@@ -3558,7 +3558,7 @@ b) todas as contas de resultado com movimentação no período.
 
 **Art. 49** Não será aceita Guia de Informação Fiscal - GIF cujo arquivo eletrônico estiver ilegível ou fora do formato exigido ou contiver incorreções ou, se apresentada em formulário, estiver ilegível ou rasurada.
 
-**Art. 50** Ficam dispensados da apresentação da Guia de Informação Fiscal - GIF os contribuintes ou substitutos tributários que estejam enquadrados na situação cadastral "suspensa".
+~~**Art. 50** Ficam dispensados da apresentação da Guia de Informação Fiscal - GIF os contribuintes ou substitutos tributários que estejam enquadrados na situação cadastral "suspensa".~~
 
 **Art. 50** Ficam dispensados da apresentação da Guia de Informação Fiscal - GIF: (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2006/DPMF/DEC3937_06.doc" \t "_blank" Decreto nº 3937/2006)
 
@@ -3648,7 +3648,7 @@ DO CONTRIBUINTE SUBSTITUTO
 
 I - O tomador ou intermediário de serviço proveniente do exterior do País ou cuja prestação se tenha iniciado no exterior do País;
 
-II - A pessoa jurídica, ainda que imune ou isenta, tomadora ou intermediária:
+~~II - A pessoa jurídica, ainda que imune ou isenta, tomadora ou intermediária:~~
 
 II - as pessoas físicas e jurídicas, tomadoras ou intermediárias: (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2010/DPMF/DEC8076_10.doc" \t "_blank" Decreto nº 8076/2010)
 
@@ -3716,7 +3716,7 @@ SEÇÃO III
 
 DO PAGAMENTO
 
-**Art. 4º** O imposto devido por substituição tributária deverá ser recolhido até o 10º (décimo) dia do período seguinte ao da apuração.
+~~**Art. 4º** O imposto devido por substituição tributária deverá ser recolhido até o 10º (décimo) dia do período seguinte ao da apuração.~~
 
 **Art. 4º** O imposto devido por substituição tributária deverá ser recolhido até o 15º (décimo quinto) dia do período seguinte ao da apuração. (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2010/DPMF/DEC8076_10.doc" \t "_blank" Decreto nº 8076/2010)
 
@@ -3730,65 +3730,65 @@ SEÇÃO I
 
 DA INSCRIÇÃO NO CADASTRO MUNICIPAL DE CONTRIBUINTES
 
-**Art. 6º** O contribuinte substituto deverá inscrever-se no Cadastro Municipal de Contribuintes, mediante pedido de inscrição efetuado por meio dos documentos - Ficha Cadastral de Pessoa Jurídica - FCPJ e Ficha de Sócios e Administradores - FSA - previstos na legislação tributária. (Revogado pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2010/DPMF/DEC8076_10.doc" \t "_blank" Decreto nº 8076/2010)
+~~**Art. 6º** O contribuinte substituto deverá inscrever-se no Cadastro Municipal de Contribuintes, mediante pedido de inscrição efetuado por meio dos documentos - Ficha Cadastral de Pessoa Jurídica - FCPJ e Ficha de Sócios e Administradores - FSA - previstos na legislação tributária.~~ (Revogado pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2010/DPMF/DEC8076_10.doc" \t "_blank" Decreto nº 8076/2010)
 
-**Art. 7º** O pedido de inscrição será formalizado:
+~~**Art. 7º** O pedido de inscrição será formalizado:~~
 
-I - Por meio da remessa, via "internet", da Ficha Cadastral de Pessoa Jurídica - FCPJ e da Ficha de Sócios e Administradores - FSA, geradas através de programa disponibilizado pela Secretaria Municipal de Finanças - SEFIN, no www.pmf.sc.gov.br/sefin;
+~~I - Por meio da remessa, via "internet", da Ficha Cadastral de Pessoa Jurídica - FCPJ e da Ficha de Sócios e Administradores - FSA, geradas através de programa disponibilizado pela Secretaria Municipal de Finanças - SEFIN, no www.pmf.sc.gov.br/sefin;~~
 
-II - Pela entrega à unidade cadastradora da Secretaria Municipal de Finanças - SEFIN de cópia autenticada:
+~~II - Pela entrega à unidade cadastradora da Secretaria Municipal de Finanças - SEFIN de cópia autenticada:~~
 
-a) Do ato de constituição da pessoa jurídica ou empresa individual;
+~~a) Do ato de constituição da pessoa jurídica ou empresa individual;~~
 
-b) Do CNPJ;
+~~b) Do CNPJ;~~
 
-c) Da qualificação dos sócios e, se for o caso, dos responsáveis pelo estabelecimento;
+~~c) Da qualificação dos sócios e, se for o caso, dos responsáveis pelo estabelecimento;~~
 
-d) Da qualificação do contabilista ou organização contábil que detenha a responsabilidade pela escrita da requerente;
+~~d) Da qualificação do contabilista ou organização contábil que detenha a responsabilidade pela escrita da requerente;~~
 
-e) Do documento de identidade da pessoa física responsável perante a SEFIN;
+~~e) Do documento de identidade da pessoa física responsável perante a SEFIN;~~
 
-f) do documento que faça prova da condição de representante legal, quando for o caso;
+~~f) do documento que faça prova da condição de representante legal, quando for o caso;~~
 
-g) De quaisquer outros documentos, dados e informações considerados de interesse para o fisco.
+~~g) De quaisquer outros documentos, dados e informações considerados de interesse para o fisco.~~
 
-**§ 1º** A documentação referida no inciso II deste artigo será encaminhada acompanhada do Documento de Entrada - DE, conforme modelo estabelecido em portaria do Secretário Municipal de Finanças.
+~~**§ 1º** A documentação referida no inciso II deste artigo será encaminhada acompanhada do Documento de Entrada - DE, conforme modelo estabelecido em portaria do Secretário Municipal de Finanças.~~
 
-**§ 2º** O Documento de Entrada - DE deverá ser assinado pela pessoa física responsável perante a SEFIN ou por seu preposto, em todos os casos com reconhecimento de firma do signatário.
+~~**§ 2º** O Documento de Entrada - DE deverá ser assinado pela pessoa física responsável perante a SEFIN ou por seu preposto, em todos os casos com reconhecimento de firma do signatário.~~
 
-**§ 3º** Deverá acompanhar o pedido de inscrição:
+~~**§ 3º** Deverá acompanhar o pedido de inscrição:~~
 
-I - Nos casos de filial, a cópia do ato que a criou, devidamente registrado no órgão competente;
+~~I - Nos casos de filial, a cópia do ato que a criou, devidamente registrado no órgão competente;~~
 
-II - Nos casos de entidade sindical de trabalhadores e patronais, a cópia autenticada do estatuto devidamente registrada no Ministério do Trabalho e da ata da assembleia que elegeu o presidente;
+~~II - Nos casos de entidade sindical de trabalhadores e patronais, a cópia autenticada do estatuto devidamente registrada no Ministério do Trabalho e da ata da assembleia que elegeu o presidente;~~
 
-III - Nos casos de condomínio em edifício, residencial ou comercial, a cópia da ata da assembleia que elegeu o síndico.
+~~III - Nos casos de condomínio em edifício, residencial ou comercial, a cópia da ata da assembleia que elegeu o síndico.~~
 
-**§ 4º** A Ficha de Sócios e Administradores - FSA não será exigida nas inscrições de:
+~~**§ 4º** A Ficha de Sócios e Administradores - FSA não será exigida nas inscrições de:~~
 
-I - Empresa Individual;
+~~I - Empresa Individual;~~
 
-II - Associações civis sem fins lucrativos;
+~~II - Associações civis sem fins lucrativos;~~
 
-III - Empresas constituídas por acordos internacionais de que o Brasil seja signatário.
+~~III - Empresas constituídas por acordos internacionais de que o Brasil seja signatário.~~
 
-**§ 5º** A não entrega dos documentos a que se refere o inciso II do "caput", no prazo de 30 dias, contado a partir da data em que foi disponibilizado ao requerente o Documento de Entrada - DE, implicará na automática desconsideração do pedido.
+~~**§ 5º** A não entrega dos documentos a que se refere o inciso II do "caput", no prazo de 30 dias, contado a partir da data em que foi disponibilizado ao requerente o Documento de Entrada - DE, implicará na automática desconsideração do pedido.~~
 
-**§ 6º** O número de inscrição do Cadastro Municipal de Contribuintes - CMC será aposto em todos os documentos dirigidos à Secretaria Municipal de Finanças - SEFIN. (Revogado pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2010/DPMF/DEC8076_10.doc" \t "_blank" Decreto nº 8076/2010)
+~~**§ 6º** O número de inscrição do Cadastro Municipal de Contribuintes - CMC será aposto em todos os documentos dirigidos à Secretaria Municipal de Finanças - SEFIN.~~ (Revogado pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2010/DPMF/DEC8076_10.doc" \t "_blank" Decreto nº 8076/2010)
 
 SEÇÃO II
 
 DA ALTERAÇÃO CADASTRAL
 
-**Art. 8º** O contribuinte substituto deverá comunicar à unidade cadastradora da Secretaria Municipal de Finanças - SEFIN, no prazo máximo de 30 (trinta) dias de sua ocorrência, qualquer alteração referente a seus dados cadastrais.
+~~**Art. 8º** O contribuinte substituto deverá comunicar à unidade cadastradora da Secretaria Municipal de Finanças - SEFIN, no prazo máximo de 30 (trinta) dias de sua ocorrência, qualquer alteração referente a seus dados cadastrais.~~
 
-Parágrafo Único. Nos casos em que a alteração implique na exigência de documento sujeito a registro, o termo inicial da contagem do prazo fixado neste artigo será o da data do respectivo registro no órgão competente. (Revogado pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2010/DPMF/DEC8076_10.doc" \t "_blank" Decreto nº 8076/2010)
+~~Parágrafo Único. Nos casos em que a alteração implique na exigência de documento sujeito a registro, o termo inicial da contagem do prazo fixado neste artigo será o da data do respectivo registro no órgão competente.~~ (Revogado pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2010/DPMF/DEC8076_10.doc" \t "_blank" Decreto nº 8076/2010)
 
-**Art. 9º** As alterações de dados cadastrais no Cadastro Municipal de Contribuintes - CMC serão efetuadas mediante a apresentação, em meio magnético, ou por intermédio da internet, no endereço www.pmf.sc.gov.br/sefin, dos documentos Ficha Cadastral de Pessoa Jurídica - FCPJ e Ficha de Sócios e Administradores - FSA.
+~~**Art. 9º** As alterações de dados cadastrais no Cadastro Municipal de Contribuintes - CMC serão efetuadas mediante a apresentação, em meio magnético, ou por intermédio da internet, no endereço www.pmf.sc.gov.br/sefin, dos documentos Ficha Cadastral de Pessoa Jurídica - FCPJ e Ficha de Sócios e Administradores - FSA.~~
 
-**§ 1º** Na hipótese em que a solicitação se refira à alteração consignada no ato constitutivo ou instrumento equivalente da pessoa jurídica ou entidade inscrita, deverá ser juntada ao Documento de Entrada - DE cópia do ato comprobatório dessa alteração, devidamente registrado.
+~~**§ 1º** Na hipótese em que a solicitação se refira à alteração consignada no ato constitutivo ou instrumento equivalente da pessoa jurídica ou entidade inscrita, deverá ser juntada ao Documento de Entrada - DE cópia do ato comprobatório dessa alteração, devidamente registrado.~~
 
-**§ 2º** No caso de liquidação judicial ou extrajudicial, decretação ou reabilitação de falência, intervenção em instituição financeira, abertura de inventário, deve, também, ser apresentada cópia do documento comprobatório da ocorrência. ((Revogado pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2010/DPMF/DEC8076_10.doc" \t "_blank" Decreto nº 8076/2010)
+~~**§ 2º** No caso de liquidação judicial ou extrajudicial, decretação ou reabilitação de falência, intervenção em instituição financeira, abertura de inventário, deve, também, ser apresentada cópia do documento comprobatório da ocorrência.~~ ((Revogado pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2010/DPMF/DEC8076_10.doc" \t "_blank" Decreto nº 8076/2010)
 
 TÍTULO II
 
@@ -3820,7 +3820,7 @@ SEÇÃO III
 
 DO PAGAMENTO
 
-**Art. 13** O imposto devido por substituição tributária deverá ser recolhido até o 10º (décimo) dia do período seguinte ao da apuração.
+~~**Art. 13** O imposto devido por substituição tributária deverá ser recolhido até o 10º (décimo) dia do período seguinte ao da apuração.~~
 
 **Art. 13** O imposto devido por substituição tributária deverá ser recolhido até o 15º (décimo quinto) dia do período seguinte ao da apuração. (Redação dada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2010/DPMF/DEC8076_10.doc" \t "_blank" Decreto nº 8076/2010)
 
@@ -3840,51 +3840,51 @@ DA RESTITUIÇÃO
 
 **§ 4º** Na hipótese do § 3º, o crédito estornado será atualizado monetariamente e acrescido dos encargos legais cabíveis.
 
-CAPÍTULO II
+~~CAPÍTULO II~~
 
-DOS PROCEDIMENTOS
+~~DOS PROCEDIMENTOS~~
 
-SEÇÃO I
+~~SEÇÃO I~~
 
-DA INSCRIÇÃO NO CADASTRO MUNICIPAL DE CONTRIBUINTES
+~~DA INSCRIÇÃO NO CADASTRO MUNICIPAL DE CONTRIBUINTES~~
 
 (Revogado pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2010/DPMF/DEC8076_10.doc" \t "_blank" Decreto nº 8076/2010)
 
-**Art. 16** O contribuinte substituto deverá inscrever-se no Cadastro Municipal de Contribuintes, mediante pedido de inscrição efetuado por meio do documento - Ficha Cadastral de Pessoa Jurídica - FCPJ - previsto na legislação tributária. (Revogado pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2010/DPMF/DEC8076_10.doc" \t "_blank" Decreto nº 8076/2010)
+~~**Art. 16** O contribuinte substituto deverá inscrever-se no Cadastro Municipal de Contribuintes, mediante pedido de inscrição efetuado por meio do documento - Ficha Cadastral de Pessoa Jurídica - FCPJ - previsto na legislação tributária.~~ (Revogado pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2010/DPMF/DEC8076_10.doc" \t "_blank" Decreto nº 8076/2010)
 
-**Art. 17** O pedido de inscrição será formalizado:
+~~**Art. 17** O pedido de inscrição será formalizado:~~
 
-I - Por meio da remessa, via "internet", da Ficha Cadastral de Pessoa Jurídica - FCPJ, gerada através de programa disponibilizado pela Secretaria Municipal de Finanças - SEFIN, no www.pmf.sc.gov.br/sefin;
+~~I - Por meio da remessa, via "internet", da Ficha Cadastral de Pessoa Jurídica - FCPJ, gerada através de programa disponibilizado pela Secretaria Municipal de Finanças - SEFIN, no www.pmf.sc.gov.br/sefin;~~
 
-II - Pela entrega à unidade cadastradora da Secretaria Municipal de Finanças - SEFIN de cópia autenticada:
+~~II - Pela entrega à unidade cadastradora da Secretaria Municipal de Finanças - SEFIN de cópia autenticada:~~
 
-a) Do ato de constituição da pessoa jurídica;
+~~a) Do ato de constituição da pessoa jurídica;~~
 
-b) Do CNPJ;
+~~b) Do CNPJ;~~
 
-c) Do documento de identidade da pessoa física responsável perante a SEFIN;
+~~c) Do documento de identidade da pessoa física responsável perante a SEFIN;~~
 
-d) Do documento que faça prova da condição de representante legal, quando for o caso;
+~~d) Do documento que faça prova da condição de representante legal, quando for o caso;~~
 
-e) De quaisquer outros documentos, dados e informações considerados de interesse para o fisco.
+~~e) De quaisquer outros documentos, dados e informações considerados de interesse para o fisco.~~
 
-**§ 1º** A documentação referida no inciso II deste artigo será encaminhada acompanhada do Documento de Entrada - DE, conforme modelo estabelecido em portaria do Secretário Municipal de Finanças.
+~~**§ 1º** A documentação referida no inciso II deste artigo será encaminhada acompanhada do Documento de Entrada - DE, conforme modelo estabelecido em portaria do Secretário Municipal de Finanças.~~
 
-**§ 2º** O Documento de Entrada - DE deverá ser assinado pela pessoa física responsável perante a SEFIN ou por seu preposto, em todos os casos com reconhecimento de firma do signatário.
+~~**§ 2º** O Documento de Entrada - DE deverá ser assinado pela pessoa física responsável perante a SEFIN ou por seu preposto, em todos os casos com reconhecimento de firma do signatário.~~
 
-**§ 5º** A não entrega dos documentos a que se refere o inciso II do "caput", no prazo de 30 dias, contado a partir da data em que foi disponibilizado ao requerente o Documento de Entrada - DE, implicará na automática desconsideração do pedido.
+~~**§ 5º** A não entrega dos documentos a que se refere o inciso II do "caput", no prazo de 30 dias, contado a partir da data em que foi disponibilizado ao requerente o Documento de Entrada - DE, implicará na automática desconsideração do pedido.~~
 
-**§ 6º** O número de inscrição do Cadastro Municipal de Contribuintes - CMC será aposto em todos os documentos dirigidos à Secretaria Municipal de Finanças - SEFIN. (Revogado pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2010/DPMF/DEC8076_10.doc" \t "_blank" Decreto nº 8076/2010)
+~~**§ 6º** O número de inscrição do Cadastro Municipal de Contribuintes - CMC será aposto em todos os documentos dirigidos à Secretaria Municipal de Finanças - SEFIN.~~ (Revogado pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2010/DPMF/DEC8076_10.doc" \t "_blank" Decreto nº 8076/2010)
 
-SEÇÃO II
+~~SEÇÃO II~~
 
-DA ALTERAÇÃO CADASTRAL (Revogado pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2010/DPMF/DEC8076_10.doc" \t "_blank" Decreto nº 8076/2010)
+~~DA ALTERAÇÃO CADASTRAL~~ (Revogado pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2010/DPMF/DEC8076_10.doc" \t "_blank" Decreto nº 8076/2010)
 
-**Art. 18** O contribuinte substituto deverá comunicar à unidade cadastradora da Secretaria Municipal de Finanças - SEFIN, no prazo máximo de 30 (trinta) dias de sua ocorrência, qualquer alteração referente a seus dados cadastrais.
+~~**Art. 18** O contribuinte substituto deverá comunicar à unidade cadastradora da Secretaria Municipal de Finanças - SEFIN, no prazo máximo de 30 (trinta) dias de sua ocorrência, qualquer alteração referente a seus dados cadastrais.~~
 
-Parágrafo Único. Nos casos em que a alteração implique na exigência de documento sujeito a registro, o termo inicial da contagem do prazo fixado neste artigo será o da data do respectivo registro no órgão competente. (Revogado pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2010/DPMF/DEC8076_10.doc" \t "_blank" Decreto nº 8076/2010)
+~~Parágrafo Único. Nos casos em que a alteração implique na exigência de documento sujeito a registro, o termo inicial da contagem do prazo fixado neste artigo será o da data do respectivo registro no órgão competente.~~ (Revogado pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2010/DPMF/DEC8076_10.doc" \t "_blank" Decreto nº 8076/2010)
 
-**Art. 19** As alterações de dados cadastrais no Cadastro Municipal de Contribuintes - CMC serão efetuadas mediante a apresentação, em meio magnético, ou por intermédio da internet, no endereço www.pmf.sc.gov.br/sefin, da Ficha Cadastral de Pessoa Jurídica - FCPJ. § 1º Na hipótese em que a solicitação se refira à alteração consignada no ato constitutivo ou instrumento equivalente da pessoa jurídica ou entidade inscrita, deverá ser juntada ao Documento de Entrada - DE cópia do ato comprobatório dessa alteração, devidamente registrado. § 2º No caso de liquidação judicial ou extrajudicial, decretação ou reabilitação de falência, intervenção em instituição financeira, abertura de inventário, deve, também, ser apresentada cópia do documento comprobatório da ocorrência. (Revogado pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2010/DPMF/DEC8076_10.doc" \t "_blank" Decreto nº 8076/2010)
+~~**Art. 19** As alterações de dados cadastrais no Cadastro Municipal de Contribuintes - CMC serão efetuadas mediante a apresentação, em meio magnético, ou por intermédio da internet, no endereço www.pmf.sc.gov.br/sefin, da Ficha Cadastral de Pessoa Jurídica - FCPJ. § 1º Na hipótese em que a solicitação se refira à alteração consignada no ato constitutivo ou instrumento equivalente da pessoa jurídica ou entidade inscrita, deverá ser juntada ao Documento de Entrada - DE cópia do ato comprobatório dessa alteração, devidamente registrado. § 2º No caso de liquidação judicial ou extrajudicial, decretação ou reabilitação de falência, intervenção em instituição financeira, abertura de inventário, deve, também, ser apresentada cópia do documento comprobatório da ocorrência.~~ (Revogado pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2010/DPMF/DEC8076_10.doc" \t "_blank" Decreto nº 8076/2010)
 
 ANEXO IV
 
@@ -4560,85 +4560,85 @@ CAPÍTULO VI
 
 DA BAIXA DA INSCRIÇÃO
 
-**Art. 25** O pedido de baixa junto ao Cadastro de Prestadores de Serviços de Qualquer Natureza - CPSQN será formalizado, no prazo de 30 (trinta) dias, por meio da Ficha de Inscrição de Alteração Cadastral - FIAC, acompanhada dos seguintes documentos:
+~~**Art. 25** O pedido de baixa junto ao Cadastro de Prestadores de Serviços de Qualquer Natureza - CPSQN será formalizado, no prazo de 30 (trinta) dias, por meio da Ficha de Inscrição de Alteração Cadastral - FIAC, acompanhada dos seguintes documentos:~~
 
-I - nos casos de contribuinte pessoa natural, prestador de serviço:
+~~I - nos casos de contribuinte pessoa natural, prestador de serviço:~~
 
-a) da Guia de Informação Fiscal - GIF relativa ao último período de apuração do imposto ou o seu comprovante de entrega;
+~~a) da Guia de Informação Fiscal - GIF relativa ao último período de apuração do imposto ou o seu comprovante de entrega;~~
 
-b) dos comprovantes de recolhimento do imposto relativo aos últimos 05 (cinco) anos;
+~~b) dos comprovantes de recolhimento do imposto relativo aos últimos 05 (cinco) anos;~~
 
-c) das Declarações de Rendimentos da Pessoa Física (DIRPF) entregues à Secretaria da Receita Federal do Brasil - RFB, em cumprimento da legislação específica, relativas aos últimos 05 (cinco) anos;
+~~c) das Declarações de Rendimentos da Pessoa Física (DIRPF) entregues à Secretaria da Receita Federal do Brasil - RFB, em cumprimento da legislação específica, relativas aos últimos 05 (cinco) anos;~~
 
-d) do Documento de Arrecadação de Tributos Municipais (DAM):
+~~d) do Documento de Arrecadação de Tributos Municipais (DAM)~~:
 
-1) relativo ao pagamento de imposto em atraso, quando for o caso;
+~~1) relativo ao pagamento de imposto em atraso, quando for o caso;~~
 
-2) relativo ao pagamento da multa por atraso na entrega da Guia de Informação Fiscal - GIF, quando for o caso;
+~~2) relativo ao pagamento da multa por atraso na entrega da Guia de Informação Fiscal - GIF, quando for o caso;~~
 
-3) relativo ao pagamento de multa por atraso na comunicação de encerramento das atividades, quando for o caso.
+~~3) relativo ao pagamento de multa por atraso na comunicação de encerramento das atividades, quando for o caso.~~
 
-I) nos casos de contribuinte pessoa jurídica, prestador de serviço, exceto instituições financeiras;
+~~I) nos casos de contribuinte pessoa jurídica, prestador de serviço, exceto instituições financeiras;~~
 
-a) da Guia de Informação Fiscal - GIF-PJ relativa ao último período de apuração ou o seu comprovante de entrega;
+~~a) da Guia de Informação Fiscal - GIF-PJ relativa ao último período de apuração ou o seu comprovante de entrega;~~
 
-b) Guia de Informação Fiscal - GIF-PJ relativa ao período compreendido entre o 1º dia do mês e a data do encerramento das atividades;
+~~b) Guia de Informação Fiscal - GIF-PJ relativa ao período compreendido entre o 1º dia do mês e a data do encerramento das atividades;~~
 
-c) das Declarações de Rendimentos da Pessoa Jurídica (DIRPJ) entregues à Secretaria da Receita Federal do Brasil - RFB, em cumprimento da legislação específica, relativas aos últimos 05 (cinco) anos;
+~~c) das Declarações de Rendimentos da Pessoa Jurídica (DIRPJ) entregues à Secretaria da Receita Federal do Brasil - RFB, em cumprimento da legislação específica, relativas aos últimos 05 (cinco) anos;~~
 
-d) do Documento de Arrecadação de Tributos Municipais (DAM):
+~~d) do Documento de Arrecadação de Tributos Municipais (DAM)~~:
 
-1) relativo ao pagamento de imposto em atraso, quando for o caso;
+~~1) relativo ao pagamento de imposto em atraso, quando for o caso;~~
 
-2) relativo ao pagamento de multa por atraso na entrega da Guia de Informação Fiscal - GIF, quando for o caso;
+~~2) relativo ao pagamento de multa por atraso na entrega da Guia de Informação Fiscal - GIF, quando for o caso;~~
 
-3) relativo ao pagamento de multa por atraso na comunicação de encerramento das atividades, quando for o caso.
+~~3) relativo ao pagamento de multa por atraso na comunicação de encerramento das atividades, quando for o caso.~~
 
-a) das notas fiscais de prestação de serviço não utilizadas;
+~~a) das notas fiscais de prestação de serviço não utilizadas;~~
 
-b) dos livros e documentos fiscais relativos aos últimos 05 (cinco) anos;
+~~b) dos livros e documentos fiscais relativos aos últimos 05 (cinco) anos;~~
 
-c) de outros documentos a critério da autoridade administrativa.
+~~c) de outros documentos a critério da autoridade administrativa.~~
 
-I - nos casos de contribuinte pessoa jurídica, instituição financeira ou entidade equiparada, autorizada a funcionar pelo Banco Central do Brasil - BACEN:
+~~I - nos casos de contribuinte pessoa jurídica, instituição financeira ou entidade equiparada, autorizada a funcionar pelo Banco Central do Brasil - BACEN:~~
 
-a) do Plano Geral de Contas comentado, interno, com detalhamento em seu menor nível de apresentação, de forma a identificar a natureza das operações registradas, bem como a vinculação destas com aquelas constantes do COSIF;
+~~a) do Plano Geral de Contas comentado, interno, com detalhamento em seu menor nível de apresentação, de forma a identificar a natureza das operações registradas, bem como a vinculação destas com aquelas constantes do COSIF;~~
 
-b) da Tabela de Tarifas de Serviços da instituição;
+~~b) da Tabela de Tarifas de Serviços da instituição;~~
 
-c) da Tabela de Identificação de Serviços de Remuneração Variável;
+~~c) da Tabela de Identificação de Serviços de Remuneração Variável;~~
 
-d) do Balancete analítico mensal das contas de resultado (credoras e devedoras);
+~~d) do Balancete analítico mensal das contas de resultado (credoras e devedoras);~~
 
-e) do Demonstrativo de rateio de resultados internos;
+~~e) do Demonstrativo de rateio de resultados internos;~~
 
-f) do Demonstrativo mensal, por competência, identificado por rubrica contábil, conforme PGCC;
+~~f) do Demonstrativo mensal, por competência, identificado por rubrica contábil, conforme PGCC;~~
 
-g) de outros documentos a critério da autoridade administrativa.
+~~g) de outros documentos a critério da autoridade administrativa.~~
 
-I - nos casos de substituto tributário, pessoa jurídica ou entidade sem personalidade jurídica, contratante de serviços:
+~~I - nos casos de substituto tributário, pessoa jurídica ou entidade sem personalidade jurídica, contratante de serviços:~~
 
-a) da Guia de Informação Fiscal - GIF-ST relativa ao último período de apuração ou o seu comprovante de entrega;
+~~a) da Guia de Informação Fiscal - GIF-ST relativa ao último período de apuração ou o seu comprovante de entrega;~~
 
-b) da Guia de Informação Fiscal - GIF-ST relativa ao período compreendido entre o 1º dia do mês e a data em que perdeu a condição de responsável;
+~~b) da Guia de Informação Fiscal - GIF-ST relativa ao período compreendido entre o 1º dia do mês e a data em que perdeu a condição de responsável;~~
 
-c) do Documento de Arrecadação de Tributos Municipais (DAM):
+~~c) do Documento de Arrecadação de Tributos Municipais (DAM)~~:
 
-1) relativo ao pagamento de imposto retido e não recolhido, quando for o caso;
+~~1) relativo ao pagamento de imposto retido e não recolhido, quando for o caso;~~
 
-2) relativo ao pagamento de imposto não retido e não recolhido, quando for o caso;
+~~2) relativo ao pagamento de imposto não retido e não recolhido, quando for o caso;~~
 
-3) relativo ao pagamento de multa por atraso na entrega da Guia de Informação Fiscal - GIF-ST, quando for o caso;
+~~3) relativo ao pagamento de multa por atraso na entrega da Guia de Informação Fiscal - GIF-ST, quando for o caso;~~
 
-**§ 1º** Com o pedido de baixa, encerra-se para os prestadores de serviços, o prazo para o recolhimento do imposto devido pelas prestações realizadas até aquela data;
+~~**§ 1º** Com o pedido de baixa, encerra-se para os prestadores de serviços, o prazo para o recolhimento do imposto devido pelas prestações realizadas até aquela data;~~
 
-**§ 2º** Sem prejuízo de posteriores verificações e ações fiscais, constatada a inexistência de pendência impeditiva no Cadastro de Prestadores de Serviços de Qualquer Natureza - CPSQN, o pedido de baixa será deferido.
+~~**§ 2º** Sem prejuízo de posteriores verificações e ações fiscais, constatada a inexistência de pendência impeditiva no Cadastro de Prestadores de Serviços de Qualquer Natureza - CPSQN, o pedido de baixa será deferido.~~
 
-**§ 3º** Para efeito de baixa de inscrição no Cadastro de Prestadores de Serviços de Qualquer Natureza - CPSQN, a verificação de pendências restringir-se-á:
+~~**§ 3º** Para efeito de baixa de inscrição no Cadastro de Prestadores de Serviços de Qualquer Natureza - CPSQN, a verificação de pendências restringir-se-á:~~
 
-I - no caso de contribuinte pessoa natural, à própria pessoa natural ou seu representante legal;
+~~I - no caso de contribuinte pessoa natural, à própria pessoa natural ou seu representante legal;~~
 
-II - no caso de contribuinte ou substituto tributário pessoa jurídica ou entidade sem personalidade jurídica, à própria pessoa jurídica ou entidade obrigada, os seus sócios e administradores, bem como à pessoa natural responsável perante a Secretaria Municipal da Receita - SMR. (Redação acrescida pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2010/DPMF/DEC8076_10.doc" \t "_blank" Decreto nº 8076/2010)
+~~II - no caso de contribuinte ou substituto tributário pessoa jurídica ou entidade sem personalidade jurídica, à própria pessoa jurídica ou entidade obrigada, os seus sócios e administradores, bem como à pessoa natural responsável perante a Secretaria Municipal da Receita - SMR.~~ (Redação acrescida pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2010/DPMF/DEC8076_10.doc" \t "_blank" Decreto nº 8076/2010)
 
 (Redação alterada pelo  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2010/DPMF/DEC8076_10.doc" \t "_blank" Decreto nº 17625/2017 – DOEM Edição nº 1944 de 17/05/2017: todo art. 25)
 

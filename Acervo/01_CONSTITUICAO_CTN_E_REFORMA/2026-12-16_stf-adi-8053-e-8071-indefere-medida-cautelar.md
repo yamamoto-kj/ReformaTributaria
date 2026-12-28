@@ -19,7 +19,7 @@ palavras_chave:
 
 # STF, ADIs 8.053 e 8.071: medida cautelar, 16/12/2026
 
-> **Texto riscado sem marca.** O PDF original risca cerca de 160 palavras que aqui ainda aparecem sem marca: é o trecho retirado das normas que o texto cita. Antes de usar a citação, confira no PDF (endereço em `fonte`). Verificado em 27/12/2026.
+> **Texto riscado.** O que o PDF original risca é trecho retirado das normas que o texto cita; aqui aparece ~~assim~~. Marcado em 28/12/2026 comparando com o original.
 
                         MEDIDA CAUTELAR NA AÇÃO DIRETA DE INCONSTITUCIONALIDADE
                         8.053 DISTRITO FEDERAL
@@ -85,29 +85,29 @@ http://www.stf.jus.br/portal/autenticacao/autenticarDocumento.asp sob o código 
                         Contas da União. (Incluído pela Emenda Constitucional nº 132, de 2023)”.
                         2
                             “ Art. 126. A partir de 2027:   (Incluído pela Emenda Constitucional nº 132, de 2023)
-                        I - serão cobrados:
-                        a) a contribuição prevista no art. 195, V, da Constituição Federal; (Incluído pela Emenda Constitucional
-                        nº 132, de 2023)      (Revogado pela Emenda Constitucional nº 143, de 2026)
-                        b) o imposto previsto no art. 153, VIII, da Constituição Federal; (Incluído pela Emenda Constitucional nº
-                        132, de 2023)         (Revogado pela Emenda Constitucional nº 143, de 2026)
+                        ~~I - serão cobrados:~~
+                        ~~a) a contribuição prevista no art. 195, V, da Constituição Federal; (Incluído pela Emenda Constitucional~~
+                        ~~nº 132, de 2023)      (Revogado pela Emenda Constitucional nº 143, de 2026)~~
+                        ~~b) o imposto previsto no art. 153, VIII, da Constituição Federal; (Incluído pela Emenda Constitucional nº~~
+                        ~~132, de 2023)         (Revogado pela Emenda Constitucional nº 143, de 2026)~~
                         I – será cobrada a contribuição prevista no inciso V do caput do art. 195 da Constituição
                         Federal; (Redação dada pela Emenda Constitucional nº 143, de 2026)
                         a) (revogada);       (Redação dada pela Emenda Constitucional nº 143, de 2026)
                         b) (revogada);       (Redação dada pela Emenda Constitucional nº 143, de 2026)
-                        II - serão extintas as contribuições previstas no art. 195, I, "b", e IV, e a contribuição para o Programa de
-                        Integração Social de que trata o art. 239, todos da Constituição Federal, desde que instituída a contribuição
-                        referida na alínea "a" do inciso I; (Incluído pela Emenda Constitucional nº 132, de 2023)
+                        ~~II - serão extintas as contribuições previstas no art. 195, I, "b", e IV, e a contribuição para o Programa de~~
+                        ~~Integração Social de que trata o art. 239, todos da Constituição Federal, desde que instituída a contribuição~~
+                        ~~referida na alínea "a" do inciso I; (Incluído pela Emenda Constitucional nº 132, de 2023)~~
                         II – serão extintas as contribuições previstas na alínea ‘b’ do inciso I e no inciso IV do caput do art. 195 e a
                         contribuição para o Programa de Integração Social de que trata o art. 239, todos da Constituição Federal,
                         desde que instituída a contribuição referida no inciso I deste caput;            (Redação dada pela Emenda
                         Constitucional nº 143, de 2026)
-                        III - o imposto previsto no art. 153, IV, da Constituição Federal:   (Incluído pela Emenda Constitucional nº
-                        132, de 2023)
-                        a) terá suas alíquotas reduzidas a zero, exceto em relação aos produtos que tenham industrialização
-                        incentivada na Zona Franca de Manaus, conforme critérios estabelecidos em lei complementar;
-                        e (Incluído pela Emenda Constitucional nº 132, de 2023)
-                        b) não incidirá de forma cumulativa com o imposto previsto no art. 153, VIII, da Constituição
-                        Federal. (Incluído pela Emenda Constitucional nº 132, de 2023)
+                        ~~III - o imposto previsto no art. 153, IV, da Constituição Federal:   (Incluído pela Emenda Constitucional nº~~
+                        ~~132, de 2023~~)
+                        ~~a) terá suas alíquotas reduzidas a zero, exceto em relação aos produtos que tenham industrialização~~
+                        ~~incentivada na Zona Franca de Manaus, conforme critérios estabelecidos em lei complementar;~~
+                        ~~e (Incluído pela Emenda Constitucional nº 132, de 2023)~~
+                        ~~b) não incidirá de forma cumulativa com o imposto previsto no art. 153, VIII, da Constituição~~
+                        ~~Federal. (Incluído pela Emenda Constitucional nº 132, de 2023)~~
                         III – o imposto previsto no inciso IV do caput do art. 153 da Constituição Federal terá suas alíquotas
                         reduzidas a 0 (zero), exceto em relação aos produtos: (Redação dada pela Emenda Constitucional nº 143,
                         de 2026)

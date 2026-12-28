@@ -24,7 +24,7 @@ palavras_chave:
 
 # Lei Complementar (Consolidacao das Leis Tributarias, codigo tributario municipal: ISS, IPTU, ITBI, taxas, processo) nº 007/97, de 1997-02-18 (florianopolis-sc)
 
-> **Texto riscado sem marca.** O arquivo original risca cerca de 7.300 palavras que aqui ainda aparecem sem marca, como se valessem: em geral é redação antiga ou revogada. Antes de usar qualquer artigo, confira no arquivo (endereço em `fonte`). Verificado em 27/12/2026.
+> **Texto riscado.** O que o arquivo original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 28/12/2026 comparando com o original. A marcação está incompleta: parte do texto antigo ainda aparece sem marca, como se valesse. Antes de usar um artigo, confira no original (endereço em `fonte`).
 
 CONSOLIDAÇÃO
 
@@ -224,11 +224,11 @@ Parágrafo Único - A obrigação tributária é de natureza pessoal, ainda que 
 
 I - comunicação à Fazenda Municipal, dentro de 15 (quinze) dias, contados da data da ocorrência, de qualquer alteração capaz de gerar, modificar ou extinguir obrigação tributária, bem como de, simplesmente, tornar superado o Cadastro Fiscal;
 
-II - apresentação de declarações e guias, nas épocas próprias, emissão de documentos fiscais previstos nesta Consolidação e escrituração, em livros próprios, dos fatos geradores de obrigação tributária principal;
+~~II - apresentação de declarações e guias, nas épocas próprias, emissão de documentos fiscais previstos nesta Consolidação e escrituração, em livros próprios, dos fatos geradores de obrigação tributária principal;~~
 
 II - apresentação de declarações e guias, nas épocas próprias, emissão de documentos fiscais previstos nesta Consolidação; (Redacao dada pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2020/LCPMF/LEICOM691_20.doc" \t "_blank" Lei Complementar n. 691/2020 – DOEM Edicao n. 2656 de 18/03/2020)
 
-III - conservação e apresentação ao Fisco, quando solicitado, de qualquer documento que, de algum modo, se refira a operações ou situações que constituam fato gerador de obrigação tributária, ou que sirva como comprovante da veracidade dos dados consignados em livro ou documento de natureza fiscal;
+~~III - conservação e apresentação ao Fisco, quando solicitado, de qualquer documento que, de algum modo, se refira a operações ou situações que constituam fato gerador de obrigação tributária, ou que sirva como comprovante da veracidade dos dados consignados em livro ou documento de natureza fiscal;~~
 
 III - conservação e apresentação ao Fisco, quando solicitado, de qualquer documento que, de algum modo, se refira a operações ou situações que constituam fato gerador de obrigação tributária; (Redacao dada pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2020/LCPMF/LEICOM691_20.doc" \t "_blank" Lei Complementar n. 691/2020 – DOEM Edicao n. 2656 de 18/03/2020)
 
@@ -546,17 +546,17 @@ Seção I
 
 Disposições Gerais
 
-**Art. 60** Suspendem a exigibilidade do crédito tributário:
+~~**Art. 60** Suspendem a exigibilidade do crédito tributário:~~
 
-I - a moratória;
+~~I - a moratória;~~
 
-II - o depósito do seu montante integral;
+~~II - o depósito do seu montante integral;~~
 
-III - as reclamações e os recursos;
+~~III - as reclamações e os recursos;~~
 
-IV - a concessão de liminar em mandado de segurança;
+~~IV - a concessão de liminar em mandado de segurança;~~
 
-V - o decreto de desapropriação.
+~~V - o decreto de desapropriação.~~
 
 **Art. 60.** Suspendem a exigibilidade do crédito tributário: (Redação dada pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2016/LCPMF/LEICOM574_16.doc" \t "_blank" Lei Complementar nº 574/2016 – DOEM Edição nº 1744 de 20/07/2016)
 
@@ -706,25 +706,25 @@ Subseção I
 
 Pagamento Parcelado
 
-**Art. 78** Os créditos tributários decorrentes de lançamento de ofício ou denunciados espontaneamente, após consolidados, poderão ser objeto de parcelamento para pagamento em até 24 (vinte e quatro) prestações, mensais e consecutivas.
+~~**Art. 78** Os créditos tributários decorrentes de lançamento de ofício ou denunciados espontaneamente, após consolidados, poderão ser objeto de parcelamento para pagamento em até 24 (vinte e quatro) prestações, mensais e consecutivas.~~
 
-Parágrafo Único -  O pedido de parcelamento somente será apreciado se o contribuinte recolher o valor correspondente à primeira parcela antes de protocolizá-lo.
+~~Parágrafo Único -  O pedido de parcelamento somente será apreciado se o contribuinte recolher o valor correspondente à primeira parcela antes de protocolizá-lo.~~
 
 (Redação dada pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2015/LCPMF/LEICOM533_15.doc" \t "_blank"Lei Complementar nº 533/2015 – DOEM Edição nº 1582 de 13/11/2015. Esta Lei Complementar posteriormente foi regulamentada pelo Decreto nº HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2015/DPMF/DEC15535_15.doc" \t "_blank"15535/2015 – DOEM Edição nº 1597 de 04/12/2015)
 
 **Art. 78.** Os créditos tributários ou não tributários constituídos ou não, inscritos ou não em Dívida Ativa do município de Florianópolis, ainda que em fase de execução fiscal, poderão ser pagos à vista ou parcelados do seguinte modo:
 
-I – pagos à vista, com redução de cem por cento da multa de mora e dos juros legais, até 18/12/2015, desde que tenham sido lançados até o último dia útil do exercício fiscal anterior à regulamentação desta Lei Complementar por decreto do Chefe do Poder Executivo;
+~~I – pagos à vista, com redução de cem por cento da multa de mora e dos juros legais, até 18/12/2015, desde que tenham sido lançados até o último dia útil do exercício fiscal anterior à regulamentação desta Lei Complementar por decreto do Chefe do Poder Executivo;~~
 
-II - pagos à vista, com redução de trinta por cento da multa de mora e dos juros legais, após 18/12/2015; e
+~~II - pagos à vista, com redução de trinta por cento da multa de mora e dos juros legais, após 18/12/2015; e~~
 
-I - pagos a vista, com redução de cem por cento da multa de mora e dos juros legais, no prazo de até cento e vinte dias após a publicação desta Lei Complementar, desse que tenham sido lançados até o último dia útil do exercício financeiro anterior à publicação desta Lei Complementar; (Redação dada pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2016/LCPMF/LEICOM574_16.doc" \t "_blank" Lei Complementar nº 574/2016 – DOEM Edição nº 1744 de 20/07/2016)
+~~I - pagos a vista, com redução de cem por cento da multa de mora e dos juros legais, no prazo de até cento e vinte dias após a publicação desta Lei Complementar, desse que tenham sido lançados até o último dia útil do exercício financeiro anterior à publicação desta Lei Complementar;~~ (Redação dada pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2016/LCPMF/LEICOM574_16.doc" \t "_blank" Lei Complementar nº 574/2016 – DOEM Edição nº 1744 de 20/07/2016)
 
-I - pagos à vista, com redução de cem por cento da multa de mora e dos juros legais, no prazo de cento e oitenta dias após a publicação desta Lei Complementar, desde que tenham sido lançados até o último dia útil do exercício financeiro anterior à publicação desta Lei Complementar; (Redação dada pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2017/LCPMF/LEICOM598_17.doc" \t "_blank" Lei Complementar nº 598/2017 – DOEM Edição nº 1871 de 27/01/2017)
+~~I - pagos à vista, com redução de cem por cento da multa de mora e dos juros legais, no prazo de cento e oitenta dias após a publicação desta Lei Complementar, desde que tenham sido lançados até o último dia útil do exercício financeiro anterior à publicação desta Lei Complementar;~~ (Redação dada pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2017/LCPMF/LEICOM598_17.doc" \t "_blank" Lei Complementar nº 598/2017 – DOEM Edição nº 1871 de 27/01/2017)
 
 I - pagos à vista no prazo de sessenta dias após a publicação desta Lei Complementar, com redução de cem por cento da multa de mora e dos juros legais e corrigidos monetariamente pelo Índice Nacional de Preços ao Consumidor Amplo (IPCA), desde que tenham sido lançados até o último dia útil do exercício financeiro anterior à publicação desta Lei Complementar; (Redação dada pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2017/LCPMF/LEICOM630_17.doc" \t "_blank" Lei Complementar nº 630/2017 – DOEM Edição nº 2094 de 26/12/2017)
 
-II - pagos a vista, com redução de cinquenta por cento da multa de mora e dos juros legais, após o período mencionado no inciso I deste artigo; e (Redação dada pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2016/LCPMF/LEICOM574_16.doc" \t "_blank" Lei Complementar nº 574/2016 – DOEM Edição nº 1744 de 20/07/2016)
+~~II - pagos a vista, com redução de cinquenta por cento da multa de mora e dos juros legais, após o período mencionado no inciso I deste artigo; e~~ (Redação dada pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2016/LCPMF/LEICOM574_16.doc" \t "_blank" Lei Complementar nº 574/2016 – DOEM Edição nº 1744 de 20/07/2016)
 
 II - pagos à vista após o período mencionado no inciso I deste artigo, com redução de cinquenta por cento da multa de mora e dos juros legais e corrigidos monetariamente pelo Índice Nacional de Preços ao Consumidor Amplo (IPCA), desde que tenham sido lançados até o último dia útil do exercício financeiro anterior à publicação desta Lei Complementar; e (Redação dada pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2017/LCPMF/LEICOM630_17.doc" \t "_blank" Lei Complementar nº 630/2017 – DOEM Edição nº 2094 de 26/12/2017)
 
@@ -732,7 +732,7 @@ III – parcelados em até noventa e seis prestações mensais, sem redução da
 
 **§ 1º** Nos casos em que houver sido oferecida denúncia pelo representante do Ministério Público por crime contra a ordem tributária, o contribuinte só poderá parcelar os débitos em até quarenta e oito parcelas mensais, sendo o montante corrigido monetariamente pela Taxa SELIC, não podendo cada parcela ser inferior a R$ 100,00 (cem reais).
 
-**§ 2º** Os créditos tributários ou não tributários originados de Notificações Fiscais de Fiscalização e de Autos de Infração não farão jus a nenhuma redução da multa moratória ou dos juros legais, ainda que o contribuinte opte pelo pagamento nos moldes dos incisos I e II do art. 78 desta Lei Complementar. (REVOGADO pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2016/LCPMF/LEICOM574_16.doc" \t "_blank" Lei Complementar nº 574/2016 – DOEM Edição nº 1744 de 20/07/2016)
+~~**§ 2º** Os créditos tributários ou não tributários originados de Notificações Fiscais de Fiscalização e de Autos de Infração não farão jus a nenhuma redução da multa moratória ou dos juros legais, ainda que o contribuinte opte pelo pagamento nos moldes dos incisos I e II do art. 78 desta Lei Complementar.~~ (REVOGADO pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2016/LCPMF/LEICOM574_16.doc" \t "_blank" Lei Complementar nº 574/2016 – DOEM Edição nº 1744 de 20/07/2016)
 
 **§ 3º** Para os débitos não inscritos em dívida ativa, a redução da multa moratória ou dos juros legais ocorrerá a partir da data do vencimento e para os débitos inscritos em dívida ativa, a partir da data da sua inscrição.
 
@@ -746,7 +746,7 @@ III – parcelados em até noventa e seis prestações mensais, sem redução da
 
 **§ 8º** Os débitos tributários que tiverem sido objeto de parcelamentos anteriores poderão ser pagos à vista nos termos dos incisos I e II do art. 78 desta Lei Complementar ou parcelados nos moldes do inciso III do art. 78 desta Lei Complementar, desde que, no mínimo, dez por cento do valor residual da dívida sejam quitados à vista.
 
-**§ 9º** Após o ajuizamento da respectiva execução fiscal, será acrescido o montante de dez por cento sobre o montante da dívida atualizada, referente ao Fundo de Reaparelhamento e Modernização da Procuradoria-Geral do Município (FUNPROLIS), nos termos da Lei n. HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/1995/LPMF/LEI4714_95.doc" \t "_blank"4.714, de 1995 e da HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2010/LCPMF/LEICOM372_10.doc" \t "_blank"Lei Complementar n. 372, de 2010.
+~~**§ 9º** Após o ajuizamento da respectiva execução fiscal, será acrescido o montante de dez por cento sobre o montante da dívida atualizada, referente ao Fundo de Reaparelhamento e Modernização da Procuradoria-Geral do Município (FUNPROLIS), nos termos da Lei n. HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/1995/LPMF/LEI4714_95.doc" \t "_blank"4.714, de 1995 e da HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2010/LCPMF/LEICOM372_10.doc" \t "_blank"Lei Complementar n. 372, de 2010.~~
 
 **§9º** Após o ajuizamento da respectiva execução fiscal, será acrescido o montante de dez por cento sobre o montante da dívida atualizada, referente ao Fundo de Reaparelhamento e Modernização da Procuradoria-Geral do Município (FUNPROLIS), nos termos da Lei n.  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/1995/LPMF/lei4714_95.doc" \t "_blank" 4.714, de 1995 e da  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2010/LCPMF/LEICOM372_10.doc" \t "_blank" Lei Complementar n. 372, de 2010, ficando, excepcionalmente, este percentual reduzido ao montante de cinco por cento ao contribuinte que optar pelo pagamento nos moldes do inciso I deste artigo. (Redação dada pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2016/LCPMF/LEICOM574_16.doc" \t "_blank" Lei Complementar nº 574/2016 – DOEM Edição nº 1744 de 20/07/2016
 
@@ -754,7 +754,7 @@ III – parcelados em até noventa e seis prestações mensais, sem redução da
 
 **§11** O pagamento de que trata o inciso I poderá ser prorrogado por ato do Chefe do Poder Executivo. (Redação acrescentada pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2017/LCPMF/LEICOM630_17.doc" \t "_blank" Lei Complementar nº 630/2017 – DOEM Edição nº 2094 de 26/12/2017)
 
-**Art. 79**  O benefício somente será concedido desde que solicitado pelo interessado dentro do prazo normal de pagamento estipulado no lançamento.
+~~**Art. 79**  O benefício somente será concedido desde que solicitado pelo interessado dentro do prazo normal de pagamento estipulado no lançamento.~~
 
 (Redação dada pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2015/LCPMF/LEICOM533_15.doc" \t "_blank"Lei Complementar nº 533/2015 – DOEM Edição nº 1582 de 13/11/2015. Esta Lei Complementar posteriormente foi regulamentada pelo Decreto nº HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2015/DPMF/DEC15535_15.doc" \t "_blank"15535/2015 – DOEM Edição nº 1597 de 04/12/2015)
 
@@ -766,7 +766,7 @@ II - aceitação plena e irretratável de todas as condições estabelecidas nes
 
 III - manutenção automática dos gravames decorrentes de medida cautelar fiscal e das garantias prestadas nas ações de execução fiscal.
 
-**Art. 80**  O pagamento parcelado será permitido em Notas Promissórias emitidas pelo devedor à Fazenda Municipal.
+~~**Art. 80**  O pagamento parcelado será permitido em Notas Promissórias emitidas pelo devedor à Fazenda Municipal.~~
 
 (Redação dada pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2015/LCPMF/LEICOM533_15.doc" \t "_blank"Lei Complementar nº 533/2015 – DOEM Edição nº 1582 de 13/11/2015. Esta Lei Complementar posteriormente foi regulamentada pelo Decreto nº HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2015/DPMF/DEC15535_15.doc" \t "_blank"15535/2015 – DOEM Edição nº 1597 de 04/12/2015)
 
@@ -862,17 +862,17 @@ II - da data em que se tornar definitiva a decisão que houver anulado, por víc
 
 Parágrafo Único -  O direito a que se refere este artigo extingue-se definitivamente com o decurso do prazo nele previsto, contado da data em que tenha sido iniciada a constituição do crédito tributário pela notificação, ao sujeito passivo, de qualquer medida preparatória indispensável ao lançamento.
 
-**Art. 92** A ação para a cobrança do crédito tributário prescreve em 5 (cinco) anos, contados da data da sua constituição definitiva.
+~~**Art. 92** A ação para a cobrança do crédito tributário prescreve em 5 (cinco) anos, contados da data da sua constituição definitiva.~~
 
-Parágrafo Único -  A prescrição se interrompe:
+~~Parágrafo Único -  A prescrição se interrompe:~~
 
-I - pela citação pessoal feita ao devedor;
+~~I - pela citação pessoal feita ao devedor;~~
 
-II - pelo protesto judicial;
+~~II - pelo protesto judicial;~~
 
-III - por qualquer ato judicial que constitua em mora o devedor;
+~~III - por qualquer ato judicial que constitua em mora o devedor;~~
 
-IV - por qualquer ato inequívoco, ainda que extra-judicial, que importe em reconhecimento do débito pelo devedor
+~~IV - por qualquer ato inequívoco, ainda que extra-judicial, que importe em reconhecimento do débito pelo devedor~~
 
 (Redação dada pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2016/LCPMF/LEICOM574_16.doc" \t "_blank" Lei Complementar nº 574/2016 – DOEM Edição nº 1744 de 20/07/2016)
 
@@ -1054,7 +1054,7 @@ III - ao deixar de deter a responsabilidade pela escrita contábil ou fiscal de 
 
 **Parágrafo único.** A devolução da coisa apreendida somente será efetuada mediante apresentação de cópia autenticada da mesma e desde que isto não importe em prejuízo para a Fazenda Municipal.
 
-(NR30)Art. 115. Os procedimentos administrativos fiscais serão executados, exclusivamente, pelos fiscais de tributos municipais com autorização do Chefe da Gerência de Tributos Mobiliários da Secretaria da Receita e serão instaurados, mediante expedição de Ordem de Serviço para a realização de procedimento de fiscalização ou de diligência, conforme o caso.
+(NR30)~~Art. 115. Os procedimentos administrativos fiscais serão executados, exclusivamente, pelos fiscais de tributos municipais com autorização do Chefe da Gerência de Tributos Mobiliários da Secretaria da Receita e serão instaurados, mediante expedição de Ordem de Serviço para a realização de procedimento de fiscalização ou de diligência, conforme o caso.~~
 
 **Art. 115** Os procedimentos administrativos fiscais serão executados, exclusivamente, pelos fiscais de tributos municipais com autorização do Diretor de Tributos Mobiliários ou do Diretor de Tributos Imobiliários da Secretaria Municipal da Fazenda (SMF) e serão instaurados, mediante expedição de Ordem de Serviço para a realização de procedimento de fiscalização ou de diligência, conforme o caso. (Redação dada pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2014/LCPMF/LEICOM485_14.DOC" \t "_blank"Lei Complementar nº 485/2014 – DOEM Edição nº 1141 de 24/01/2014)
 
@@ -1188,9 +1188,9 @@ Notificação
 
 **Art. 123** Constatada omissão de pagamento de tributos, será expedida, contra o infrator, notificação para que, no prazo de 30 (trinta) dias, regularize a situação.
 
-**§ 1°** - O Poder Executivo emitirá comunicado prévio ao contribuinte, através de correspondência com aviso de recebimento, sobre o débito relativo ao IPTU, com antecedência de sessenta dias à execução fiscal; (NR11) (REVOGADO pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2016/LCPMF/LEICOM574_16.doc" \t "_blank" Lei Complementar nº 574/2016 – DOEM Edição nº 1744 de 20/07/2016)
+~~**§ 1°** - O Poder Executivo emitirá comunicado prévio ao contribuinte, através de correspondência com aviso de recebimento, sobre o débito relativo ao IPTU, com antecedência de sessenta dias à execução fiscal;~~ (NR11) (REVOGADO pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2016/LCPMF/LEICOM574_16.doc" \t "_blank" Lei Complementar nº 574/2016 – DOEM Edição nº 1744 de 20/07/2016)
 
-§  2°  - O prazo de que trata o parágrafo anterior passa a contar da data do recebimento do comunicado. (NR11) (REVOGADO pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2016/LCPMF/LEICOM574_16.doc" \t "_blank" Lei Complementar nº 574/2016 – DOEM Edição nº 1744 de 20/07/2016)
+~~§  2°  - O prazo de que trata o parágrafo anterior passa a contar da data do recebimento do comunicado.~~ (NR11) (REVOGADO pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2016/LCPMF/LEICOM574_16.doc" \t "_blank" Lei Complementar nº 574/2016 – DOEM Edição nº 1744 de 20/07/2016)
 
 **Art. 124** A notificação, de modelo a ser fixado pela Secretaria de Finanças, será emitida em quatro (4) vias no mínimo, por decalque a carbono, e conterá, além de outros julgados necessários, os seguintes elementos:
 
@@ -1268,369 +1268,369 @@ DISPOSIÇÕES GERAIS
 
 (REVOGADO pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2016/LCPMF/LEICOM574_16.doc" \t "_blank" Lei Complementar nº 574/2016 – DOEM Edição nº 1744 de 20/07/2016: arts. 132 a 158)
 
-**Art. 132** Este Título disciplina a fase contenciosa do processo de determinação e exigência do crédito tributário, bem como o processo de consulta, embora não lhe atribua caráter contencioso.
+~~**Art. 132** Este Título disciplina a fase contenciosa do processo de determinação e exigência do crédito tributário, bem como o processo de consulta, embora não lhe atribua caráter contencioso.~~
 
-**Art. 133** Os membros do Conselho Municipal de Contribuintes e o Representante da Fazenda Pública junto ao Conselho são impedidos de atuar em processos:
+~~**Art. 133** Os membros do Conselho Municipal de Contribuintes e o Representante da Fazenda Pública junto ao Conselho são impedidos de atuar em processos:~~
 
-I    – de interesse de seus parentes consangüíneos ou afins até o quarto grau inclusive;
+~~I    – de interesse de seus parentes consangüíneos ou afins até o quarto grau inclusive;~~
 
-II  – de  interesse de pessoa jurídica de direito privado de que sejam titulares, sócios, acionistas, membros da Diretoria, Conselho Fiscal ou órgãos equivalentes;
+~~II  – de  interesse de pessoa jurídica de direito privado de que sejam titulares, sócios, acionistas, membros da Diretoria, Conselho Fiscal ou órgãos equivalentes;~~
 
-III – em que tomaram parte ou tenham interferido em qualquer condição ou a qualquer título, salvo na condição de julgadores ou representando a Fazenda Pública.
+~~III – em que tomaram parte ou tenham interferido em qualquer condição ou a qualquer título, salvo na condição de julgadores ou representando a Fazenda Pública.~~
 
-**Art. 134** As autoridades julgadoras são incompetentes para declarar a inconstitucionalidade ou ilegalidade de lei, decreto ou portaria de Secretário Municipal.
+~~**Art. 134** As autoridades julgadoras são incompetentes para declarar a inconstitucionalidade ou ilegalidade de lei, decreto ou portaria de Secretário Municipal.~~
 
-Parágrafo Único – O Conselho Municipal de Contribuintes, em qualquer de suas câmaras, poderá apreciar a alegação de ilegalidade ou inconstitucionalidade desde que reconhecida por entendimento manso e pacífico do Supremo Tribunal Federal ou do Superior Tribunal de Justiça.
+~~Parágrafo Único – O Conselho Municipal de Contribuintes, em qualquer de suas câmaras, poderá apreciar a alegação de ilegalidade ou inconstitucionalidade desde que reconhecida por entendimento manso e pacífico do Supremo Tribunal Federal ou do Superior Tribunal de Justiça.~~
 
-**Art. 135** São nulos:
+~~**Art. 135** São nulos:~~
 
-I    – os atos e termos praticados por pessoa incompetente;
+~~I    – os atos e termos praticados por pessoa incompetente;~~
 
-II   – os despachos e decisões proferidas por autoridade incompetente ou com preterição do direito de defesa;
+~~II   – os despachos e decisões proferidas por autoridade incompetente ou com preterição do direito de defesa;~~
 
-III – os lançamentos cujos elementos sejam insuficientes para determinar a matéria tributável e o respectivo sujeito passivo.
+~~III – os lançamentos cujos elementos sejam insuficientes para determinar a matéria tributável e o respectivo sujeito passivo.~~
 
-**§ 1°** - A  falta de  intimação  ou  a intimação nula fica suprida pelo comparecimento do interessado, a partir do momento em que lhe sejam comunicados todos os elementos necessários à prática do ato.
+~~**§ 1°** - A  falta de  intimação  ou  a intimação nula fica suprida pelo comparecimento do interessado, a partir do momento em que lhe sejam comunicados todos os elementos necessários à prática do ato.~~
 
-**§ 2°** - A nulidade do ato só prejudica os posteriores que dele dependam diretamente ou sejam conseqüência.
+~~**§ 2°** - A nulidade do ato só prejudica os posteriores que dele dependam diretamente ou sejam conseqüência.~~
 
-**§ 3°** - A nulidade será declarada de ofício pela autoridade julgadora ou preparadora, nas respectivas esferas de competência, que mencionará expressamente os atos por ela alcançados e determinará as providências necessárias ao prosseguimento do feito.
+~~**§ 3°** - A nulidade será declarada de ofício pela autoridade julgadora ou preparadora, nas respectivas esferas de competência, que mencionará expressamente os atos por ela alcançados e determinará as providências necessárias ao prosseguimento do feito.~~
 
-**§ 4°** - Sempre que possível, as irregularidades, incorreções ou omissões deverão ser sanadas, de ofício ou mediante requerimento da parte interessada, de modo a permitir o prosseguimento do feito.
+~~**§ 4°** - Sempre que possível, as irregularidades, incorreções ou omissões deverão ser sanadas, de ofício ou mediante requerimento da parte interessada, de modo a permitir o prosseguimento do feito.~~
 
-**Art. 136** Às partes interessadas é facultada vista dos autos na repartição em que se encontram, vedada a sua retirada e permitido o fornecimento de cópias ou certidões, por solicitação do interessado.
+~~**Art. 136** Às partes interessadas é facultada vista dos autos na repartição em que se encontram, vedada a sua retirada e permitido o fornecimento de cópias ou certidões, por solicitação do interessado.~~
 
-**§ 1°** - Quando a parte for representada por advogado, devidamente habilitado nos autos, este poderá retirar os autos da repartição, mediante carga, por prazo não superior a 8 (oito) dias.
+~~**§ 1°** - Quando a parte for representada por advogado, devidamente habilitado nos autos, este poderá retirar os autos da repartição, mediante carga, por prazo não superior a 8 (oito) dias.~~
 
-**§ 2°** - O interessado arcará com o custo de reprodução das partes dos autos que solicitar.
+~~**§ 2°** - O interessado arcará com o custo de reprodução das partes dos autos que solicitar.~~
 
-**Art. 137** Opera-se a desistências do litígio na esfera administrativa:
+~~**Art. 137** Opera-se a desistências do litígio na esfera administrativa:~~
 
-I  – expressamente, por pedido do sujeito passivo;
+~~I  – expressamente, por pedido do sujeito passivo;~~
 
-II – tacitamente:
+~~II – tacitamente:~~
 
-pelo pagamento ou pedido de parcelamento do crédito tributário discutido;
+~~pelo pagamento ou pedido de parcelamento do crédito tributário discutido;~~
 
-pela propositura de ação judicial relativa à matéria objeto do processo administrativo.
+~~pela propositura de ação judicial relativa à matéria objeto do processo administrativo.~~
 
-Parágrafo Único – Os órgãos da Secretaria Municipal de Finanças, ao tomar conhecimento de qualquer das ocorrências referidas no inciso II, comunicarão o fato ao Presidente do Conselho, que determinará de ofício o arquivamento do processo.
+~~Parágrafo Único – Os órgãos da Secretaria Municipal de Finanças, ao tomar conhecimento de qualquer das ocorrências referidas no inciso II, comunicarão o fato ao Presidente do Conselho, que determinará de ofício o arquivamento do processo.~~
 
-CAPÍTULO II
+~~CAPÍTULO II~~
 
-DO ÓRGÃO PREPARADOR
+~~DO ÓRGÃO PREPARADOR~~
 
-**Art. 138** Compete ao Departamento de Tributos da Secretaria Municipal de Finanças, na qualidade de órgão preparador, organizar o processo na forma de autos forenses.
+~~**Art. 138** Compete ao Departamento de Tributos da Secretaria Municipal de Finanças, na qualidade de órgão preparador, organizar o processo na forma de autos forenses.~~
 
-**§ 1°** - A reclamação deverá ser instruída necessariamente com:
+~~**§ 1°** - A reclamação deverá ser instruída necessariamente com:~~
 
-I   – uma das vias da notificação fiscal e seus anexos;
+~~I   – uma das vias da notificação fiscal e seus anexos;~~
 
-II  – os termos do Início e de Encerramento de Fiscalização;
+~~II  – os termos do Início e de Encerramento de Fiscalização;~~
 
-III – outros termos e intimações emitidos durante a fiscalização;
+~~III – outros termos e intimações emitidos durante a fiscalização;~~
 
-IV – comprovante de recolhimento da Taxa de Expediente.
+~~IV – comprovante de recolhimento da Taxa de Expediente.~~
 
-**§ 2°** - O Termo  de  Encerramento  de  Fiscalização  deverá   ser   circunstanciado, descrevendo detalhadamente o trabalho fiscal realizado e os fundamentos fáticos e jurídicos que deram suporte ao ato fiscal.
+~~**§ 2°** - O Termo  de  Encerramento  de  Fiscalização  deverá   ser   circunstanciado, descrevendo detalhadamente o trabalho fiscal realizado e os fundamentos fáticos e jurídicos que deram suporte ao ato fiscal.~~
 
-**§ 3°** - O processo retornará à autoridade lançadora apenas para a juntada dos elementos probatórios colhidos durante a fiscalização.
+~~**§ 3°** - O processo retornará à autoridade lançadora apenas para a juntada dos elementos probatórios colhidos durante a fiscalização.~~
 
-**§ 4°** - O órgão preparador deverá:
+~~**§ 4°** - O órgão preparador deverá:~~
 
-I    – sanear o processo, corrigindo eventuais vícios, irregularidades ou nulidades;
+~~I    – sanear o processo, corrigindo eventuais vícios, irregularidades ou nulidades;~~
 
-II   – determinar as diligências que forem necessárias;
+~~II   – determinar as diligências que forem necessárias;~~
 
-III  – informar se o infrator é reincidente, conforme definido em lei;
+~~III  – informar se o infrator é reincidente, conforme definido em lei;~~
 
-IV  – solicitar informação do autor do procedimento, que terá vistas do processo, pelo prazo de 8 (oito) dias, para apresentar sua contestação à reclamação do sujeito passivo e anexar os documentos que julgar relevantes para apreciação do feito.
+~~IV  – solicitar informação do autor do procedimento, que terá vistas do processo, pelo prazo de 8 (oito) dias, para apresentar sua contestação à reclamação do sujeito passivo e anexar os documentos que julgar relevantes para apreciação do feito.~~
 
-**§ 5°** - As intimações feitas para as finalidades previstas no parágrafo anterior deverão ser cumpridas no prazo de 5 (cinco) dias, findo o qual o processo subirá à autoridade competente para decisão ou despacho final.
+~~**§ 5°** - As intimações feitas para as finalidades previstas no parágrafo anterior deverão ser cumpridas no prazo de 5 (cinco) dias, findo o qual o processo subirá à autoridade competente para decisão ou despacho final.~~
 
-**Art. 139** Na instrução do processo serão obedecidas as seguintes normas:
+~~**Art. 139** Na instrução do processo serão obedecidas as seguintes normas:~~
 
-I    – número atribuído ao processo pelo órgão preparador deverá ser mantido em toda a sua tramitação, mesmo no caso de reencapamento, sem prejuízo de o órgão de segunda instância instituir número próprio para seu controle;
+~~I    – número atribuído ao processo pelo órgão preparador deverá ser mantido em toda a sua tramitação, mesmo no caso de reencapamento, sem prejuízo de o órgão de segunda instância instituir número próprio para seu controle;~~
 
-II  – as folhas do processo devem ser devidamente numeradas e rubricadas a tinta, e os documentos, informações, termos, laudos e pareceres dispostos em ordem cronológica;
+~~II  – as folhas do processo devem ser devidamente numeradas e rubricadas a tinta, e os documentos, informações, termos, laudos e pareceres dispostos em ordem cronológica;~~
 
-III – qualquer referência a elementos constantes do processo deverá ser feita com indicação precisa do número da folha em que se encontrem registrados;
+~~III – qualquer referência a elementos constantes do processo deverá ser feita com indicação precisa do número da folha em que se encontrem registrados;~~
 
-IV  – em caso de referência e elementos constantes de processo anexado ao que estiver em estudo, far-se-á também a menção do número do processo em que estiver a folha citada;
+~~IV  – em caso de referência e elementos constantes de processo anexado ao que estiver em estudo, far-se-á também a menção do número do processo em que estiver a folha citada;~~
 
-V   – nos casos de reorganização do processo, as folhas serão renumeradas e rubricadas, cancelando-se a paginação anterior e consignando-se expressamente esta providência;
+~~V   – nos casos de reorganização do processo, as folhas serão renumeradas e rubricadas, cancelando-se a paginação anterior e consignando-se expressamente esta providência;~~
 
-VI – qualquer novo documento juntado ao processo deve ser numerado e rubricado, continuando a numeração do processo, pelo funcionário que os juntar;
+~~VI – qualquer novo documento juntado ao processo deve ser numerado e rubricado, continuando a numeração do processo, pelo funcionário que os juntar;~~
 
-VII – os despachos, informações e quaisquer atos processuais deverão:
+~~VII – os despachos, informações e quaisquer atos processuais deverão:~~
 
-ser escritos em linguagem clara, correta, concisa, precisa e isenta de acrimônia ou parcialidade;
+~~ser escritos em linguagem clara, correta, concisa, precisa e isenta de acrimônia ou parcialidade;~~
 
-ser legíveis, sem emendas ou rasuras;
+~~ser legíveis, sem emendas ou rasuras;~~
 
-ser fundamentados;
+~~ser fundamentados;~~
 
-conter a identificação do funcionário, do órgão em que tem seu exercício, data e assinatura.
+~~conter a identificação do funcionário, do órgão em que tem seu exercício, data e assinatura.~~
 
-**§ 1°** - Todo processo fiscal em andamento deverá conter, após cada ato escrito, a declaração da data do recebimento ou encaminhamento, feito pelo funcionário que o recebeu ou encaminhou.
+~~**§ 1°** - Todo processo fiscal em andamento deverá conter, após cada ato escrito, a declaração da data do recebimento ou encaminhamento, feito pelo funcionário que o recebeu ou encaminhou.~~
 
-**§ 2º** - As disposições deste artigo aplicam-se ao processo que, mesmo não sendo contencioso, verse sobre matéria tributária.
+~~**§ 2º** - As disposições deste artigo aplicam-se ao processo que, mesmo não sendo contencioso, verse sobre matéria tributária.~~
 
-CAPÍTULO III
+~~CAPÍTULO III~~
 
-DO CONSELHO MUNICIPAL DE CONTRIBUINTES
+~~DO CONSELHO MUNICIPAL DE CONTRIBUINTES~~
 
-**Art. 140** Os processos contenciosos serão julgados em instância única pelo Conselho Municipal de Contribuintes que será composto de 9 (nove) membros, sendo 8 (oito) Conselheiros e um Presidente.
+~~**Art. 140** Os processos contenciosos serão julgados em instância única pelo Conselho Municipal de Contribuintes que será composto de 9 (nove) membros, sendo 8 (oito) Conselheiros e um Presidente.~~
 
-**Art. 141** O Presidente deverá ser pessoa eqüidistante da Fazenda Municipal e dos contribuintes, de reconhecido saber jurídico tributário, livremente escolhida e nomeada pelo Chefe do Poder Executivo.
+~~**Art. 141** O Presidente deverá ser pessoa eqüidistante da Fazenda Municipal e dos contribuintes, de reconhecido saber jurídico tributário, livremente escolhida e nomeada pelo Chefe do Poder Executivo.~~
 
-**§ 1°** - O Presidente do Conselho, além das previstas nesta Lei e no Regimento Interno do Conselho, terá as seguintes atribuições:
+~~**§ 1°** - O Presidente do Conselho, além das previstas nesta Lei e no Regimento Interno do Conselho, terá as seguintes atribuições:~~
 
-I   – representá-lo perante quaisquer pessoas ou órgãos;
+~~I   – representá-lo perante quaisquer pessoas ou órgãos;~~
 
-II  – comunicar à autoridade competente, de ofício ou a requerimento de qualquer Conselheiro, irregularidades ou faltas funcionais, ocorridas em repartição administrativa, de que haja provas ou indícios em processo submetido a julgamento no Conselho;
+~~II  – comunicar à autoridade competente, de ofício ou a requerimento de qualquer Conselheiro, irregularidades ou faltas funcionais, ocorridas em repartição administrativa, de que haja provas ou indícios em processo submetido a julgamento no Conselho;~~
 
-III – presidir as sessões de julgamento.
+~~III – presidir as sessões de julgamento.~~
 
-**§ 2°** - O Presidente, nos seus impedimentos, será substituído pelo Conselheiro mais antigo.
+~~**§ 2°** - O Presidente, nos seus impedimentos, será substituído pelo Conselheiro mais antigo.~~
 
-**Art. 142** Os Conselheiros serão nomeados, juntamente com os respectivos suplentes, pelo Chefe do Poder Executivo, escolhidos entre pessoas de ilibada reputação e reconhecido saber jurídico tributário, para período de 2 (dois) anos, admitida a recondução, sendo:
+~~**Art. 142** Os Conselheiros serão nomeados, juntamente com os respectivos suplentes, pelo Chefe do Poder Executivo, escolhidos entre pessoas de ilibada reputação e reconhecido saber jurídico tributário, para período de 2 (dois) anos, admitida a recondução, sendo:~~
 
-I – 4 (quatro) Conselheiros indicados em lista tríplice para cada vaga e respectiva suplência, pelo Clube de Diretores Lojistas, pela Associação Comercial e Industrial de Florianópolis, pelo Conselho Regional de Contabilidade e pelo Sindicato da Indústria da Construção Civil;
+~~I – 4 (quatro) Conselheiros indicados em lista tríplice para cada vaga e respectiva suplência, pelo Clube de Diretores Lojistas, pela Associação Comercial e Industrial de Florianópolis, pelo Conselho Regional de Contabilidade e pelo Sindicato da Indústria da Construção Civil;~~
 
-II – 4 (quatro) Conselheiros e respectivos suplentes indicados pelo Secretário Municipal de Finanças, entre servidores públicos efetivos, lotados na Secretaria Municipal de Finanças.
+~~II – 4 (quatro) Conselheiros e respectivos suplentes indicados pelo Secretário Municipal de Finanças, entre servidores públicos efetivos, lotados na Secretaria Municipal de Finanças.~~
 
-**§ 1°** - Os Conselheiros referidos no inciso I não poderão ser integrantes dos quadros de servidores públicos de qualquer nível ou poder, ou de empresas de que a administração pública faça parte, ou de estrutura fundacional ou autárquica dos Municípios, do Estado ou da União, exceto como professores.
+~~**§ 1°** - Os Conselheiros referidos no inciso I não poderão ser integrantes dos quadros de servidores públicos de qualquer nível ou poder, ou de empresas de que a administração pública faça parte, ou de estrutura fundacional ou autárquica dos Municípios, do Estado ou da União, exceto como professores.~~
 
-**§ 2°** - A falta de comparecimento de qualquer Conselheiro a 3 (três) sessões consecutivas ou a 8 (oito)alternadas, durante cada ano, importará, salvo concessão de licença na forma prevista no Regimento Interno, em renúncia ao mandato, devendo o Presidente comunicar imediatamente o fato ao Chefe do Poder Executivo para efeito de nomeação de substituto, que complementará o mandato.
+~~**§ 2°** - A falta de comparecimento de qualquer Conselheiro a 3 (três) sessões consecutivas ou a 8 (oito)alternadas, durante cada ano, importará, salvo concessão de licença na forma prevista no Regimento Interno, em renúncia ao mandato, devendo o Presidente comunicar imediatamente o fato ao Chefe do Poder Executivo para efeito de nomeação de substituto, que complementará o mandato.~~
 
-**§ 3°** - Dependendo do volume de serviços, o Chefe do Poder Executivo, mediante Decreto, poderá constituir mais uma Câmara de Julgamento, observando a participação paritaria prevista neste artigo.
+~~**§ 3°** - Dependendo do volume de serviços, o Chefe do Poder Executivo, mediante Decreto, poderá constituir mais uma Câmara de Julgamento, observando a participação paritaria prevista neste artigo.~~
 
-**Art. 143** Os membros do Conselho terão direito a férias anuais e coletivas de 30 (trinta) dias, fixadas pela maioria de seus membros. (NR24)
+~~**Art. 143** Os membros do Conselho terão direito a férias anuais e coletivas de 30 (trinta) dias, fixadas pela maioria de seus membros. (NR24)~~
 
-**Art. 144** O Conselho Municipal de Contribuintes compreenderá 2 (duas) câmaras de julgamento, compostas por 4 (quatro) Conselheiros cada uma presididas respectivamente pelo Presidente do Conselho.
+~~**Art. 144** O Conselho Municipal de Contribuintes compreenderá 2 (duas) câmaras de julgamento, compostas por 4 (quatro) Conselheiros cada uma presididas respectivamente pelo Presidente do Conselho.~~
 
-**§ 1°** - Em cada câmara será observada a paridade entre os membros indicados palas entidades de classe dos contribuintes e pela Secretaria Municipal de Finanças.
+~~**§ 1°** - Em cada câmara será observada a paridade entre os membros indicados palas entidades de classe dos contribuintes e pela Secretaria Municipal de Finanças.~~
 
-**§ 2°** - Cada câmara de julgamento realizará 1 (uma) sessão ordinária por semana e funcionará desde que presentes, no mínimo, 4 (quatro) membros, ficando a critério de seu Presidente convocar sessões extraordinárias, de acordo com as necessidades.
+~~**§ 2°** - Cada câmara de julgamento realizará 1 (uma) sessão ordinária por semana e funcionará desde que presentes, no mínimo, 4 (quatro) membros, ficando a critério de seu Presidente convocar sessões extraordinárias, de acordo com as necessidades.~~
 
-**§ 3°** - As sessões do Pleno exigirão a presença de, no mínimo, 7 (sete) de seus membros, desde que mantida a paridade entre os membros indicados pelas entidades de classe dos contribuintes e pela Secretaria Municipal de Finanças.
+~~**§ 3°** - As sessões do Pleno exigirão a presença de, no mínimo, 7 (sete) de seus membros, desde que mantida a paridade entre os membros indicados pelas entidades de classe dos contribuintes e pela Secretaria Municipal de Finanças.~~
 
-**§ 4°** - As sessões serão públicas em todas as suas fases e as decisões serão tomadas por voto nominal e aberto, sendo nula de pleno direito a decisão que não observar qualquer destes requisitos.
+~~**§ 4°** - As sessões serão públicas em todas as suas fases e as decisões serão tomadas por voto nominal e aberto, sendo nula de pleno direito a decisão que não observar qualquer destes requisitos.~~
 
-**Art. 145** O Conselho terá uma Secretaria com a organização e as atribuições que forem fixadas no seu Regimento Interno.
+~~**Art. 145** O Conselho terá uma Secretaria com a organização e as atribuições que forem fixadas no seu Regimento Interno.~~
 
-**§ 1°** - O Secretário do Conselho será nomeado pelo Chefe do Poder Executivo e escolhido entre os servidores efetivos lotados em repartição subordinada à Secretaria Municipal de Finanças, sem prejuízo dos vencimentos e vantagens do seu cargo ou função.
+~~**§ 1°** - O Secretário do Conselho será nomeado pelo Chefe do Poder Executivo e escolhido entre os servidores efetivos lotados em repartição subordinada à Secretaria Municipal de Finanças, sem prejuízo dos vencimentos e vantagens do seu cargo ou função.~~
 
-**§ 2°** - Além de outras que lhe forem deferidas pelo Regimento Interno, é de competência exclusiva do Secretário do Conselho:
+~~**§ 2°** - Além de outras que lhe forem deferidas pelo Regimento Interno, é de competência exclusiva do Secretário do Conselho:~~
 
-I   – secretariar as sessões camerais, lavrando as respectivas atas;
+~~I   – secretariar as sessões camerais, lavrando as respectivas atas;~~
 
-II  – secretariar as sessões das câmaras reunidas, lavrando as respectivas atas;
+~~II  – secretariar as sessões das câmaras reunidas, lavrando as respectivas atas;~~
 
-III – dirigir o expediente da Secretaria.
+~~III – dirigir o expediente da Secretaria.~~
 
-CAPÍTULO IV
+~~CAPÍTULO IV~~
 
-DA REPRESENTAÇÃO DA FAZENDA
+~~DA REPRESENTAÇÃO DA FAZENDA~~
 
-**Art. 146** A Representação da Fazenda do Município junto ao Conselho Municipal de Contribuinte será exercida por Procurador lotado e com exercício na Procuradoria-Geral do Município, designado pelo Procurador-Geral.
+~~**Art. 146** A Representação da Fazenda do Município junto ao Conselho Municipal de Contribuinte será exercida por Procurador lotado e com exercício na Procuradoria-Geral do Município, designado pelo Procurador-Geral.~~
 
-Parágrafo Único – Compete ao Representante da Fazenda, além de outras atribuições previstas em lei ou no Regimento Interno do Conselho:
+~~Parágrafo Único – Compete ao Representante da Fazenda, além de outras atribuições previstas em lei ou no Regimento Interno do Conselho:~~
 
-I   – comparecer às sessões, defendendo o interesse da Fazenda Municipal e participando de todos os feitos e discussões concernentes aos processos que estiverem sendo julgados;
+~~I   – comparecer às sessões, defendendo o interesse da Fazenda Municipal e participando de todos os feitos e discussões concernentes aos processos que estiverem sendo julgados;~~
 
-II – apresentar ao Secretário Municipal de Finanças, através do Procurador-Geral, até o 60° (sexagésimo) dia após o término de cada exercício, sugestões de medidas legislativas e providências administrativas que julgar úteis ao aperfeiçoamento dos serviços de exação fiscal, em razão de dúvidas e dificuldades surgidas na aplicação da legislação tributária.
+~~II – apresentar ao Secretário Municipal de Finanças, através do Procurador-Geral, até o 60° (sexagésimo) dia após o término de cada exercício, sugestões de medidas legislativas e providências administrativas que julgar úteis ao aperfeiçoamento dos serviços de exação fiscal, em razão de dúvidas e dificuldades surgidas na aplicação da legislação tributária.~~
 
-CAPÍTULO V
+~~CAPÍTULO V~~
 
-DO PROCESSO CONTENCIOSO TRIBUTÁRIO
+~~DO PROCESSO CONTENCIOSO TRIBUTÁRIO~~
 
-SECÃO I
+~~SECÃO I~~
 
-DA RECLAMAÇÃO
+~~DA RECLAMAÇÃO~~
 
-**Art. 147** A fase contenciosa do processo inicia-se com a apresentação de reclamação, pelo sujeito passivo, contra auto de infração ou notificação fiscal.
+~~**Art. 147** A fase contenciosa do processo inicia-se com a apresentação de reclamação, pelo sujeito passivo, contra auto de infração ou notificação fiscal.~~
 
-**Art. 147** A fase contenciosa do processo inicia-se com a apresentação pelo sujeito passivo de reclamação contra:
+~~**Art. 147** A fase contenciosa do processo inicia-se com a apresentação pelo sujeito passivo de reclamação contra:~~
 
-I - auto de infração;
+~~I - auto de infração;~~
 
-II - notificação de lançamento; e
+~~II - notificação de lançamento; e~~
 
-III - ato administrativo que tenha concluído pela exclusão de contribuinte do regime tributário a que se refere o art. 273. (acrescido pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2010/LCPMF/LEICOM377_10.doc" \t "_blank"Lei Complementar nº 377/2010 – DOM Edição nº 155 de 15/01/2010)
+~~III - ato administrativo que tenha concluído pela exclusão de contribuinte do regime tributário a que se refere o art. 273. (acrescido pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2010/LCPMF/LEICOM377_10.doc" \t "_blank"Lei Complementar nº 377/2010 – DOM Edição nº 155 de 15/01/2010)~~
 
-**§ 1°** - A reclamação, que terá efeito suspensivo, deverá ser apresentado no prazo de 30 (trinta) dias contados da data da cientificação do ato fiscal impugnado.
+~~**§ 1°** - A reclamação, que terá efeito suspensivo, deverá ser apresentado no prazo de 30 (trinta) dias contados da data da cientificação do ato fiscal impugnado.~~
 
-**§ 2°** - Mesmo perempta, a reclamação será encaminhada ao Conselho, sem prejuízo da inscrição em dívida ativa do crédito tributário contestado.
+~~**§ 2°** - Mesmo perempta, a reclamação será encaminhada ao Conselho, sem prejuízo da inscrição em dívida ativa do crédito tributário contestado.~~
 
-**§ 3°** - A reclamação  será  apresentada  por petição escrita  no Protocolo Central da Prefeitura, dando-se dela recibo.
+~~**§ 3°** - A reclamação  será  apresentada  por petição escrita  no Protocolo Central da Prefeitura, dando-se dela recibo.~~
 
-**§ 4°** - O sujeito passivo alegará, de uma só vez e articuladamente, toda a matéria que entender útil, juntando as provas que possua.
+~~**§ 4°** - O sujeito passivo alegará, de uma só vez e articuladamente, toda a matéria que entender útil, juntando as provas que possua.~~
 
-**§ 5°** - A apresentação de reclamação a autoridade incompetente não induzirá perempção ou caducidade, devendo ser encaminhada, de ofício, a quem de direito.
+~~**§ 5°** - A apresentação de reclamação a autoridade incompetente não induzirá perempção ou caducidade, devendo ser encaminhada, de ofício, a quem de direito.~~
 
-**§ 6°** - A  petição  assinada  por  procurador  somente  produzirá  efeito  se  estiver acompanhada do respectivo instrumento de mandato.
+~~**§ 6°** - A  petição  assinada  por  procurador  somente  produzirá  efeito  se  estiver acompanhada do respectivo instrumento de mandato.~~
 
-**§ 7°** - É vedada ao reclamante reunir, numa única petição, reclamações contra mais de um ato fiscal, exceto se decorrentes de infrações idênticas ou quando constituírem provas de fatos conexos.
+~~**§ 7°** - É vedada ao reclamante reunir, numa única petição, reclamações contra mais de um ato fiscal, exceto se decorrentes de infrações idênticas ou quando constituírem provas de fatos conexos.~~
 
-**§ 8°** - É facultado ao Chefe do Departamento de Tributos, da Secretaria Municipal de Finanças, caso discorde de exigência fiscal não impugnada, encaminhar, de ofício, reclamação ao Conselho Municipal de Contribuintes, mediante despacho fundamentado.
+~~**§ 8°** - É facultado ao Chefe do Departamento de Tributos, da Secretaria Municipal de Finanças, caso discorde de exigência fiscal não impugnada, encaminhar, de ofício, reclamação ao Conselho Municipal de Contribuintes, mediante despacho fundamentado.~~
 
-**Art. 148** O processo recebido do órgão preparador será distribuído, por sorteio, entre as câmaras de julgamento.
+~~**Art. 148** O processo recebido do órgão preparador será distribuído, por sorteio, entre as câmaras de julgamento.~~
 
-**§ 1°** - A decisão proferida pela câmara deverá observar o seguinte:
+~~**§ 1°** - A decisão proferida pela câmara deverá observar o seguinte:~~
 
-I    – deverá ser precedida de relatório, o qual será uma síntese de todo o processo;
+~~I    – deverá ser precedida de relatório, o qual será uma síntese de todo o processo;~~
 
-II   – todas as questões levantadas na reclamação deverão ser analisadas;
+~~II   – todas as questões levantadas na reclamação deverão ser analisadas;~~
 
-III – serão decididas primeiro as preliminares e depois o mérito;
+~~III – serão decididas primeiro as preliminares e depois o mérito;~~
 
-IV – deverá ser pronunciado o provimento ou desprovimento da reclamação;
+~~IV – deverá ser pronunciado o provimento ou desprovimento da reclamação;~~
 
-V  – a decisão deverá ser fundamentada, expondo as razões do provimento ou desprovimento;
+~~V  – a decisão deverá ser fundamentada, expondo as razões do provimento ou desprovimento;~~
 
-VI – deverão ser expressos os efeitos da decisão e o prazo para seu cumprimento ou interposição de recurso.
+~~VI – deverão ser expressos os efeitos da decisão e o prazo para seu cumprimento ou interposição de recurso.~~
 
-**§ 2°** - Não poderá ser conhecida reclamação contra notificação fiscal relativa a crédito tributário lançado pelo próprio sujeito passivo, mediante o respectivo registro nos livros fiscais próprios, ressalvadas as hipóteses de:
+~~**§ 2°** - Não poderá ser conhecida reclamação contra notificação fiscal relativa a crédito tributário lançado pelo próprio sujeito passivo, mediante o respectivo registro nos livros fiscais próprios, ressalvadas as hipóteses de:~~
 
-I    – depósito prévio, em dinheiro, de seu montante integral;
+~~I    – depósito prévio, em dinheiro, de seu montante integral;~~
 
-II – apresentação, juntamente com a  petição, do documento de arrecadação relativo ao tributo exigido na notificação fiscal discutida ou certidão expedida pela autoridade competente que comprove o seu recolhimento anterior a qualquer procedimento administrativo relacionado com a infração.
+~~II – apresentação, juntamente com a  petição, do documento de arrecadação relativo ao tributo exigido na notificação fiscal discutida ou certidão expedida pela autoridade competente que comprove o seu recolhimento anterior a qualquer procedimento administrativo relacionado com a infração.~~
 
-**§ 3°** - No caso de extravio do  documento  de  arrecadação, o  prazo para requerer a respectiva certidão é o previsto no § 1° do art. 147, reabrindo-se pela metade o prazo para reclamação, a contar da data de expedição da certidão pela repartição.
+~~**§ 3°** - No caso de extravio do  documento  de  arrecadação, o  prazo para requerer a respectiva certidão é o previsto no § 1° do art. 147, reabrindo-se pela metade o prazo para reclamação, a contar da data de expedição da certidão pela repartição.~~
 
-SEÇÃO II
+~~SEÇÃO II~~
 
-DO JULGAMENTO
+~~DO JULGAMENTO~~
 
-**Art. 149** A tramitação do processo no Conselho Municipal de Contribuintes far-se-á de acordo com as normas do seu Regimento Interno, observado o seguinte:
+~~**Art. 149** A tramitação do processo no Conselho Municipal de Contribuintes far-se-á de acordo com as normas do seu Regimento Interno, observado o seguinte:~~
 
-I       – será dada vista do processo ao Representante da Fazenda, pelo prazo máximo de 30 (trinta) dias, que deverá manifestar-se sobre a matéria em parecer escrito;
+~~I       – será dada vista do processo ao Representante da Fazenda, pelo prazo máximo de 30 (trinta) dias, que deverá manifestar-se sobre a matéria em parecer escrito;~~
 
-II     – os processos serão distribuídos ao relator mediante sorteio;
+~~II     – os processos serão distribuídos ao relator mediante sorteio;~~
 
-III   – o relator ou Representante da Fazenda, antes da publicação da pauta, poderão solicitar do Presidente as diligências que julgarem necessárias;
+~~III   – o relator ou Representante da Fazenda, antes da publicação da pauta, poderão solicitar do Presidente as diligências que julgarem necessárias;~~
 
-IV  – as pautas de julgamento serão publicadas no Diário Oficial do Estado, com antecedência mínima de 10 (dez) dias;
+~~IV  – as pautas de julgamento serão publicadas no Diário Oficial do Estado, com antecedência mínima de 10 (dez) dias;~~
 
-V    – o sujeito passivo ou seu representante poderão apresentar razões e documentos suplementares até a publicação da pauta de julgamento;
+~~V    – o sujeito passivo ou seu representante poderão apresentar razões e documentos suplementares até a publicação da pauta de julgamento;~~
 
-VI  – durante a sessão de julgamento, o sujeito passivo, ou seu representante, e o Representante da Fazenda terão direito ao uso da palavra por 15 (quinze) minutos cada um, concedendo-se-lhes réplica e tréplica por 5 (cinco) minutos;
+~~VI  – durante a sessão de julgamento, o sujeito passivo, ou seu representante, e o Representante da Fazenda terão direito ao uso da palavra por 15 (quinze) minutos cada um, concedendo-se-lhes réplica e tréplica por 5 (cinco) minutos;~~
 
-VII   – cada Conselheiro pode, durante a sessão:
+~~VII   – cada Conselheiro pode, durante a sessão:~~
 
-pedir vistas do processo, o qual não poderá ficar retido por mais de 8 (oito) dias;
+~~pedir vistas do processo, o qual não poderá ficar retido por mais de 8 (oito) dias;~~
 
-propor a realização de diligências;
+~~propor a realização de diligências;~~
 
-VIII – as decisões serão tomadas pela maioria de votos, cabendo a quem presidir a sessão o voto de desempate;
+~~VIII – as decisões serão tomadas pela maioria de votos, cabendo a quem presidir a sessão o voto de desempate;~~
 
-IX  – a redação da decisão caberá ao relator ou, se o seu voto for vencido, ao Conselheiro designado por quem presidir a sessão;
+~~IX  – a redação da decisão caberá ao relator ou, se o seu voto for vencido, ao Conselheiro designado por quem presidir a sessão;~~
 
-X     –  os Conselheiros cujos os votos foram vencidos terão o direito de apresentar votos em separado, por escrito, que serão reproduzidos no acórdão;
+~~X     –  os Conselheiros cujos os votos foram vencidos terão o direito de apresentar votos em separado, por escrito, que serão reproduzidos no acórdão;~~
 
-XI    - a decisão deverá conter ainda:
+~~XI    - a decisão deverá conter ainda:~~
 
-intimação para cumprimento da decisão e o prazo respectivo;
+~~intimação para cumprimento da decisão e o prazo respectivo;~~
 
-determinação para que seja feito novo lançamento, no caso de cancelamento do ato fiscal por vício formal.
+~~determinação para que seja feito novo lançamento, no caso de cancelamento do ato fiscal por vício formal.~~
 
-SEÇÃO III
+~~SEÇÃO III~~
 
-DO RECURSO AO PLENO
+~~DO RECURSO AO PLENO~~
 
-**Art. 150** Da decisão da câmara caberá recurso ao pleno, formado pelas câmaras reunidas, no prazo de 15 (quinze) dias contados da ciência do acórdão, ao qual será atribuído efeito suspensivo, quando a decisão recorrida:
+~~**Art. 150** Da decisão da câmara caberá recurso ao pleno, formado pelas câmaras reunidas, no prazo de 15 (quinze) dias contados da ciência do acórdão, ao qual será atribuído efeito suspensivo, quando a decisão recorrida:~~
 
-I  – divergir de decisões de outra câmara ou do Pleno, quanto à interpretação do direito em teses;
+~~I  – divergir de decisões de outra câmara ou do Pleno, quanto à interpretação do direito em teses;~~
 
-II – não for unânime e o voto divergente favorável ao recorrente.
+~~II – não for unânime e o voto divergente favorável ao recorrente.~~
 
-**§ 1°** - No recurso referido no inciso II somente poderá ser alegada a matéria que serviu de fundamento ao voto divergente favorável ao recorrente.
+~~**§ 1°** - No recurso referido no inciso II somente poderá ser alegada a matéria que serviu de fundamento ao voto divergente favorável ao recorrente.~~
 
-**§ 2°** - A admissibilidade ou não do recurso será declarada em despacho fundamentado do Presidente do Conselho.
+~~**§ 2°** - A admissibilidade ou não do recurso será declarada em despacho fundamentado do Presidente do Conselho.~~
 
-**§ 3°** - É vedado ao recorrente reunir em uma só petição recursos referentes a mais de uma decisão das câmaras, ainda que versem sobre assuntos conexos ou da mesma natureza.
+~~**§ 3°** - É vedado ao recorrente reunir em uma só petição recursos referentes a mais de uma decisão das câmaras, ainda que versem sobre assuntos conexos ou da mesma natureza.~~
 
-**§ 4°** - Mesmo intempestivo, será o recurso encaminhado ao Pleno, sem prejuízo da inscrição em divida ativa do crédito tributário contestado.
+~~**§ 4°** - Mesmo intempestivo, será o recurso encaminhado ao Pleno, sem prejuízo da inscrição em divida ativa do crédito tributário contestado.~~
 
-**Art. 151** Sempre que o valor da sucumbência da Fazenda Pública exceder a 10.000 (dez mil) Unidades Fiscais de Referência – UFIR´s – ou quando julgar a matéria de relevante interesse desta, a câmara interporá, de ofício, no corpo da própria decisão, recurso ao pleno, que terá efeito suspensivo.
+~~**Art. 151** Sempre que o valor da sucumbência da Fazenda Pública exceder a 10.000 (dez mil) Unidades Fiscais de Referência – UFIR´s – ou quando julgar a matéria de relevante interesse desta, a câmara interporá, de ofício, no corpo da própria decisão, recurso ao pleno, que terá efeito suspensivo.~~
 
-**§1°** - Caso a câmara não tenha interposto, o Pleno terá o recurso por havido, se presentes os seus pressupostos.
+~~**§1°** - Caso a câmara não tenha interposto, o Pleno terá o recurso por havido, se presentes os seus pressupostos.~~
 
-**§ 2°** - Na hipótese deste artigo, o processo subirá ao Pleno após transcorridos 15 (quinze) dias contados da data em que o reclamante for cientificado da decisão.
+~~**§ 2°** - Na hipótese deste artigo, o processo subirá ao Pleno após transcorridos 15 (quinze) dias contados da data em que o reclamante for cientificado da decisão.~~
 
-**Art. 152** Aplica-se ao recurso ao pleno o preceituado pelo art. 149.
+~~**Art. 152** Aplica-se ao recurso ao pleno o preceituado pelo art. 149.~~
 
-**Art. 153** Não cabe pedido de reconsideração das decisões do Conselho.
+~~**Art. 153** Não cabe pedido de reconsideração das decisões do Conselho.~~
 
-SEÇÃO IV
+~~SEÇÃO IV~~
 
-DA EFICÁCIA DAS DECISÕES
+~~DA EFICÁCIA DAS DECISÕES~~
 
-**Art. 154** São definitivas as decisões do Conselho Municipal de Contribuintes quando não caiba mais recurso ou, quando cabível, não tenha sido tempestivamente proposto.
+~~**Art. 154** São definitivas as decisões do Conselho Municipal de Contribuintes quando não caiba mais recurso ou, quando cabível, não tenha sido tempestivamente proposto.~~
 
-Parágrafo Único – Serão também definitivas as decisões das câmaras, na parte que não for objeto de recurso voluntário ou que não estiver sujeita a recurso de ofício.
+~~Parágrafo Único – Serão também definitivas as decisões das câmaras, na parte que não for objeto de recurso voluntário ou que não estiver sujeita a recurso de ofício.~~
 
-**Art. 155** O prazo para cumprimento das decisões proferidas pelo Conselho ou qualquer de suas câmaras será de 15 (quinze) dias contadas da data em que se considerar efetuada a intimação do sujeito passivo.
+~~**Art. 155** O prazo para cumprimento das decisões proferidas pelo Conselho ou qualquer de suas câmaras será de 15 (quinze) dias contadas da data em que se considerar efetuada a intimação do sujeito passivo.~~
 
-Parágrafo Único – Na falta de disposição expressa na legislação tributária, o prazo para cumprimento de despacho será de 5 (cinco) dias contados da data em que se considere cientificado aquele que o deva cumprir.
+~~Parágrafo Único – Na falta de disposição expressa na legislação tributária, o prazo para cumprimento de despacho será de 5 (cinco) dias contados da data em que se considere cientificado aquele que o deva cumprir.~~
 
-SEÇÃO V
+~~SEÇÃO V~~
 
-DAS DILIGÊNCIAS E PERÍCIAS
+~~DAS DILIGÊNCIAS E PERÍCIAS~~
 
-**Art. 156** A autoridade julgadora determinará, de ofício ou a requerimento do sujeito passivo, a realização de diligência ou perícias, quando as entender necessárias.
+~~**Art. 156** A autoridade julgadora determinará, de ofício ou a requerimento do sujeito passivo, a realização de diligência ou perícias, quando as entender necessárias.~~
 
-**§ 1°** - O sujeito passivo, ao requerer diligência ou perícia, deve indicar:
+~~**§ 1°** - O sujeito passivo, ao requerer diligência ou perícia, deve indicar:~~
 
-I  – os motivos que a justifiquem;
+~~I  – os motivos que a justifiquem;~~
 
-II – no caso de perícia:
+~~II – no caso de perícia:~~
 
-o nome, endereço e qualificação profissional do seu perito;
+~~o nome, endereço e qualificação profissional do seu perito;~~
 
-os quesitos referentes aos exames desejados.
+~~os quesitos referentes aos exames desejados.~~
 
-**§ 2°** - Considerar-se-á não formulado o pedido de diligência ou perícia que não atenda ao disposto no parágrafo anterior.
+~~**§ 2°** - Considerar-se-á não formulado o pedido de diligência ou perícia que não atenda ao disposto no parágrafo anterior.~~
 
-**§ 3°** - O despacho que indeferir o pedido de diligência ou perícia deverá ser fundamentado, especificando as razões do indeferimento, e será apreciado como preliminar pela instância de recurso.
+~~**§ 3°** - O despacho que indeferir o pedido de diligência ou perícia deverá ser fundamentado, especificando as razões do indeferimento, e será apreciado como preliminar pela instância de recurso.~~
 
-**§ 4°** - Os relatórios ou laudos serão apresentados em prazo fixado pela autoridade julgadora, não excedente a 60 (sessenta) dias, que poderá ser prorrogado, a juízo da mesma autoridade, mediante solicitação fundamentada.
+~~**§ 4°** - Os relatórios ou laudos serão apresentados em prazo fixado pela autoridade julgadora, não excedente a 60 (sessenta) dias, que poderá ser prorrogado, a juízo da mesma autoridade, mediante solicitação fundamentada.~~
 
-**§ 5°** - O custo da diligência ou da perícia correrá por conta do requerente.
+~~**§ 5°** - O custo da diligência ou da perícia correrá por conta do requerente.~~
 
-**Art. 157** Será indeferida a realização de diligência ou perícia quando:
+~~**Art. 157** Será indeferida a realização de diligência ou perícia quando:~~
 
-I   – julgador considerar os elementos nos autos suficientes para a formação da sua convicção;
+~~I   – julgador considerar os elementos nos autos suficientes para a formação da sua convicção;~~
 
-II  – seja destinada a apurar fatos vinculados à escrituração comercial ou fiscal ou a documentos que estejam na posse do requerente e que possam ser juntados aos autos;
+~~II  – seja destinada a apurar fatos vinculados à escrituração comercial ou fiscal ou a documentos que estejam na posse do requerente e que possam ser juntados aos autos;~~
 
-III – a prova do fato não depender de conhecimento técnico especializado;
+~~III – a prova do fato não depender de conhecimento técnico especializado;~~
 
-IV – a verificação for prescindível ou impraticável.
+~~IV – a verificação for prescindível ou impraticável.~~
 
-SEÇÃO VI
+~~SEÇÃO VI~~
 
-DAS SÚMULAS
+~~DAS SÚMULAS~~
 
-**Art. 158** Compete ao Pleno do Conselho Municipal de Contribuintes a edição de súmulas para uniformizar a jurisprudência e dirimir conflitos de entendimento, nos seguintes casos:
+~~**Art. 158** Compete ao Pleno do Conselho Municipal de Contribuintes a edição de súmulas para uniformizar a jurisprudência e dirimir conflitos de entendimento, nos seguintes casos:~~
 
-I   – decisões reiterada do Pleno ou de ambas as câmaras de julgamento;
+~~I   – decisões reiterada do Pleno ou de ambas as câmaras de julgamento;~~
 
-II  – decisões reiterada do Tribunal de Justiça;
+~~II  – decisões reiterada do Tribunal de Justiça;~~
 
-III – na hipótese prevista no parágrafo único do art. 134.
+~~III – na hipótese prevista no parágrafo único do art. 134.~~
 
-**§ 1°** - A edição de súmula  poderá  ser  proposta por qualquer dos membros do Conselho ou pela Representação da Fazenda e aprovada por voto de, no mínimo, 6 (seis) de seus membros.
+~~**§ 1°** - A edição de súmula  poderá  ser  proposta por qualquer dos membros do Conselho ou pela Representação da Fazenda e aprovada por voto de, no mínimo, 6 (seis) de seus membros.~~
 
-**§ 2°** - As súmulas poderão ser revistas de ofício, por iniciativa da maioria dos membros do Conselho ou mediante provocação do sujeito passivo, na forma e hipótese previstas no Regimento Interno.
+~~**§ 2°** - As súmulas poderão ser revistas de ofício, por iniciativa da maioria dos membros do Conselho ou mediante provocação do sujeito passivo, na forma e hipótese previstas no Regimento Interno.~~
 
-**§ 3°** - As súmulas deverão ser obrigatoriamente observadas pelas autoridades fiscais.
+~~**§ 3°** - As súmulas deverão ser obrigatoriamente observadas pelas autoridades fiscais.~~
 
-**§ 4°** - Notificação lavradas em desacordo com súmula editada pelo Conselho serão arquivadas de ofício pelo Chefe do Departamento de Tributos.
+~~**§ 4°** - Notificação lavradas em desacordo com súmula editada pelo Conselho serão arquivadas de ofício pelo Chefe do Departamento de Tributos.~~
 
-**§ 5°** - As súmulas serão publicadas no Diário Oficial do Estado.
+~~**§ 5°** - As súmulas serão publicadas no Diário Oficial do Estado.~~
 
 SEÇÃO VII
 
@@ -1672,31 +1672,31 @@ DAS INTIMAÇÕES
 
 (REVOGADO pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2016/LCPMF/LEICOM574_16.doc" \t "_blank" Lei Complementar nº 574/2016 – DOEM Edição nº 1744 de 20/07/2016)
 
-**Art. 163** A intimação da constituição do crédito tributário ou de decisão proferida em processo administrativo-fiscal ao sujeito passivo será feita:
+~~**Art. 163** A intimação da constituição do crédito tributário ou de decisão proferida em processo administrativo-fiscal ao sujeito passivo será feita:~~
 
-I   –  pessoalmente, mediante assinatura do sujeito passivo, de seu representante legal ou de preposto idôneo;
+~~I   –  pessoalmente, mediante assinatura do sujeito passivo, de seu representante legal ou de preposto idôneo;~~
 
-II   – por carta através do Serviço Especial de Entrega de Documentos – SEED;
+~~II   – por carta através do Serviço Especial de Entrega de Documentos – SEED;~~
 
-III – por Edital de Notificação publicado no Diário Oficial do Estado, quando for desconhecida ou incerta a localização do sujeito passivo ou se, por qualquer motivo, não lhe for entregue, pelos correios, a carta mencionada no inciso anterior, o qual deverá conter, conforme o caso:
+~~III – por Edital de Notificação publicado no Diário Oficial do Estado, quando for desconhecida ou incerta a localização do sujeito passivo ou se, por qualquer motivo, não lhe for entregue, pelos correios, a carta mencionada no inciso anterior, o qual deverá conter, conforme o caso:~~
 
-nome do sujeito passivo e o número, data, valor e histórico da Notificação Fiscal;
+~~nome do sujeito passivo e o número, data, valor e histórico da Notificação Fiscal;~~
 
-número do protocolo e a ementa da decisão proferida.
+~~número do protocolo e a ementa da decisão proferida.~~
 
-**§ 1°** - Nas hipóteses previstas nos incisos I e II, será, respectivamente, entregue ou encaminhada cópia da Notificação Fiscal e de seus Anexos.
+~~**§ 1°** - Nas hipóteses previstas nos incisos I e II, será, respectivamente, entregue ou encaminhada cópia da Notificação Fiscal e de seus Anexos.~~
 
-**§ 2°** - No caso do inciso I, a intimação será feita por servidor da Secretaria Municipal de Finanças.
+~~**§ 2°** - No caso do inciso I, a intimação será feita por servidor da Secretaria Municipal de Finanças.~~
 
-**§ 3°** - A intimação das decisões proferidas, pelo Conselho Municipal de Contribuintes, em processo administrativo fiscal será feita na forma prevista nos incisos II e III.
+~~**§ 3°** - A intimação das decisões proferidas, pelo Conselho Municipal de Contribuintes, em processo administrativo fiscal será feita na forma prevista nos incisos II e III.~~
 
-**§ 4°** - Considera-se feita a intimação:
+~~**§ 4°** - Considera-se feita a intimação:~~
 
-I    – se pessoal, na data da assinatura;
+~~I    – se pessoal, na data da assinatura;~~
 
-II  – se por carta, na data do recebimento indicada pelos correios;
+~~II  – se por carta, na data do recebimento indicada pelos correios;~~
 
-III – se por edital, 15 (quinze) dias após a data de sua publicação no Diário Oficial do Estado.
+~~III – se por edital, 15 (quinze) dias após a data de sua publicação no Diário Oficial do Estado.~~
 
 **Art. 164**  Revogado (NR13)
 
@@ -1742,53 +1742,53 @@ Capítulo V
 
 DÍVIDA ATIVA
 
-**Art. 182** Constitui dívida ativa tributária do Município, a proveniente de crédito dessa natureza, regularmente inscrita em livro próprio, depois de esgotado o prazo fixado no inciso I do § 2º do art. 465.
+~~**Art. 182** Constitui dívida ativa tributária do Município, a proveniente de crédito dessa natureza, regularmente inscrita em livro próprio, depois de esgotado o prazo fixado no inciso I do § 2º do art. 465.~~
 
-**§ 1º** - A fluência de juros de mora e a atualização monetária não excluem, para os efeitos deste artigo, a liquidez do crédito.
+~~**§ 1º** - A fluência de juros de mora e a atualização monetária não excluem, para os efeitos deste artigo, a liquidez do crédito.~~
 
-**§ 2º** - Compete à Procuradoria geral o controle e execução da dívida ativa.
+~~**§ 2º** - Compete à Procuradoria geral o controle e execução da dívida ativa.~~
 
-**Art. 183** Nos 30 (trinta dias) subseqüentes à inscrição do crédito tributário em dívida ativa, a Procuradoria Geral intentará a cobrança amigável. Findo o prazo, será expedida, pelo referido órgão, a competente certidão, para fim de cobrança judicial.
+~~**Art. 183** Nos 30 (trinta dias) subseqüentes à inscrição do crédito tributário em dívida ativa, a Procuradoria Geral intentará a cobrança amigável. Findo o prazo, será expedida, pelo referido órgão, a competente certidão, para fim de cobrança judicial.~~
 
-**Art. 184** Do termo de inscrição de crédito fiscal em dívida ativa, constará, obrigatoriamente:
+~~**Art. 184** Do termo de inscrição de crédito fiscal em dívida ativa, constará, obrigatoriamente:~~
 
-I - nome do devedor, e, sendo o caso, o do co-responsável, bem como, sempre que possível, o domicílio ou a residência de um ou outro;
+~~I - nome do devedor, e, sendo o caso, o do co-responsável, bem como, sempre que possível, o domicílio ou a residência de um ou outro;~~
 
-II - a origem e a natureza do crédito, mencionado, especificamente, o dispositivo da legislação em que esteja fundado;
+~~II - a origem e a natureza do crédito, mencionado, especificamente, o dispositivo da legislação em que esteja fundado;~~
 
-III - a quantia devida e a maneira de calcular as multas acrescidas;
+~~III - a quantia devida e a maneira de calcular as multas acrescidas;~~
 
-IV - a data da inscrição;
+~~IV - a data da inscrição;~~
 
-V - sendo o caso, o número do processo de que se originou o crédito.
+~~V - sendo o caso, o número do processo de que se originou o crédito.~~
 
-Parágrafo Único -  A certidão conterá, além dos requisitos deste artigo, a indicação do livro e da folha de inscrição.
+~~Parágrafo Único -  A certidão conterá, além dos requisitos deste artigo, a indicação do livro e da folha de inscrição.~~
 
-**Art. 185** Serão cancelados por despacho do Chefe do Poder Executivo os créditos fiscais inscritos em dívida ativa:
+~~**Art. 185** Serão cancelados por despacho do Chefe do Poder Executivo os créditos fiscais inscritos em dívida ativa:~~
 
-I - quando legalmente prescritos;
+~~I - quando legalmente prescritos;~~
 
-II - referentes a contribuintes que hajam falecido sem deixar bens que exprimam valor.
+~~II - referentes a contribuintes que hajam falecido sem deixar bens que exprimam valor.~~
 
-Parágrafo Único -  O cancelamento será determinado de ofício ou a requerimento da pessoa interessada, desde que fique provada, em processo regular, a prescrição, ou a morte do devedor, e a inexistência de bens.
+~~Parágrafo Único -  O cancelamento será determinado de ofício ou a requerimento da pessoa interessada, desde que fique provada, em processo regular, a prescrição, ou a morte do devedor, e a inexistência de bens.~~
 
-**Art. 186** O recebimento de créditos constantes de certidões já encaminhadas à cobrança executiva será feito, exclusivamente, à vista de guia, emitida em 2(duas) vias, pelos escrivães do ofício competente, devidamente visada pela procuradoria Geral.
+~~**Art. 186** O recebimento de créditos constantes de certidões já encaminhadas à cobrança executiva será feito, exclusivamente, à vista de guia, emitida em 2(duas) vias, pelos escrivães do ofício competente, devidamente visada pela procuradoria Geral.~~
 
-Parágrafo Único -  A guia, datada e assinada pelo emitente, conterá:
+~~Parágrafo Único -  A guia, datada e assinada pelo emitente, conterá:~~
 
-I - o nome do devedor e seu endereço;
+~~I - o nome do devedor e seu endereço;~~
 
-II - o número de inscrição da dívida;
+~~II - o número de inscrição da dívida;~~
 
-III - a importância total do crédito tributário e o exercício ou período a que se refere;
+~~III - a importância total do crédito tributário e o exercício ou período a que se refere;~~
 
-IV - o valor dos tributos, das multas de mora, fixas e variáveis e de resultante da atualização monetária, isoladamente.
+~~IV - o valor dos tributos, das multas de mora, fixas e variáveis e de resultante da atualização monetária, isoladamente.~~
 
-**Art. 187** Sendo amigável a cobrança, a guia será emitida pela Procuradoria Geral, dela constando os elementos referidos no artigo anterior, à exceção do contido no inciso II.
+~~**Art. 187** Sendo amigável a cobrança, a guia será emitida pela Procuradoria Geral, dela constando os elementos referidos no artigo anterior, à exceção do contido no inciso II.~~
 
-**Art. 188** Inscrito o crédito fiscal em dívida ativa, cessa a competência dos órgãos fazendários para agir ou decidir quanto a ele, transferindo-se tais atribuições à Procuradoria Geral, da mesma forma que, quando encaminhada a certidão para cobrança judicial, cessa a competência da Fazenda Municipal, ainda que representada pela Procuradoria, para agir ou decidir sobre a dívida, cumprindo-lhe, entretanto, prestar as informações solicitadas pela justiça.
+~~**Art. 188** Inscrito o crédito fiscal em dívida ativa, cessa a competência dos órgãos fazendários para agir ou decidir quanto a ele, transferindo-se tais atribuições à Procuradoria Geral, da mesma forma que, quando encaminhada a certidão para cobrança judicial, cessa a competência da Fazenda Municipal, ainda que representada pela Procuradoria, para agir ou decidir sobre a dívida, cumprindo-lhe, entretanto, prestar as informações solicitadas pela justiça.~~
 
-**Art. 189** A dívida, regularmente inscrita, goza da presunção de certeza e liquidez e tem o efeito de prova pré-constituída.
+~~**Art. 189** A dívida, regularmente inscrita, goza da presunção de certeza e liquidez e tem o efeito de prova pré-constituída.~~
 
 (Redação dada pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2016/LCPMF/LEICOM574_16.doc" \t "_blank" Lei Complementar nº 574/2016 – DOEM Edição nº 1744 de 20/07/2016 – arts. 182 à 189)
 
@@ -1858,11 +1858,11 @@ IV - coordenar as atividades relacionadas ao protesto de certidões de dívida a
 
 **§2º** Aos servidores efetivos, fica assegurado o pagamento de função gratificada, Padrão FG-1
 
-**Art. 190** É vedada a concessão de desconto, abatimento ou perdão de qualquer parcela da dívida ativa, ainda que se não tenha realizada a inscrição.
+~~**Art. 190** É vedada a concessão de desconto, abatimento ou perdão de qualquer parcela da dívida ativa, ainda que se não tenha realizada a inscrição.~~
 
-Parágrafo Único - Incorrerá em responsabilidade funcional, e na obrigação de responder pela integralização do pagamento, aquele que autorizar ou fazer a concessão proibida neste artigo, sem prejuízo do procedimento criminal cabível
+~~Parágrafo Único - Incorrerá em responsabilidade funcional, e na obrigação de responder pela integralização do pagamento, aquele que autorizar ou fazer a concessão proibida neste artigo, sem prejuízo do procedimento criminal cabível~~
 
-**Art. 190.** A Procuradoria-Geral do Município fica autorizada a não ajuizar, a desistir ou a requerer a extinção de execuções fiscais em curso, cujo crédito consolidado seja igual ou inferior a R$ 5.000,00 (cinco mil reais), sem prejuízo da manutenção da sua cobrança no âmbito administrativo, inclusive por meio do protesto extrajudicial de certidão de dívida ativa, respeitados em qualquer caso os princípios da irrenunciabilidade fiscal, da economicidade e da eficiência. (Redação dada pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2016/LCPMF/LEICOM574_16.doc" \t "_blank" Lei Complementar nº 574/2016 – DOEM Edição nº 1744 de 20/07/2016)
+~~**Art. 190.** A Procuradoria-Geral do Município fica autorizada a não ajuizar, a desistir ou a requerer a extinção de execuções fiscais em curso, cujo crédito consolidado seja igual ou inferior a R$ 5.000,00 (cinco mil reais), sem prejuízo da manutenção da sua cobrança no âmbito administrativo, inclusive por meio do protesto extrajudicial de certidão de dívida ativa, respeitados em qualquer caso os princípios da irrenunciabilidade fiscal, da economicidade e da eficiência.~~ (Redação dada pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2016/LCPMF/LEICOM574_16.doc" \t "_blank" Lei Complementar nº 574/2016 – DOEM Edição nº 1744 de 20/07/2016)
 
 **Art. 190.** A Procuradoria-Geral do Município fica autorizada a não ajuizar, a desistir ou a requerer a extinção de execuções fiscais em curso, cujo crédito consolidado seja igual ou inferior a R$ 2.000,00 (dois mil reais), sem prejuízo da manutenção da sua cobrança no âmbito administrativo, inclusive por meio do protesto extrajudicial de certidão de dívida ativa, respeitados em qualquer caso os princípios da irrenunciabilidade fiscal, da economicidade e da eficiência. (Redação dada pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2017/LCPMF/LEICOM610_17.doc" \t "_blank"Lei Complementar nº 610/2017 – DOEM Edição nº 1877 de 06/02/2017)
 
@@ -2216,41 +2216,41 @@ Seção II
 
 Das Isenções e da Suspensão da Obrigação Tributária
 
-**Art. 225** São isentos do imposto sobre a Propriedade Predial e Territorial Urbana:
+~~**Art. 225** São isentos do imposto sobre a Propriedade Predial e Territorial Urbana:~~
 
-I - o imóvel cedido gratuitamente para funcionamento de quaisquer serviços públicos municipais, relativamente às partes cedidas e enquanto ocupadas pelos citados serviços;
+~~I - o imóvel cedido gratuitamente para funcionamento de quaisquer serviços públicos municipais, relativamente às partes cedidas e enquanto ocupadas pelos citados serviços;~~
 
-II - a propriedade imóvel do Funcionário Público Municipal, ainda que inativo, bem como da(o) viúva(o) do(a) mesmo(a), desde que e enquanto por ele ou por ela utilizada como domicílio;  (NR18) (ADIN) (NR25)
+~~II - a propriedade imóvel do Funcionário Público Municipal, ainda que inativo, bem como da(o) viúva(o) do(a) mesmo(a), desde que e enquanto por ele ou por ela utilizada como domicílio;~~  (NR18) (ADIN) (NR25)
 
-III – O imóvel inifamiliar, único de propriedade ou posse a qualquer título do sujeito passivo da obrigação tributária, enquanto por ele ocupada como moradia, cuja área construída da unidade não ultrapasse a 70m2 (setenta metros quadrados) e o valor territorial, no exercício de 1997, não seja superior a R$ 5.912,00 (cinco mil novecentos e doze reais);  (NR7)
+~~III – O imóvel inifamiliar, único de propriedade ou posse a qualquer título do sujeito passivo da obrigação tributária, enquanto por ele ocupada como moradia, cuja área construída da unidade não ultrapasse a 70m2 (setenta metros quadrados) e o valor territorial, no exercício de 1997, não seja superior a R$ 5.912,00 (cinco mil novecentos e doze reais);~~  (NR7)
 
-IV – O imóvel único, de propriedade ou posse a qualquer título, de pescador ou lavrador sem outra fonte de renda, ou viúva destes, cuja única fonte de renda seja constituída pela pensão do ex-conjuge ou companheiro, com tal definido na Lei Civil, enquanto por ele, por ela e pelos benefíciários ocupado como moradia; (NR7)
+~~IV – O imóvel único, de propriedade ou posse a qualquer título, de pescador ou lavrador sem outra fonte de renda, ou viúva destes, cuja única fonte de renda seja constituída pela pensão do ex-conjuge ou companheiro, com tal definido na Lei Civil, enquanto por ele, por ela e pelos benefíciários ocupado como moradia;~~ (NR7)
 
-V - O imóvel de propriedade, alugado ou cedido em Comodato gratuito a Entidades Comunitárias, reconhecidas de Utilidade Pública pelo Município de Florianópolis, desde que ocupado pela Entidade ou sublocado, no caso de Comodato Gratuito. (NR1)
+~~V - O imóvel de propriedade, alugado ou cedido em Comodato gratuito a Entidades Comunitárias, reconhecidas de Utilidade Pública pelo Município de Florianópolis, desde que ocupado pela Entidade ou sublocado, no caso de Comodato Gratuito.~~ (NR1)
 
-VI – O imóvel único, de propriedade ou posse a qualquer título, de sujeito passivo aposentado ou pensionista, que comprove ter auferido rendimentos no mês de dezembro do ano anterior ao do lançamento, iguais ou inferiores a 03 (três) salários mínimos vigentes naquele mês;  (NR7)
+~~VI – O imóvel único, de propriedade ou posse a qualquer título, de sujeito passivo aposentado ou pensionista, que comprove ter auferido rendimentos no mês de dezembro do ano anterior ao do lançamento, iguais ou inferiores a 03 (três) salários mínimos vigentes naquele mês;~~  (NR7)
 
-VII - o imóvel que possua valor histórico, artístico e/ou cultural, tombado por ato da autoridade competente, observado o dispostos no § 1º deste artigo.
+~~VII - o imóvel que possua valor histórico, artístico e/ou cultural, tombado por ato da autoridade competente, observado o dispostos no § 1º deste artigo.~~
 
-VIII – O imóvel único de propriedade ou posse a qualquer título, de sujeito passivo com idade superior a 65 anos, que comprove ter auferido rendimentos no mês de dezembro do ano anterior ao lançamento, iguais ou inferiores a 05 (cinco) salários mínimos vigentes naquele mês; (NR7)
+~~VIII – O imóvel único de propriedade ou posse a qualquer título, de sujeito passivo com idade superior a 65 anos, que comprove ter auferido rendimentos no mês de dezembro do ano anterior ao lançamento, iguais ou inferiores a 05 (cinco) salários mínimos vigentes naquele mês;~~ (NR7)
 
-IX – O imóvel único residencial, construído através de projetos de habitação popular de iniciativa governamental, ocupada como moradia pelo proprietário ou possuidor a qualquer título, que comprove possuir rendimentos, no mês de dezembro do ano anterior ao lançamento, iguais ou inferiores a 3 (três) salários mínimos; (NR7)
+~~IX – O imóvel único residencial, construído através de projetos de habitação popular de iniciativa governamental, ocupada como moradia pelo proprietário ou possuidor a qualquer título, que comprove possuir rendimentos, no mês de dezembro do ano anterior ao lançamento, iguais ou inferiores a 3 (três) salários mínimos;~~ (NR7)
 
-X – O imóvel residencial atingido por catástrofe originária de condições climáticas adversas mediante laudo técnico de inspeção emitido pelo órgão competente do município; (NR7)
+~~X – O imóvel residencial atingido por catástrofe originária de condições climáticas adversas mediante laudo técnico de inspeção emitido pelo órgão competente do município;~~ (NR7)
 
-XI – O imóvel de propriedade ou posse a qualquer título, com uma ou mais edificações com área até 70 m2 (setenta metros quadrados) cada uma, recebido por herança, ainda que o beneficiário seja isento do IPTU por qualquer das hipóteses previstas no presente artigo, desde que seja ocupado exclusivamente para moradia do proprietário ou filhos. (NR7)
+~~XI – O imóvel de propriedade ou posse a qualquer título, com uma ou mais edificações com área até 70 m2 (setenta metros quadrados) cada uma, recebido por herança, ainda que o beneficiário seja isento do IPTU por qualquer das hipóteses previstas no presente artigo, desde que seja ocupado exclusivamente para moradia do proprietário ou filhos.~~ (NR7)
 
-XII - Os imóveis enquadrados como Áreas de Preservação com Uso Limitado (APL), bem como, às Áreas de Preservação Permanente (APP), desde que sejam gravadas e perpetuadas nos termos do artigo 6º da Lei Federal nº 4771/65, e fisicamente sinalizadas pelos proprietários. (NR10) SUSPENSO
+~~XII - Os imóveis enquadrados como Áreas de Preservação com Uso Limitado (APL), bem como, às Áreas de Preservação Permanente (APP), desde que sejam gravadas e perpetuadas nos termos do artigo 6º da Lei Federal nº 4771/65, e fisicamente sinalizadas pelos proprietários.~~ (NR10) SUSPENSO
 
-**§ 1º** - A isenção de que trata o inciso VII deste artigo será concedida em até 100 % (cem por cento) do valor do imposto, conforme definido em regulamento do Poder Executivo Municipal.
+~~**§ 1º** - A isenção de que trata o inciso VII deste artigo será concedida em até 100 % (cem por cento) do valor do imposto, conforme definido em regulamento do Poder Executivo Municipal.~~
 
-**§ 2º** - A isenção de que trata o inciso VIII deste artigo será concedida ao cônjuge, em caso de falecimento do titular, desde que este, por sua vez, tenha 65 (sessenta e cinco) anos de idade.
+~~**§ 2º** - A isenção de que trata o inciso VIII deste artigo será concedida ao cônjuge, em caso de falecimento do titular, desde que este, por sua vez, tenha 65 (sessenta e cinco) anos de idade.~~
 
-**§ 3o** – Considera-se imóvel único, para fins do disposto nos incisos III, IV, VI, VIII, IX e XI deste artigo, aquele constituído por um terreno construído, ainda que com mais de uma edificação, desde que todas as edificações sejam utilizadas para moradia de seus familiares ou estabelecimento comercial de filhos, hipótese em que a isenção recairá somente sobre a edificação que se enquadre nas condições e cujo morador comprove atender as exigências estabelecidas no respectivo dispositivo. (NR1) (NR7)
+~~**§ 3o** – Considera-se imóvel único, para fins do disposto nos incisos III, IV, VI, VIII, IX e XI deste artigo, aquele constituído por um terreno construído, ainda que com mais de uma edificação, desde que todas as edificações sejam utilizadas para moradia de seus familiares ou estabelecimento comercial de filhos, hipótese em que a isenção recairá somente sobre a edificação que se enquadre nas condições e cujo morador comprove atender as exigências estabelecidas no respectivo dispositivo.~~ (NR1) (NR7)
 
-**§ 4o** – A isenção prevista no inciso X deste artigo, vigorará pelo período de 90 a 365 dias, contados da ocorrência do fato e recairá sobre as parcelas do imposto cujos vencimentos ocorram dentro desse período, que será determinado e graduado pelo órgão competente do Município responsável pela inspeção, com base no prazo estimado para a recuperação dos danos causados ao imóvel. (NR1) (NR7)
+**§ 4o** – A ~~isenção prevista no inciso X deste artigo, vigorará pelo período de 90 a 365 dias, contados da ocorrência do fato e recairá sobre as parcelas do imposto cujos vencimentos ocorram dentro desse período, que será determinado e graduado pelo órgão competente do Município responsável pela inspeção, com base no prazo estimado para a recuperação dos danos causados ao imóvel.~~ (NR1) (NR7)
 
-**§5º** - A isenção de que trata o inciso XII deste artigo será concedida em até 50% (cinqüenta por cento) do valor do imposto para Áreas de Preservação com Uso Limitado (APL), e em até 100% (cem por cento) do valor do imposto para Áreas de Preservação Permanente (APP), conforme definido em regulamento do Poder Executivo Municipal. (NR10) SUSPENSO
+~~**§5º** - A isenção de que trata o inciso XII deste artigo será concedida em até 50% (cinqüenta por cento) do valor do imposto para Áreas de Preservação com Uso Limitado (APL), e em até 100% (cem por cento) do valor do imposto para Áreas de Preservação Permanente (APP), conforme definido em regulamento do Poder Executivo Municipal.~~ (NR10) SUSPENSO
 
 (Redação dada pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2013/LCPMF/LEICOM480_13.doc" \t "_blank"Lei Complemntar nº 480/2013 – DOEM Edição nº 1122 de 26/12/2013)
 
@@ -2280,7 +2280,7 @@ XI - o imóvel único residencial, quando o proprietário ou familiar, parente d
 
 XII - o imóvel único residencial, quando o proprietário ou familiar, parente de primeiro grau nos termos da lei civil, nele residente, for portador de paralisia irreversível e incapacitante e possuir renda familiar não superior a cinco salários mínimos; e (Regulamentado pelo HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2014/DPMF/DEC12608_14.doc" \t "_blank"Decreto nº 12608/2014 – DOEM Edição nº 1145 de 30/01/2014)
 
-XIII - o imóvel único residencial, quando o proprietário ou familiar, parente de primeiro grau nos termos da lei civil, nele residente, estiver acometido da Síndrome da Imunodeficiência Adquirida (AIDS) e possuir renda familiar não superior a cinco salários mínimos;
+~~XIII - o imóvel único residencial, quando o proprietário ou familiar, parente de primeiro grau nos termos da lei civil, nele residente, estiver acometido da Síndrome da Imunodeficiência Adquirida (AIDS) e possuir renda familiar não superior a cinco salários mínimos;~~
 
 XIII – o imóvel pertencente aos portadores de doenças graves incapacitantes e aos doentes em estágio terminal irreversível desde que destinado, exclusivamente, ao uso residencial. (Redação incluída pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2014/LCPMF/LEICOM491_14.DOC" \t "_blank"Lei Complementar nº 491/2014 – DOEM Edição nº 1183 de 27/03/2014) (Regulamentado pelo HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2014/DPMF/DEC12608_14.doc" \t "_blank"Decreto nº 12608/2014 – DOEM Edição nº 1145 de 30/01/2014)
 
@@ -2502,13 +2502,13 @@ II - que não possua passeio em toda a extensão da testada localizada em rua pa
 
 **§ 2º** - Não se aplica o disposto  nos incisos I e II deste artigo, quando não exigida a benfeitoria pelo Código de Posturas do Município.
 
-**Art. 230** Os imóveis residenciais, localizados em zona balneária, de propriedade, domínio ou posse da mesma pessoa física  ou jurídica, terão as alíquotas do imposto, predial e territorial, determinada na forma do art. 228 desta Consolidação, acrescidas de dois pontos percentuais por imóvel que exceder ao primeiro, obedecida a ordem ascendente de inscrição no Cadastro Imobiliário.
+~~**Art. 230** Os imóveis residenciais, localizados em zona balneária, de propriedade, domínio ou posse da mesma pessoa física  ou jurídica, terão as alíquotas do imposto, predial e territorial, determinada na forma do art. 228 desta Consolidação, acrescidas de dois pontos percentuais por imóvel que exceder ao primeiro, obedecida a ordem ascendente de inscrição no Cadastro Imobiliário.~~
 
-**§ 1º** - A zona balneária de que trata o “caput” deste artigo, será delimitada por Decreto do Executivo Municipal.
+~~**§ 1º** - A zona balneária de que trata o “caput” deste artigo, será delimitada por Decreto do Executivo Municipal.~~
 
-**§ 2º** - Não se aplicarão as disposições deste artigo aos imóveis registrados no Cadastro de Prestadores de Serviços da Prefeitura Municipal de Florianópolis, na categoria de  “pousada”, considerada similar de hotel.
+~~**§ 2º** - Não se aplicarão as disposições deste artigo aos imóveis registrados no Cadastro de Prestadores de Serviços da Prefeitura Municipal de Florianópolis, na categoria de  “pousada”, considerada similar de hotel.~~
 
-**§ 3º** - Os imóveis destinados aos meios de hospedagem (hotéis, hotéis residência, hotéis lazer, pousadas e congêneres) para os fins deste artigo, serão enquadrados no inciso II, letra “b”, do art. 235. (REVOGADO - HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2013/LCPMF/LEICOM480_13.doc" \t "_blank"Lei Complementar nº 480/2013 – DOEM Edição nº 1122 de 26/12/2013)
+~~**§ 3º** - Os imóveis destinados aos meios de hospedagem (hotéis, hotéis residência, hotéis lazer, pousadas e congêneres) para os fins deste artigo, serão enquadrados no inciso II, letra “b”, do art. 235.~~ (REVOGADO - HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2013/LCPMF/LEICOM480_13.doc" \t "_blank"Lei Complementar nº 480/2013 – DOEM Edição nº 1122 de 26/12/2013)
 
 Seção IV
 
@@ -3354,7 +3354,7 @@ d) Construção de mais de vinte anos até cinqüenta anos	40%
 
 e) Construção de mais de cinqüenta anos	50%
 
-**Art. 237** A base imponível da propriedade territorial em que estiver sendo executada construção ou reconstrução, legalmente autorizada, permanecerá inalterada a partir do ano seguinte àquele em que for feita a comunicação do início da obra, até o término do exercício em que ocorrer a sua conclusão, desde que tenha duração normal e seja executada ininterruptamente. (REVOGADO - HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2013/LCPMF/LEICOM480_13.doc" \t "_blank"Lei Complementar nº 480/2013 – DOEM Edição nº 1122 de 26/12/2013)
+~~**Art. 237** A base imponível da propriedade territorial em que estiver sendo executada construção ou reconstrução, legalmente autorizada, permanecerá inalterada a partir do ano seguinte àquele em que for feita a comunicação do início da obra, até o término do exercício em que ocorrer a sua conclusão, desde que tenha duração normal e seja executada ininterruptamente.~~ (REVOGADO - HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2013/LCPMF/LEICOM480_13.doc" \t "_blank"Lei Complementar nº 480/2013 – DOEM Edição nº 1122 de 26/12/2013)
 
 **Art. 238** Todo imóvel, habitado ou em condições de o ser, poderá ser lançado, independentemente da concessão do habite-se.
 
@@ -3364,29 +3364,29 @@ Seção V
 
 Lançamento
 
-**Art. 240** O lançamento do Imposto será feito de ofício, anualmente, até o último dia de janeiro de cada exercício, com base na situação factícia e jurídica existente ao se encerrar o exercício anterior, notificando-se os contribuintes mediante aviso colocado à sua disposição na Secretaria de Finanças ou por editais afixados na Prefeitura Municipal e publicados uma vez, pelo menos, na Imprensa diária local, ou pela entrega no seu domicílio fiscal.
+~~**Art. 240** O lançamento do Imposto será feito de ofício, anualmente, até o último dia de janeiro de cada exercício, com base na situação factícia e jurídica existente ao se encerrar o exercício anterior, notificando-se os contribuintes mediante aviso colocado à sua disposição na Secretaria de Finanças ou por editais afixados na Prefeitura Municipal e publicados uma vez, pelo menos, na Imprensa diária local, ou pela entrega no seu domicílio fiscal.~~
 
-Parágrafo Único - Para os imóveis concluídos em meio de exercício, será o imposto lançado proporcionalmente ao número de meses restantes.
+~~Parágrafo Único - Para os imóveis concluídos em meio de exercício, será o imposto lançado proporcionalmente ao número de meses restantes.~~
 
 (Redação dada pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2010/LCPMF/LEICOM397_10.DOC" \t "_blank"Lei Complementar nº 397/2010 – DOM Edição nº 354 de 10/11/2010)
 
-**Art. 240.** O lançamento do imposto será feito de ofício, anualmente, até o último dia do mês de novembro do exercício imediatamente anterior ao que se referir, com base na situação jurídica do fato gerador e base imponível deste mês, notificando-se o contribuinte mediante edital que deve ser fixado no mural da sede da Prefeitura Municipal e publicado, uma vez, no órgão oficial do Município.
+~~**Art. 240.** O lançamento do imposto será feito de ofício, anualmente, até o último dia do mês de novembro do exercício imediatamente anterior ao que se referir, com base na situação jurídica do fato gerador e base imponível deste mês, notificando-se o contribuinte mediante edital que deve ser fixado no mural da sede da Prefeitura Municipal e publicado, uma vez, no órgão oficial do Município.~~
 
-**§ 1º** Para os imóveis concluídos em meio de exercício, será o imposto lançado proporcionalmente ao número de meses restantes.
+~~**§ 1º** Para os imóveis concluídos em meio de exercício, será o imposto lançado proporcionalmente ao número de meses restantes.~~
 
-**§ 2°** A notificação de que trata o caput deste artigo poderá se dar, também, pela entrega do carnê com os dados do lançamento no domicílio fiscal do contribuinte.
+~~**§ 2°** A notificação de que trata o caput deste artigo poderá se dar, também, pela entrega do carnê com os dados do lançamento no domicílio fiscal do contribuinte.~~
 
 (Redação dada pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2012/LCPMF/LEICOM454_12.DOC" \t "_blank"Lei Complementar nº 454/2011 – DOEM Edição nº 875 de 27/12/2012)
 
-**Art. 240** O lançamento do imposto será feito de ofício, anualmente, até o último dia do mês de janeiro de cada exercício, com base na situação jurídica do fato gerador ao se encerrar o exercício anterior, notificando-se os contribuintes mediante edital afixado no mural da sede da Prefeitura Municipal e publicado, uma vez, no Diário Oficial Eletrônico do Município, ou pela entrega no domicílio fiscal do contribuinte.
+~~**Art. 240** O lançamento do imposto será feito de ofício, anualmente, até o último dia do mês de janeiro de cada exercício, com base na situação jurídica do fato gerador ao se encerrar o exercício anterior, notificando-se os contribuintes mediante edital afixado no mural da sede da Prefeitura Municipal e publicado, uma vez, no Diário Oficial Eletrônico do Município, ou pela entrega no domicílio fiscal do contribuinte.~~
 
-**Parágrafo único.** Para os imóveis concluídos em meio de exercício, será lançado o imposto proporcionalmente ao número de meses restantes.
+~~**Parágrafo único.** Para os imóveis concluídos em meio de exercício, será lançado o imposto proporcionalmente ao número de meses restantes.~~
 
 (Redação dada pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2013/LCPMF/LEICOM480_13.DOC" \t "_blank"Lei Complementar nº 480/2013 – DOEM Edição nº 1122 de 26/12/2013)
 
-**Art. 240.** O lançamento do Imposto será feito de ofício, anualmente, até o último dia do mês de janeiro de cada exercício, com base na situação factícia e jurídica existente ao se encerrar o exercício anterior, notificando-se os contribuintes mediante aviso colocado à sua disposição na Secretaria Municipal da Fazenda ou por editais afixados no mural da Prefeitura Municipal de Florianópolis e publicados uma vez, pelo menos, na imprensa diária local, no Diário Oficial Eletrônico do Município (DOEM) ou ainda, pela entrega do carnê ou aviso de lançamento no seu domicílio fiscal.
+~~**Art. 240.** O lançamento do Imposto será feito de ofício, anualmente, até o último dia do mês de janeiro de cada exercício, com base na situação factícia e jurídica existente ao se encerrar o exercício anterior, notificando-se os contribuintes mediante aviso colocado à sua disposição na Secretaria Municipal da Fazenda ou por editais afixados no mural da Prefeitura Municipal de Florianópolis e publicados uma vez, pelo menos, na imprensa diária local, no Diário Oficial Eletrônico do Município (DOEM) ou ainda, pela entrega do carnê ou aviso de lançamento no seu domicílio fiscal.~~
 
-Parágrafo único: O imposto será lançado proporcionalmente ao número de meses restantes para os imóveis concluídos durante o exercício.
+~~Parágrafo único: O imposto será lançado proporcionalmente ao número de meses restantes para os imóveis concluídos durante o exercício.~~
 
 (Redação dada pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2016/LCPMF/LEICOM574_16.doc" \t "_blank" Lei Complementar nº 574/2016 – DOEM Edição nº 1744 de 20/07/2016)
 
@@ -3420,73 +3420,73 @@ Pagamento
 
 (REVOGADO pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2016/LCPMF/LEICOM574_16.doc" \t "_blank" Lei Complementar nº 574/2016 – DOEM Edição nº 1744 de 20/07/2016)
 
-**Art. 243** O Imposto sobre a Propriedade Predial e Territorial Urbana deverá ser pago até o sexto (6º) dia útil do mês de março do ano a que se referir. (NR27)
+~~**Art. 243** O Imposto sobre a Propriedade Predial e Territorial Urbana deverá ser pago até o sexto (6º) dia útil do mês de março do ano a que se referir.~~ (NR27)
 
-**Parágrafo único.** Por opção do contribuinte, independentemente de prévio despacho, o imposto poderá ser pago em 12 (doze) prestações, mensais e consecutivas, vencíveis, a primeira, na data prevista no caput deste artigo, e, as subseqüentes até o sexto (6º) dia útil de cada mês subseqüente. (NR27)
+~~**Parágrafo único.** Por opção do contribuinte, independentemente de prévio despacho, o imposto poderá ser pago em 12 (doze) prestações, mensais e consecutivas, vencíveis, a primeira, na data prevista no caput deste artigo, e, as subseqüentes até o sexto (6º) dia útil de cada mês subseqüente.~~ (NR27)
 
-**Art. 244** São concedidos os seguintes descontos para o pagamento do imposto: (NR19)
+~~**Art. 244** São concedidos os seguintes descontos para o pagamento do imposto:~~ (NR19)
 
-I  – 20% (vinte por cento) para o pagamento em cota única, até a data do seu respectivo vencimento;
+~~I  – 20% (vinte por cento) para o pagamento em cota única, até a data do seu respectivo vencimento;~~
 
-II – 10% (dez por cento) para o pagamento parcelado, desde que realizado no prazo fixado na legislação tributária.
+~~II – 10% (dez por cento) para o pagamento parcelado, desde que realizado no prazo fixado na legislação tributária.~~
 
 (HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2010/LCPMF/LEICOM397_10.DOC" \t "_blank"Lei Complementar nº 397/2010 – DOM Edição nº 354 de 10/11/2010)
 
-**Art. 244.** O Chefe do Poder Executivo concederá os seguintes descontos no pagamento do Imposto sobre a Propriedade Predial e Territorial Urbana (IPTU) e taxas que são lançadas e cobradas juntamente com este imposto, quando efetuados até a data do respectivo vencimento:
+~~**Art. 244.** O Chefe do Poder Executivo concederá os seguintes descontos no pagamento do Imposto sobre a Propriedade Predial e Territorial Urbana (IPTU) e taxas que são lançadas e cobradas juntamente com este imposto, quando efetuados até a data do respectivo vencimento:~~
 
-I – dez por cento para o pagamento em cota única; e
+~~I – dez por cento para o pagamento em cota única; e~~
 
-I – vinte por cento para o pagamento em cota única até o sexto dia útil do mês de março do ano a que se referir; e (HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2012/LCPMF/LEICOM454_12.DOC" \t "_blank"Lei Complementar nº 454/2011 – DOEM Edição nº 875 de 27/12/2012)
+~~I – vinte por cento para o pagamento em cota única até o sexto dia útil do mês de março do ano a que se referir; e~~ (HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2012/LCPMF/LEICOM454_12.DOC" \t "_blank"Lei Complementar nº 454/2011 – DOEM Edição nº 875 de 27/12/2012)
 
-II – cinco por cento para o pagamento parcelado.
+~~II – cinco por cento para o pagamento parcelado.~~
 
-**§ 1°** O contribuinte que efetuar o pagamento dos tributos previstos no caput deste artigo em cota única até o primeiro dia útil do mês de janeiro do exercício que corresponder o lançamento poderá ter um desconto de vinte por cento. REVOGADO (HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2012/LCPMF/LEICOM454_12.DOC" \t "_blank"Lei Complementar nº 454/2011 – DOEM Edição nº 875 de 27/12/2012)
+~~**§ 1°** O contribuinte que efetuar o pagamento dos tributos previstos no caput deste artigo em cota única até o primeiro dia útil do mês de janeiro do exercício que corresponder o lançamento poderá ter um desconto de vinte por cento.~~ REVOGADO (HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2012/LCPMF/LEICOM454_12.DOC" \t "_blank"Lei Complementar nº 454/2011 – DOEM Edição nº 875 de 27/12/2012)
 
-**§ 2°** A Secretaria Municipal da Receita disponibilizará ao contribuinte através da Empresa Brasileira de Correios e Telégrafos o carnê do IPTU a todos os munícipes para que possam fazer o pagamento integral conforme estabelecido nesta Lei Complementar.
+~~**§ 2°** A Secretaria Municipal da Receita disponibilizará ao contribuinte através da Empresa Brasileira de Correios e Telégrafos o carnê do IPTU a todos os munícipes para que possam fazer o pagamento integral conforme estabelecido nesta Lei Complementar.~~
 
-I – dez por cento para o pagamento, em cota única, até o sexto dia útil do mês de março do ano;
+~~I – dez por cento para o pagamento, em cota única, até o sexto dia útil do mês de março do ano;~~
 
-II – quatorze por cento para pagamento, em cota única, até o sexto dia útil do mês de março do ano, para os contribuintes que não possuam débitos em aberto relativos ao exercício anterior ao do lançamento;
+~~II – quatorze por cento para pagamento, em cota única, até o sexto dia útil do mês de março do ano, para os contribuintes que não possuam débitos em aberto relativos ao exercício anterior ao do lançamento;~~
 
-III – dezessete por cento para pagamento, em cota única, até o sexto dia útil do mês de março do ano, para os contribuintes que não possuam débitos em aberto relativos aos dois exercícios anteriores ao do lançamento;
+~~III – dezessete por cento para pagamento, em cota única, até o sexto dia útil do mês de março do ano, para os contribuintes que não possuam débitos em aberto relativos aos dois exercícios anteriores ao do lançamento;~~
 
-IV – vinte por cento para pagamento, em cota única, até o sexto dia útil do mês de março do ano, para os contribuintes que não possuam débitos em aberto relativos aos três exercícios anteriores ao do lançamento; e
+~~IV – vinte por cento para pagamento, em cota única, até o sexto dia útil do mês de março do ano, para os contribuintes que não possuam débitos em aberto relativos aos três exercícios anteriores ao do lançamento; e~~
 
-V – cinco por cento para pagamento parcelado.
+~~V – cinco por cento para pagamento parcelado.~~
 
-**§ 1º** O disposto neste artigo não se aplica a qualquer modalidade de parcelamento para o imóvel do IPTU e taxas adjetas.
+~~**§ 1º** O disposto neste artigo não se aplica a qualquer modalidade de parcelamento para o imóvel do IPTU e taxas adjetas.~~
 
-**§ 2º** Os descontos previstos nos incisos de I ao IV não são cumulativos em qualquer hipótese.
+~~**§ 2º** Os descontos previstos nos incisos de I ao IV não são cumulativos em qualquer hipótese.~~
 
-**§ 3º** Os descontos previstos neste artigo são destinados aos contribuintes adimplentes com seus tributos na data do vencimento original. (Redação dada pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2013/LCPMF/LEICOM475_13.doc" \t "_blank"Lei Complementar nº 475/2013 – DOEM Edição nº 1062 de 26/09/2013 – Lei REVOGADA pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2013/LCPMF/LEICOM480_13.doc" \t "_blank"Lei Complementar nº 480/2013 – DOEM Edição nº 1122 de 26/12/2013)
+~~**§ 3º** Os descontos previstos neste artigo são destinados aos contribuintes adimplentes com seus tributos na data do vencimento original.~~ (Redação dada pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2013/LCPMF/LEICOM475_13.doc" \t "_blank"Lei Complementar nº 475/2013 – DOEM Edição nº 1062 de 26/09/2013 – Lei REVOGADA pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2013/LCPMF/LEICOM480_13.doc" \t "_blank"Lei Complementar nº 480/2013 – DOEM Edição nº 1122 de 26/12/2013)
 
-**Art. 244.** O Chefe do Poder Executivo concederá os seguintes descontos no pagamento do Imposto sobre a Propriedade Predial e Territorial Urbana (IPTU) e taxas lançadas e cobradas juntamente com este imposto, desde que efetuado até a data do respectivo vencimento contido no carnê: (Redação dada pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2013/LCPMF/LEICOM480_13.doc" \t "_blank"Lei Complementar nº 480/2013 – DOEM Edição nº 1122 de 26/12/2013) (Regulamentado pelo HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2014/DPMF/DEC12608_14.doc" \t "_blank"Decreto nº 12608/2014 – DOEM Edição nº 1145 de 30/01/2014)
+~~**Art. 244.** O Chefe do Poder Executivo concederá os seguintes descontos no pagamento do Imposto sobre a Propriedade Predial e Territorial Urbana (IPTU) e taxas lançadas e cobradas juntamente com este imposto, desde que efetuado até a data do respectivo vencimento contido no carnê:~~ (Redação dada pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2013/LCPMF/LEICOM480_13.doc" \t "_blank"Lei Complementar nº 480/2013 – DOEM Edição nº 1122 de 26/12/2013) (Regulamentado pelo HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2014/DPMF/DEC12608_14.doc" \t "_blank"Decreto nº 12608/2014 – DOEM Edição nº 1145 de 30/01/2014)
 
-I – vinte por cento para o pagamento em cota única; e
+~~I – vinte por cento para o pagamento em cota única; e~~
 
-II – cinco por cento para o pagamento parcelado.
+~~II – cinco por cento para o pagamento parcelado.~~
 
-**§ 1º** - Fica o Poder Executivo Municipal autorizado a conceder um desconto adicional de até cinco por cento ao imóvel que se enquadrar na categoria de uso sustentável, nos termos da regulamentação própria do órgão responsável pelo desenvolvimento urbano do Município. (Redação dada pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2013/LCPMF/LEICOM480_13.doc" \t "_blank"Lei Complementar nº 480/2013 – DOEM Edição nº 1122 de 26/12/2013)
+~~**§ 1º** - Fica o Poder Executivo Municipal autorizado a conceder um desconto adicional de até cinco por cento ao imóvel que se enquadrar na categoria de uso sustentável, nos termos da regulamentação própria do órgão responsável pelo desenvolvimento urbano do Município.~~ (Redação dada pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2013/LCPMF/LEICOM480_13.doc" \t "_blank"Lei Complementar nº 480/2013 – DOEM Edição nº 1122 de 26/12/2013)
 
-**§ 2º** - Para efeitos de aplicação do parágrafo anterior, considera-se Uso Urbano Sustentável o imóvel que atenda a um ou mais dos seguintes itens: (Redação dada pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2013/LCPMF/LEICOM480_13.doc" \t "_blank"Lei Complementar nº 480/2013 – DOEM Edição nº 1122 de 26/12/2013)
+~~**§ 2º** - Para efeitos de aplicação do parágrafo anterior, considera-se Uso Urbano Sustentável o imóvel que atenda a um ou mais dos seguintes itens:~~ (Redação dada pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2013/LCPMF/LEICOM480_13.doc" \t "_blank"Lei Complementar nº 480/2013 – DOEM Edição nº 1122 de 26/12/2013)
 
-I - aos critérios de acessibilidade do passeio público;
+~~I - aos critérios de acessibilidade do passeio público;~~
 
-II - não possua vagas para estacionamento de automóveis na área de afastamento frontal obrigatória;
+~~II - não possua vagas para estacionamento de automóveis na área de afastamento frontal obrigatória;~~
 
-III - possua bicicletário, nos termos da lei, disposto em frente à entrada principal da edificação quando destinada ao uso comercial ou de prestação de serviço;
+~~III - possua bicicletário, nos termos da lei, disposto em frente à entrada principal da edificação quando destinada ao uso comercial ou de prestação de serviço;~~
 
-IV - aos critérios de acessibilidade das edificações de uso coletivo;
+~~IV - aos critérios de acessibilidade das edificações de uso coletivo;~~
 
-V - as edificações existentes acomodem usos adequados ao zoneamento do local;
+~~V - as edificações existentes acomodem usos adequados ao zoneamento do local;~~
 
-VI - adote sistemas adequado de insonorização, em se tratando de edificação que acomode atividade produtora de ruído ou som eletrônico; e
+~~VI - adote sistemas adequado de insonorização, em se tratando de edificação que acomode atividade produtora de ruído ou som eletrônico; e~~
 
-VII - adote sistema de aproveitamento de água de chuva, de reuso de água e medidores individuais de consumo.
+~~VII - adote sistema de aproveitamento de água de chuva, de reuso de água e medidores individuais de consumo.~~
 
-**§ 3º** O enquadramento do imóvel deverá ser comprovado anualmente. (Redação dada pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2013/LCPMF/LEICOM480_13.doc" \t "_blank"Lei Complementar nº 480/2013 – DOEM Edição nº 1122 de 26/12/2013)
+~~**§ 3º** O enquadramento do imóvel deverá ser comprovado anualmente.~~ (Redação dada pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2013/LCPMF/LEICOM480_13.doc" \t "_blank"Lei Complementar nº 480/2013 – DOEM Edição nº 1122 de 26/12/2013)
 
-**§ 4º** O Poder Executivo expedirá regulamentação para enquadramento das edificações assim como do percentual de desconto relativo a cada um dos itens listados no § 2º observando o limite máximo estabelecido no § 1º. (Redação dada pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2013/LCPMF/LEICOM480_13.doc" \t "_blank"Lei Complementar nº 480/2013 – DOEM Edição nº 1122 de 26/12/2013)
+~~**§ 4º** O Poder Executivo expedirá regulamentação para enquadramento das edificações assim como do percentual de desconto relativo a cada um dos itens listados no § 2º observando o limite máximo estabelecido no § 1º.~~ (Redação dada pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2013/LCPMF/LEICOM480_13.doc" \t "_blank"Lei Complementar nº 480/2013 – DOEM Edição nº 1122 de 26/12/2013)
 
 (Redação dada pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2016/LCPMF/LEICOM574_16.doc" \t "_blank" Lei Complementar nº 574/2016 – DOEM Edição nº 1744 de 20/07/2016)
 
@@ -3576,11 +3576,11 @@ Análise e desenvolvimento de sistemas.
 
 Programação.
 
-03.Processamento de dados e congêneres.
+03.~~Processamento de dados e congêneres.~~
 
 Processamento, armazenamento ou hospedagem de dados, textos, imagens, vídeos, páginas eletrônicas, aplicativos e sistemas de informação, entre outros formatos, e congêneres. (Redação dada pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2017/LCPMF/LEICOM622_17.doc" \t "_blank" Lei Complementar nº 622/2017 – DOEM Edição nº 2037 de 29/09/2017)
 
-04.Elaboração de programas de computadores, inclusive de jogos eletrônicos.
+04.~~Elaboração de programas de computadores, inclusive de jogos eletrônicos.~~
 
 Elaboração de programas de computadores, inclusive de jogos eletrônicos, independentemente da arquitetura construtiva da máquina em que o programa será executado, incluindo tablets, smartphones e congêneres. (Redação dada pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2017/LCPMF/LEICOM622_17.doc" \t "_blank" Lei Complementar nº 622/2017 – DOEM Edição nº 2037 de 29/09/2017)
 
@@ -3848,7 +3848,7 @@ Controle e tratamento de efluentes de qualquer natureza e de agentes físicos, q
 
 Dedetização, desinfecção, desinsetização, imunização, higienização, desratização, pulverização e congêneres.
 
-16.Florestamento, reflorestamento, semeadura, adubação e congêneres.
+16.~~Florestamento, reflorestamento, semeadura, adubação e congêneres.~~
 
 Florestamento, reflorestamento, semeadura, adubação, reparação de solo, plantio, silagem, colheita, corte e descascamento de árvores, silvicultura, exploração florestal e dos serviços congêneres indissociáveis da formação, manutenção e colheita de florestas, para quaisquer fins e por quaisquer meios. (Redação dada pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2017/LCPMF/LEICOM622_17.doc" \t "_blank" Lei Complementar nº 622/2017 – DOEM Edição nº 2037 de 29/09/2017)
 
@@ -3956,7 +3956,7 @@ Serviços de guarda, estacionamento, armazenamento, vigilância e congêneres.
 
 Guarda e estacionamento de veículos terrestres automotores, de aeronaves e de embarcações.
 
-02.Vigilância, segurança ou monitoramento de bens e pessoas.
+02.~~Vigilância, segurança ou monitoramento de bens e pessoas.~~
 
 Vigilância, segurança ou monitoramento de bens, pessoas e semoventes. (Redação dada pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2017/LCPMF/LEICOM622_17.doc" \t "_blank" Lei Complementar nº 622/2017 – DOEM Edição nº 2037 de 29/09/2017)
 
@@ -4060,7 +4060,7 @@ Fotografia e cinematografia, inclusive revelação, ampliação, cópia, reprodu
 
 Reprografia, microfilmagem e digitalização.
 
-05.Composição gráfica, fotocomposição, clicheria, zincografia, litografia, fotolitografia.
+05.~~Composição gráfica, fotocomposição, clicheria, zincografia, litografia, fotolitografia.~~
 
 Composição gráfica, inclusive confecção de impressos gráficos, fotocomposição, clicheria, zincografia, litografia e fotolitografia, exceto se destinados a posterior operação de comercialização ou industrialização, ainda que incorporados, de qualquer forma, a outra mercadoria que deva ser objeto de posterior circulação, tais como bulas, rótulos, etiquetas, caixas, cartuchos, embalagens e manuais técnicos e de instrução, quando ficarão sujeitos ao ICMS. (Redação dada pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2017/LCPMF/LEICOM622_17.doc" \t "_blank" Lei Complementar nº 622/2017 – DOEM Edição nº 2037 de 29/09/2017)
 
@@ -4084,7 +4084,7 @@ Recondicionamento de motores (exceto peças e partes empregadas, que ficam sujei
 
 Recauchutagem ou regeneração de pneus.
 
-05.Restauração, recondicionamento, acondicionamento, pintura, beneficiamento, lavagem, secagem, tingimento, galvanoplastia, anodização, corte, recorte, polimento, plastificação e congêneres, de objetos quaisquer.
+05.~~Restauração, recondicionamento, acondicionamento, pintura, beneficiamento, lavagem, secagem, tingimento, galvanoplastia, anodização, corte, recorte, polimento, plastificação e congêneres, de objetos quaisquer.~~
 
 Restauração, recondicionamento, acondicionamento, pintura, beneficiamento, lavagem, secagem, tingimento, galvanoplastia, anodização, corte, recorte, plastificação, costura, acabamento, polimento e congêneres de objetos quaisquer. (Redação dada pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2017/LCPMF/LEICOM622_17.doc" \t "_blank" Lei Complementar nº 622/2017 – DOEM Edição nº 2037 de 29/09/2017)
 
@@ -4202,7 +4202,7 @@ Serviços relacionados a crédito imobiliário, avaliação e vistoria de imóve
 
 Serviços de transporte de natureza municipal.
 
-01.Serviços de transporte de natureza municipal.
+01.~~Serviços de transporte de natureza municipal.~~
 
 Serviços de transporte coletivo municipal rodoviário, metroviário, ferroviário e aquaviário de passageiros. (Redação dada pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2017/LCPMF/LEICOM622_17.doc" \t "_blank" Lei Complementar nº 622/2017 – DOEM Edição nº 2037 de 29/09/2017)
 
@@ -4344,7 +4344,7 @@ Serviços de terminais rodoviários, ferroviários, metroviários, movimentaçã
 
 Serviços de registros públicos, cartorários e notariais.
 
-01.Serviços de registros públicos, cartorários e notariais.
+01.~~Serviços de registros públicos, cartorários e notariais.~~
 
 Serviços de registros públicos; (Redação dada pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2013/LCPMF/LEICOM462_13.doc" \t "_blank"Lei Complementar nº 462/2013 – DOEM Edição nº 980 de 04/06/2013)
 
@@ -4382,7 +4382,7 @@ Serviços funerários.
 
 Funerais, inclusive fornecimento de caixão, urna ou esquifes; aluguel de capela; transporte do corpo cadavérico; fornecimento de flores, coroas e outros paramentos; desembaraço de certidão de óbito; fornecimento de véu, essa e outros adornos; embalsamento, embelezamento, conservação ou restauração de cadáveres.
 
-02.Cremação de corpos e partes de corpos cadavéricos.
+02.~~Cremação de corpos e partes de corpos cadavéricos.~~
 
 Translado intramunicipal e cremação de corpos e partes de corpos cadavéricos. (Redação dada pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2017/LCPMF/LEICOM622_17.doc" \t "_blank" Lei Complementar nº 622/2017 – DOEM Edição nº 2037 de 29/09/2017)
 
@@ -4574,7 +4574,7 @@ da execução da decoração e jardinagem, do corte e poda de árvores, no caso 
 
 do controle e tratamento do efluente de qualquer natureza e de agentes físicos, químicos e biológicos, no caso dos serviços descritos no subitem 7.12 da lista de serviços;
 
-do florestamento, reflorestamento, semeadura, adubação e congêneres, no caso dos serviços descritos no subitem 7.16 da lista de serviços;
+~~do florestamento, reflorestamento, semeadura, adubação e congêneres, no caso dos serviços descritos no subitem 7.16 da lista de serviços;~~
 
 X 	do florestamento, reflorestamento, semeadura, adubação, reparação de solo, plantio, silagem, colheita, corte e descascamento de árvores, silvicultura, exploração florestal e dos serviços congêneres indissociáveis da formação, manutenção e colheita de florestas, para quaisquer fins e por quaisquer meios; (Redação dada pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2017/LCPMF/LEICOM622_17.doc" \t "_blank" Lei Complementar nº 622/2017 – DOEM Edição nº 2037 de 29/09/2017)
 
@@ -4584,7 +4584,7 @@ da limpeza e dragagem, no caso dos serviços descritos no subitem 7.18 da lista 
 
 onde o bem estiver guardado ou estacionado, no caso dos serviços descritos no subitem 11.01 da lista de serviços;
 
-dos bens ou do domicílio das pessoas vigiados, segurados ou monitorados, no caso dos serviços descritos no subitem 11.02 da lista de serviços;
+~~dos bens ou do domicílio das pessoas vigiados, segurados ou monitorados, no caso dos serviços descritos no subitem 11.02 da lista de serviços;~~
 
 XIV dos bens, dos semoventes ou do domicílio das pessoas vigiados, segurados ou monitorados, no caso dos serviços descritos no subitem 11.02 da lista de serviços; (Redação dada pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2017/LCPMF/LEICOM622_17.doc" \t "_blank" Lei Complementar nº 622/2017 – DOEM Edição nº 2037 de 29/09/2017)
 
@@ -4592,7 +4592,7 @@ do armazenamento, depósito, carga, descarga, arrumação e guarda do bem, no ca
 
 da execução dos serviços de diversão, lazer, entretenimento e congêneres, no caso dos serviços descritos nos subitens do item 12, exceto o 12.13, da lista de serviços;
 
-do Município onde está sendo executado o transporte, no caso dos serviços descritos pelo subitem 16.01 da lista de serviços;
+~~do Município onde está sendo executado o transporte, no caso dos serviços descritos pelo subitem 16.01 da lista de serviços;~~
 
 XVII - do Município onde está sendo executado o transporte, no caso dos serviços descritos pelo item 16 da lista de serviços; (Redação dada pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2017/LCPMF/LEICOM622_17.doc" \t "_blank" Lei Complementar nº 622/2017 – DOEM Edição nº 2037 de 29/09/2017)
 
@@ -4684,9 +4684,9 @@ Das Alíquotas
 
 **Art. 256** O imposto será calculado mediante a aplicação das seguintes alíquotas: (NR21)
 
-I – 2% (dois por cento) para os serviços previstos nos itens 01, 04 e 16 e nos subitens 08.01 e 10.05;
+~~I – 2% (dois por cento) para os serviços previstos nos itens 01, 04 e 16 e nos subitens 08.01 e 10.05;~~
 
-I - dois por cento para os serviços previstos nos itens 01, 04 e 16 e nos subitens 03.03, 08.01, 10.05, 12.08; 12.11 e 12.13, constantes da lista de serviços do art. 247, da Lei Complementar nº 007, de 1997; (Redação dada pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2014/LCPMF/LEICOM485_14.DOC" \t "_blank"Lei Complementar nº 485/2014 – DOEM Edição nº 1141 de 24/01/2014)
+~~I - dois por cento para os serviços previstos nos itens 01, 04 e 16 e nos subitens 03.03, 08.01, 10.05, 12.08; 12.11 e 12.13, constantes da lista de serviços do art. 247, da Lei Complementar nº 007, de 1997;~~ (Redação dada pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2014/LCPMF/LEICOM485_14.DOC" \t "_blank"Lei Complementar nº 485/2014 – DOEM Edição nº 1141 de 24/01/2014)
 
 I – dois por cento para os serviços previstos nos itens 01, 04, 12 e 16 e nos subitens 03.03, 08.01 e 10.05, constantes da lista de serviços do art. 247 da Lei Complementar n. 007, de 1997; (Redação dada pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2014/LCPMF/LEICOM485_14.DOC" \t "_blank"Lei Complementar nº 485/2014 – DOEM Edição nº 1141 de 24/01/2014)
 
@@ -4702,7 +4702,7 @@ V – 5% (cinco por cento) para os demais serviços.
 
 **§ 2°** - Até a data estabelecida no § 1° deste artigo, os serviços descritos nos subitens 07.10, 11.02 e 17.04 da lista de serviços disposta no caput do art. 247 desta Lei, serão calculados mediante a aplicação da alíquota de 5% (cinco por cento).
 
-**§ 3º** O Imposto Sobre Serviço de Qualquer Natureza não será objeto de concessão de isenções, incentivos e benefícios fiscais, que resultem, direta ou indiretamente, na redução da alíquota a percentual inferior à alíquota mínima de 2% (dois por cento) prevista no caput deste artigo, excetuando-se o subitem 16.01, quando tratar-se de tarifa do Sistema de Transporte Coletivo Municipal, que tem alíquota fixada em 0,01% (zero vírgula zero um por cento)
+~~**§ 3º** O Imposto Sobre Serviço de Qualquer Natureza não será objeto de concessão de isenções, incentivos e benefícios fiscais, que resultem, direta ou indiretamente, na redução da alíquota a percentual inferior à alíquota mínima de 2% (dois por cento) prevista no caput deste artigo, excetuando-se o subitem 16.01, quando tratar-se de tarifa do Sistema de Transporte Coletivo Municipal, que tem alíquota fixada em 0,01% (zero vírgula zero um por cento)~~
 
 **§3º** O imposto não será objeto de concessão de isenções, incentivos ou benefícios tributários ou financeiros, inclusive de redução de base de cálculo ou de crédito presumido ou outorgado, ou sob qualquer outra forma que resulte, direta ou indiretamente, em carga tributária menor que a decorrente da aplicação da alíquota mínima estabelecida no caput do art. 8º-A da Lei Complementar Federal n. 116, de 2003, exceto para os serviços a que se referem os subitens 7.02, 7.05 e 16.01 da lista de serviços desta Lei Complementar. (Redação dada pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2017/LCPMF/LEICOM622_17.doc" \t "_blank" Lei Complementar nº 622/2017 – DOEM Edição nº 2037 de 29/09/2017)
 
@@ -4906,15 +4906,15 @@ b) remunerações a título de comissões pagas a seus agentes, corretores ou in
 
 c)  remunerações a título de pagamentos em razão de inspeções e avaliações de risco para cobertura de contrato de seguros e de prevenção e gerência de riscos seguráveis.
 
-X - os condomínios em edifícios residenciais ou comerciais, quando contratarem prestações de serviços sujeitas à incidência do imposto. (acrescido pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2010/LCPMF/LEICOM377_10.doc" \t "_blank"Lei Complementar nº377/2010 – DOM Edição nº 155 de 15/01/2010)
+~~X - os condomínios em edifícios residenciais ou comerciais, quando contratarem prestações de serviços sujeitas à incidência do imposto.~~ (acrescido pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2010/LCPMF/LEICOM377_10.doc" \t "_blank"Lei Complementar nº377/2010 – DOM Edição nº 155 de 15/01/2010)
 
 X - os condomínios residenciais ou comerciais, quando contratarem prestações de serviços sujeitas à incidência do imposto, exceto quanto aos serviços descritos no item 15 da lista de serviços. (Redação dada pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2013/LCPMF/LEICOM462_13.doc" \t "_blank"Lei Complementar nº 462/2013 – DOEM Edição nº 980 de 04/06/2013)
 
-**§ 1º** - O disposto nos incisos II “b”, III, IV, V, VI, VII, VIII e IX não se aplica quando o contribuinte prestador do serviço sujeitar-se a pagamento do imposto em base fixa ou por estimativa, devendo esta condição ser comprovada.
+~~**§ 1º** - O disposto nos incisos II “b”, III, IV, V, VI, VII, VIII e IX não se aplica quando o contribuinte prestador do serviço sujeitar-se a pagamento do imposto em base fixa ou por estimativa, devendo esta condição ser comprovada.~~
 
 **§ 1º** O disposto nos incisos II "b", III, IV, V, VI, VII, VIII, IX e X não se aplica quando o contribuinte prestador do serviço sujeitar-se a pagamento do imposto em base fixa ou por estimativa, devendo esta condição ser comprovada. (Redação dada pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2014/LCPMF/LEICOM485_14.DOC" \t "_blank"Lei Complementar nº 485/2014 – DOEM Edição nº 1141 de 24/01/2014)
 
-**§ 2º** - O disposto no inciso III não se aplica aos serviços descritos nos subitens 4.22 e 4.23 da lista de serviços.
+~~**§ 2º** - O disposto no inciso III não se aplica aos serviços descritos nos subitens 4.22 e 4.23 da lista de serviços.~~
 
 **§ 2º** O disposto no inciso III não se aplica aos serviços descritos no item 15 e subitens 4.22 e 4.23 da lista de serviços. (Redação dada pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2013/LCPMF/LEICOM462_13.doc" \t "_blank"Lei Complementar nº 462/2013 – DOEM Edição nº 980 de 04/06/2013)
 
@@ -4952,7 +4952,7 @@ Da Retenção do Imposto na Fonte
 
 **§ 1º** - O disposto neste artigo não se aplica:
 
-aos contribuintes prestadores dos serviços descritos nos subitens 4.22 e 4.23 da lista de serviços;
+~~aos contribuintes prestadores dos serviços descritos nos subitens 4.22 e 4.23 da lista de serviços;~~
 
 I - aos contribuintes prestadores dos serviços descritos no item 15 e subitens 4.22 e 4.23 da lista de serviços; (Redação dada pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2013/LCPMF/LEICOM462_13.doc" \t "_blank"Lei Complementar nº 462/2013 – DOEM Edição nº 980 de 04/06/2013)
 
@@ -4970,7 +4970,7 @@ recolher à Prefeitura Municipal de Florianópolis, no prazo fixado no regulamen
 
 Seção IX
 
-Das Obrigações Acessórias
+~~Das Obrigações Acessórias~~
 
 Do Regime Tributário Diferenciado e Favorecido às Microempresas,
 
@@ -4978,21 +4978,21 @@ Empresas de Pequeno Porte e ao Microempreeendedor Indivdual.
 
 (HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2010/LCPMF/LEICOM377_10.doc" \t "_blank"Lei Complementar nº377/2010 – DOM Edição nº 155 de 15/01/2010)
 
-**Art. 273** Ficam obrigadas a se inscrever no Cadastro Municipal de Contribuintes - CMC, as pessoas físicas ou jurídicas que:
+~~**Art. 273** Ficam obrigadas a se inscrever no Cadastro Municipal de Contribuintes - CMC, as pessoas físicas ou jurídicas que:~~
 
-realizem prestações de serviços sujeitas à incidência do imposto;
+~~realizem prestações de serviços sujeitas à incidência do imposto;~~
 
-sejam, em relação às prestações de serviços a que se refere o inciso I, responsáveis pelo pagamento do imposto como substitutos tributários;
+~~sejam, em relação às prestações de serviços a que se refere o inciso I, responsáveis pelo pagamento do imposto como substitutos tributários;~~
 
-**Parágrafo único.** Excepcionados os casos previstos em regulamento, será exigida inscrição independente para cada estabelecimento.
+~~**Parágrafo único.** Excepcionados os casos previstos em regulamento, será exigida inscrição independente para cada estabelecimento.~~
 
-**Art. 274** As prestações de serviços devem ser consignadas em documentos fiscais próprios, de acordo com os modelos fixados em regulamento.
+~~**Art. 274** As prestações de serviços devem ser consignadas em documentos fiscais próprios, de acordo com os modelos fixados em regulamento.~~
 
-**§ 1º** - O regulamento disporá sobre normas relativas à impressão, emissão e escrituração de documentos fiscais, podendo fixar os prazos de validade dos mesmos.
+~~**§ 1º** - O regulamento disporá sobre normas relativas à impressão, emissão e escrituração de documentos fiscais, podendo fixar os prazos de validade dos mesmos.~~
 
-**Art. 275** Os contribuintes e demais pessoas obrigadas à inscrição cadastral deverão manter e escriturar, os livros fiscais previstos em regulamento.
+~~**Art. 275** Os contribuintes e demais pessoas obrigadas à inscrição cadastral deverão manter e escriturar, os livros fiscais previstos em regulamento.~~
 
-**Parágrafo único.** Os contribuintes e demais pessoas obrigadas, entregarão, nos prazos fixados em regulamento, à Secretaria Municipal de Finanças – SEFIN, as informações de natureza cadastral, econômica ou fiscal previstas na legislação tributária.
+~~**Parágrafo único.** Os contribuintes e demais pessoas obrigadas, entregarão, nos prazos fixados em regulamento, à Secretaria Municipal de Finanças – SEFIN, as informações de natureza cadastral, econômica ou fiscal previstas na legislação tributária.~~
 
 (HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2010/LCPMF/LEICOM377_10.doc" \t "_blank"Lei Complementar nº377/2010 – DOM Edição nº 155 de 15/01/2010)
 
@@ -5160,7 +5160,7 @@ II - a setenta e cinco por cento, se houver a apresentação da declaração no 
 
 Seção X
 
-Do Controle e Fiscalização do Imposto
+~~Do Controle e Fiscalização do Imposto~~
 
 Das Obrigações Acessórias
 
@@ -5220,7 +5220,7 @@ VI - aos serviços notariais e de registros públicos.
 
 Seção XI
 
-Das Infrações e Penalidades
+~~Das Infrações e Penalidades~~
 
 Do Controle e Fiscalização do Imposto
 
@@ -5498,7 +5498,7 @@ II - na desincorporação dos bens ou dos direitos anteriormente transmitidos ao
 
 III - na retrovenda e na volta dos bens ao domínio do alienante em razão de compra e venda com pacto de melhor comprador;
 
-IV - na promessa de compra e venda; e
+~~IV - na promessa de compra e venda; e~~
 
 IV - na promessa de compra e venda, quando a lavratura da escritura definitiva se der em nome do promitente comprador; e (Redação dada pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2013/LCPMF/LEICOM480_13.doc" \t "_blank"Lei Complementar nº 480/2013 – DOEM Edição nº 1122 de 26/12/2013)
 
@@ -5528,11 +5528,11 @@ Seção III
 
 Das Isenções
 
-**Art. 280.** São isentos do imposto:
+~~**Art. 280.** São isentos do imposto:~~
 
-I - a primeira transmissão de habitação popular construída através de projetos de iniciativa governamental da União, do Estado ou do Município desde que seja destinada à moradia do adquirente e este não possua outro imóvel; e
+~~I - a primeira transmissão de habitação popular construída através de projetos de iniciativa governamental da União, do Estado ou do Município desde que seja destinada à moradia do adquirente e este não possua outro imóvel; e~~
 
-II - a transmissão dos terrenos destinados a projetos de habitação popular, de iniciativa governamental.
+~~II - a transmissão dos terrenos destinados a projetos de habitação popular, de iniciativa governamental.~~
 
 **Art. 280.** São isentos do imposto:
 
@@ -5552,29 +5552,29 @@ Seção IV
 
 Da Base de Cálculo
 
-**Art. 281.** A base de cálculo do imposto é:
+~~**Art. 281.** A base de cálculo do imposto é:~~
 
-I - o valor venal dos bens ou direitos transmitidos ou cedidos;
+~~I - o valor venal dos bens ou direitos transmitidos ou cedidos;~~
 
-II - trinta por cento do valor do valor venal do imóvel objeto de instituição ou de extinção de usufruto;
+~~II - trinta por cento do valor do valor venal do imóvel objeto de instituição ou de extinção de usufruto;~~
 
-III - VETADO;
+~~III - VETADO;~~
 
-IV - o valor total expresso em contrato celebrado com o agente financeiro, nos casos de transmissão de imóvel por meio de financiamento imobiliário ou com utilização dos recursos do FGTS ou do Sistema Brasileiro de Poupança e Empréstimo; e
+~~IV - o valor total expresso em contrato celebrado com o agente financeiro, nos casos de transmissão de imóvel por meio de financiamento imobiliário ou com utilização dos recursos do FGTS ou do Sistema Brasileiro de Poupança e Empréstimo; e~~
 
-V - o valor que exceder a metade do valor venal do bem ou direito, nos casos de dissolução da sociedade conjugal.
+~~V - o valor que exceder a metade do valor venal do bem ou direito, nos casos de dissolução da sociedade conjugal.~~
 
-**§ 1º** Entende-se por valor venal, para efeito de apuração da base de cálculo do ITBI, o valor atualizado do bem, constante de banco de dados mantido pela Secretaria Municipal da Receita, ou o valor declarado no instrumento de transmissão, se este for maior.
+~~**§ 1º** Entende-se por valor venal, para efeito de apuração da base de cálculo do ITBI, o valor atualizado do bem, constante de banco de dados mantido pela Secretaria Municipal da Receita, ou o valor declarado no instrumento de transmissão, se este for maior.~~
 
-**§ 2º** A base de cálculo poderá ser determinada pela administração tributária, por arbitramento, nos termos do art. 284-A.
+~~**§ 2º** A base de cálculo poderá ser determinada pela administração tributária, por arbitramento, nos termos do art. 284-A.~~
 
-**§ 3º** Não se inclui no valor venal do imóvel, o valor da construção comprovadamente custeada pelo contribuinte.
+~~**§ 3º** Não se inclui no valor venal do imóvel, o valor da construção comprovadamente custeada pelo contribuinte.~~
 
-**§ 4º** A exclusão do valor da construção, prevista no parágrafo anterior, dar-se-á por meio de processo administrativo, no qual juntar-se-á a documentação necessária para a comprovação, nos termos do regulamento.
+~~**§ 4º** A exclusão do valor da construção, prevista no parágrafo anterior, dar-se-á por meio de processo administrativo, no qual juntar-se-á a documentação necessária para a comprovação, nos termos do regulamento.~~
 
-**§ 5º** Não serão deduzidos da base de cálculo do imposto os valores de quaisquer dívidas ou gravames, ainda que judiciais, que onerem o bem, nem os valores das dívidas de espólio.
+~~**§ 5º** Não serão deduzidos da base de cálculo do imposto os valores de quaisquer dívidas ou gravames, ainda que judiciais, que onerem o bem, nem os valores das dívidas de espólio.~~
 
-**§ 6º** A base de cálculo do imposto poderá ser revisada antes do seu pagamento, a pedido do contribuinte ou de seu representante legal, devidamente constituída, por meio de processo administrativo regular de revisão. (NR)
+~~**§ 6º** A base de cálculo do imposto poderá ser revisada antes do seu pagamento, a pedido do contribuinte ou de seu representante legal, devidamente constituída, por meio de processo administrativo regular de revisão. (NR)~~
 
 (todo art. 281 - Redação dada pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2019/LCPMF/LEICOM683_19.doc" \t "_blank" Lei Complementar nº 683/2019 – DOEM Edição nº 2588 de 16/12/2019)
 
@@ -5648,37 +5648,37 @@ Seção V-A
 
 Do Lançamento
 
-**Art. 284.** O lançamento do imposto é por homologação e:
+~~**Art. 284.** O lançamento do imposto é por homologação e:~~
 
-I - será iniciado pelo contribuinte, ou por aqueles que a legislação determinar, em seus registros, documentos e outros elementos nos termos da legislação; e (REVOGADO pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2019/LCPMF/LEICOM683_19.doc" \t "_blank" Lei Complementar nº 683/2019 – DOEM Edição nº 2588 de 16/12/2019)
+~~I - será iniciado pelo contribuinte, ou por aqueles que a legislação determinar, em seus registros, documentos e outros elementos nos termos da legislação; e~~ (REVOGADO pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2019/LCPMF/LEICOM683_19.doc" \t "_blank" Lei Complementar nº 683/2019 – DOEM Edição nº 2588 de 16/12/2019)
 
-II - o imposto lançado será recolhido espontânea e antecipadamente por quem de direito. (REVOGADO pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2019/LCPMF/LEICOM683_19.doc" \t "_blank" Lei Complementar nº 683/2019 – DOEM Edição nº 2588 de 16/12/2019)
+~~II - o imposto lançado será recolhido espontânea e antecipadamente por quem de direito.~~ (REVOGADO pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2019/LCPMF/LEICOM683_19.doc" \t "_blank" Lei Complementar nº 683/2019 – DOEM Edição nº 2588 de 16/12/2019)
 
 **Art. 284.** O imposto será apurado pelo próprio sujeito passivo, que fica obrigado a antecipar o seu pagamento, sem prévio exame da autoridade administrativa, sujeitando-se à extinção do crédito tributário a ulterior homologação pela Secretaria Municipal da Fazenda. (Redação dada pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2019/LCPMF/LEICOM683_19.doc" \t "_blank" Lei Complementar nº 683/2019 – DOEM Edição nº 2588 de 16/12/2019)
 
-**Art. 284-A.** Serão lançados de ofício:
+~~**Art. 284-A.** Serão lançados de ofício:~~
 
-I - o valor do imposto e dos acréscimos legais devidos, quando não houver recolhimento ou em caso de pagamento a menor;
+~~I - o valor do imposto e dos acréscimos legais devidos, quando não houver recolhimento ou em caso de pagamento a menor;~~
 
-II - o valor do imposto e dos acréscimos legais devidos será apurado pela fiscalização tributária municipal, por meio de processo de arbitramento, nos termos da legislação tributária municipal, quando as declarações, os documentos ou esclarecimentos prestados pelo sujeito passivo ou por terceiro legalmente obrigado forem omissos ou não merecerem fé; e
+~~II - o valor do imposto e dos acréscimos legais devidos será apurado pela fiscalização tributária municipal, por meio de processo de arbitramento, nos termos da legislação tributária municipal, quando as declarações, os documentos ou esclarecimentos prestados pelo sujeito passivo ou por terceiro legalmente obrigado forem omissos ou não merecerem fé; e~~
 
-III - a diferença entre o valor apurado e o pretendido pelo contribuinte, quando não houver concordância com o valor da base de cálculo revisada por meio de processo administrativo, nos termos do § 6° do art. 281.
+~~III - a diferença entre o valor apurado e o pretendido pelo contribuinte, quando não houver concordância com o valor da base de cálculo revisada por meio de processo administrativo, nos termos do § 6° do art. 281.~~
 
-**§ 1º** O valor arbitrado será formado mediante aplicação de elementos constantes do banco de dados que reflitam os preços praticados no mercado imobiliário, tendo em vista, especialmente, a localização, as características do imóvel e a existência de melhoramentos e ainda:
+~~**§ 1º** O valor arbitrado será formado mediante aplicação de elementos constantes do banco de dados que reflitam os preços praticados no mercado imobiliário, tendo em vista, especialmente, a localização, as características do imóvel e a existência de melhoramentos e ainda:~~
 
-a) a forma, as dimensões e a utilização;
+~~a) a forma, as dimensões e a utilização;~~
 
-b) a idade da edificação;
+~~b) a idade da edificação;~~
 
-c) o estado de conservação;
+~~c) o estado de conservação;~~
 
-d) os valores de áreas vizinhas ou situadas em zonas economicamente equivalentes; e
+~~d) os valores de áreas vizinhas ou situadas em zonas economicamente equivalentes; e~~
 
-e) os índices econômicos utilizados pela construção civil, para os imóveis edificados.
+~~e) os índices econômicos utilizados pela construção civil, para os imóveis edificados.~~
 
-**§ 2º** Ocorrendo a hipótese dos incisos I e II deste artigo, o contribuinte será notificado para, no prazo de trinta dias, recolher o imposto ou apresentar reclamação.
+~~**§ 2º** Ocorrendo a hipótese dos incisos I e II deste artigo, o contribuinte será notificado para, no prazo de trinta dias, recolher o imposto ou apresentar reclamação.~~
 
-**§ 3º** Na hipótese do inciso III, o valor lançado de ofício será imediatamente suspenso e o processo de revisão será convertido em reclamação, nos termos do art. 147.
+~~**§ 3º** Na hipótese do inciso III, o valor lançado de ofício será imediatamente suspenso e o processo de revisão será convertido em reclamação, nos termos do art. 147.~~
 
 **Art. 284-A.** O adquirente ou cessionário, independentemente da incidência ou isenção do imposto, fica obrigado a enviar à Secretaria Municipal da Fazenda, na forma e prazos estabelecidos no regulamento, a Declaração Informativa de Transmissão Imobiliária, na qual se apurará o valor do imposto, se devido. (Redação dada pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2019/LCPMF/LEICOM683_19.doc" \t "_blank" Lei Complementar nº 683/2019 – DOEM Edição nº 2588 de 16/12/2019)
 
@@ -5694,13 +5694,13 @@ Seção VI
 
 Das Alíquotas
 
-**Art. 285.** O imposto será calculado pelas seguintes alíquotas:
+~~**Art. 285.** O imposto será calculado pelas seguintes alíquotas:~~
 
-I - meio por cento sobre o saldo financiado nas transmissões compreendidas no Sistema Financeiro de Habitação e dois por cento sobre a poupança nestas mesmas transmissões; e
+~~I - meio por cento sobre o saldo financiado nas transmissões compreendidas no Sistema Financeiro de Habitação e dois por cento sobre a poupança nestas mesmas transmissões; e~~
 
-II - dois por cento nas demais transmissões.
+~~II - dois por cento nas demais transmissões.~~
 
-**Art. 285.** O imposto será calculado à alíquota de três por cento. (Redação dada pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2013/LCPMF/LEICOM480_13.doc" \t "_blank"Lei Complementar nº 480/2013 – DOEM Edição nº 1122 de 26/12/2013)
+~~**Art. 285.** O imposto será calculado à alíquota de três por cento.~~ (Redação dada pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2013/LCPMF/LEICOM480_13.doc" \t "_blank"Lei Complementar nº 480/2013 – DOEM Edição nº 1122 de 26/12/2013)
 
 (todo art. 285 - Redação dada pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2019/LCPMF/LEICOM683_19.doc" \t "_blank" Lei Complementar nº 683/2019 – DOEM Edição nº 2588 de 16/12/2019)
 
@@ -5718,39 +5718,39 @@ II - nas demais transmissões e cessões, pela alíquota de dois por cento.
 
 (todo art. 285A - REVOGADO pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2019/LCPMF/LEICOM683_19.doc" \t "_blank" Lei Complementar nº 683/2019 – DOEM Edição nº 2588 de 16/12/2019)
 
-**Art. 285-A.** O imposto será calculado: (Redação acrescida pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2017/LCPMF/LEICOM600_17.doc" \t "_blank" Lei Complementar nº 600/2017 – DOEM Edição nº 1871 de 27/01/2017)
+~~**Art. 285-A.** O imposto será calculado:~~ (Redação acrescida pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2017/LCPMF/LEICOM600_17.doc" \t "_blank" Lei Complementar nº 600/2017 – DOEM Edição nº 1871 de 27/01/2017)
 
-I - nas transmissões compreendidas no Sistema Financeiro da Habitação (SFH), no Programa de Arrendamento Residencial (PAR) e de Habitação de Interesse Social (HIS): (Redação acrescida pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2017/LCPMF/LEICOM600_17.doc" \t "_blank" Lei Complementar nº 600/2017 – DOEM Edição nº 1871 de 27/01/2017)
+~~I - nas transmissões compreendidas no Sistema Financeiro da Habitação (SFH), no Programa de Arrendamento Residencial (PAR) e de Habitação de Interesse Social (HIS):~~ (Redação acrescida pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2017/LCPMF/LEICOM600_17.doc" \t "_blank" Lei Complementar nº 600/2017 – DOEM Edição nº 1871 de 27/01/2017)
 
-a) pela aplicação da alíquota de meio por cento sobre o valor efetivamente financiado, até o limite de R$ 180.000,00 (cento e oitenta mil reais); e (Redação acrescida pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2017/LCPMF/LEICOM600_17.doc" \t "_blank" Lei Complementar nº 600/2017 – DOEM Edição nº 1871 de 27/01/2017)
+~~a) pela aplicação da alíquota de meio por cento sobre o valor efetivamente financiado, até o limite de R$ 180.000,00 (cento e oitenta mil reais); e~~ (Redação acrescida pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2017/LCPMF/LEICOM600_17.doc" \t "_blank" Lei Complementar nº 600/2017 – DOEM Edição nº 1871 de 27/01/2017)
 
-b) pela aplicação da alíquota de dois por cento sobre o valor restante. (Redação acrescida pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2017/LCPMF/LEICOM600_17.doc" \t "_blank" Lei Complementar nº 600/2017 – DOEM Edição nº 1871 de 27/01/2017)
+~~b) pela aplicação da alíquota de dois por cento sobre o valor restante.~~ (Redação acrescida pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2017/LCPMF/LEICOM600_17.doc" \t "_blank" Lei Complementar nº 600/2017 – DOEM Edição nº 1871 de 27/01/2017)
 
-II - nas demais transmissões, pela alíquota de dois por cento. (Redação acrescida pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2017/LCPMF/LEICOM600_17.doc" \t "_blank" Lei Complementar nº 600/2017 – DOEM Edição nº 1871 de 27/01/2017)
+~~II - nas demais transmissões, pela alíquota de dois por cento.~~ (Redação acrescida pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2017/LCPMF/LEICOM600_17.doc" \t "_blank" Lei Complementar nº 600/2017 – DOEM Edição nº 1871 de 27/01/2017)
 
-**Parágrafo único.** O valor constante na alínea ‘a’ do inciso I será atualizado em 1º de janeiro de cada exercício, pela variação do Índice de Preços ao Consumidor Amplo (IPCA), apurado pelo Instituto Brasileiro de Geografia e Estatística (IBGE), acumulada no exercício anterior. (Redação acrescida pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2017/LCPMF/LEICOM600_17.doc" \t "_blank" Lei Complementar nº 600/2017 – DOEM Edição nº 1871 de 27/01/2017)
+~~**Parágrafo único.** O valor constante na alínea ‘a’ do inciso I será atualizado em 1º de janeiro de cada exercício, pela variação do Índice de Preços ao Consumidor Amplo (IPCA), apurado pelo Instituto Brasileiro de Geografia e Estatística (IBGE), acumulada no exercício anterior.~~ (Redação acrescida pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2017/LCPMF/LEICOM600_17.doc" \t "_blank" Lei Complementar nº 600/2017 – DOEM Edição nº 1871 de 27/01/2017)
 
 Seção VII
 
 Do Pagamento
 
-**Art. 286.** O imposto será pago:
+~~**Art. 286.** O imposto será pago:~~
 
-I - até a data da lavratura do instrumento que servir de base à transmissão; e
+~~I - até a data da lavratura do instrumento que servir de base à transmissão; e~~
 
-II - no prazo de trinta dias, contados da data do transitado em julgado da decisão, se a transmissão for decorrente de sentença judicial.
+~~II - no prazo de trinta dias, contados da data do transitado em julgado da decisão, se a transmissão for decorrente de sentença judicial.~~
 
-**Parágrafo único.** Efetuando-se o pagamento nos termos deste artigo, tomar-se-á por base o valor do imóvel na data do pagamento, ficando o contribuinte exonerado dos acréscimos decorrentes da valorização do imóvel no momento da transcrição do título. (NR)
+~~**Parágrafo único.** Efetuando-se o pagamento nos termos deste artigo, tomar-se-á por base o valor do imóvel na data do pagamento, ficando o contribuinte exonerado dos acréscimos decorrentes da valorização do imóvel no momento da transcrição do título. (NR)~~
 
 **Art. 286.** O imposto será pago na forma e prazo previsto em regulamento. (Redação dada pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2019/LCPMF/LEICOM683_19.doc" \t "_blank" Lei Complementar nº 683/2019 – DOEM Edição nº 2588 de 16/12/2019)
 
-**Art. 286-A.** O pagamento será efetuado através de documento próprio, como dispuser o regulamento, podendo o contribuinte solicitar o parcelamento em até doze meses. (REVOGADO pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2019/LCPMF/LEICOM683_19.doc" \t "_blank" Lei Complementar nº 683/2019 – DOEM Edição nº 2588 de 16/12/2019, no prazo de cento e vinte dias contados a partir da publicação desta LC)
+~~**Art. 286-A.** O pagamento será efetuado através de documento próprio, como dispuser o regulamento, podendo o contribuinte solicitar o parcelamento em até doze meses.~~ (REVOGADO pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2019/LCPMF/LEICOM683_19.doc" \t "_blank" Lei Complementar nº 683/2019 – DOEM Edição nº 2588 de 16/12/2019, no prazo de cento e vinte dias contados a partir da publicação desta LC)
 
 Seção VIl-A
 
 Das Obrigações de Terceiros
 
-**Art. 287.** Os tabeliães, escrivães e oficiais de Registro de Imóveis deverão exigir prova do pagamento do imposto antes de lavrar, registrar, inscrever ou averbar os atos e termos a seu cargo.
+~~**Art. 287.** Os tabeliães, escrivães e oficiais de Registro de Imóveis deverão exigir prova do pagamento do imposto antes de lavrar, registrar, inscrever ou averbar os atos e termos a seu cargo.~~
 
 **Art. 287.** Os tabeliães, escrivães e oficiais de Registro de Imóveis deverão exigir prova do pagamento do imposto integral ou, no caso de parcelamento, estar em dia com a parcela no momento da assinatura do documento competente, devendo assim lavrar, registrar, inscrever ou averbar os atos e termos a seu cargo. (Redação dada pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2018/LCPMF/LEICOM650_18.doc" \t "_blank" Lei Complementar nº 650/2018 – DOEM Edição nº 2321 de 23/11/2018)
 
@@ -5788,13 +5788,13 @@ II - apresentação de documentos com omissão de informações ou com informaç
 
 multa: cem por cento do valor do imposto;
 
-III - não atendimento de intimação para prestar informações a respeito de operações relacionadas com a inexistência do imposto:
+~~III - não atendimento de intimação para prestar informações a respeito de operações relacionadas com a inexistência do imposto:~~
 
-multa: R$ 200,00 (duzentos reais); e
+~~multa: R$ 200,00 (duzentos reais); e~~
 
-IV - embaraço, por qualquer modo ou forma, à ação fiscalizadora do Município:
+~~IV - embaraço, por qualquer modo ou forma, à ação fiscalizadora do Município:~~
 
-multa: R$ 500,00 (quinhentos reais).
+~~multa: R$ 500,00 (quinhentos reais).~~
 
 (Redação dada pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2013/LCPMF/LEICOM480_13.doc" \t "_blank"Lei Complementar nº 480/2013 – DOEM Edição nº 1122 de 26/12/2013)
 
@@ -6012,11 +6012,11 @@ TAXA DE SERVIÇOS URBANOS
 
 **Art. 309** Revogado (NR15)
 
-**Art. 310** O valor  da taxa de serviços urbanos será calculado pela multiplicação de alíquota equivalente a 116% (cento e dezesseis por cento) da Unidade Fiscal de Referência - UFIR pelo número de metros de testada do terreno, obedecendo-se no lançamento, o valor mínimo de 23,2017 Unidades Fiscais de Referência - UFIRs.  (NR25)
+~~**Art. 310** O valor  da taxa de serviços urbanos será calculado pela multiplicação de alíquota equivalente a 116% (cento e dezesseis por cento) da Unidade Fiscal de Referência - UFIR pelo número de metros de testada do terreno, obedecendo-se no lançamento, o valor mínimo de 23,2017 Unidades Fiscais de Referência - UFIRs.~~  (NR25)
 
-**§ 1º** - Para o imóvel com mais de uma frente considerar-se-á como testada de cálculo o somatório das testadas.
+~~**§ 1º** - Para o imóvel com mais de uma frente considerar-se-á como testada de cálculo o somatório das testadas.~~
 
-**§ 2º** - Nos imóveis condominiais a taxa será rateada entre as unidades com economia autônoma, proporcionalmente à fração ideal da testada, observando-se no lançamento o valor mínimo de 46,4034 Unidades Fiscais de Referência - UFIRs.
+~~**§ 2º** - Nos imóveis condominiais a taxa será rateada entre as unidades com economia autônoma, proporcionalmente à fração ideal da testada, observando-se no lançamento o valor mínimo de 46,4034 Unidades Fiscais de Referência - UFIRs.~~
 
 **Art. 311** Revogado (NR15)
 
@@ -6214,15 +6214,15 @@ Capítulo IV
 
 TAXA DE EXPEDIENTE
 
-**Art. 317** A Taxa de Expediente é devida pelos atos emanados da administração municipal e pela apresentação de papéis e documentos apresentados às repartições do Município.
+~~**Art. 317** A Taxa de Expediente é devida pelos atos emanados da administração municipal e pela apresentação de papéis e documentos apresentados às repartições do Município.~~
 
 **Art. 317.** O fato imponível da Taxa de Expediente é a utilização efetiva do serviço público não inerente à própria atividade da administração municipal. (Redação dada pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2019/LCPMF/LEICOM662_19.doc" \t "_blank" Lei Complementar nº 662/2019 – DOEM Edição nº 2425 de 26/04/2019)
 
 **Parágrafo único.** A obtenção de certidões para a defesa de direitos e esclarecimentos de situações de interesse pessoal é imune ao pagamento de Taxa de Expediente, nos termos do inciso XXXIV do art. 5º da Constituição Federal. (Redação dada pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2019/LCPMF/LEICOM662_19.doc" \t "_blank" Lei Complementar nº 662/2019 – DOEM Edição nº 2425 de 26/04/2019)
 
-**Art. 318** É devedor da taxa de que trata este capítulo, quem figurar no ato administrativo, nele tiver interesse ou dele obtiver qualquer benefício, ou o houver requerido. (REVOGADO pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2019/LCPMF/LEICOM662_19.doc" \t "_blank" Lei Complementar nº 662/2019 – DOEM Edição nº 2425 de 26/04/2019)
+~~**Art. 318** É devedor da taxa de que trata este capítulo, quem figurar no ato administrativo, nele tiver interesse ou dele obtiver qualquer benefício, ou o houver requerido.~~ (REVOGADO pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2019/LCPMF/LEICOM662_19.doc" \t "_blank" Lei Complementar nº 662/2019 – DOEM Edição nº 2425 de 26/04/2019)
 
-**Art. 319** A cobrança da taxa será feita por meio de conhecimentos na ocasião em que o ato for praticado, assinado ou visado, ou, em que o instrumento for protocolado, expedido ou anexado, desentranhado ou devolvido.
+~~**Art. 319** A cobrança da taxa será feita por meio de conhecimentos na ocasião em que o ato for praticado, assinado ou visado, ou, em que o instrumento for protocolado, expedido ou anexado, desentranhado ou devolvido.~~
 
 **Art. 319.** A Taxa de Expediente é devida no momento em que o sujeito passivo se utiliza efetivamente do serviço público, por meio de ingresso de qualquer requerimento administrativo. (Redação dada pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2019/LCPMF/LEICOM662_19.doc" \t "_blank" Lei Complementar nº 662/2019 – DOEM Edição nº 2425 de 26/04/2019)
 
@@ -6236,15 +6236,15 @@ II - os requerimentos relativos a fins militares ou eleitorais;
 
 III - os memoriais ou abaixo-assinados que tratarem de assuntos de interesse público da administração municipal, ou subscrito por entidades de classe, civis ou sindicais.
 
-IV - os requerimentos relativos a isenção, reclamação ou recursos interpostos contra o lançamento do Imposto sobre a Propriedade Predial e Territorial Urbana e/ou das taxas adjetas à propriedade cobradas no respectivo carnê, bem como os pedidos de devolução por pagamentos indevidos. (REVOGADO pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2016/LCPMF/LEICOM574_16.doc" \t "_blank" Lei Complementar nº 574/2016 – DOEM Edição nº 1744 de 20/07/2016)
+~~IV - os requerimentos relativos a isenção, reclamação ou recursos interpostos contra o lançamento do Imposto sobre a Propriedade Predial e Territorial Urbana e/ou das taxas adjetas à propriedade cobradas no respectivo carnê, bem como os pedidos de devolução por pagamentos indevidos.~~ (REVOGADO pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2016/LCPMF/LEICOM574_16.doc" \t "_blank" Lei Complementar nº 574/2016 – DOEM Edição nº 1744 de 20/07/2016)
 
-Parágrafo Único - Fica o Senhor Chefe do Poder Executivo autorizado a isentar da taxa de expediente nos casos das defesas administrativas e dos recursos ao Conselho Municipal de Contribuintes. (REVOGADO pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2019/LCPMF/LEICOM662_19.doc" \t "_blank" Lei Complementar nº 662/2019 – DOEM Edição nº 2425 de 26/04/2019) Posteriormente recebeu ADIN nº 8000092-03.2017.8.24.0000, declarando inconstitucional este parágrafo.
+~~Parágrafo Único - Fica o Senhor Chefe do Poder Executivo autorizado a isentar da taxa de expediente nos casos das defesas administrativas e dos recursos ao Conselho Municipal de Contribuintes.~~ (REVOGADO pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2019/LCPMF/LEICOM662_19.doc" \t "_blank" Lei Complementar nº 662/2019 – DOEM Edição nº 2425 de 26/04/2019) Posteriormente recebeu ADIN nº 8000092-03.2017.8.24.0000, declarando inconstitucional este parágrafo.
 
-**Art. 321** Suspende o efeito dos atos emanados da administração e veda o encaminhamento de papéis e documentos apresentados às repartições, a falta de pagamento da taxa de expediente. (REVOGADO pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2019/LCPMF/LEICOM662_19.doc" \t "_blank" Lei Complementar nº 662/2019 – DOEM Edição nº 2425 de 26/04/2019)
+~~**Art. 321** Suspende o efeito dos atos emanados da administração e veda o encaminhamento de papéis e documentos apresentados às repartições, a falta de pagamento da taxa de expediente.~~ (REVOGADO pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2019/LCPMF/LEICOM662_19.doc" \t "_blank" Lei Complementar nº 662/2019 – DOEM Edição nº 2425 de 26/04/2019)
 
 **Art. 322** A taxa de expediente corresponderá a 2,3208 Unidades Fiscais de Referência - UFIRs, que será acrescida, quando for o caso de:
 
-1) emissão de alvarás, cartões de inscrição, atestados, certidões e 2ªs vias.	  2,3208 UFIR      (ADIN Nº 2003.018812-6)
+~~1) emissão de alvarás, cartões de inscrição, atestados, certidões e 2ªs vias.	  2,3208 UFIR~~      (ADIN Nº 2003.018812-6)
 
 2) análise de projetos de construção:
 
@@ -6260,9 +6260,9 @@ Parágrafo Único - Fica o Senhor Chefe do Poder Executivo autorizado a isentar 
 
 por processo.	23,2017 UFIR
 
-6) emissão de DAM (Documento de Arrecadação
+~~6) emissão de DAM (Documento de Arrecadação~~
 
-Municipal)	  2,3208 UFIR
+~~Municipal)	  2,3208 UFIR~~
 
 (NR25)
 
@@ -6324,7 +6324,7 @@ Fato Gerador
 
 I - localização e funcionamento de estabelecimento de produção, comércio, indústria ou de prestação de serviços;
 
-II - funcionamento de estabelecimento em horário especial; (REVOGADO pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2019/LCPMF/LEICOM672_19.doc" \t "_blank" Lei Complementar nº 672/2019 – DOEM Edição nº 2489 de 29/07/2019)
+~~II - funcionamento de estabelecimento em horário especial;~~ (REVOGADO pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2019/LCPMF/LEICOM672_19.doc" \t "_blank" Lei Complementar nº 672/2019 – DOEM Edição nº 2489 de 29/07/2019)
 
 III - tráfego de veículos e aparelhos automotores;
 
@@ -6688,339 +6688,339 @@ Taxa de Verificação do Cumprimento de Posturas
 
 e Normas Urbanísticas
 
-**Art. 337** A TVPNU terá como fato gerador a verificação anual do cumprimento das posturas municipais, concernentes à ordem, aos costumes, à tranqüilidade pública, o respeito à propriedade e aos direitos coletivos e individuais, bem como concernentes às normas urbanísticas, pelos estabelecimentos mencionados no art. 326 desta Consolidação. (NR25)
+~~**Art. 337** A TVPNU terá como fato gerador a verificação anual do cumprimento das posturas municipais, concernentes à ordem, aos costumes, à tranqüilidade pública, o respeito à propriedade e aos direitos coletivos e individuais, bem como concernentes às normas urbanísticas, pelos estabelecimentos mencionados no art. 326 desta Consolidação.~~ (NR25)
 
-**Art. 338** A TVPNU será devida a partir do 1º dia do exercício seguinte àquele em que o estabelecimento deu início as suas atividades, cabendo ao Executivo Municipal expedir os atos regulamentares relativos à arrecadação. (NR25)
+~~**Art. 338** A TVPNU será devida a partir do 1º dia do exercício seguinte àquele em que o estabelecimento deu início as suas atividades, cabendo ao Executivo Municipal expedir os atos regulamentares relativos à arrecadação.~~ (NR25)
 
-**Art. 339** A Taxa de Verificação do Cumprimento de Posturas e Normas Urbanísticas - TVPNU, será paga de acordo com os valores estabelecidos em Unidades Fiscais de Referência UFIRs, conforme o enquadramento da Tabela I, aplicando-se as alíquotas previstas na Tabela II, abaixo transcritas: (NR25)
+~~**Art. 339** A Taxa de Verificação do Cumprimento de Posturas e Normas Urbanísticas - TVPNU, será paga de acordo com os valores estabelecidos em Unidades Fiscais de Referência UFIRs, conforme o enquadramento da Tabela I, aplicando-se as alíquotas previstas na Tabela II, abaixo transcritas:~~ (NR25)
 
-TABELA I
+~~TABELA I~~
 
-RAMO/ATIVIDADE
+~~RAMO/ATIVIDADE~~
 
-CATEGORIA
+~~CATEGORIA~~
 
-I
+~~I~~
 
-II
+~~II~~
 
-III
+~~III~~
 
-IV
+~~IV~~
 
-a) Agropecuária
+~~a) Agropecuária~~
 
-4.640,34
+~~4.640,34~~
 
-8.120,59
+~~8.120,59~~
 
-13.921,02
+~~13.921,02~~
 
-23.201,70
+~~23.201,70~~
 
-b) Cultura Animal
+~~b) Cultura Animal~~
 
-4.640,34
+~~4.640,34~~
 
-8.120,59
+~~8.120,59~~
 
-13.921,02
+~~13.921,02~~
 
-23.201,70
+~~23.201,70~~
 
-c) Captura de Pescados
+~~c) Captura de Pescados~~
 
-9.280,68
+~~9.280,68~~
 
-16.241,19
+~~16.241,19~~
 
-27.842,04
+~~27.842,04~~
 
-46.403,40
+~~46.403,40~~
 
-d) Comércio
+~~d) Comércio~~
 
-6.960,51
+~~6.960,51~~
 
-12.180,89
+~~12.180,89~~
 
-20.881,53
+~~20.881,53~~
 
-34.802,55
+~~34.802,55~~
 
-e) Indústria
+~~e) Indústria~~
 
-9.280,68
+~~9.280,68~~
 
-16.241,19
+~~16.241,19~~
 
-27.842,04
+~~27.842,04~~
 
-46.403,40
+~~46.403,40~~
 
-f) Prestação de Serviços
+~~f) Prestação de Serviços~~
 
-9.280,68
+~~9.280,68~~
 
-16.241,19
+~~16.241,19~~
 
-27.842,04
+~~27.842,04~~
 
-46.403,40
+~~46.403,40~~
 
-g) Outros
+~~g) Outros~~
 
-4.640,34
+~~4.640,34~~
 
-8.120,59
+~~8.120,59~~
 
-13.921,02
+~~13.921,02~~
 
-23.201,70
+~~23.201,70~~
 
-RAMO/ATIVIDADE
+~~RAMO/ATIVIDADE~~
 
-CATEGORIA
+~~CATEGORIA~~
 
-V
+~~V~~
 
-VI
+~~VI~~
 
-VII
+~~VII~~
 
-VIII
+~~VIII~~
 
-a) Agropecuária
+~~a) Agropecuária~~
 
-40.602,97
+~~40.602,97~~
 
-75.405,52
+~~75.405,52~~
 
-145.010,62
+~~145.010,62~~
 
-284.220,82
+~~284.220,82~~
 
-b) Cultura Animal
+~~b) Cultura Animal~~
 
-40.602,97
+~~40.602,97~~
 
-75.405,52
+~~75.405,52~~
 
-145.010,62
+~~145.010,62~~
 
-284.220,82
+~~284.220,82~~
 
-c) Captura de Pescado
+~~c) Captura de Pescado~~
 
-81.205,95
+~~81.205,95~~
 
-150.811,05
+~~150.811,05~~
 
-290.021,25
+~~290.021,25~~
 
-568.441,65
+~~568.441,65~~
 
-d) Comércio
+~~d) Comércio~~
 
-60.904,46
+~~60.904,46~~
 
-113.108,28
+~~113.108,28~~
 
-217.515,93
+~~217.515,93~~
 
-426.331,23
+~~426.331,23~~
 
-e) Indústria
+~~e) Indústria~~
 
-81.205,95
+~~81.205,95~~
 
-150.811,05
+~~150.811,05~~
 
-290.021,25
+~~290.021,25~~
 
-568.441,65
+~~568.441,65~~
 
-f) Prestação de Serviços
+~~f) Prestação de Serviços~~
 
-81.205,95
+~~81.205,95~~
 
-150.811,05
+~~150.811,05~~
 
-290.021,25
+~~290.021,25~~
 
-568.441,65
+~~568.441,65~~
 
-g) Outros
+~~g) Outros~~
 
-40.602,97
+~~40.602,97~~
 
-75.405,52
+~~75.405,52~~
 
-145.010,62
+~~145.010,62~~
 
-284.220,82
+~~284.220,82~~
 
-RAMO/ATIVIDADE
+~~RAMO/ATIVIDADE~~
 
-CATEGORIA
+~~CATEGORIA~~
 
-IX
+~~IX~~
 
-X
+~~X~~
 
-XI
+~~XI~~
 
-a) Agropecuária
+~~a) Agropecuária~~
 
-562.641,22
+~~562.641,22~~
 
-1.119.482,03
+~~1.119.482,03~~
 
-2.233.163,63
+~~2.233.163,63~~
 
-b) Cultura Animal
+~~b) Cultura Animal~~
 
-562.641,22
+~~562.641,22~~
 
-1.119.482,03
+~~1.119.482,03~~
 
-2.233.163,63
+~~2.233.163,63~~
 
-c) Captura de Pescado
+~~c) Captura de Pescado~~
 
-1.125.282,45
+~~1.125.282,45~~
 
-2.238.964,05
+~~2.238.964,05~~
 
-4.466.327,25
+~~4.466.327,25~~
 
-d) Comércio
+~~d) Comércio~~
 
-843.961,83
+~~843.961,83~~
 
-1.679.223,04
+~~1.679.223,04~~
 
-3.349.745,44
+~~3.349.745,44~~
 
-e) Indústria
+~~e) Indústria~~
 
-1.125.282,45
+~~1.125.282,45~~
 
-2.238.964,05
+~~2.238.964,05~~
 
-4.466.327,25
+~~4.466.327,25~~
 
-f) Prestação de Serviços
+~~f) Prestação de Serviços~~
 
-1.125.282,45
+~~1.125.282,45~~
 
-2.238.964,05
+~~2.238.964,05~~
 
-4.466.327,25
+~~4.466.327,25~~
 
-g) Outros
+~~g) Outros~~
 
-562.641,22
+~~562.641,22~~
 
-1.119.482,03
+~~1.119.482,03~~
 
-2.233.163,63
+~~2.233.163,63~~
 
-TABELA II
+~~TABELA II~~
 
-RAMO/ATIVIDADE
+~~RAMO/ATIVIDADE~~
 
-ALÍQUOTA
+~~ALÍQUOTA~~
 
-I.
+~~I.~~
 
-Agropecuária
+~~Agropecuária~~
 
-0,60 %
+~~0,60~~ %
 
-II.
+~~II.~~
 
-Cultura Animal
+~~Cultura Animal~~
 
-0,60 %
+~~0,60~~ %
 
-III.
+~~III.~~
 
-Captura de Pescado
+~~Captura de Pescado~~
 
-0,60 %
+~~0,60~~ %
 
-IV.
+~~IV.~~
 
-Comércio
+~~Comércio~~
 
-1,20 %
+~~1,20~~ %
 
-V.
+~~V.~~
 
-Indústria
+~~Indústria~~
 
-1,50 %
+~~1,50~~ %
 
-VI.
+~~VI.~~
 
-Prestação de Serviços
+~~Prestação de Serviços~~
 
-A) Ensino de Qualquer Grau ou Natureza
+~~A) Ensino de Qualquer Grau ou Natureza~~
 
-1,20 %
+~~1,20~~ %
 
-0,30 %
+~~0,30~~ %
 
-VII.
+~~VII.~~
 
-Outros
+~~Outros~~
 
-0,60 %
+~~0,60~~ %
 
-**§ 1º** - O enquadramento dos estabelecimentos na Tabela I prevista neste artigo, será feito por Decreto do Poder Executivo.
+~~**§ 1º** - O enquadramento dos estabelecimentos na Tabela I prevista neste artigo, será feito por Decreto do Poder Executivo.~~
 
-**§ 2** - No caso de pequenos estabelecimentos comerciais, definidos em regulamento, a Taxa de Verificação do Cumprimento de Posturas e Normas Urbanísticas será reduzida em 50% (cinqüenta por cento). (NR25)
+~~**§ 2** - No caso de pequenos estabelecimentos comerciais, definidos em regulamento, a Taxa de Verificação do Cumprimento de Posturas e Normas Urbanísticas será reduzida em 50% (cinqüenta por cento).~~ (NR25)
 
-**Art. 340** São contribuintes da Taxa de Verificação do Cumprimento das Posturas e Normas Urbanísticas, as pessoas físicas e jurídicas, estabelecidas no Município de Florianópolis. (NR25)
+~~**Art. 340** São contribuintes da Taxa de Verificação do Cumprimento das Posturas e Normas Urbanísticas, as pessoas físicas e jurídicas, estabelecidas no Município de Florianópolis.~~ (NR25)
 
-**Art. 341** A Taxa de Verificação do Cumprimento das Posturas e Normas Urbanísticas será única e paga somente quando da instalação do ramo/atividade. (NR25)
+~~**Art. 341** A Taxa de Verificação do Cumprimento das Posturas e Normas Urbanísticas será única e paga somente quando da instalação do ramo/atividade.~~ (NR25)
 
 Seção III
 
 Taxa de Licença para Funcionamento em Horário Especial
 
-**Art. 342** Os estabelecimentos de comércio que quiserem funcionar fora do horário normal de abertura e fechamento deverão solicitar licença à Prefeitura, que, se julgar conveniente, a concederá após o pagamento da taxa referida neste Seção. (REVOGADO pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2019/LCPMF/LEICOM672_19.doc" \t "_blank" Lei Complementar nº 672/2019 – DOEM Edição nº 2489 de 29/07/2019)
+~~**Art. 342** Os estabelecimentos de comércio que quiserem funcionar fora do horário normal de abertura e fechamento deverão solicitar licença à Prefeitura, que, se julgar conveniente, a concederá após o pagamento da taxa referida neste Seção.~~ (REVOGADO pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2019/LCPMF/LEICOM672_19.doc" \t "_blank" Lei Complementar nº 672/2019 – DOEM Edição nº 2489 de 29/07/2019)
 
-Parágrafo Único - A licença para funcionamento em horário especial não ilide a obrigatoriedade da licença referida na seção II, podendo a solicitação de ambas ser englobada em uma só petição. (REVOGADO pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2019/LCPMF/LEICOM672_19.doc" \t "_blank" Lei Complementar nº 672/2019 – DOEM Edição nº 2489 de 29/07/2019)
+~~Parágrafo Único - A licença para funcionamento em horário especial não ilide a obrigatoriedade da licença referida na seção II, podendo a solicitação de ambas ser englobada em uma só petição.~~ (REVOGADO pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2019/LCPMF/LEICOM672_19.doc" \t "_blank" Lei Complementar nº 672/2019 – DOEM Edição nº 2489 de 29/07/2019)
 
-**Art. 343** A concessão da licença será declarada em Alvará, exigido para cada estabelecimento que funcionar fora do horário normal de abertura e fechamento. (REVOGADO pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2019/LCPMF/LEICOM672_19.doc" \t "_blank" Lei Complementar nº 672/2019 – DOEM Edição nº 2489 de 29/07/2019)
+~~**Art. 343** A concessão da licença será declarada em Alvará, exigido para cada estabelecimento que funcionar fora do horário normal de abertura e fechamento.~~ (REVOGADO pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2019/LCPMF/LEICOM672_19.doc" \t "_blank" Lei Complementar nº 672/2019 – DOEM Edição nº 2489 de 29/07/2019)
 
-**Art. 344** A Taxa de Licença para Funcionamento em Horário Especial será cobrada por estabelecimento, com base na seguinte tabela, sobre a Taxa de Licença para Localização e/ou Taxa de Verificação do Cumprimento das Posturas e Normas Urbanísticas, quando for o caso: (REVOGADO pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2019/LCPMF/LEICOM672_19.doc" \t "_blank" Lei Complementar nº 672/2019 – DOEM Edição nº 2489 de 29/07/2019)
+~~**Art. 344** A Taxa de Licença para Funcionamento em Horário Especial será cobrada por estabelecimento, com base na seguinte tabela, sobre a Taxa de Licença para Localização e/ou Taxa de Verificação do Cumprimento das Posturas e Normas Urbanísticas, quando for o caso:~~ (REVOGADO pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2019/LCPMF/LEICOM672_19.doc" \t "_blank" Lei Complementar nº 672/2019 – DOEM Edição nº 2489 de 29/07/2019)
 
-I - Antecipação de horário:
+~~I - Antecipação de horário:~~
 
-a) por mês	7%
+~~a) por mês	7%~~
 
-b) por ano	70%
+~~b) por ano	70%~~
 
-II - Prorrogação de horário:
+~~II - Prorrogação de horário:~~
 
-a) até as 22:00 horas
+~~a) até as 22:00 horas~~
 
-1) por mês	7%
+~~1) por mês	7%~~
 
-2) por ano	70%
+~~2) por ano	70%~~
 
-b) além das 22:00 horas
+~~b) além das 22:00 horas~~
 
-1) por mês	15%
+~~1) por mês	15%~~
 
-2) por ano	150%
+~~2) por ano	150%~~
 
-**Art. 345** Não se exigirá a solicitação da licença de que trata esta Seção, a posse do alvará referido no art. 343, nem o pagamento da taxa devida, quando a permissão, em caráter geral, for concedida de ofício pelo Poder Executivo. (REVOGADO pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2019/LCPMF/LEICOM672_19.doc" \t "_blank" Lei Complementar nº 672/2019 – DOEM Edição nº 2489 de 29/07/2019)
+~~**Art. 345** Não se exigirá a solicitação da licença de que trata esta Seção, a posse do alvará referido no art. 343, nem o pagamento da taxa devida, quando a permissão, em caráter geral, for concedida de ofício pelo Poder Executivo.~~ (REVOGADO pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2019/LCPMF/LEICOM672_19.doc" \t "_blank" Lei Complementar nº 672/2019 – DOEM Edição nº 2489 de 29/07/2019)
 
-**Art. 346** A renovação da licença para funcionamento em horário especial implicará em nova petição, sujeitando-se o requerente a novo pagamento na forma prevista nesta Seção. (REVOGADO pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2019/LCPMF/LEICOM672_19.doc" \t "_blank" Lei Complementar nº 672/2019 – DOEM Edição nº 2489 de 29/07/2019)
+~~**Art. 346** A renovação da licença para funcionamento em horário especial implicará em nova petição, sujeitando-se o requerente a novo pagamento na forma prevista nesta Seção.~~ (REVOGADO pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2019/LCPMF/LEICOM672_19.doc" \t "_blank" Lei Complementar nº 672/2019 – DOEM Edição nº 2489 de 29/07/2019)
 
 Seção IV
 
@@ -7910,69 +7910,69 @@ Capítulo IX
 
 TAXA DE ILUMINAÇÃO PÚBLICA
 
-**Art. 389** Fica instituída a Taxa de Iluminação Pública - TIP, conforme dispõe o item I, do artigo 18, da Constituição Federal.  (NR17)
+~~**Art. 389** Fica instituída a Taxa de Iluminação Pública - TIP, conforme dispõe o item I, do artigo 18, da Constituição Federal.~~  (NR17)
 
-**Art. 390** A Taxa de Iluminação Pública - TIP, a que se refere o artigo anterior, incidirá sobre imóveis, edificados ou não, situados nos logradouros servidos, de forma efetiva, por iluminação pública.  (NR17)
+~~**Art. 390** A Taxa de Iluminação Pública - TIP, a que se refere o artigo anterior, incidirá sobre imóveis, edificados ou não, situados nos logradouros servidos, de forma efetiva, por iluminação pública.~~  (NR17)
 
-**Art. 391** A Taxa de Iluminação Pública - TIP tem como fato gerador o serviço de iluminação pública prestado ao contribuinte ou colocado a sua disposição.  (NR17)
+~~**Art. 391** A Taxa de Iluminação Pública - TIP tem como fato gerador o serviço de iluminação pública prestado ao contribuinte ou colocado a sua disposição.~~  (NR17)
 
-**Art. 392**  Contribuinte da Taxa de Iluminação Pública - TIP é o proprietário do bem imóvel, o titular do seu domínio útil ou seu possuidor a qualquer título.  (NR17)
+~~**Art. 392**  Contribuinte da Taxa de Iluminação Pública - TIP é o proprietário do bem imóvel, o titular do seu domínio útil ou seu possuidor a qualquer título.~~  (NR17)
 
-**Art. 393** A Taxa de Iluminação Pública - TIP será calculada com base no custo do serviço prestado, levando-se em conta a metragem linear da testada do imóvel, fronteiriça para o logradouro público beneficiado pelo serviço. (NR17)
+~~**Art. 393** A Taxa de Iluminação Pública - TIP será calculada com base no custo do serviço prestado, levando-se em conta a metragem linear da testada do imóvel, fronteiriça para o logradouro público beneficiado pelo serviço.~~ (NR17)
 
-**§ 1º** - Possuindo o imóvel mais de uma testada fronteiriça para o logradouro público beneficiado pelo serviço, no cálculo da taxa será levado em conta apenas a maior testada.
+~~**§ 1º** - Possuindo o imóvel mais de uma testada fronteiriça para o logradouro público beneficiado pelo serviço, no cálculo da taxa será levado em conta apenas a maior testada.~~
 
-**§ 2º** - Na hipótese de o imóvel possuir mais de uma unidade autônoma para uma única testada, a taxa será exigida individualmente de cada unidade integrante do imóvel, levando-se em consideração a mesma testada, não podendo a alíquota ser inferior a prevista no intervalo mínimo, constante da tabela II.
+~~**§ 2º** - Na hipótese de o imóvel possuir mais de uma unidade autônoma para uma única testada, a taxa será exigida individualmente de cada unidade integrante do imóvel, levando-se em consideração a mesma testada, não podendo a alíquota ser inferior a prevista no intervalo mínimo, constante da tabela II.~~
 
-**§ 3º** - Considera-se beneficiado pelo serviço de iluminação pública o imóvel cuja extrema se localizar a uma distância de até 25 (vinte e cinco) metros da luminária postada no sentido da via pública.
+~~**§ 3º** - Considera-se beneficiado pelo serviço de iluminação pública o imóvel cuja extrema se localizar a uma distância de até 25 (vinte e cinco) metros da luminária postada no sentido da via pública.~~
 
-**Art. 394**  Para o cálculo da taxa prevista neste Capítulo, aplicar-se-á as seguintes alíquotas: (NR17)
+~~**Art. 394**  Para o cálculo da taxa prevista neste Capítulo, aplicar-se-á as seguintes alíquotas:~~ (NR17)
 
-I - quando se tratar de imóvel não edificado com testada de:
+~~I - quando se tratar de imóvel não edificado com testada de:~~
 
-- 01 a 30m	116,00% da UFIR
+- ~~01 a 30m	116,00% da UFIR~~
 
-- 31 a 60m	232,02% da UFIR
+- ~~31 a 60m	232,02% da UFIR~~
 
-- 61 a 100m	348,02% da UFIR
+- ~~61 a 100m	348,02% da UFIR~~
 
-- 101 a 200m	464,03% da UFIR
+- ~~101 a 200m	464,03% da UFIR~~
 
-- mais de 200m	580,04% da UFIR
+- ~~mais de 200m	580,04% da UFIR~~
 
-II - quando se tratar de imóvel edificado com testada de:
+~~II - quando se tratar de imóvel edificado com testada de:~~
 
-- 01 a 15m.	232,02% da UFIR
+- ~~01 a 15m.	232,02% da UFIR~~
 
-- 16 a 30m	348,02% da UFIR
+- ~~16 a 30m	348,02% da UFIR~~
 
-- 31 a 50m	464,03% da UFIR
+- ~~31 a 50m	464,03% da UFIR~~
 
-- 51 a 100m	696,05% da UFIR
+- ~~51 a 100m	696,05% da UFIR~~
 
-- 101 a 200m	928,07% da UFIR
+- ~~101 a 200m	928,07% da UFIR~~
 
-mais de 200m	1.160,08% da UFIR
+~~mais de 200m	1.160,08% da UFIR~~
 
-**Art. 395** Fica o Poder Executivo autorizado a celebrar convênio com a Centrais Elétricas de Santa Catarina - CELESC, para operacionalizar a cobrança prevista no art. 394, bem como a respectiva prestação de serviço de iluminação pública do interesse do Município. (NR17)
+~~**Art. 395** Fica o Poder Executivo autorizado a celebrar convênio com a Centrais Elétricas de Santa Catarina - CELESC, para operacionalizar a cobrança prevista no art. 394, bem como a respectiva prestação de serviço de iluminação pública do interesse do Município.~~ (NR17)
 
-Parágrafo Único - A Centrais Elétricas de Santa Catarina - CELESC, deverá contabilizar mensalmente, o produto da arrecadação da TIP, em conta própria, individualmente identificada, e fornecerá à Prefeitura Municipal, até o dia 15 do mês subseqüente ao em que se operou o recolhimento, o demonstrativo de arrecadação.
+~~Parágrafo Único - A Centrais Elétricas de Santa Catarina - CELESC, deverá contabilizar mensalmente, o produto da arrecadação da TIP, em conta própria, individualmente identificada, e fornecerá à Prefeitura Municipal, até o dia 15 do mês subseqüente ao em que se operou o recolhimento, o demonstrativo de arrecadação.~~
 
-**Art. 396** A receita proveniente do recolhimento da taxa prevista neste Capítulo, destina-se a remunerar os dispêndios da municipalidade, decorrentes dos serviços e do consumo de energia elétrica para iluminação pública.  (NR17)
+~~**Art. 396** A receita proveniente do recolhimento da taxa prevista neste Capítulo, destina-se a remunerar os dispêndios da municipalidade, decorrentes dos serviços e do consumo de energia elétrica para iluminação pública.~~  (NR17)
 
-Parágrafo Único - O saldo verificado no balanço da contabilidade atinente à TIP, deverá ser aplicado pela Centrais Elétricas de Santa Catarina - CELESC, em serviços de iluminação pública, preferencialmente nas ruas ainda não beneficiadas, de acordo com a programação e autorização a ser conferida pela Prefeitura Municipal de Florianópolis.
+~~Parágrafo Único - O saldo verificado no balanço da contabilidade atinente à TIP, deverá ser aplicado pela Centrais Elétricas de Santa Catarina - CELESC, em serviços de iluminação pública, preferencialmente nas ruas ainda não beneficiadas, de acordo com a programação e autorização a ser conferida pela Prefeitura Municipal de Florianópolis.~~
 
-**Art. 397** É isento do pagamento da Taxa de Iluminação Pública - TIP, o contribuinte cujo consumo de energia elétrica seja igual ou inferior a 50 quilowatts, no caso de tratar-se de imóvel para uso residencial. (NR17)
+~~**Art. 397** É isento do pagamento da Taxa de Iluminação Pública - TIP, o contribuinte cujo consumo de energia elétrica seja igual ou inferior a 50 quilowatts, no caso de tratar-se de imóvel para uso residencial.~~ (NR17)
 
-**Art. 398** Considera-se domicílio tributário do contribuinte o endereço indicado pelo proprietário quando se tratar de terreno sem edificação e, no caso de predial, o lugar ou a situação do imóvel objeto do lançamento. (NR17)
+~~**Art. 398** Considera-se domicílio tributário do contribuinte o endereço indicado pelo proprietário quando se tratar de terreno sem edificação e, no caso de predial, o lugar ou a situação do imóvel objeto do lançamento.~~ (NR17)
 
-**Art. 399** O não pagamento da taxa nos prazos previstos sujeitará o contribuinte aos acréscimos determinados nos arts. 465 e 466.  (NR17)
+~~**Art. 399** O não pagamento da taxa nos prazos previstos sujeitará o contribuinte aos acréscimos determinados nos arts. 465 e 466.~~  (NR17)
 
-**Art. 400** O lançamento e o recolhimento da Taxa de Iluminação Pública - TIP será feito: (NR17)
+~~**Art. 400** O lançamento e o recolhimento da Taxa de Iluminação Pública - TIP será feito:~~ (NR17)
 
-I - tratando-se de imóvel sem edificação, diretamente pela Prefeitura Municipal de Florianópolis juntamente com o carnê de pagamento do Imposto Predial e Territorial Urbano, nas mesmas condições e prazos;
+~~I - tratando-se de imóvel sem edificação, diretamente pela Prefeitura Municipal de Florianópolis juntamente com o carnê de pagamento do Imposto Predial e Territorial Urbano, nas mesmas condições e prazos;~~
 
-II - tratando-se de imóvel edificado, pelas Centrais Elétricas de Santa Catarina CELESC, juntamente com a conta mensal de energia de cada usuário, conforme convênio em vigor.
+~~II - tratando-se de imóvel edificado, pelas Centrais Elétricas de Santa Catarina CELESC, juntamente com a conta mensal de energia de cada usuário, conforme convênio em vigor.~~
 
 Capítulo X
 
@@ -7996,275 +7996,275 @@ Capítulo XI
 
 TAXA DE FOMENTO AO TURISMO
 
-**Art. 408** Fica instituída a Taxa de Fomento ao Turismo, que tem como fato gerador a prestação de serviços de apoio turístico ao comércio, indústria e prestação de serviços. (NR25)
+~~**Art. 408** Fica instituída a Taxa de Fomento ao Turismo, que tem como fato gerador a prestação de serviços de apoio turístico ao comércio, indústria e prestação de serviços.~~ (NR25)
 
-**§ 1º** - Para os efeitos desta Lei, entende-se por apoio turístico a prestação pela Prefeitura aos sujeitos passivos da obrigação tributária, os seguintes serviços, que serão repassados aos consumidores ou usuários destes:
+~~**§ 1º** - Para os efeitos desta Lei, entende-se por apoio turístico a prestação pela Prefeitura aos sujeitos passivos da obrigação tributária, os seguintes serviços, que serão repassados aos consumidores ou usuários destes:~~
 
-I - de saúde;
+~~I - de saúde;~~
 
-II - de informação e de divulgação;
+~~II - de informação e de divulgação;~~
 
-III - de higiene e limpeza;
+~~III - de higiene e limpeza;~~
 
-IV - de trânsito e transporte coletivo no Município.
+~~IV - de trânsito e transporte coletivo no Município.~~
 
-**§ 2º** - A Taxa será exigida pelos serviços prestados ou tornados disponíveis em função do fluxo turístico nos meses de janeiro, fevereiro, março e dezembro.
+~~**§ 2º** - A Taxa será exigida pelos serviços prestados ou tornados disponíveis em função do fluxo turístico nos meses de janeiro, fevereiro, março e dezembro.~~
 
-**Art. 409** A Taxa de Fomento ao Turismo é devida pelo proprietário ou titular de estabelecimento que explore a atividade de comércio, indústria ou prestação de serviços, e que se beneficie com o turismo. (NR25)
+~~**Art. 409** A Taxa de Fomento ao Turismo é devida pelo proprietário ou titular de estabelecimento que explore a atividade de comércio, indústria ou prestação de serviços, e que se beneficie com o turismo.~~ (NR25)
 
-Parágrafo Único - Os tipos de estabelecimentos, dentro das atividades do comércio, indústria e prestação de serviços, que se beneficiarão com o turismo, terão seu grau de aproveitamento financeiro mensurado por classes, conforme Tabela I.
+~~Parágrafo Único - Os tipos de estabelecimentos, dentro das atividades do comércio, indústria e prestação de serviços, que se beneficiarão com o turismo, terão seu grau de aproveitamento financeiro mensurado por classes, conforme Tabela I.~~
 
-**Art. 410** A Taxa de Fomento ao Turismo não incidirá nas instituições que promovam o turismo sem fins lucrativos. (NR25)
+~~**Art. 410** A Taxa de Fomento ao Turismo não incidirá nas instituições que promovam o turismo sem fins lucrativos.~~ (NR25)
 
-**Art. 411** A base de cálculo da Taxa de Fomento ao Turismo, será o valor correspondente a 23,2017 Unidades Fiscais de Referência - UFIRs. (NR25)
+~~**Art. 411** A base de cálculo da Taxa de Fomento ao Turismo, será o valor correspondente a 23,2017 Unidades Fiscais de Referência - UFIRs.~~ (NR25)
 
-**§ 1º** - Para conhecimento do valor a recolher adotar-se-á o seguinte procedimento:
+~~**§ 1º** - Para conhecimento do valor a recolher adotar-se-á o seguinte procedimento:~~
 
-a) identificar na Tabela I a classe do estabelecimento;
+~~a) identificar na Tabela I a classe do estabelecimento;~~
 
-b) identificar na Tabela II a classe do estabelecimento que coincida com a faixa de empregados do estabelecimento;
+~~b) identificar na Tabela II a classe do estabelecimento que coincida com a faixa de empregados do estabelecimento;~~
 
-c) multiplicar o índice encontrado pela classe do estabelecimento e faixa de empregados pela Unidade Fiscal de Referência - UFIR do mês de pagamento.
+~~c) multiplicar o índice encontrado pela classe do estabelecimento e faixa de empregados pela Unidade Fiscal de Referência - UFIR do mês de pagamento.~~
 
-**§ 2º** - Os contribuintes que vierem a se instalar no decorrer do exercício, recolherão o tributo proporcionalmente aos meses de fluxo turístico, de que trata o §2º do art. 408.
+~~**§ 2º** - Os contribuintes que vierem a se instalar no decorrer do exercício, recolherão o tributo proporcionalmente aos meses de fluxo turístico, de que trata o §2º do art. 408.~~
 
-**§ 3º** - O número de empregados que concorrerá para a identificação de índices será o existente no mês de outubro do ano anterior, e para os novos estabelecimentos, o número declarado pelo proprietário ou titular deste, computando-se, para fins de enquadramento o próprio titular ou proprietário respectivo.
+~~**§ 3º** - O número de empregados que concorrerá para a identificação de índices será o existente no mês de outubro do ano anterior, e para os novos estabelecimentos, o número declarado pelo proprietário ou titular deste, computando-se, para fins de enquadramento o próprio titular ou proprietário respectivo.~~
 
-TABELA I
+~~TABELA I~~
 
-CLASSE I
+~~CLASSE I~~
 
-a
+~~a~~
 
-- Agência de passagens, viagens, turismo e similares
+- ~~Agência de passagens, viagens, turismo e similares~~
 
-b
+~~b~~
 
-- Agências de prestação de serviços em geral
+- ~~Agências de prestação de serviços em geral~~
 
-c
+~~c~~
 
-- Aluguel de veículos, agentes de aluguel de móveis e imóveis em geral
+- ~~Aluguel de veículos, agentes de aluguel de móveis e imóveis em geral~~
 
-d
+~~d~~
 
-- Boates, casas de diversões, e congêneres
+- ~~Boates, casas de diversões, e congêneres~~
 
-e
+~~e~~
 
-- Camping
+- ~~Camping~~
 
-f
+~~f~~
 
-- Corretagem de imóveis em geral
+- ~~Corretagem de imóveis em geral~~
 
-g
+~~g~~
 
-- Hotéis, motéis, pensões, pousadas e similares
+- ~~Hotéis, motéis, pensões, pousadas e similares~~
 
-h
+~~h~~
 
-- Indústria da construção civil
+- ~~Indústria da construção civil~~
 
-i
+~~i~~
 
-- Jogos eletrônicos
+- ~~Jogos eletrônicos~~
 
-j
+~~j~~
 
-- lanchonetes, bares e similares
+- ~~lanchonetes, bares e similares~~
 
-l
+~~l~~
 
-- Restaurantes em geral
+- ~~Restaurantes em geral~~
 
 m
 
-- Supermercados
+- ~~Supermercados~~
 
-n
+~~n~~
 
-- Transporte aéreo
+- ~~Transporte aéreo~~
 
-CLASSE II
+~~CLASSE II~~
 
-a
+~~a~~
 
-- Com. combustíveis/lubrificantes em geral
+- ~~Com. combustíveis/lubrificantes em geral~~
 
-b
+~~b~~
 
-- Com. álcool e derivados
+- ~~Com. álcool e derivados~~
 
-c
+~~c~~
 
-- Estacionamento de veículos
+- ~~Estacionamento de veículos~~
 
-d
+~~d~~
 
-- Passeios e excursões
+- ~~Passeios e excursões~~
 
-e
+~~e~~
 
-- Serviços bancários e afins
+- ~~Serviços bancários e afins~~
 
-f
+~~f~~
 
-- Transporte intermunicipal/interestadual
+- ~~Transporte intermunicipal/interestadual~~
 
-g
+~~g~~
 
-- Transporte em geral
+- ~~Transporte em geral~~
 
-CLASSE III
+~~CLASSE III~~
 
-Comércio em geral
+~~Comércio em geral~~
 
-CLASSE IV
+~~CLASSE IV~~
 
-Estabelecimentos fabris em geral (manufatura e indústria de transformação)
+~~Estabelecimentos fabris em geral (manufatura e indústria de transformação)~~
 
-CLASSE V
+~~CLASSE V~~
 
-Outras atividades comerciais industriais e de prestação de serviços
+~~Outras atividades comerciais industriais e de prestação de serviços~~
 
-TABELA II
+~~TABELA II~~
 
-NÚMERO DE EMPREGADOS
+~~NÚMERO DE EMPREGADOS~~
 
-Classes
+~~Classes~~
 
-4 a 5
+~~4 a 5~~
 
-UFIR
+~~UFIR~~
 
-6 a 10
+~~6 a 10~~
 
-UFIR
+~~UFIR~~
 
-11 a 20
+~~11 a 20~~
 
-UFIR
+~~UFIR~~
 
-21 a 35
+~~21 a 35~~
 
-UFIR
+~~UFIR~~
 
-36 a 55
+~~36 a 55~~
 
-UFIR
+~~UFIR~~
 
-56 a 100
+~~56 a 100~~
 
-UFIR
+~~UFIR~~
 
-100 a 150
+~~100 a 150~~
 
-UFIR
+~~UFIR~~
 
-+ 150
++ ~~150~~
 
-UFIR
+~~UFIR~~
 
-I
+~~I~~
 
-II
+~~II~~
 
-III
+~~III~~
 
-IV
+~~IV~~
 
-V
+~~V~~
 
-139,2102
+~~139,2102~~
 
-116,0085
+~~116,0085~~
 
-116,0085
+~~116,0085~~
 
-116,0085
+~~116,0085~~
 
-116,0085
+~~116,0085~~
 
-185,6136
+~~185,6136~~
 
-185,6136
+~~185,6136~~
 
-162,4119
+~~162,4119~~
 
-139,2102
+~~139,2102~~
 
-116,0085
+~~116,0085~~
 
-232,0170
+~~232,0170~~
 
-208,8153
+~~208,8153~~
 
-185,6136
+~~185,6136~~
 
-162,4119
+~~162,4119~~
 
-139,2102
+~~139,2102~~
 
-278,4204
+~~278,4204~~
 
-232,0170
+~~232,0170~~
 
-208,8153
+~~208,8153~~
 
-185,6136
+~~185,6136~~
 
-162,4119
+~~162,4119~~
 
-324,8238
+~~324,8238~~
 
-255,2187
+~~255,2187~~
 
-232,0170
+~~232,0170~~
 
-208,8153
+~~208,8153~~
 
-185,6136
+~~185,6136~~
 
-417,6306
+~~417,6306~~
 
-301,6221
+~~301,6221~~
 
-278,4204
+~~278,4204~~
 
-255,2187
+~~255,2187~~
 
-232,0170
+~~232,0170~~
 
-510,4374
+~~510,4374~~
 
-348,0255
+~~348,0255~~
 
-324,8238
+~~324,8238~~
 
-301.6221
+~~301.6221~~
 
-278,4204
+~~278,4204~~
 
-649,6476
+~~649,6476~~
 
-394,4289
+~~394,4289~~
 
-371,2272
+~~371,2272~~
 
-348,0255
+~~348,0255~~
 
-324,8238
+~~324,8238~~
 
-**Art. 412** O pagamento da Taxa de Fomento ao Turismo será efetuado até o dia 10 (dez) de janeiro do exercício de competência. (NR25)
+~~**Art. 412** O pagamento da Taxa de Fomento ao Turismo será efetuado até o dia 10 (dez) de janeiro do exercício de competência.~~ (NR25)
 
-Parágrafo Único - Para os novos estabelecimentos, deverá ser recolhida a taxa Conjuntamente com a Taxa de Licença para Localização.
+~~Parágrafo Único - Para os novos estabelecimentos, deverá ser recolhida a taxa Conjuntamente com a Taxa de Licença para Localização.~~
 
-**Art. 413** O recolhimento da taxa efetuar-se-á em documento próprio de arrecadação estabelecido pelo Executivo Municipal. (NR25)
+~~**Art. 413** O recolhimento da taxa efetuar-se-á em documento próprio de arrecadação estabelecido pelo Executivo Municipal.~~ (NR25)
 
-Parágrafo Único - Sempre que necessário, a critério do executivo, poderá ser promovida a antecipação da arrecadação da taxa instituída por esta Lei, concedidos abatimentos não superiores a 10% (dez por cento).
+~~Parágrafo Único - Sempre que necessário, a critério do executivo, poderá ser promovida a antecipação da arrecadação da taxa instituída por esta Lei, concedidos abatimentos não superiores a 10% (dez por cento).~~
 
-**Art. 414** Compete ao Poder Executivo regulamentar a presente taxa, bem como supletivamente, por Decreto, nas questões decorrentes da sua aplicação. (NR25)
+~~**Art. 414** Compete ao Poder Executivo regulamentar a presente taxa, bem como supletivamente, por Decreto, nas questões decorrentes da sua aplicação.~~ (NR25)
 
 **Art. 414-A.** A Taxa de Equipamentos Turísticos (TET) tem como fato gerador a utilização e a visitação de equipamentos públicos voltados ao turismo. (Redação acrescida pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2017/LCPMF/LEICOM608_17.doc" \t "_blank" Lei Complementar nº 608/2017 – DOEM Edição nº 1877 de 06/02/2017)
 
@@ -8776,15 +8776,15 @@ b) promover inscrição no Cadastro Fiscal fora do prazo;
 
 c) deixar de comunicar, no prazo previsto, as alterações ou baixas que impliquem em modificação ou extinção de fatos anteriormente gravados;
 
-(NR30) d) manter em atraso a escrituração dos livros fiscais; (REVOGADO)
+(NR30) ~~d) manter em atraso a escrituração dos livros fiscais;~~ (REVOGADO)
 
-(NR30) e) - não possuir Livro de Registro e Controle de Pagamento do ISQN; (REVOGADO)
+(NR30) ~~e) - não possuir Livro de Registro e Controle de Pagamento do ISQN;~~ (REVOGADO)
 
 II - de 23,2017 a 116,0085 UFIRs:
 
-(NR30) a) não promover sua inscrição no Cadastro de Rendas Mobiliárias; (REVOGADO)
+(NR30) ~~a) não promover sua inscrição no Cadastro de Rendas Mobiliárias;~~ (REVOGADO)
 
-(NR30) b) deixar de remeter às repartições municipais, em sendo obrigado a fazê-lo, documento exigido pela legislação tributária; (REVOGADO)
+(NR30) ~~b) deixar de remeter às repartições municipais, em sendo obrigado a fazê-lo, documento exigido pela legislação tributária;~~ (REVOGADO)
 
 c) deixar de apresentar, no prazo para tanto concedido, os elementos básicos à identificação ou caracterização de fatos geradores ou de bases imponíveis de tributos municipais;
 
@@ -8794,7 +8794,7 @@ IV - de 116,0085 a 232,0170 UFIRs: negar-se a prestar informações, ou, por qua
 
 V - de 5,8004 a 185,6136 UFIRs: deixar de cumprir qualquer outra obrigação acessória estabelecida na legislação tributária.
 
-(NR30) VI - de 11,6008 a 139,2102 UFIRs; (REVOGADO)
+(NR30) ~~VI - de 11,6008 a 139,2102 UFIRs;~~ (REVOGADO)
 
 a) deixar   de emitir notas/faturas   fiscais de serviços, nas operações de prestação de serviços com valor superior a 2,3208 Unidades Fiscais de Referência - UFIRs;
 
@@ -8808,39 +8808,39 @@ Título VIII
 
 CORREÇÃO MONETÁRIA
 
-**Art. 471** Os débitos fiscais de qualquer natureza, não liquidados no seu vencimento, serão atualizados monetariamente, desde a data em que deveriam ser pagos até a data de seu efetivo pagamento.
+~~**Art. 471** Os débitos fiscais de qualquer natureza, não liquidados no seu vencimento, serão atualizados monetariamente, desde a data em que deveriam ser pagos até a data de seu efetivo pagamento.~~
 
-**§ 1º** - A atualização monetária referida neste artigo será feita com base no Índice Geral de Preços  IGP (disponibilidade interna), editado pela Fundação Getulio Vargas ou, na sua falta, em outro índice que reflita a variação do poder aquisitivo da moeda nacional.
+~~**§ 1º** - A atualização monetária referida neste artigo será feita com base no Índice Geral de Preços  IGP (disponibilidade interna), editado pela Fundação Getulio Vargas ou, na sua falta, em outro índice que reflita a variação do poder aquisitivo da moeda nacional.~~
 
-**§ 2º** - O Secretário de Finanças, ou a autoridade a quem a competência tiver sido delegada, estabelecerá os índices mensais da atualização monetária de débitos fiscais, observado o disposto no caput deste artigo.
+~~**§ 2º** - O Secretário de Finanças, ou a autoridade a quem a competência tiver sido delegada, estabelecerá os índices mensais da atualização monetária de débitos fiscais, observado o disposto no caput deste artigo.~~
 
-**§ 3º** - Com base no índice mensal, poderá ser estabelecido índice diário, para aplicação nos 30 (trinta) dias que se seguirem à sua divulgação, ou até que seja publicado novo índice. (REVOGADO pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2016/LCPMF/LEICOM574_16.doc" \t "_blank" Lei Complementar nº 574/2016 – DOEM Edição nº 1744 de 20/07/2016)
+~~**§ 3º** - Com base no índice mensal, poderá ser estabelecido índice diário, para aplicação nos 30 (trinta) dias que se seguirem à sua divulgação, ou até que seja publicado novo índice.~~ (REVOGADO pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2016/LCPMF/LEICOM574_16.doc" \t "_blank" Lei Complementar nº 574/2016 – DOEM Edição nº 1744 de 20/07/2016)
 
-**Art. 472**  A correção monetária será calculada:
+~~**Art. 472**  A correção monetária será calculada:~~
 
-I - no ato de recebimento do imposto, quando efetuado espontaneamente;
+~~I - no ato de recebimento do imposto, quando efetuado espontaneamente;~~
 
-II - na notificação, pelo notificante, quando de sua expedição;
+~~II - na notificação, pelo notificante, quando de sua expedição;~~
 
-III - no momento da inscrição da dívida.
+~~III - no momento da inscrição da dívida.~~
 
-**§ 1º** - As multas serão aplicadas sobre as importâncias corrigidas.
+~~**§ 1º** - As multas serão aplicadas sobre as importâncias corrigidas.~~
 
-**§ 2º** - Nos casos de que trata o inciso III, a correção monetária incidirá sobre o valor da correção anterior. (REVOGADO pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2016/LCPMF/LEICOM574_16.doc" \t "_blank" Lei Complementar nº 574/2016 – DOEM Edição nº 1744 de 20/07/2016)
+~~**§ 2º** - Nos casos de que trata o inciso III, a correção monetária incidirá sobre o valor da correção anterior.~~ (REVOGADO pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2016/LCPMF/LEICOM574_16.doc" \t "_blank" Lei Complementar nº 574/2016 – DOEM Edição nº 1744 de 20/07/2016)
 
 Título IX
 
 JUROS MORATÓRIOS
 
-**Art. 473** Os créditos vencidos da Fazenda Municipal, constituídos ou não, de qualquer natureza, estarão sujeitos a incidência de juros a partir de 1º de janeiro de 1996, tomando-se como base a taxa média de captação de recursos do Governo Federal através dos títulos da dívida mobiliária federal interna, especificamente a taxa referencial do sistema especial de liquidação e custódia - SELIC, divulgada pelo Banco Central do Brasil.
+~~**Art. 473** Os créditos vencidos da Fazenda Municipal, constituídos ou não, de qualquer natureza, estarão sujeitos a incidência de juros a partir de 1º de janeiro de 1996, tomando-se como base a taxa média de captação de recursos do Governo Federal através dos títulos da dívida mobiliária federal interna, especificamente a taxa referencial do sistema especial de liquidação e custódia - SELIC, divulgada pelo Banco Central do Brasil.~~
 
-**§ 1º** - Os juros incidirão a partir do primeiro dia, após o vencimento do débito.
+~~**§ 1º** - Os juros incidirão a partir do primeiro dia, após o vencimento do débito.~~
 
-**§ 2º** - O percentual dos juros a ser aplicado a cada dia, tomará como base a taxa de juros do mês precedente, convertida para taxa de juros diária.
+~~**§ 2º** - O percentual dos juros a ser aplicado a cada dia, tomará como base a taxa de juros do mês precedente, convertida para taxa de juros diária.~~
 
-**§ 3º** - A taxa de juros prevista neste artigo não poderá ser inferior, a um por cento ao mês, convertida para taxa de juros diária.
+~~**§ 3º** - A taxa de juros prevista neste artigo não poderá ser inferior, a um por cento ao mês, convertida para taxa de juros diária.~~
 
-**§ 4º** - A Secretaria Municipal de Finanças divulgará, periodicamente, tabela com os fatores acumulados de juros de modo a operacionalizar a sua cobrança.
+~~**§ 4º** - A Secretaria Municipal de Finanças divulgará, periodicamente, tabela com os fatores acumulados de juros de modo a operacionalizar a sua cobrança.~~
 
 (Redação dada pela  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2016/LCPMF/LEICOM574_16.doc" \t "_blank" Lei Complementar nº 574/2016 – DOEM Edição nº 1744 de 20/07/2016)
 
@@ -8858,7 +8858,7 @@ ISENÇÕES TRIBUTÁRIAS ESPECIAIS
 
 **Art. 474** Fica isenta de todas as Taxas e Impostos Municipais a Fundação Casa dos Professores, pertinentes ao imóvel de sua propriedade, localizado à Rua Almirante Alvim, 26 nesta Cidade.
 
-**Art. 475** Fica o Chefe do Poder Executivo autorizado a conceder isenção do Imposto  Predial e Territorial Urbano ao Círculo Operário de Florianópolis relativo ao imóvel que utiliza.
+~~**Art. 475** Fica o Chefe do Poder Executivo autorizado a conceder isenção do Imposto  Predial e Territorial Urbano ao Círculo Operário de Florianópolis relativo ao imóvel que utiliza.~~
 
 **Art. 475.** Fica O Chefe do Poder Executivo autorizado a conceder isenção do Imposto Predial e Territorial Urbano:
 
@@ -8878,17 +8878,17 @@ II - às entidades desportivas com sede no município de Florianópolis.
 
 **Art. 478** É concedida isenção de  Imposto Predial e Territorial Urbano ao Clube Rádio Amador de Santa Catarina, em relação ao imóvel de sua propriedade onde funciona a sede da Instituição.
 
-**Art. 479** Ficam dispensados do pagamento das taxas adjetas à propriedade, lançadas no carnet de cobrança do IPTU, enquanto mantiverem as condições próprias de cada situação:
+~~**Art. 479** Ficam dispensados do pagamento das taxas adjetas à propriedade, lançadas no carnet de cobrança do IPTU, enquanto mantiverem as condições próprias de cada situação:~~
 
-I – Os imóveis referidos nos incisos I, III, IV, V, VI, VIII, IX, X e XI do artigo 225 desta Consolidação; (NR7)
+~~I – Os imóveis referidos nos incisos I, III, IV, V, VI, VIII, IX, X e XI do artigo 225 desta Consolidação;~~ (NR7)
 
-II -  os templos de qualquer culto religioso, quando destinados exclusivamente ao próprio uso;
+~~II -  os templos de qualquer culto religioso, quando destinados exclusivamente ao próprio uso;~~
 
-III - as entidades reconhecidas como de fins filantrópicos, por Decreto de Utilidade Pública Federal ou registradas no Conselho Nacional de Serviço Social; (NR25)
+~~III - as entidades reconhecidas como de fins filantrópicos, por Decreto de Utilidade Pública Federal ou registradas no Conselho Nacional de Serviço Social;~~ (NR25)
 
 **Art. 479.** Ficam dispensados do pagamento das taxas adjetas à propriedade, lançadas no carnê de cobrança do IPTU, enquanto mantiverem as condições próprias de cada situação: (Redação dada pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2013/LCPMF/LEICOM480_13.doc" \t "_blank"Lei Complementar nº 480/2013 – DOEM Edição nº 1122 de 26/12/2013)
 
-I - os imóveis referidos nos incisos I, II, III, IV, V, VI, VII, VIII, IX, X, XI, XII e XIII do artigo 225 da Lei Complementar n. 007, de 1997; e (Redação dada pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2013/LCPMF/LEICOM480_13.doc" \t "_blank"Lei Complementar nº 480/2013 – DOEM Edição nº 1122 de 26/12/2013)
+~~I - os imóveis referidos nos incisos I, II, III, IV, V, VI, VII, VIII, IX, X, XI, XII e XIII do artigo 225 da Lei Complementar n. 007, de 1997; e~~ (Redação dada pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2013/LCPMF/LEICOM480_13.doc" \t "_blank"Lei Complementar nº 480/2013 – DOEM Edição nº 1122 de 26/12/2013)
 
 I - os imóveis referidos nos incisos I, II, III, IV, V, VII, VIII, IX, X, XI, XII e XIII do art. 225 da  HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/1997/LCPMF/LEICOM007_97.doc" \t "_blank" Lei Complementar n. 007, de 1997; e (Redação dada pela HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2016/LCPMF/LEICOM574_16.doc" \t "_blank"Lei Complementar nº 574/2016 – DOEM Edição nº 1744 de 20/07/2016)
 
@@ -9050,17 +9050,17 @@ Parágrafo Único -  No cálculo do valor do imposto devido, a que se refere est
 
 Parágrafo Único - Essas isenções estarão impressas em  folha de rosto, de forma clara e acompanhadas do número da lei que as instituiu, bem como do prazo para o seu requerimento.
 
-**Art. 504** O valor do Imposto Predial e Territorial Urbano (IPTU), de exercícios e meses anteriores, em nenhuma situação poderá ser superior ao valor do exercício em curso. (REVOGADO - HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2013/LCPMF/LEICOM480_13.doc" \t "_blank"Lei Complementar nº 480/2013 – DOEM Edição nº 1122 de 26/12/2013)
+~~**Art. 504** O valor do Imposto Predial e Territorial Urbano (IPTU), de exercícios e meses anteriores, em nenhuma situação poderá ser superior ao valor do exercício em curso.~~ (REVOGADO - HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2013/LCPMF/LEICOM480_13.doc" \t "_blank"Lei Complementar nº 480/2013 – DOEM Edição nº 1122 de 26/12/2013)
 
-**Art. 505** Fica o Poder Executivo Municipal obrigado a efetuar a devolução de valores cobrados indevidamente, no pagamento de tributos municipais, corrigidos pela Unidade Fiscal de Referência - UFIR. (REVOGADO - HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2013/LCPMF/LEICOM480_13.doc" \t "_blank"Lei Complementar nº 480/2013 – DOEM Edição nº 1122 de 26/12/2013)
+~~**Art. 505** Fica o Poder Executivo Municipal obrigado a efetuar a devolução de valores cobrados indevidamente, no pagamento de tributos municipais, corrigidos pela Unidade Fiscal de Referência - UFIR.~~ (REVOGADO - HYPERLINK "http://sistemas.sc.gov.br/cmf/pesquisa/docs/2013/LCPMF/LEICOM480_13.doc" \t "_blank"Lei Complementar nº 480/2013 – DOEM Edição nº 1122 de 26/12/2013)
 
 **Art. 506** Na eventual hipótese de extinção ou substituição da Unidade Fiscal de Referência - UFIR, será considerado para fins de aplicação do disposto no artigo anterior, o indicador que lhe substituir.
 
-**Art. 507** Nos recolhimentos extemporâneos decorrentes de requerimentos relativos a isenções, reclamações ou recursos interpostos contra o lançamento do Imposto sobre a Propriedade Predial e Territorial Urbana e/ou taxas adjetas à propriedade, serão adotados os seguintes procedimentos:
+~~**Art. 507** Nos recolhimentos extemporâneos decorrentes de requerimentos relativos a isenções, reclamações ou recursos interpostos contra o lançamento do Imposto sobre a Propriedade Predial e Territorial Urbana e/ou taxas adjetas à propriedade, serão adotados os seguintes procedimentos:~~
 
-I - quando deferidos, tomar-se-á como valor de referência para o cálculo do tributo devido, a UFIR vigente no mês  do pedido, dispensados os adicionais relativos a multa e juros de mora;
+~~I - quando deferidos, tomar-se-á como valor de referência para o cálculo do tributo devido, a UFIR vigente no mês  do pedido, dispensados os adicionais relativos a multa e juros de mora;~~
 
-II - quando indeferidos, tomar-se-á como valor de referência, para o cálculo do tributo devido, a UFIR vigente no mês do pagamento acrescida dos encargos relativos a multa e juros de mora.
+~~II - quando indeferidos, tomar-se-á como valor de referência, para o cálculo do tributo devido, a UFIR vigente no mês do pagamento acrescida dos encargos relativos a multa e juros de mora.~~
 
 **Art. 507.** Nos recolhimentos extemporâneos decorrentes de requerimentos relativos a isenções, reclamações ou recursos interpostos contra o lançamento do Imposto sobre a Propriedade Predial e Territorial Urbana e/ou taxas adjetas à propriedade, serão adotados os seguintes procedimentos:
 

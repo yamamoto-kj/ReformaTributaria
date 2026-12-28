@@ -23,7 +23,7 @@ palavras_chave:
 
 # Lei Complementar (Fundo de Combate à Pobreza) nº 210, de 2023-07-21 (RJ)
 
-> **Texto riscado sem marca.** A página original risca cerca de 61 palavras que aqui ainda aparecem sem marca, como se valessem: em geral é redação antiga ou revogada. Antes de usar qualquer artigo, confira na página (endereço em `fonte`). Verificado em 27/12/2026.
+> **Texto riscado.** O que a página original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 28/12/2026 comparando com o original.
 
 LEI COMPLEMENTAR Nº 210, DE 21 DE JULHO DE 2023.
 
@@ -107,9 +107,9 @@ III -
 
 o produto da arrecadação adicional de dois pontos percentuais correspondentes a um adicional geral da alíquota atualmente vigente do Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestação de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS, ou do imposto que vier a substituí-lo, às operações com óleo diesel marítimo (NCM 2710.19.2, CEST 06.006.08) de que trata o artigo 1º da Lei nº 9.041, de 02 de outubro de 2020;
 
-IV -
+~~IV~~ -
 
-sem prejuízo do disposto no inciso I deste artigo, serão adicionados ao produto da arrecadação mais dois pontos percentuais, transitoriamente até 31 de dezembro de 2031, no caso do serviço previsto nas alíneas "b" e “c” do inciso VI, e do serviço previsto no inciso VIII, ambos do art. 14 da Lei nº 2.657, de 26 de dezembro de 1996;
+~~sem prejuízo do disposto no inciso I deste artigo, serão adicionados ao produto da arrecadação mais dois pontos percentuais, transitoriamente até 31 de dezembro de 2031, no caso do serviço previsto nas alíneas "b" e “c” do inciso VI, e do serviço previsto no inciso VIII, ambos do art. 14 da Lei nº 2.657, de 26 de dezembro de 1996;~~
 
 IV – sem prejuízo do disposto no inciso I deste artigo, serão adicionados ao produto da arrecadação mais dois pontos percentuais, transitoriamente até 31 de dezembro de 2031, no caso das operações com energia elétrica que ultrapassem o consumo de 300 kWh (trezentos quilowatts-hora) mensais e dos serviços de telecomunicação;(Redação dada pela
 
@@ -227,9 +227,9 @@ Art. 7º
 
 A destinação de recursos ao Plano Estadual de Assistência Oncológica e ao Programa de Controle da Tuberculose, ficará a cargo da Secretaria de Estado de Saúde, que indicará, para esta destinação, recursos provenientes de outros fundos e/ou fontes de recursos que correspondam a tal objetivo.
 
-Art. 8º
+~~Art. 8º~~
 
-V E T A D O .
+~~V E T A D O~~ .
 
 * Art. 8º A destinação de recursos à Rede de Atenção Psicossocial – RAPS terá como valor mínimo o correspondente em termos reais aos recursos empregados no RAPS, no exercício de 2022, com fonte de recursos do Fundo Estadual de Combate à Pobreza, (FR 1.761.122), ficando a cargo da Secretaria de Estado de Saúde.
 

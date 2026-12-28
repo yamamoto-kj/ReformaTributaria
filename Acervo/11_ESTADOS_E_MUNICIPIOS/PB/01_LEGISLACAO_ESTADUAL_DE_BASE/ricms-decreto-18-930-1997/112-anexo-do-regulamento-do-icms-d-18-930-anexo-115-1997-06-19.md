@@ -24,7 +24,7 @@ palavras_chave:
 
 # Anexo do Regulamento do ICMS (Decreto 18.930/1997) nº 18.930 / Anexo 115, de 1997-06-19 (PB)
 
-> **Texto riscado sem marca.** A página original risca cerca de 310 palavras que aqui ainda aparecem sem marca, como se valessem: em geral é redação antiga ou revogada. Antes de usar qualquer artigo, confira na página (endereço em `fonte`). Verificado em 27/12/2026.
+> **Texto riscado.** O que a página original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 28/12/2026 comparando com o original. A marcação está incompleta: parte do texto antigo ainda aparece sem marca, como se valesse. Antes de usar um artigo, confira no original (endereço em `fonte`).
 
 Anexo 115 - MEDICAMENTOS DESTINADOS AO TRATAMENTO DO CÂNCER
 
@@ -34,325 +34,325 @@ INSTITUIDO O ANEXO 115 PELO ART. 7º DO DECRETO Nº 32.735/12 - DOE DE 04.02.12 
 
 Efeitos a partir de 01.01.12 Redação anterior em vigor até 31.05.14.
 
-Anexo 115
+~~Anexo 115~~
 
-(Art. 5º, inciso LIII do RICMS)
+~~(Art. 5º, inciso LIII do RICMS)~~
 
-MEDICAMENTOS DESTINADOS AO TRATAMENTO DO CÂNCER
+~~MEDICAMENTOS DESTINADOS AO TRATAMENTO~~ DO CÂNCER
 
-ITEM
+~~ITEM~~
 
- MEDICAMENTO
+ ~~MEDICAMENTO~~
 
- Ácido Zolendrônico 4mg frasco-ampola
+ ~~Ácido Zolendrônico 4mg frasco-ampola~~
 
- Aetinomicina
+ ~~Aetinomicina~~
 
-Nova redação dada ao item 2 do Anexo 115 pelo art. 2º do 33.046, de 22.06.12 - (DOE de 23.06.12).
+~~Nova redação dada ao item 2 do Anexo 115 pelo art. 2º do 33.046, de 22.06.12 - (DOE de 23.06.12).~~
 
- Actinomicina
+ ~~Actinomicina~~
 
- Afinitor 5 mg e 10 mg (Everolino)
+ ~~Afinitor 5 mg e 10 mg (Everolino)~~
 
- Alimta (Pemetrexede dissódico)
+ ~~Alimta (Pemetrexede dissódico)~~
 
- Amifostina (nome químico: ETANETIOL, 2- [(3- AMINOPROPIL) AMINO] -, DIHIDROGÊNIO FOSFATO (ESTER)]
+ ~~Amifostina (nome químico: ETANETIOL, 2- [(3- AMINOPROPIL) AMINO] -, DIHIDROGÊNIO FOSFATO (ESTER)~~]
 
  Aminoglutetimida
 
  Anastrozol
 
- Androcur (Acetato de Ciproterona)
+ ~~Androcur (Acetato de Ciproterona)~~
 
- Azatioprina
+ ~~Azatioprina~~
 
-10
+~~10~~
 
- Bicalutamida
+ ~~Bicalutamida~~
 
-11
+~~11~~
 
- sulfato de Bleomicina
+ ~~sulfato de Bleomicina~~
 
-12
+~~12~~
 
- Bonefós ( Clodronato de Sódico)
+ ~~Bonefós ( Clodronato de Sódico)~~
 
-13
+~~13~~
 
- Bussulfano
+ ~~Bussulfano~~
 
-14
+~~14~~
 
- Caelyx (cloridrato de doxorrubicina lipossomal peguilado)
+ ~~Caelyx (cloridrato de doxorrubicina lipossomal peguilado)~~
 
-15
+~~15~~
 
- Campath (Alentuzumabe)
+ ~~Campath (Alentuzumabe)~~
 
-16
+~~16~~
 
- Carboplatina
+ ~~Carboplatina~~
 
-17
+~~17~~
 
- Carmustina
+ ~~Carmustina~~
 
-18
+~~18~~
 
- Ciclofosfamida
+ ~~Ciclofosfamida~~
 
-19
+~~19~~
 
- Cisplatinum
+ ~~Cisplatinum~~
 
-20
+~~20~~
 
- Citarabina
+ ~~Citarabina~~
 
-21
+~~21~~
 
- Clorambucil
+ ~~Clorambucil~~
 
-22
+~~22~~
 
- Cloridrato de irinotecana
+ ~~Cloridrato de irinotecana~~
 
-23
+~~23~~
 
- Cloridrato de Clormetina
+ ~~Cloridrato de Clormetina~~
 
-24
+~~24~~
 
- Dacarbazina
+ ~~Dacarbazina~~
 
-25
+~~25~~
 
- Dacogen (Decitabina)
+ ~~Dacogen (Decitabina)~~
 
-26
+~~26~~
 
- Cloridrato de Daunorubicina
+ ~~Cloridrato de Daunorubicina~~
 
-27
+~~27~~
 
- Dietilestilbestrol
+ ~~Dietilestilbestrol~~
 
-28
+~~28~~
 
- Docelibbs (docetaxel triidratado)
+ ~~Docelibbs (docetaxel triidratado)~~
 
-29
+~~29~~
 
- Docetere (docetaxel triidratado)
+ ~~Docetere (docetaxel triidratado)~~
 
-30
+~~30~~
 
- Cloridrato de Doxorubicina
+ ~~Cloridrato de Doxorubicina~~
 
-31
+~~31~~
 
- Erbitux (Cetuximabe)
+ ~~Erbitux (Cetuximabe)~~
 
-32
+~~32~~
 
- Etoposido
+ ~~Etoposido~~
 
-33
+~~33~~
 
- Fareston
+ ~~Fareston~~
 
-34
+~~34~~
 
- Fludara (Fosfato de Fludarabina)
+ ~~Fludara (Fosfato de Fludarabina)~~
 
-35
+~~35~~
 
- Fluorouracil
+ ~~Fluorouracil~~
 
-36
+~~36~~
 
- Genzar (cloridrato de gencitabina)
+ ~~Genzar (cloridrato de gencitabina)~~
 
-37
+~~37~~
 
- Hidroxiuréia
+ ~~Hidroxiuréia~~
 
-38
+~~38~~
 
- Hycamtin 4mg f/a
+ ~~Hycamtin 4mg f/a~~
 
-39
+~~39~~
 
- I-asparaginase
+ ~~I-asparaginase~~
 
-40
+~~40~~
 
- Cloridrato de Idarubicina
+ ~~Cloridrato de Idarubicina~~
 
-41
+~~41~~
 
- Ifosfamida
+ ~~Ifosfamida~~
 
-42
+~~42~~
 
- Imuno BCG
+ ~~Imuno BCG~~
 
-43
+~~43~~
 
- Kytril 1mg 1ml f/a, 3mg 3ml f/a e 1mg comprimido
+ ~~Kytril 1mg 1ml f/a, 3mg 3ml f/a e 1mg comprimido~~
 
-44
+~~44~~
 
- Lenovor (leucovorina)
+ ~~Lenovor (leucovorina)~~
 
-45
+~~45~~
 
- Letrozol 2,5mg comprimido
+ ~~Letrozol 2,5mg comprimido~~
 
-46
+~~46~~
 
- Lomustine
+ ~~Lomustine~~
 
-47
+~~47~~
 
- Mercaptopurina
+ ~~Mercaptopurina~~
 
-48
+~~48~~
 
- Mesna
+ ~~Mesna~~
 
-49
+~~49~~
 
- Metotrexate
+ ~~Metotrexate~~
 
-50
+~~50~~
 
- Mitomicina
+ ~~Mitomicina~~
 
-51
+~~51~~
 
- Mitotano
+ ~~Mitotano~~
 
-52
+~~52~~
 
- Mitoxantrona
+ ~~Mitoxantrona~~
 
-53
+~~53~~
 
- Muphoran 208mg f/a (fotemustina)
+ ~~Muphoran 208mg f/a (fotemustina)~~
 
-54
+~~54~~
 
- Navelbine (Tartarato de Vinorelbina)
+ ~~Navelbine (Tartarato de Vinorelbina)~~
 
-55
+~~55~~
 
- Nexavar (Tosilato de Sorafenibe)
+ ~~Nexavar (Tosilato de Sorafenibe)~~
 
-56
+~~56~~
 
- Octreotida solução injetável 0,05mg, 0,5mg e 0,1mg ampolas 1ml
+ ~~Octreotida solução injetável 0,05mg, 0,5mg e 0,1mg ampolas 1ml~~
 
-57
+~~57~~
 
- Oxalibbs (oxaliplatina)
+ ~~Oxalibbs (oxaliplatina)~~
 
-58
+~~58~~
 
- Paclitaxel
+ ~~Paclitaxel~~
 
-59
+~~59~~
 
- Pamidronato dissódico
+ ~~Pamidronato dissódico~~
 
-60
+~~60~~
 
- Spricel (Substância Ativa Dasatinibe)
+ ~~Spricel (Substância Ativa Dasatinibe)~~
 
-61
+~~61~~
 
- Citrato de Tamoxifeno
+ ~~Citrato de Tamoxifeno~~
 
-62
+~~62~~
 
- Temodal (Temozolomida)
+ ~~Temodal (Temozolomida)~~
 
-63
+~~63~~
 
- Teniposido
+ ~~Teniposido~~
 
-64
+~~64~~
 
- Tioguanina
+ ~~Tioguanina~~
 
-65
+~~65~~
 
- Trisenox (Trióxido de Arsênio)
+ ~~Trisenox (Trióxido de Arsênio)~~
 
-66
+~~66~~
 
- Tykerb 250 mg (Ditosilato de Lapatinibe)
+ ~~Tykerb 250 mg (Ditosilato de Lapatinibe)~~
 
-67
+~~67~~
 
- Velcade (Bortezomibe)
+ ~~Velcade (Bortezomibe)~~
 
-68
+~~68~~
 
- Vimblastina
+ ~~Vimblastina~~
 
-69
+~~69~~
 
- Vincristina
+ ~~Vincristina~~
 
-Acrescentado o item 70 do Anexo 115 pelo art .7º do Decreto n°32.982, de 28.05.12 - (DOE de 29.05.12).
+~~Acrescentado o item 70 do Anexo 115 pelo art .7º do Decreto n°32.982, de 28.05.12 - (DOE de 29.05.12).~~
 
-70
+~~70~~
 
- Bevacizumabe
+ ~~Bevacizumabe~~
 
-Acrescentado o item 71 do Anexo 115 pelo art. 7º do Decreto n°32.982, de 28.05.12 - (DOE de 29.05.12).
+~~Acrescentado o item 71 do Anexo 115 pelo art. 7º do Decreto n°32.982, de 28.05.12 - (DOE de 29.05.12).~~
 
-71
+~~71~~
 
- Capecitabina
+ ~~Capecitabina~~
 
-Acrescentado o item 72 do Anexo 115 pelo art .7º do Decreto n°32.982, de 28.05.12 - (DOE de 29.05.12).
+~~Acrescentado o item 72 do Anexo 115 pelo art .7º do Decreto n°32.982, de 28.05.12 - (DOE de 29.05.12).~~
 
-72
+~~72~~
 
- Tratuzumabe
+ ~~Tratuzumabe~~
 
-Acrescentado o item 73 do Anexo 115 pelo art .7º do Decreto n°32.982, de 28.05.12 - (DOE de 29.05.12).
+~~Acrescentado o item 73 do Anexo 115 pelo art .7º do Decreto n°32.982, de 28.05.12 - (DOE de 29.05.12).~~
 
-73
+~~73~~
 
- Azacitidina
+ ~~Azacitidina~~
 
-Acrescentado o item 74 ao Anexo 115 pelo art. 1º do Decreto n° 34.599/13, de 03.12.13 - DOE de 04.12.13. (Convênio ICMS 138/13).
+~~Acrescentado o item 74 ao Anexo 115 pelo art. 1º do Decreto n° 34.599/13, de 03.12.13 - DOE de 04.12.13. (Convênio ICMS 138/13).~~
 
-OBS: efeitos a partir de 01.01.14.
+~~OBS: efeitos a partir de 01.01.14.~~
 
-74
+~~74~~
 
- Fulvestranto
+ ~~Fulvestranto~~
 
-Acrescentado o item 75 ao Anexo 115 pelo art. 1º do Decreto n° 34.599/13, de 03.12.13 - DOE de 04.12.13. (Convênio ICMS 138/13).
+~~Acrescentado o item 75 ao Anexo 115 pelo art. 1º do Decreto n° 34.599/13, de 03.12.13 - DOE de 04.12.13. (Convênio ICMS 138/13).~~
 
-OBS: efeitos a partir de 01.01.14.
+~~OBS: efeitos a partir de 01.01.14.~~
 
-75
+~~75~~
 
- Gefitinibe
+ ~~Gefitinibe~~
 
-Acrescentado o item 76 ao Anexo 115 pelo art. 1º do Decreto n° 34.599/13, de 03.12.13 - DOE de 04.12.13. (Convênio ICMS 138/13).
+~~Acrescentado o item 76 ao Anexo 115 pelo art. 1º do Decreto n° 34.599/13, de 03.12.13 - DOE de 04.12.13. (Convênio ICMS 138/13).~~
 
-OBS: efeitos a partir de 01.01.14.
+~~OBS: efeitos a partir de 01.01.14.~~
 
-76
+~~76~~
 
- Acetato de Gosserrelina
+ ~~Acetato de Gosserrelina~~
 
 NOVA REDAÇÃO DADA AO ANEXO 115 PELO ART. 4º DO DECRETO Nº 34.944/14 - DOE DE 30.04.14 (Convênio ICMS 32/14).OBS: Efeitos a partir de 01.06.14 | 
 

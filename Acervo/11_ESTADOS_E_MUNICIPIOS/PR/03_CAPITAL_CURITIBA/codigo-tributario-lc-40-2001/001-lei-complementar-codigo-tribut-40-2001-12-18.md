@@ -28,7 +28,7 @@ palavras_chave:
 
 # Lei Complementar (codigo tributario municipal: ISS, IPTU, taxas, processo administrativo tributario) nº 40, de 2001-12-18 (curitiba-pr)
 
-> **Texto riscado sem marca.** A página original risca cerca de 2.500 palavras que aqui ainda aparecem sem marca, como se valessem: em geral é redação antiga ou revogada. Antes de usar qualquer artigo, confira na página (endereço em `fonte`). Verificado em 27/12/2026.
+> **Texto riscado.** O que a página original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 28/12/2026 comparando com o original.
 
 voltar para pesquisa
 
@@ -248,7 +248,7 @@ SEÇÃO I
 
 DA HIPÓTESE DE INCIDÊNCIA
 
-**Art. 2º** Hipótese de incidência do Imposto Sobre Serviços é toda prestação de serviço, qualquer que seja sua natureza, de acordo com a lista prevista no Anexo I, parte integrante desta lei.
+~~**Art. 2º** Hipótese de incidência do Imposto Sobre Serviços é toda prestação de serviço, qualquer que seja sua natureza, de acordo com a lista prevista no Anexo I, parte integrante desta lei.~~
 
 **Art. 2º** Hipótese de incidência do Imposto Sobre Serviços é toda prestação de serviço, qualquer que seja sua natureza, de acordo com a lista prevista no Anexo I, parte integrante desta lei, ainda que esses não se constituam como atividade preponderante do prestador. (Redação dada pela Lei Complementar nº 48/2003)
 
@@ -264,41 +264,41 @@ SEÇÃO II
 
 DAS ALÍQUOTAS
 
-**Art. 4º** As alíquotas do imposto são:
+~~**Art. 4º** As alíquotas do imposto são:~~
 
-I - transporte coletivo, arrendamento mercantil ("leasing") e serviços para destinatários no exterior: 0, 5 % (meio por cento);
+~~I - transporte coletivo, arrendamento mercantil ("leasing") e serviços para destinatários no exterior: 0, 5 % (meio por cento);~~
 
-I - transporte coletivo, arrendamento mercantil ("leasing"), serviços para destinatários no exterior, operadoras de planos de assistência à saúde e cooperativas de serviços: 2, 0% (dois por cento). (Redação dada pela Lei Complementar nº 45/2002)
+~~I - transporte coletivo, arrendamento mercantil ("leasing"), serviços para destinatários no exterior, operadoras de planos de assistência à saúde e cooperativas de serviços: 2, 0% (dois por cento). (Redação dada pela Lei Complementar nº 45/2002)~~
 
-II - limpeza, conservação, vigilância e recrutamento, agenciamento, seleção, colocação ou fornecimento de mão-de-obra: 2, 5% (dois e meio por cento);
+~~II - limpeza, conservação, vigilância e recrutamento, agenciamento, seleção, colocação ou fornecimento de mão-de-obra: 2, 5% (dois e meio por cento);~~
 
-III - jogos e diversões públicas: 10% (dez por cento); (Revogado pela Lei Complementar nº 48/2003)
+~~III - jogos e diversões públicas: 10% (dez por cento); (Revogado pela Lei Complementar nº 48/2003)~~
 
-IV - demais atividades: 5% (cinco por cento).
+~~IV - demais atividades: 5% (cinco por cento).~~
 
-IV - cinema e demais atividades: 5, 0% (cinco por cento). (Redação dada pela Lei Complementar nº 45/2002)
+~~IV - cinema e demais atividades: 5, 0% (cinco por cento). (Redação dada pela Lei Complementar nº 45/2002)~~
 
-V - hospitais, sanatórios manicômios, casas de saúde, pronto-socorros e serviços de registros públicos, cartórios e notariais: 4% (quatro por cento). (Redação acrescida pela Lei Complementar nº 48/2003)
+~~V - hospitais, sanatórios manicômios, casas de saúde, pronto-socorros e serviços de registros públicos, cartórios e notariais: 4% (quatro por cento). (Redação acrescida pela Lei Complementar nº 48/2003)~~
 
 **Art. 4º** As alíquotas do imposto são: (Redação dada pela Lei Complementar nº 52/2004)
 
-I - transporte coletivo, arrendamento mercantil ("leasing"), serviços para destinatários no exterior, operadoras de plano de assistência à saúde e cooperativas de serviços, escolas do ensino fundamental, educação pré-escolar, educação média de formação geral e ensino superior: 2, 0% (dois por cento); (Redação dada pela Lei Complementar nº 52/2004)
+~~I - transporte coletivo, arrendamento mercantil ("leasing"), serviços para destinatários no exterior, operadoras de plano de assistência à saúde e cooperativas de serviços, escolas do ensino fundamental, educação pré-escolar, educação média de formação geral e ensino superior: 2, 0% (dois por cento); (Redação dada pela Lei Complementar nº 52/2004)~~
 
-I - transporte coletivo, arrendamento mercantil ("leasing"), serviços para destinatários no exterior, operadoras de plano de plano de assistência à saúde e cooperativas de serviços, escolas do ensino fundamental, educação pré-escolar, educação média de formação geral e ensino, e atividades de Unidade de Central de Atendimento (Call Centers) e de assistência técnica remota: 2% (dois por cento); (Redação dada pela Lei Complementar nº 58/2005)
+~~I - transporte coletivo, arrendamento mercantil ("leasing"), serviços para destinatários no exterior, operadoras de plano de plano de assistência à saúde e cooperativas de serviços, escolas do ensino fundamental, educação pré-escolar, educação média de formação geral e ensino, e atividades de Unidade de Central de Atendimento (Call Centers) e de assistência técnica remota: 2% (dois por cento); (Redação dada pela Lei Complementar nº 58/2005)~~
 
-I - 2% (dois por cento) para os serviços de:
+~~I - 2% (dois por cento) para os serviços de:~~
 
-a) transporte coletivo;
+~~a) transporte coletivo;~~
 
-b) arrendamento mercantil (leasing);
+~~b) arrendamento mercantil (leasing);~~
 
-c) serviços para destinatário no exterior;
+~~c) serviços para destinatário no exterior;~~
 
-d) escolas do ensino fundamental, educação pré-escolar, educação média de formação geral e ensino;
+~~d) escolas do ensino fundamental, educação pré-escolar, educação média de formação geral e ensino;~~
 
-e) atividades de Unidade de Central de Atendimento (Call Centers) e de assistência técnica remota;
+~~e) atividades de Unidade de Central de Atendimento (Call Centers) e de assistência técnica remota;~~
 
-f) feiras, exposições, congressos, shows e eventos. (Redação dada pela Lei Complementar nº 107/2017)
+~~f) feiras, exposições, congressos, shows e eventos. (Redação dada pela Lei Complementar nº 107/2017)~~
 
 I - 2% (dois por cento) para os serviços de:
 
@@ -328,9 +328,9 @@ l) competições esportivas ou de destreza física ou intelectual, com ou sem a 
 
 m) produção, com ou sem encomenda prévia, de eventos, espetáculos, entrevistas, shows, ballet, danças, desfiles, bailes, teatros, óperas, concertos, recitais, festivais e congêneres. (Redação dada pela Lei Complementar nº 112/2018)
 
-II - limpeza, conservação e vigilância: 2, 5% (dois e meio por cento); (Redação dada pela Lei Complementar nº 52/2004)
+~~II - limpeza, conservação e vigilância: 2, 5% (dois e meio por cento); (Redação dada pela Lei Complementar nº 52/2004)~~
 
-II - limpeza, conservação, vigilância; agenciamento, corretagem e intermediação de seguros; representação comercial; composição gráfica e recauchutagem de pneus: 2, 5% (dois e meio por cento); (Redação dada pela Lei Complementar nº 76/2010)
+~~II - limpeza, conservação, vigilância; agenciamento, corretagem e intermediação de seguros; representação comercial; composição gráfica e recauchutagem de pneus: 2, 5% (dois e meio por cento); (Redação dada pela Lei Complementar nº 76/2010)~~
 
 II - 2, 5% (dois e meio por cento) para os serviços de:
 
@@ -346,7 +346,7 @@ e) composição gráfica;
 
 f) recauchutagem de pneus. (Redação dada pela Lei Complementar nº 107/2017)
 
-III - hospitais, sanatórios, manicômios, casas de saúde, pronto-socorros e serviços de registros públicos, cartórios e notariais: 4, 0 % (quatro por cento); (Redação dada pela Lei Complementar nº 52/2004)
+~~III - hospitais, sanatórios, manicômios, casas de saúde, pronto-socorros e serviços de registros públicos, cartórios e notariais: 4, 0 % (quatro por cento); (Redação dada pela Lei Complementar nº 52/2004)~~
 
 III - 4% (quatro por cento) para os serviços de:
 
@@ -402,9 +402,9 @@ DA SUJEIÇÃO PASSIVA
 
 **Art. 5º** Sujeito passivo é o contribuinte ou o responsável.
 
-SUBSEÇÃO I
+~~SUBSEÇÃO I~~
 
-DO CONTRIBUINTE
+~~DO CONTRIBUINTE~~
 
 SUBSEÇÃO I
 
@@ -488,23 +488,23 @@ DO RESPONSÁVEL
 
 **Art. 7º** Responsável é o sujeito passivo que, estando vinculado ao fato imponível da obrigação tributária, mesmo não sendo contribuinte, esteja obrigado ao pagamento do imposto devido por aquele.
 
-Parágrafo Único. A obrigatoriedade da retenção do imposto pelo responsável exclui a do contribuinte. (Revogado pela Lei Complementar nº 48/2003)
+~~Parágrafo Único. A obrigatoriedade da retenção do imposto pelo responsável exclui a do contribuinte.~~ (Revogado pela Lei Complementar nº 48/2003)
 
 **Art. 8º** São responsáveis pela retenção na fonte e respectivo recolhimento:
 
-I - o usuário do serviço, pelo imposto devido pelo prestador que não emitiu documento fiscal;
+~~I - o usuário do serviço, pelo imposto devido pelo prestador que não emitiu documento fiscal;~~
 
 I - o usuário ou a fonte pagadora do serviço, pelo imposto devido pelo prestador que não emitiu documento fiscal; (Redação dada pela Lei Complementar nº 48/2003)
 
-II - o usuário do serviço, pelo imposto devido por serviço prestado que resultar de trabalho pessoal do contribuinte quando este não apresentar comprovante de inscrição no cadastro fiscal;
+~~II - o usuário do serviço, pelo imposto devido por serviço prestado que resultar de trabalho pessoal do contribuinte quando este não apresentar comprovante de inscrição no cadastro fiscal;~~
 
 II - o usuário ou a fonte pagadora do serviço, pelo imposto devido por serviço prestado que resultar de trabalho pessoal do contribuinte quando este não apresentar comprovante de inscrição no cadastro fiscal; (Redação dada pela Lei Complementar nº 48/2003)
 
-III - o construtor e o empreiteiro, pelo imposto devido pelo empreiteiro e pelo subempreiteiro; (Revogado pela Lei Complementar nº 48/2003)
+~~III - o construtor e o empreiteiro, pelo imposto devido pelo empreiteiro e pelo subempreiteiro;~~ (Revogado pela Lei Complementar nº 48/2003)
 
 IV - a distribuidora de loterias e as operadoras de jogos eletrônicos, pelo imposto devido pelas redistribuidoras;
 
-V - o proprietário do estabelecimento, o locatário ou cessionário do espaço ou o promotor do evento, pelo imposto devido pelo prestador nos casos de bailes, shows, festivais, recitais e congêneres, bem como a execução de música, individualmente ou por conjunto;
+~~V - o proprietário do estabelecimento, o locatário ou cessionário do espaço ou o promotor do evento, pelo imposto devido pelo prestador nos casos de bailes, shows, festivais, recitais e congêneres, bem como a execução de música, individualmente ou por conjunto;~~
 
 V - o proprietário do estabelecimento, o locatário, o cessionário do espaço, o promotor do evento, ou quem, a qualquer título, ainda que eventualmente, detenha direitos a exploração de espaço, pelo imposto devido pelo prestador nos casos de bailes, shows, festivais, recitais, bem como a execução de música, individualmente ou por conjunto, espetáculos teatrais, feiras, exposições e congressos, eventos e congêneres. (Redação dada pela Lei Complementar nº 107/2017)
 
@@ -512,31 +512,31 @@ VI - o proprietário do imóvel onde é prestado serviço de construção civil,
 
 VII - as entidades de administração de desporto, entidades de prática desportiva ou ligas, pelo imposto devido pelas empresas comerciais, administradoras das salas de bingos e congêneres;
 
-VIII - o usuário do serviço pelo imposto apurado mediante notas fiscais com prazo de validade vencido;
+~~VIII - o usuário do serviço pelo imposto apurado mediante notas fiscais com prazo de validade vencido;~~
 
-VIII - o usuário ou a fonte pagadora do serviço pelo imposto apurado mediante notas fiscais com prazo de validade vencido; (Redação dada pela Lei Complementar nº 48/2003) (Revogado pela Lei Complementar nº 80/2011)
+~~VIII - o usuário ou a fonte pagadora do serviço pelo imposto apurado mediante notas fiscais com prazo de validade vencido; (Redação dada pela Lei Complementar nº 48/2003)~~ (Revogado pela Lei Complementar nº 80/2011)
 
 IX - os proprietários ou arrendatários de mesas, aparelhos, equipamentos, máquinas de jogos ou similares, pelo imposto devido pelo prestador de serviço.
 
 X - o tomador ou intermediário do serviço proveniente do exterior do País ou cuja prestação se tenha iniciado no exterior do País; (Redação acrescida pela Lei Complementar nº 48/2003)
 
-XI - a pessoa jurídica de direito público, ainda que imune ou isenta, tomadora ou intermediária dos serviços descritos nos subitens 3.05, 7.02, 7.04, 7.05, 7.09, 7.10, 7.12, 7.16, 7.17, 7.19, 11.02, 17.05 e 17.10 da lista de serviços anexa. (Redação acrescida pela Lei Complementar nº 48/2003)
+~~XI - a pessoa jurídica de direito público, ainda que imune ou isenta, tomadora ou intermediária dos serviços descritos nos subitens 3.05, 7.02, 7.04, 7.05, 7.09, 7.10, 7.12, 7.16, 7.17, 7.19, 11.02, 17.05 e 17.10 da lista de serviços anexa. (Redação acrescida pela Lei Complementar nº 48/2003)~~
 
 XI - a pessoa jurídica de direito público, ainda que imune ou isenta, tomadora ou intermediária dos serviços descritos nos subitens 3.05, 7.02, 7.04, 7.05, 7.09, 7.10, 7.11, 7.12, 7.16, 7.17, 7.18, 7.19, 11.02, 16.02, 17.05 e17.10 da Lista de Serviços Anexa. (Redação dada pela Lei Complementar nº 107/2017)
 
 XII - as empresas seguradoras em relação aos serviços prestados de corretagem, perícias e avaliações de seguros; (Redação acrescida pela Lei Complementar nº 73/2009)
 
-XIII - o tomador de serviços, ainda que imune ou isento, quando o prestador emitir nota fiscal autorizada por outro Município e não estiver cadastrado na Secretaria Municipal de Finanças de Curitiba nos termos do § 6º deste artigo, referente aos serviços descritos nos itens 1, 2, 3 (exceto o subitem 3.05), 4 a 6 (exceto os subitens: 4.17, 5.02, 5.03, 6.05 e serviços de hospitais, sanatórios, manicômios, casas de saúde e pronto-socorros) 8, 9 a 10, 13 a 15, 17 (exceto os subitens 8.01, 9.01, 17.05 e 17.10), 18, 19 e 21 a 40) e subitens 7.01, 7.03, 7.06, 7.07, 7.08, 7.13, 7.20, 7.21, 7.22, 11.03 e 12.13, todos constantes da Lista de Serviços anexa. (Redação acrescida pela Lei Complementar nº 73/2009) (Regulamentado pelo Decreto nº 1676/2010)
+~~XIII - o tomador de serviços, ainda que imune ou isento, quando o prestador emitir nota fiscal autorizada por outro Município e não estiver cadastrado na Secretaria Municipal de Finanças de Curitiba nos termos do § 6º deste artigo, referente aos serviços descritos nos itens 1, 2, 3 (exceto o subitem 3.05), 4 a 6 (exceto os subitens: 4.17, 5.02, 5.03, 6.05 e serviços de hospitais, sanatórios, manicômios, casas de saúde e pronto-socorros) 8, 9 a 10, 13 a 15, 17 (exceto os subitens 8.01, 9.01, 17.05 e 17.10), 18, 19 e 21 a 40) e subitens 7.01, 7.03, 7.06, 7.07, 7.08, 7.13, 7.20, 7.21, 7.22, 11.03 e 12.13, todos constantes da Lista de Serviços anexa. (Redação acrescida pela Lei Complementar nº 73/2009) (Regulamentado pelo Decreto nº 1676/2010)~~
 
 XIII - O tomador de serviços, ainda que imune ou isento, quando o prestador emitir Nota Fiscal autorizada por outro Município e não estiver cadastrado na Secretaria Municipal de Finanças de Curitiba nos termos do § 6º deste artigo, referente aos serviços descritos nos itens 1, 2, 3 (exceto o subitem 3.05), 4 a 6 (exceto os subitens: 4.17, 4.22, 4.23, 5.02, 5.03, 5.09, 6.05 e serviços de hospitais, sanatórios, manicômios, casa de saúde e prontos-socorros), 8, 9, 10, 13 a15, 17 (exceto os subitens 8.01, 9.01, 10.04, 15.01, 15.09, 17.05 e17.10), 18, 19, 23 a 40 e subitens 7.01, 7.03, 7.06, 7.07, 7.08, 7.13, 7.20, 7.21, 7.22, 11.03 e 12.13, todos constantes da Lista de Serviços Anexa. (Redação dada pela Lei Complementar nº 107/2017)
 
 **§ 1º.** São aplicáveis aos condomínios e outros entes despersonalizados, os incisos "I" e "II", deste artigo.
 
-**§ 2º.** Os responsáveis mencionados nos incisos III, V, VII e IX responderão solidariamente pelo imposto devido, não se admitindo benefício de ordem.
+~~**§ 2º.** Os responsáveis mencionados nos incisos III, V, VII e IX responderão solidariamente pelo imposto devido, não se admitindo benefício de ordem.~~
 
-**§ 2º.** Os responsáveis mencionados nos incisos V, VII e IX responderão solidariamente pelo imposto devido, não se admitindo benefício de ordem. (Redação dada pela Lei Complementar nº 48/2003)
+~~**§ 2º.** Os responsáveis mencionados nos incisos V, VII e IX responderão solidariamente pelo imposto devido, não se admitindo benefício de ordem. (Redação dada pela Lei Complementar nº 48/2003)~~
 
-**§ 2º.** Os responsáveis mencionados nos incisos V, VII, IX, XII e XIII responderão solidariamente pelo imposto devido, não se admitindo benefício de ordem. (Redação dada pela Lei Complementar nº 73/2009)
+~~**§ 2º.** Os responsáveis mencionados nos incisos V, VII, IX, XII e XIII responderão solidariamente pelo imposto devido, não se admitindo benefício de ordem. (Redação dada pela Lei Complementar nº 73/2009)~~
 
 **§ 2º** Os responsáveis mencionados nos incisos V, VII, IX e XI responderão solidariamente pelo imposto devido, não se admitindo benefício de ordem. (Redação dada pela Lei Complementar nº 80/2011)
 
@@ -546,7 +546,7 @@ XIII - O tomador de serviços, ainda que imune ou isento, quando o prestador emi
 
 **§ 5º.** A falta de retenção e recolhimento do imposto, multa e acréscimos na forma dos parágrafos anteriores, sujeita o responsável ao recolhimento dos valores não retidos na forma do art. 7º desta lei. (Redação acrescida pela Lei Complementar nº 48/2003)
 
-**§ 6º.** O prestador de serviço que emitir nota fiscal autorizada por outro Município, para tomador estabelecido no Município de Curitiba, referente aos serviços enumerados no Inciso XIII deste artigo, fica obrigado a efetuar cadastro na Secretaria Municipal de Finanças, conforme disposto em regulamento. (Redação acrescida pela Lei Complementar nº 73/2009) (Regulamentado pelo Decreto nº 1676/2010)
+~~**§ 6º.** O prestador de serviço que emitir nota fiscal autorizada por outro Município, para tomador estabelecido no Município de Curitiba, referente aos serviços enumerados no Inciso XIII deste artigo, fica obrigado a efetuar cadastro na Secretaria Municipal de Finanças, conforme disposto em regulamento. (Redação acrescida pela Lei Complementar nº 73/2009) (Regulamentado pelo Decreto nº 1676/2010)~~
 
 **§ 6º** O prestador de serviço que emitir nota fiscal autorizada por outro Município, para tomador estabelecido no Município de Curitiba, referente aos serviços enumerados no Inciso XIII deste artigo, fica obrigado a efetuar cadastro na Secretaria Municipal de Finanças, conforme disposto em regulamento, exceto o Microempreendedor individual - MEI, optante pelo Sistema de Recolhimento em Valores Fixos Mensais dos Tributos abrangidos pelo Simples Nacional - SIMEI. (Redação dada pela Lei Complementar nº 107/2017)
 
@@ -554,23 +554,23 @@ XIII - O tomador de serviços, ainda que imune ou isento, quando o prestador emi
 
 **§ 8º** Não se aplica a retenção prevista no inciso XII deste artigo quando o prestador dos serviços for microempresa ou empresa de pequeno porte optante pelo Regime Especial Unificado de Arrecadação de Tributos e Contribuições - Simples Nacional - instituído pela Lei Complementar Federal nº 123, de 14 de dezembro de 2006. (Redação acrescida pela Lei Complementar nº 107/2017)
 
-**Art. 8º-A** São responsáveis, na qualidade de substitutos tributários:
+~~**Art. 8º-A** São responsáveis, na qualidade de substitutos tributários:~~
 
-I - o tomador ou intermediário do serviço proveniente do exterior do país ou cuja prestação tenha se iniciado no exterior do país;
+~~I - o tomador ou intermediário do serviço proveniente do exterior do país ou cuja prestação tenha se iniciado no exterior do país;~~
 
-II - a pessoa jurídica de direito privado, ainda que imune ou isenta, tomadora ou intermediária dos serviços descritos nos subitens 3.05, 7.02, 7.04, 7.05, 7.09, 7.10, 7.12, 7.16, 7.17, 7.19, 11.02, 17.05 e17.10 da lista de serviços anexa.
+~~II - a pessoa jurídica de direito privado, ainda que imune ou isenta, tomadora ou intermediária dos serviços descritos nos subitens 3.05, 7.02, 7.04, 7.05, 7.09, 7.10, 7.12, 7.16, 7.17, 7.19, 11.02, 17.05 e17.10 da lista de serviços anexa.~~
 
-**Parágrafo único.** Os responsáveis de que trata este artigo estão obrigados ao recolhimento integral do imposto devido e, quando for o caso, de multa e acréscimos legais, independentemente de ter sido efetuada a sua retenção na fonte. (Redação acrescida pela Lei Complementar nº 48/2003)
+~~**Parágrafo único.** Os responsáveis de que trata este artigo estão obrigados ao recolhimento integral do imposto devido e, quando for o caso, de multa e acréscimos legais, independentemente de ter sido efetuada a sua retenção na fonte. (Redação acrescida pela Lei Complementar nº 48/2003)~~
 
 **Art. 8º-A** São responsáveis, na qualidade de substitutos tributários: (Redação dada pela Lei Complementar nº 65/2007)
 
 I - o tomador ou intermediário do serviço proveniente do exterior do país ou cuja prestação tenha se iniciado no exterior do país; (Redação dada pela Lei Complementar nº 65/2007)
 
-II - a pessoa jurídica de direito privado, ainda que imune ou isenta, tomadora ou intermediária dos serviços descritos nos subitens 3.05, 7.02, 7.04, 7.05, 7.09, 7.10, 7.12, 7.16, 7.17, 7.19, 11.02, 17.05 e 17.10 da lista de serviços anexa, quando o prestador for estabelecido em outro município. (Redação dada pela Lei Complementar nº 65/2007)
+~~II - a pessoa jurídica de direito privado, ainda que imune ou isenta, tomadora ou intermediária dos serviços descritos nos subitens 3.05, 7.02, 7.04, 7.05, 7.09, 7.10, 7.12, 7.16, 7.17, 7.19, 11.02, 17.05 e 17.10 da lista de serviços anexa, quando o prestador for estabelecido em outro município. (Redação dada pela Lei Complementar nº 65/2007)~~
 
 II - a pessoa jurídica de direito privado, ainda que imune ou isenta, tomadora ou intermediária dos serviços descritos nos subitens 3.05, 7.02, 7.04, 7.05, 7.09, 7.10, 7.11, 7.12, 7.16, 7.17, 7.18, 7.19, 11.02, 16.02, 17.05 e17.10 da Lista de Serviços Anexa. (Redação dada pela Lei Complementar nº 107/2017)
 
-III - as empresas seguradoras em relação aos serviços prestados de corretagem, perícias e avaliações de seguros. (Redação acrescida pela Lei Complementar nº 67/2008) (Revogado pela Lei Complementar nº 73/2009)
+~~III - as empresas seguradoras em relação aos serviços prestados de corretagem, perícias e avaliações de seguros. (Redação acrescida pela Lei Complementar nº 67/2008)~~ (Revogado pela Lei Complementar nº 73/2009)
 
 **§ 1º** Os serviços nos quais se comprove, através da nota fiscal, que o estabelecimento do prestador esta localizado em Curitiba, não estão sujeitos ao regime de substituição tributária, ficando o prestador responsável pelo recolhimento do imposto. (Redação dada pela Lei Complementar nº 65/2007)
 
@@ -594,31 +594,31 @@ II - profissionais autônomos sem curso superior: até R$ 250, 00 (duzentos e ci
 
 Parágrafo Único. A regra deste artigo aplica-se somente aos prestadores de serviços regularmente inscritos em cadastro fiscal.
 
-**Art. 10** As sociedades profissionais, cujos serviços se referirem aos itens 1, 4, 8, 25, 52, 88, 89, 90, 91 e92da lista de serviços do Anexo I, que faz parte desta lei, ficarão sujeitas ao imposto na forma anual fixa, multiplicado pelo número de profissionais habilitados, sócios, empregados ou não, que prestem serviços em nome da sociedade, embora assumindo responsabilidade pessoal, desde que:
+~~**Art. 10** As sociedades profissionais, cujos serviços se referirem aos itens 1, 4, 8, 25, 52, 88, 89, 90, 91 e92da lista de serviços do Anexo I, que faz parte desta lei, ficarão sujeitas ao imposto na forma anual fixa, multiplicado pelo número de profissionais habilitados, sócios, empregados ou não, que prestem serviços em nome da sociedade, embora assumindo responsabilidade pessoal, desde que:~~
 
-I - constituam-se como sociedades civis de trabalho profissional, sem cunho empresarial;
+~~I - constituam-se como sociedades civis de trabalho profissional, sem cunho empresarial;~~
 
-II - não sejam constituídas sob forma de sociedades por ações, ou de outras sociedades comerciais ou a elas equiparadas;
+~~II - não sejam constituídas sob forma de sociedades por ações, ou de outras sociedades comerciais ou a elas equiparadas;~~
 
-III - as atividades limitem-se exclusivamente às previstas nos itens do "caput" deste artigo e não estejam previstas em outros itens, para o desenvolvimento das quais estejam devidamente habilitados todos os profissionais que a compõem, situação reconhecida pelo órgão de classe, quando couber;
+~~III - as atividades limitem-se exclusivamente às previstas nos itens do "caput" deste artigo e não estejam previstas em outros itens, para o desenvolvimento das quais estejam devidamente habilitados todos os profissionais que a compõem, situação reconhecida pelo órgão de classe, quando couber;~~
 
-IV - não possua pessoa jurídica como sócio;
+~~IV - não possua pessoa jurídica como sócio;~~
 
-V - possua para auxílio de sua atividade, no máximo dois trabalhadores, com ou sem vínculo empregatício, em relação a cada sócio; e (Revogado pela Lei Complementar nº 45/2002)
+~~V - possua para auxílio de sua atividade, no máximo dois trabalhadores, com ou sem vínculo empregatício, em relação a cada sócio; e (Revogado pela Lei Complementar nº 45/2002)~~
 
-VI - seus equipamentos, instrumentos e maquinário, sejam necessários à realização da atividade-fim e usados exclusivamente pelo profissional habilitado na execução do serviço pessoal e intelectual em nome da sociedade.
+~~VI - seus equipamentos, instrumentos e maquinário, sejam necessários à realização da atividade-fim e usados exclusivamente pelo profissional habilitado na execução do serviço pessoal e intelectual em nome da sociedade.~~
 
-**§ 1º.** Para o enquadramento da sociedade profissional com vistas à tributação fixa anual, deverá ser apresentado requerimento, fazendo prova dos requisitos para a concessão do benefício, no prazo máximo de 30 (trinta) dias antes do início do exercício fiscal.
+~~**§ 1º.** Para o enquadramento da sociedade profissional com vistas à tributação fixa anual, deverá ser apresentado requerimento, fazendo prova dos requisitos para a concessão do benefício, no prazo máximo de 30 (trinta) dias antes do início do exercício fiscal.~~
 
-**§ 2º.** Serão consideradas para efeitos desta lei, as alterações dos itens previstos no "caput" deste artigo e na lista de serviços do Anexo I, sempre que houver modificação da legislação nacional correspondente.
+~~**§ 2º.** Serão consideradas para efeitos desta lei, as alterações dos itens previstos no "caput" deste artigo e na lista de serviços do Anexo I, sempre que houver modificação da legislação nacional correspondente.~~
 
 **Art. 10.** As sociedades profissionais, que prestem os serviços relacionados no § 2º, deste artigo, ficam sujeitas ao imposto na forma anual fixa, multiplicado pelo número de profissionais habilitados, sócios, empregados ou não, que prestem serviços em nome da sociedade, embora assumindo responsabilidade pessoal, desde que: (Redação dada pela Lei Complementar nº 48/2003) (Vide Decretos nº 1439/2007 e nº 1432/2018)
 
-I - constituam-se como sociedades civis de trabalho profissional, sem cunho empresarial; (Redação dada pela Lei Complementar nº 48/2003)
+~~I - constituam-se como sociedades civis de trabalho profissional, sem cunho empresarial; (Redação dada pela Lei Complementar nº 48/2003)~~
 
 I - sejam exercentes de atividade de natureza civil, de exercício profissional que não constitua elemento de empresa; (Redação dada pela Lei Complementar nº 65/2007)
 
-II - não sejam constituídas sob forma de sociedade por ações, ou de outras sociedades comerciais ou a elas equiparadas; (Redação dada pela Lei Complementar nº 48/2003) (Revogado pela Lei Complementar nº 65/2007)
+~~II - não sejam constituídas sob forma de sociedade por ações, ou de outras sociedades comerciais ou a elas equiparadas; (Redação dada pela Lei Complementar nº 48/2003)~~ (Revogado pela Lei Complementar nº 65/2007)
 
 III - as atividades limitem-se exclusivamente aos serviços de uma das alíneas do § 2º, deste artigo; (Redação dada pela Lei Complementar nº 48/2003)
 
@@ -628,57 +628,57 @@ V - os profissionais que a compõem devem possuir habilitação específica para
 
 VI - seus equipamentos, instrumentos e maquinário, sejam necessários à realização da atividade-fim e usados exclusivamente pelo profissional habilitado na execução do serviço pessoal e intelectual em nome da sociedade. (Redação dada pela Lei Complementar nº 48/2003)
 
-**§ 1º** Para o enquadramento como sociedade profissional com vistas à tributação fixa anual, deverá ser apresentado requerimento, acompanhado da documentação comprobatória do preenchimento dos requisitos, no prazo máximo de 30 (trinta) dias antes do início do exercício fiscal. (Redação dada pela Lei Complementar nº 48/2003)
+~~**§ 1º** Para o enquadramento como sociedade profissional com vistas à tributação fixa anual, deverá ser apresentado requerimento, acompanhado da documentação comprobatória do preenchimento dos requisitos, no prazo máximo de 30 (trinta) dias antes do início do exercício fiscal. (Redação dada pela Lei Complementar nº 48/2003)~~
 
 **§ 1º** Para enquadramento como sociedade profissional com vistas à tributação fixa anual, o contribuinte deverá apresentar requerimento acompanhado de documentos, no prazo máximo de 30 (trinta) dias antes do início do exercício fiscal, declarando o preenchimento dos requisitos, conforme regulamento. (Redação dada pela Lei Complementar nº 107/2017)
 
-**§ 2º** São consideradas sociedades profissionais os serviços prestados por: (Redação dada pela Lei Complementar nº 48/2003)
+~~**§ 2º** São consideradas sociedades profissionais os serviços prestados por: (Redação dada pela Lei Complementar nº 48/2003)~~
 
-a) médicos; (Redação dada pela Lei Complementar nº 48/2003)
+~~a) médicos; (Redação dada pela Lei Complementar nº 48/2003)~~
 
-b) enfermeiros; (Redação dada pela Lei Complementar nº 48/2003)
+~~b) enfermeiros; (Redação dada pela Lei Complementar nº 48/2003)~~
 
-c) fonoaudiólogos; (Redação dada pela Lei Complementar nº 48/2003)
+~~c) fonoaudiólogos; (Redação dada pela Lei Complementar nº 48/2003)~~
 
-d) protéticos; (Redação dada pela Lei Complementar nº 48/2003)
+~~d) protéticos; (Redação dada pela Lei Complementar nº 48/2003)~~
 
-e) médicos veterinários; (Redação dada pela Lei Complementar nº 48/2003)
+~~e) médicos veterinários; (Redação dada pela Lei Complementar nº 48/2003)~~
 
-f) contadores e técnicos em contabilidade; (Redação dada pela Lei Complementar nº 48/2003)
+~~f) contadores e técnicos em contabilidade; (Redação dada pela Lei Complementar nº 48/2003)~~
 
-g) agentes da propriedade industrial; (Redação dada pela Lei Complementar nº 48/2003)
+~~g) agentes da propriedade industrial; (Redação dada pela Lei Complementar nº 48/2003)~~
 
-h) advogados; (Redação dada pela Lei Complementar nº 48/2003)
+~~h) advogados; (Redação dada pela Lei Complementar nº 48/2003)~~
 
-i) engenheiros; (Redação dada pela Lei Complementar nº 48/2003)
+~~i) engenheiros; (Redação dada pela Lei Complementar nº 48/2003)~~
 
-j) arquitetos; (Redação dada pela Lei Complementar nº 48/2003)
+~~j) arquitetos; (Redação dada pela Lei Complementar nº 48/2003)~~
 
-l) urbanistas; (Redação dada pela Lei Complementar nº 48/2003)
+~~l) urbanistas; (Redação dada pela Lei Complementar nº 48/2003)~~
 
-m) agrônomos; (Redação dada pela Lei Complementar nº 48/2003)
+~~m) agrônomos; (Redação dada pela Lei Complementar nº 48/2003)~~
 
-n) dentistas; (Redação dada pela Lei Complementar nº 48/2003)
+~~n) dentistas; (Redação dada pela Lei Complementar nº 48/2003)~~
 
-o) economistas; (Redação dada pela Lei Complementar nº 48/2003)
+~~o) economistas; (Redação dada pela Lei Complementar nº 48/2003)~~
 
-p) psicólogos; (Redação dada pela Lei Complementar nº 48/2003)
+~~p) psicólogos; (Redação dada pela Lei Complementar nº 48/2003)~~
 
-p) psicólogos e psicanalistas; (Redação dada pela Lei Complementar nº 52/2004)
+~~p) psicólogos e psicanalistas; (Redação dada pela Lei Complementar nº 52/2004)~~
 
-q) fisioterapeutas; (Redação dada pela Lei Complementar nº 48/2003)
+~~q) fisioterapeutas; (Redação dada pela Lei Complementar nº 48/2003)~~
 
-r) terapeutas ocupacionais; (Redação dada pela Lei Complementar nº 48/2003)
+~~r) terapeutas ocupacionais; (Redação dada pela Lei Complementar nº 48/2003)~~
 
-s) nutricionistas; (Redação dada pela Lei Complementar nº 48/2003)
+~~s) nutricionistas; (Redação dada pela Lei Complementar nº 48/2003)~~
 
-t) administradores; (Redação dada pela Lei Complementar nº 48/2003)
+~~t) administradores; (Redação dada pela Lei Complementar nº 48/2003)~~
 
-u) jornalistas; (Redação dada pela Lei Complementar nº 48/2003)
+~~u) jornalistas; (Redação dada pela Lei Complementar nº 48/2003)~~
 
-v) geólogos. (Redação dada pela Lei Complementar nº 48/2003)
+~~v) geólogos. (Redação dada pela Lei Complementar nº 48/2003)~~
 
-w) Biólogos. (Redação acrescida pela Lei Complementar nº 80/2011)
+~~w) Biólogos. (Redação acrescida pela Lei Complementar nº 80/2011)~~
 
 **§ 2º** São consideradas sociedades profissionais os serviços prestados por:
 
@@ -752,9 +752,9 @@ Parágrafo Único. O Poder Executivo poderá estabelecer critérios para estimat
 
 **Art. 13-A** Não se incluem na base imponível do Imposto Sobre Serviços de Qualquer Natureza, o valor da folha de pagamento e os respectivos encargos sociais do serviço descrito no item 17.05 da lista de serviços anexa. (Redação acrescida pela Lei Complementar nº 58/2005)
 
-**Art. 13-B** Os tabeliães e escrivães deverão destacar em documento fiscal o imposto devido sobre as receitas dos serviços prestados.
+~~**Art. 13-B** Os tabeliães e escrivães deverão destacar em documento fiscal o imposto devido sobre as receitas dos serviços prestados.~~
 
-Parágrafo Único. O valor do imposto destacado na forma do "caput" não integra o preço do serviço. (Redação acrescida pela Lei Complementar nº 80/2011)
+~~Parágrafo Único. O valor do imposto destacado na forma do "caput" não integra o preço do serviço. (Redação acrescida pela Lei Complementar nº 80/2011)~~
 
 **Art. 13-B** A base imponível do Imposto Sobre Serviços devido sobre as atividades desenvolvidas por notários, tabeliães e registradores públicos será calculada sobre o valor dos emolumentos recebidos pelos serviços prestados.
 
@@ -786,9 +786,9 @@ SEÇÃO VI
 
 DO LANÇAMENTO
 
-**Art. 16** Os contribuintes, cujo imposto for calculado por meio de alíquotas percentuais, deverão declarar e recolher o respectivo imposto na forma e prazos fixados em regulamento.
+~~**Art. 16** Os contribuintes, cujo imposto for calculado por meio de alíquotas percentuais, deverão declarar e recolher o respectivo imposto na forma e prazos fixados em regulamento.~~
 
-Parágrafo Único. O disposto neste artigo não exclui o dever de declarar o fato de não haver importância a recolher.
+~~Parágrafo Único. O disposto neste artigo não exclui o dever de declarar o fato de não haver importância a recolher.~~
 
 **Art. 16** Os contribuintes cujo imposto for calculado por meio de alíquotas percentuais deverão declarar e recolher o respectivo imposto na forma e nos prazos fixados em regulamento.
 
@@ -812,7 +812,7 @@ III - prazo para pagamento; e
 
 IV - prazo para impugnação da exigência.
 
-**Art. 19** Os responsáveis pelos valores retidos na fonte deverão recolher o imposto na forma e prazos fixados em regulamento.
+~~**Art. 19** Os responsáveis pelos valores retidos na fonte deverão recolher o imposto na forma e prazos fixados em regulamento.~~
 
 **Art. 19.** Os responsáveis deverão recolher o imposto na forma e prazos fixados em regulamento. (Redação dada pela Lei Complementar nº 48/2003)
 
@@ -834,23 +834,23 @@ VI - a assinatura do autuante e a indicação de seu cargo ou função.
 
 Parágrafo Único. As omissões ou incorreções do auto não acarretarão nulidades, quando nele constarem elementos suficientes para a determinação da infração.
 
-**Art. 22** Far-se-á a intimação do auto de infração:
+~~**Art. 22** Far-se-á a intimação do auto de infração:~~
 
-I - por via postal, com prova de recebimento; ou
+~~I - por via postal, com prova de recebimento; ou~~
 
-II - pelo autor do procedimento, provada com a assinatura do contribuinte, seu mandatário ou preposto, ou, no caso de recusa, com declaração escrita de quem o intimar; e
+~~II - pelo autor do procedimento, provada com a assinatura do contribuinte, seu mandatário ou preposto, ou, no caso de recusa, com declaração escrita de quem o intimar; e~~
 
-III - por edital, quando resultarem improfícuos quaisquer dos meios referidos nos incisos anteriores.
+~~III - por edital, quando resultarem improfícuos quaisquer dos meios referidos nos incisos anteriores.~~
 
-**§ 1º.** O edital será publicado, uma única vez, em órgão de imprensa oficial local e afixado em dependência franqueada ao público, do órgão encarregado da intimação.
+~~**§ 1º.** O edital será publicado, uma única vez, em órgão de imprensa oficial local e afixado em dependência franqueada ao público, do órgão encarregado da intimação.~~
 
-**§ 2º.** Considera-se feita a intimação:
+~~**§ 2º.** Considera-se feita a intimação:~~
 
-I - na data de recebimento, por via postal, e se a data for omitida, quinze dias após a entrega da intimação à agência postal; ou
+~~I - na data de recebimento, por via postal, e se a data for omitida, quinze dias após a entrega da intimação à agência postal; ou~~
 
-II - na data da ciência do intimado ou da declaração de quem fizer a intimação, se pessoal;
+~~II - na data da ciência do intimado ou da declaração de quem fizer a intimação, se pessoal;~~
 
-III - trinta dias após a publicação ou afixação do edital, se for o meio utilizado.
+~~III - trinta dias após a publicação ou afixação do edital, se for o meio utilizado.~~
 
 **Art. 22** A ciência sobre quaisquer atos administrativos, tais como intimações, notificações, autos de infração, entre outros, far-se-á:
 
@@ -892,7 +892,7 @@ III - despesas e custos operacionais acrescidos de até 50% (cinqüenta por cent
 
 IV - o valor dos honorários fixados pelo respectivo órgão de classe;
 
-V - em se tratando de obras de construção civil, avaliação por laudo técnico da Prefeitura Municipal de Curitiba de acordo com as normas da Associação Brasileira de Normas Técnicas - ABNT.
+~~V - em se tratando de obras de construção civil, avaliação por laudo técnico da Prefeitura Municipal de Curitiba de acordo com as normas da Associação Brasileira de Normas Técnicas - ABNT.~~
 
 V - o valor do metro quadrado corrente de mercado, para os serviços previstos nos subitens 7.02 e 7.05. (Redação dada pela Lei Complementar nº 48/2003)
 
@@ -918,7 +918,7 @@ V - deixar de remeter à Administração documento exigido por lei ou regulament
 
 VI - negar-se a exibir livros e documentos de escrita comercial e fiscal;
 
-VII - omitir ou qualificar erradamente, em prejuízo da Fazenda, na declaração do imposto sobre serviços, qualquer operação tributável; (Revogado pela Lei Complementar nº 80/2011)
+~~VII - omitir ou qualificar erradamente, em prejuízo da Fazenda, na declaração do imposto sobre serviços, qualquer operação tributável;~~ (Revogado pela Lei Complementar nº 80/2011)
 
 VIII - reter e deixar de recolher o imposto sob o regime de retenção na fonte;
 
@@ -932,7 +932,7 @@ XII - emitir nota fiscal sem identificação e endereço completo do usuário do
 
 XIII - extraviar nota fiscal de prestação de serviço;
 
-XIV - no caso de prestador de serviço de construção civil, não manter em separado controle contábil por obra, em livro específico.
+~~XIV - no caso de prestador de serviço de construção civil, não manter em separado controle contábil por obra, em livro específico.~~
 
 XIV - no caso de prestador de serviços de construção civil, não manter em separado controle contábil por obra. (Redação dada pela Lei Complementar nº 80/2011)
 
@@ -948,7 +948,7 @@ XVIII - deixar de atender intimação no prazo estabelecido. (Redação acrescid
 
 **§ 2º.** Na reincidência das infrações previstas neste artigo, aplicar-se-á em dobro a penalidade estipulada e, no triplo, no caso de persistência.
 
-**§ 3º.** A multa a ser aplicada para as infrações previstas nos incisos IV, XIII, XV, XVI e XVII, será de 20% (vinte por cento) do valor previsto no caput deste artigo, por ocorrência, até o limite de 100% (cem por cento) por exercício fiscal e, persistindo as infrações, aplicar-se-á o disposto no § 2º deste artigo. (Redação acrescida pela Lei Complementar nº 80/2011)
+~~**§ 3º.** A multa a ser aplicada para as infrações previstas nos incisos IV, XIII, XV, XVI e XVII, será de 20% (vinte por cento) do valor previsto no caput deste artigo, por ocorrência, até o limite de 100% (cem por cento) por exercício fiscal e, persistindo as infrações, aplicar-se-á o disposto no § 2º deste artigo. (Redação acrescida pela Lei Complementar nº 80/2011)~~
 
 **§ 3º** A multa a ser aplicada para as infrações previstas nos incisos IV, XV, XVI e XVII será de 20% (vinte por cento) do valor previsto no caput deste artigo, por ocorrência, até o limite de 100% (cem por cento) por exercício fiscal e, persistindo as infrações, aplicar-se-á o disposto no § 2º deste artigo. (Redação dada pela Lei Complementar nº 107/2017)
 
@@ -964,7 +964,7 @@ I - hipótese de fraude, resistência ou embaraço à fiscalização;
 
 II - ausência de pagamento da multa no prazo de 30 (trinta) dias após a notificação. (Redação acrescida pela Lei Complementar nº 107/2017)
 
-**Art. 26.** Quando o sujeito passivo descumprir o seu dever de recolher o imposto, para posterior homologação da autoridade administrativa, consoante o disposto no art. 16 desta lei, e tal infração for apurada por procedimento fiscal, a multa a ser aplicada equivalerá a 40% (quarenta por cento) do valor atualizado do imposto.
+~~**Art. 26.** Quando o sujeito passivo descumprir o seu dever de recolher o imposto, para posterior homologação da autoridade administrativa, consoante o disposto no art. 16 desta lei, e tal infração for apurada por procedimento fiscal, a multa a ser aplicada equivalerá a 40% (quarenta por cento) do valor atualizado do imposto.~~
 
 **Art. 26.** Quanto o sujeito passivo descumprir o seu dever de recolher o imposto, para posterior homologação da autoridade administrativa, consoante o disposto no art. 16 desta lei, a multa a ser aplicada equivalerá a 40% (quarenta por cento) do valor atualizado do imposto; (Redação alterada através da Lei Complementar nº 119/2020).
 
@@ -1010,25 +1010,25 @@ DO CONTROLE FISCAL
 
 Parágrafo Único. A fiscalização adotará as medidas necessárias ao controle da prática estabelecida no "caput" deste artigo podendo efetuar, de imediato, a respectiva autuação.
 
-**Art. 31** As empresas estabelecidas no Município de Curitiba, não enquadradas como microempresas ou empresas de pequeno porte, conforme previsto na legislação federal, prestadoras de serviço ou não, ficam obrigadas a apresentar, até o final do primeiro semestre do exercício subseqüente, relação de pagamentos efetuados a prestadores de serviço, pessoas jurídicas, no exercício anterior, com valor igual ou superior a R$ 200, 00 (duzentos reais).
+~~**Art. 31** As empresas estabelecidas no Município de Curitiba, não enquadradas como microempresas ou empresas de pequeno porte, conforme previsto na legislação federal, prestadoras de serviço ou não, ficam obrigadas a apresentar, até o final do primeiro semestre do exercício subseqüente, relação de pagamentos efetuados a prestadores de serviço, pessoas jurídicas, no exercício anterior, com valor igual ou superior a R$ 200, 00 (duzentos reais).~~
 
 **Art. 31.** As pessoas jurídicas estabelecidas no Município de Curitiba, não enquadradas como microempresas, prestadoras de serviços ou não, deverão declarar eletronicamente os documentos recebidos, referentes aos serviços tomados, conforme regulamento específico. (Redação dada pela Lei Complementar nº 80/2011)
 
 **§ 1º.** Não sendo apresentada a relação no prazo estabelecido, ficará a infratora sujeita a multa de R$ 250, 00 (duzentos e cinqüenta reais), e persistindo a recusa, será a mesma aplicada em dobro, sem prejuízo da responsabilização cabível.
 
-**§ 2º.** Havendo motivo justificável para atraso na entrega da relação no prazo previsto no "caput" deste artigo e, mesmo no caso de conveniência para Administração, poderá a autoridade administrativa, fundamentadamente, prorrogar por 60 (sessenta) dias o prazo de entrega. (Revogado pela Lei Complementar nº 80/2011)
+~~**§ 2º.** Havendo motivo justificável para atraso na entrega da relação no prazo previsto no "caput" deste artigo e, mesmo no caso de conveniência para Administração, poderá a autoridade administrativa, fundamentadamente, prorrogar por 60 (sessenta) dias o prazo de entrega.~~ (Revogado pela Lei Complementar nº 80/2011)
 
-**§ 3º.** Da relação deverá constar obrigatoriamente:
+~~**§ 3º.** Da relação deverá constar obrigatoriamente:~~
 
-I - nome do prestador de serviço;
+~~I - nome do prestador de serviço;~~
 
-II - valor e data do pagamento efetuado;
+~~II - valor e data do pagamento efetuado;~~
 
-III - número e série da nota fiscal;
+~~III - número e série da nota fiscal;~~
 
-IV - número de inscrição municipal e federal; e
+~~IV - número de inscrição municipal e federal; e~~
 
-V - identificação da empresa e do responsável pelas informações. (Revogado pela Lei Complementar nº 80/2011)
+~~V - identificação da empresa e do responsável pelas informações.~~ (Revogado pela Lei Complementar nº 80/2011)
 
 CapítuloII
 
@@ -1058,9 +1058,9 @@ DA BASE IMPONÍVEL
 
 **Art. 35.** Base imponível do imposto é o valor venal do imóvel.
 
-**Art. 36** O valor venal do imóvel será determinado, mediante avaliação, tomando-se como referência os valores unitários constantes da Planta Genérica de Valores Imobiliários e características do imóvel.
+~~**Art. 36** O valor venal do imóvel será determinado, mediante avaliação, tomando-se como referência os valores unitários constantes da Planta Genérica de Valores Imobiliários e características do imóvel.~~
 
-Parágrafo Único. Prevalecerá sobre os critérios da Planta Genérica de Valores Imobiliários o valor comprovado de determinado imóvel.
+~~Parágrafo Único. Prevalecerá sobre os critérios da Planta Genérica de Valores Imobiliários o valor comprovado de determinado imóvel.~~
 
 **Art. 36** O valor venal do imóvel será determinado, mediante avaliação, tomando-se como referência os valores unitários constantes da Planta Genérica de Valores Imobiliários e características do imóvel.
 
@@ -1072,7 +1072,7 @@ Parágrafo Único. Prevalecerá sobre os critérios da Planta Genérica de Valor
 
 **§ 4º** Em não sendo aprovada e sancionada até 10 de dezembro do mesmo ano a lei de que trata o § 2º desse artigo, o valor do IPTU a ser lançado para os próximos exercícios com base na Planta Genérica de Valores - PGV em vigor, não poderá ter acréscimo superior em cada ano à correção monetária aplicável tendo como referência o valor do imposto lançado no exercício imediatamente anterior, vigendo esse limite até o alcance da plenitude dos valores estabelecidos na PGV ou até a aprovação da lei. (Redação dada pela Lei Complementar nº 91/2014)
 
-**Art. 37** Para determinação, em cada exercício, da base imponível que exceda a mera atualização monetária, será editada anualmente a Planta Genérica de Valores Imobiliários, a qual será elaborada com base no preço corrente de mercado, observados os seguintes elementos: (Vide regulamentação dada - Decreto nº 1181/2001 nº 1061/2002 nº 1214/2003)
+~~**Art. 37** Para determinação, em cada exercício, da base imponível que exceda a mera atualização monetária, será editada anualmente a Planta Genérica de Valores Imobiliários, a qual será elaborada com base no preço corrente de mercado, observados os seguintes elementos: (Vide regulamentação dada - Decreto nº 1181/2001 nº 1061/2002 nº 1214/2003)~~
 
 **Art. 37** Para determinação da base imponível que exceda a mera atualização monetária, será editada Planta Genérica de Valores Imobiliários a ser elaborada com base no Preço corrente de mercado, observados os seguintes elementos: (Redação dada pela Lei Complementar nº 91/2014)
 
@@ -1140,7 +1140,7 @@ Parágrafo Único. Também não se considera edificado, o imóvel com construç�
 
 I - imóveis residenciais, àqueles onde estiverem edificados e instalados hotéis, assim considerados os estabelecimentos utilizados como meio de hospedagem de turismo, que satisfaçam as condições previstas na legislação específica;
 
-II - imóveis residenciais, àqueles onde estiverem edificados e instalados hospitais com prestação de serviços previstos nos itens 01, 02 e 03 da lista constante do Anexo I, ao Sistema Único de Saúde - SUS;
+~~II - imóveis residenciais, àqueles onde estiverem edificados e instalados hospitais com prestação de serviços previstos nos itens 01, 02 e 03 da lista constante do Anexo I, ao Sistema Único de Saúde - SUS;~~
 
 II - imóveis residenciais, aqueles onde estiverem edificados e instalados hospitais conveniados com o SUS - Sistema Único de Saúde. (Redação dada pela Lei Complementar nº 48/2003)
 
@@ -1156,15 +1156,15 @@ DO LANÇAMENTO
 
 **Art. 44.** O Imposto Sobre a Propriedade Predial e Territorial Urbana será lançado anualmente, de ofício, considerando-se as circunstâncias objetivas e subjetivas existentes à data da ocorrência do fato imponível.
 
-**Art. 45** O contribuinte será notificado da exigência do Imposto Sobre a Propriedade Predial e Territorial Urbana, mediante publicação de edital no órgão de imprensa oficial local.
+~~**Art. 45** O contribuinte será notificado da exigência do Imposto Sobre a Propriedade Predial e Territorial Urbana, mediante publicação de edital no órgão de imprensa oficial local.~~
 
 **Art. 45.** O contribuinte será notificado da exigência do Imposto Sobre a Propriedade Predial e Territorial Urbana, mediante publicação de edital no órgão de imprensa oficial local e em jornal de grande circulação. (Redação dada pela Lei Complementar nº 65/2007)
 
 Parágrafo Único. O edital de notificação, conterá:
 
-I - nome do contribuinte e indicação fiscal do imóvel; (Revogado pela Lei Complementar nº 65/2007)
+~~I - nome do contribuinte e indicação fiscal do imóvel;~~ (Revogado pela Lei Complementar nº 65/2007)
 
-II - valor do imposto; (Revogado pela Lei Complementar nº 65/2007)
+~~II - valor do imposto;~~ (Revogado pela Lei Complementar nº 65/2007)
 
 III - prazo para pagamento; e
 
@@ -1172,99 +1172,99 @@ IV - prazo para impugnação da exigência;
 
 V - locais para retirada do talão do imposto ou segunda via, inclusive por meio eletrônico. (Redação acrescida pela Lei Complementar nº 65/2007)
 
-**Art. 46.** O Poder Executivo não lançará o Imposto sobre a Propriedade Predial e Territorial Urbana.
+~~**Art. 46.** O Poder Executivo não lançará o Imposto sobre a Propriedade Predial e Territorial Urbana.~~
 
 Art. 46.Não será lançado o Imposto sobre a Propriedade Predial e Territorial Urbana:(Redação dada pela Lei Complementar nº 136/2022)
 
-I - para imóveis de utilização residencial, desde que com padrão simples de acabamento, conforme previsto em regulamento, com área total construída igual ou inferior a 70, 00m² (setenta metros quadrados) e cujo valor venal respectivo seja igual ou inferior a R$ 20.000, 00 (vinte mil reais); e (Vide Decretos nº 1044/2002, nº 1212/2003, nº 1140/2004, nº 1633/2005, nº 1470/2006, nº 1428/2007, nº 1359/2008, nº 1576/2009, nº 1950/2011)
+~~I - para imóveis de utilização residencial, desde que com padrão simples de acabamento, conforme previsto em regulamento, com área total construída igual ou inferior a 70, 00m² (setenta metros quadrados) e cujo valor venal respectivo seja igual ou inferior a R$ 20.000, 00 (vinte mil reais); e (Vide Decretos nº 1044/2002, nº 1212/2003, nº 1140/2004, nº 1633/2005, nº 1470/2006, nº 1428/2007, nº 1359/2008, nº 1576/2009, nº 1950/2011)~~
 
-I - Para imóveis de utilização residencial, desde que com padrão simples de acabamento, conforme previsto em regulamento, com área total construída igual ou inferior a 70, 00m² (setenta metros quadrados) e cujo valor venal respectivo seja igual ou inferior a R$ 140.000, 00 (cento e quarenta mil reais); (Redação dada pela Lei Complementar nº 91/2014)
+~~I - Para imóveis de utilização residencial, desde que com padrão simples de acabamento, conforme previsto em regulamento, com área total construída igual ou inferior a 70, 00m² (setenta metros quadrados) e cujo valor venal respectivo seja igual ou inferior a R$ 140.000, 00 (cento e quarenta mil reais); (Redação dada pela Lei Complementar nº 91/2014)~~
 
 I - para unidades autônomas independentes, vinculadas ou condominiais de uso residencial ou misto, conforme incisos I e II do artigo 40 desta Lei Complementar, de padrão construtivo popular, nos termos do regulamento, com área total construída ou inferior a 70, 00 m² (setenta metros quadrados) e cujo valor venal do imóvel seja igual ou inferior a R$ 232.000, 00 (duzentos e trinta e dois mil reais).(Redação dada pela Lei Complementar nº 136/2022)
 
-II - quando o valor do imposto apurado for inferior a R$ 10, 00 (dez reais).
+~~II - quando o valor do imposto apurado for inferior a R$ 10, 00 (dez reais).~~
 
 II - para imóveis cujo valor do imposto, apurado nos termos desta Lei Complementar e no Decreto Regulamentador, resultar em lançamento com valor inferior a R$ 50, 00 (cinquenta reais), ou inferior R$ 300, 00 (trezentos reais) quando se tratar de lançamento suplementar resultante de revisão de ofício. (Redação dada pela Lei Complementar nº 136/2022)
 
 III - em áreas objeto de regularização fundiária, processos de parcelamento do solo urbano promovidos pela Companhia de Habitação Popular de Curitiba - COHAB-CT e aqueles em parceria com a iniciativa privada, nos 02 (dois) anos subseqüentes a data de registro do projeto de Parcelamento de Solo Urbano junto à competente Circunscrição Imobiliária. (Redação acrescida pela Lei Complementar nº 60/2007)
 
-CapítuloIII
+~~CapítuloIII~~
 
-DO IMPOSTO SOBRE A TRANSMISSÃO "INTER VIVOS" DE BENS IMÓVEIS (Revogado pela Lei Complementar nº 108/2017)
+~~DO IMPOSTO SOBRE A TRANSMISSÃO "INTER VIVOS" DE BENS IMÓVEIS~~ (Revogado pela Lei Complementar nº 108/2017)
 
-SEÇÃO I
+~~SEÇÃO I~~
 
-DA HIPÓTESE DE INCIDÊNCIA (Revogada pela Lei Complementar nº 108/2017)
+~~DA HIPÓTESE DE INCIDÊNCIA~~ (Revogada pela Lei Complementar nº 108/2017)
 
-**Art. 47** O Imposto sobre a Transmissão "Inter Vivos" de Bens Imóveis e de direitos a ele relativos tem como hipótese de incidência:
+~~**Art. 47** O Imposto sobre a Transmissão "Inter Vivos" de Bens Imóveis e de direitos a ele relativos tem como hipótese de incidência:~~
 
-I - a transmissão "inter vivos", a qualquer título, por ato oneroso, da propriedade ou do domínio útil de bens imóveis, por natureza ou acessão física, como definido na lei civil;
+~~I - a transmissão "inter vivos", a qualquer título, por ato oneroso, da propriedade ou do domínio útil de bens imóveis, por natureza ou acessão física, como definido na lei civil;~~
 
-II - a transmissão "inter vivos", a qualquer título, por ato oneroso, de direitos reais sobre imóveis, exceto os direitos reais de garantia;
+~~II - a transmissão "inter vivos", a qualquer título, por ato oneroso, de direitos reais sobre imóveis, exceto os direitos reais de garantia;~~
 
-III - a cessão de direitos relativos a transmissões referidas nos incisos I e II. (Revogado pela Lei Complementar nº 108/2017)
+~~III - a cessão de direitos relativos a transmissões referidas nos incisos I e II.~~ (Revogado pela Lei Complementar nº 108/2017)
 
-SEÇÃO II
+~~SEÇÃO II~~
 
-DA SUJEIÇÃO PASSIVA (Revogada pela Lei Complementar nº 108/2017)
+~~DA SUJEIÇÃO PASSIVA~~ (Revogada pela Lei Complementar nº 108/2017)
 
-**Art. 48** Sujeito passivo é o adquirente dos bens ou direitos.
+~~**Art. 48** Sujeito passivo é o adquirente dos bens ou direitos.~~
 
-Parágrafo Único. Poderá ser atribuída a condição de responsável ao vendedor ou ao cessionário dos bens ou direitos. (Revogado pela Lei Complementar nº 108/2017)
+~~Parágrafo Único. Poderá ser atribuída a condição de responsável ao vendedor ou ao cessionário dos bens ou direitos.~~ (Revogado pela Lei Complementar nº 108/2017)
 
-SEÇÃO III
+~~SEÇÃO III~~
 
-DA BASE IMPONÍVEL (Revogada pela Lei Complementar nº 108/2017)
+~~DA BASE IMPONÍVEL~~ (Revogada pela Lei Complementar nº 108/2017)
 
-**Art. 49** A base imponível do imposto é o valor venal dos bens ou direitos transmitidos ou cedidos.
+~~**Art. 49** A base imponível do imposto é o valor venal dos bens ou direitos transmitidos ou cedidos.~~
 
-Parágrafo Único. O valor venal será determinado pela Administração, mediante avaliação procedida por profissional habilitado, o qual observará, para tanto, as normas da Associação Brasileira de Normas Técnicas - ABNT, relativas à avaliação de imóveis. (Revogado pela Lei Complementar nº 108/2017)
+~~Parágrafo Único. O valor venal será determinado pela Administração, mediante avaliação procedida por profissional habilitado, o qual observará, para tanto, as normas da Associação Brasileira de Normas Técnicas - ABNT, relativas à avaliação de imóveis.~~ (Revogado pela Lei Complementar nº 108/2017)
 
-SEÇÃO IV
+~~SEÇÃO IV~~
 
-DAS ALÍQUOTAS (Revogado pela Lei Complementar nº 108/2017)
+~~DAS ALÍQUOTAS~~ (Revogado pela Lei Complementar nº 108/2017)
 
-**Art. 50** A alíquota é de 2, 0% (dois por cento).
+~~**Art. 50** A alíquota é de 2, 0% (dois por cento).~~
 
-Parágrafo Único. Na aquisição de imóvel para fins residenciais, financiado, por prazo não inferior a 5 (cinco) anos e com garantia hipotecária, serão aplicadas as seguintes alíquotas, respeitado o valor venal do imóvel:
+~~Parágrafo Único. Na aquisição de imóvel para fins residenciais, financiado, por prazo não inferior a 5 (cinco) anos e com garantia hipotecária, serão aplicadas as seguintes alíquotas, respeitado o valor venal do imóvel:~~
 
-I - até R$ 20.000, 00 (vinte mil reais): "nihil" ;
+~~I - até R$ 20.000, 00 (vinte mil reais): "nihil"~~ ;
 
-II - até R$ 30.000, 00 (trinta mil reais): 0, 5% (meio por cento);
+~~II - até R$ 30.000, 00 (trinta mil reais): 0, 5% (meio por cento);~~
 
-III - até R$ 60.000, 00 (sessenta mil reais): 1, 0% (um por cento).
+~~III - até R$ 60.000, 00 (sessenta mil reais): 1, 0% (um por cento).~~
 
-**Art. 50.** A alíquota é de 2, 4% (dois vírgula quatro por cento).
+~~**Art. 50.** A alíquota é de 2, 4% (dois vírgula quatro por cento).~~
 
-**Parágrafo único.** Na aquisição de imóvel para fins residenciais financiado, por prazo não inferior a 05 (cinco) anos e com garantia hipotecária ou por alienação fiduciária, serão aplicadas as seguintes alíquotas, respeitado o valor venal do imóvel:
+~~**Parágrafo único.** Na aquisição de imóvel para fins residenciais financiado, por prazo não inferior a 05 (cinco) anos e com garantia hipotecária ou por alienação fiduciária, serão aplicadas as seguintes alíquotas, respeitado o valor venal do imóvel:~~
 
-I - para imóvel com valor venal de até R$ 30.000, 00 (trinta mil reais): "nihil";
+~~I - para imóvel com valor venal de até R$ 30.000, 00 (trinta mil reais): "nihil";~~
 
-II - para imóvel com valor venal de R$ 30.000, 01 (trinta mil reais e um centavo) até R$ 80.000, 00 (oitenta mil reais): 0, 5% (meio por cento); (Redação dada pela Lei Complementar nº 52/2004)
+~~II - para imóvel com valor venal de R$ 30.000, 01 (trinta mil reais e um centavo) até R$ 80.000, 00 (oitenta mil reais): 0, 5% (meio por cento); (Redação dada pela Lei Complementar nº 52/2004)~~
 
-**Art. 50.** A alíquota é de 2, 7% (dois vírgula sete por cento).
+~~**Art. 50.** A alíquota é de 2, 7% (dois vírgula sete por cento).~~
 
-Parágrafo Único. Na aquisição de imóvel para fins residenciais financiado, por prazo não inferior a 5 (cinco) anos e com garantia hipotecária ou por alienação fiduciária, serão aplicadas as seguintes alíquotas, respeitado o valor venal do imóvel:
+~~Parágrafo Único. Na aquisição de imóvel para fins residenciais financiado, por prazo não inferior a 5 (cinco) anos e com garantia hipotecária ou por alienação fiduciária, serão aplicadas as seguintes alíquotas, respeitado o valor venal do imóvel:~~
 
-I - Para imóvel com valor venal de até R$ 70.000, 00 (setenta mil reais): "nihil";
+~~I - Para imóvel com valor venal de até R$ 70.000, 00 (setenta mil reais): "nihil";~~
 
-II - Para imóvel com valor venal de R$ 70.000, 01 (setenta mil reais e um centavo) até R$ 140.000, 00 (cento e quarenta mil reais): 0, 5% (meio por cento).
+~~II - Para imóvel com valor venal de R$ 70.000, 01 (setenta mil reais e um centavo) até R$ 140.000, 00 (cento e quarenta mil reais): 0, 5% (meio por cento).~~
 
-III - Para imóvel com valor venal de R$ 140.000, 01 (cento e quarenta mil reais e um centavo) até R$ 300.000, 00 (trezentos mil reais), corrigidos pelo IPCA, a alíquota será de 2, 4% (dois vírgula quatro por cento). (Redação dada pela Lei Complementar nº 92/2014) (Revogado pela Lei Complementar nº 108/2017)
+~~III - Para imóvel com valor venal de R$ 140.000, 01 (cento e quarenta mil reais e um centavo) até R$ 300.000, 00 (trezentos mil reais), corrigidos pelo IPCA, a alíquota será de 2, 4% (dois vírgula quatro por cento). (Redação dada pela Lei Complementar nº 92/2014)~~ (Revogado pela Lei Complementar nº 108/2017)
 
-SEÇÃO V
+~~SEÇÃO V~~
 
-DO LANÇAMENTO (Revogada pela Lei Complementar nº 108/2017)
+~~DO LANÇAMENTO~~ (Revogada pela Lei Complementar nº 108/2017)
 
-**Art. 51** O imposto será lançado de ofício.
+~~**Art. 51** O imposto será lançado de ofício.~~
 
-Parágrafo Único. O Imposto sobre a Transmissão "Inter Vivos" de Bens Imóveis poderá ser pago integralmente de uma só vez ou parcelado em até 10 (dez) parcelas mensais e sucessivas, não inferiores a R$ 100, 00 (cem reais), permitindo-se o ajuste de arrendondamento em uma das parcelas. (Redação acrescida pela Lei Complementar nº 92/2014) (Revogado pela Lei Complementar nº 108/2017)
+~~Parágrafo Único. O Imposto sobre a Transmissão "Inter Vivos" de Bens Imóveis poderá ser pago integralmente de uma só vez ou parcelado em até 10 (dez) parcelas mensais e sucessivas, não inferiores a R$ 100, 00 (cem reais), permitindo-se o ajuste de arrendondamento em uma das parcelas. (Redação acrescida pela Lei Complementar nº 92/2014)~~ (Revogado pela Lei Complementar nº 108/2017)
 
-SEÇÃO VI
+~~SEÇÃO VI~~
 
-DAS DISPOSIÇÕES GERAIS (Revogada pela Lei Complementar nº 108/2017)
+~~DAS DISPOSIÇÕES GERAIS~~ (Revogada pela Lei Complementar nº 108/2017)
 
-**Art. 52** Para a transcrição do título de transferência no Registro de Imóveis é obrigatório o pagamento do imposto previsto neste capítulo. (Revogado pela Lei Complementar nº 108/2017)
+~~**Art. 52** Para a transcrição do título de transferência no Registro de Imóveis é obrigatório o pagamento do imposto previsto neste capítulo.~~ (Revogado pela Lei Complementar nº 108/2017)
 
 CapítuloIV
 
@@ -1322,7 +1322,7 @@ DA BASE IMPONÍVEL
 
 **Art. 60.** Na Taxa de Coleta de Lixo, a unidade de valor estimado poderá variar em função da coleta ser relativa a imóvel residencial ou não residencial e será multiplicada por imóvel ou economia alcançada ou beneficiada. (Vide Decreto nº 2257/2017)
 
-**Art. 61** A fixação da unidade de valor estimado levará em conta, para cada taxa, os preços correntes de mercado, as despesas realizadas no exercício anterior para prestação de cada serviço e outros dados pertinentes para avaliar a atuação do Poder Público.
+~~**Art. 61** A fixação da unidade de valor estimado levará em conta, para cada taxa, os preços correntes de mercado, as despesas realizadas no exercício anterior para prestação de cada serviço e outros dados pertinentes para avaliar a atuação do Poder Público.~~
 
 **Art. 61** A fixação da unidade de valor estimado levará em conta, para cada taxa, preços correntes de mercado, as despesas realizadas no exercício anterior para prestação de cada serviço e outros dados pertinentes para avaliar a atuação do Poder Público, independente do valor do IPTU. (Redação dada pela Lei Complementar nº 104/2017) (Vide Decreto nº 2257/2017)
 
@@ -1336,7 +1336,7 @@ a) imóvel de uso residencial: R$ 240, 00 (duzentos e quarenta reais)
 
 b) imóvel de uso não residencial: R$ 400, 00 (quatrocentos reais).
 
-**§ 2º.** O valor a ser lançado para a Taxa de Coleta de Lixo terá como limite o montante lançado a título de Imposto Sobre a Propriedade Predial e Territorial Urbana, para o imóvel ao qual a mesma se refere. (Revogado pela Lei Complementar nº 104/2017)
+~~**§ 2º.** O valor a ser lançado para a Taxa de Coleta de Lixo terá como limite o montante lançado a título de Imposto Sobre a Propriedade Predial e Territorial Urbana, para o imóvel ao qual a mesma se refere.~~ (Revogado pela Lei Complementar nº 104/2017)
 
 SUBSEÇÃO IV
 
@@ -1356,7 +1356,7 @@ I - Localização;
 
 II - Publicidade;
 
-III - Licença para Execução de Obras;
+~~III - Licença para Execução de Obras;~~
 
 III - Licença para Execução de Obras e Serviços; (Redação dada pela Lei Complementar nº 97/2015)
 
@@ -1414,7 +1414,7 @@ I - na Taxa de Localização, por local postulado, por tipo de atividade, porte 
 
 II - na Taxa de Publicidade, pelo número, tamanho e tipo dos instrumentos ou formas de comunicação e por período determinado;
 
-III - na Taxa de Licença para Execução de Obras, pela área em metros quadrados ou pelo tipo das construções ou serviços projetados;
+~~III - na Taxa de Licença para Execução de Obras, pela área em metros quadrados ou pelo tipo das construções ou serviços projetados;~~
 
 III - na Taxa de Licença para Execução de Obras e Serviços, pela área em metros quadrados, ou metros lineares, ou pelo tipo das construções ou serviços projetados ou prestados; (Redação dada pela Lei Complementar nº 97/2015)
 
@@ -1530,7 +1530,7 @@ DO PAGAMENTO
 
 Parágrafo Único. A não observância pelo sujeito passivo, do prazo fixado em lei ou regulamento, sujeitará o mesmo, ao pagamento de atualização monetária, multa moratória de 0, 33% (zero vírgula trinta e três por cento) ao dia, até o limite de 10% (dez por cento), e juros de mora, sendo os 02 (dois) últimos, sobre o valor atualizado.
 
-**Art. 80** A juízo da autoridade administrativa, o crédito tributário a ser pago integralmente no prazo fixado para tanto, poderá ter desconto de até 20% (vinte por cento), bem como poderá ser parcelado em até 10 (dez) cotas iguais, não inferiores a R$ 10, 00 (dez reais) cada, permitindo-se o ajuste de arredondamento em uma das parcelas mensais e sucessivas, observado o prazo regulamentar para pagamento. (Vide regulamentação dada - Decretos nº 1179/2001, nº 1044/2002)
+~~**Art. 80** A juízo da autoridade administrativa, o crédito tributário a ser pago integralmente no prazo fixado para tanto, poderá ter desconto de até 20% (vinte por cento), bem como poderá ser parcelado em até 10 (dez) cotas iguais, não inferiores a R$ 10, 00 (dez reais) cada, permitindo-se o ajuste de arredondamento em uma das parcelas mensais e sucessivas, observado o prazo regulamentar para pagamento. (Vide regulamentação dada - Decretos nº 1179/2001, nº 1044/2002)~~
 
 **Art. 80** A juízo da autoridade administrativa, o crédito tributário a ser pago integralmente no prazo fixado para tanto, poderá ter desconto de até 20% (vinte por cento), bem como, poderá ser parcelado em até 10 (dez) cotas iguais, não inferiores à R$ 20, 00 (vinte reais) cada, permitindo-se o ajuste de arredondamento em uma das parcelas mensais e sucessivas, observado o prazo regulamentar para pagamento. (Redação dada pela Lei Complementar nº 104/2017)
 
@@ -1588,13 +1588,13 @@ DAS EXONERAÇÕES TRIBUTÁRIAS
 
 I - sociedades editoras de jornais, de revistas e as de rádio e televisão;
 
-II - as pessoas jurídicas de direito público e privado, integrantes da Administração Indireta do Município, que prestem serviços diretamente à Prefeitura Municipal de Curitiba ou entre si, em virtude de contrato e relativamente a estes serviços; (Revogado pela Lei Complementar nº 106/2017)
+~~II - as pessoas jurídicas de direito público e privado, integrantes da Administração Indireta do Município, que prestem serviços diretamente à Prefeitura Municipal de Curitiba ou entre si, em virtude de contrato e relativamente a estes serviços;~~ (Revogado pela Lei Complementar nº 106/2017)
 
-III - as pessoas jurídicas de direito privado que prestem serviços diretamente à Prefeitura Municipal de Curitiba, suas Autarquias, Fundações e Sociedades de Economia Mista, em virtude de contrato de gestão, relativamente a estes serviços; (Revogado pela Lei Complementar nº 106/2017)
+~~III - as pessoas jurídicas de direito privado que prestem serviços diretamente à Prefeitura Municipal de Curitiba, suas Autarquias, Fundações e Sociedades de Economia Mista, em virtude de contrato de gestão, relativamente a estes serviços;~~ (Revogado pela Lei Complementar nº 106/2017)
 
-IV - os serviços sociais autônomos do Município de Curitiba; (Revogado pela Lei Complementar nº 106/2017)
+~~IV - os serviços sociais autônomos do Município de Curitiba;~~ (Revogado pela Lei Complementar nº 106/2017)
 
-V - o contribuinte ou o responsável pela execução, por administração, empreitada ou subempreitada de construção civil, quando contratados pela Prefeitura Municipal de Curitiba, suas Autarquias, Fundações e Sociedades de Economia Mista;
+~~V - o contribuinte ou o responsável pela execução, por administração, empreitada ou subempreitada de construção civil, quando contratados pela Prefeitura Municipal de Curitiba, suas Autarquias, Fundações e Sociedades de Economia Mista;~~
 
 V - o contribuinte ou o responsável, quanto à prestação de serviços previstos nos subitens 7.02 e 7.05 da Lista de Serviços, quando contratados pela Prefeitura Municipal de Curitiba, suas Autarquias, Fundações e Sociedades de Economia Mista. (Redação dada pela Lei Complementar nº 48/2003)
 
@@ -1608,11 +1608,11 @@ VII - os profissionais autônomos relativamente ao exercício em que for efetiva
 
 **Art. 86.** São isentas do Imposto Predial e Territorial Urbano, as pessoas jurídicas integrantes da Administração Autárquica, Fundacional e Sociedades de Economia Mista do Município de Curitiba
 
-**Art. 87** As entidades civis sem fins lucrativos, inclusive os clubes sociais, poderão ter redução até 100% (cem por cento) do Imposto Predial Territorial Urbano, relativamente aos imóveis de sua propriedade, cuja utilização seja viculada ás suas atividades essenciais, a título de incentivo, desde que comprovado o investimento em esporte e no social, conforme disposto neste artigo e em regulamento. (Regulamentado pelo Decreto nº 426/2002 nº 824/2003)
+~~**Art. 87** As entidades civis sem fins lucrativos, inclusive os clubes sociais, poderão ter redução até 100% (cem por cento) do Imposto Predial Territorial Urbano, relativamente aos imóveis de sua propriedade, cuja utilização seja viculada ás suas atividades essenciais, a título de incentivo, desde que comprovado o investimento em esporte e no social, conforme disposto neste artigo e em regulamento. (Regulamentado pelo Decreto nº 426/2002 nº 824/2003)~~
 
-**Art. 87** As entidades civis sem fins lucrativos, inclusive os clubes sociais, poderão ter redução até 100% (cem por cento) do Imposto Predial Territorial Urbano, relativamente aos imóveis de sua propriedade, cuja utilização seja viculada ás suas atividades essenciais, a título de incentivo, desde que comprovado o investimento em esporte e no social, conforme disposto neste artigo e em regulamento. (Regulamentado pelo Decreto nº 426/2002 nº 824/2003)
+~~**Art. 87** As entidades civis sem fins lucrativos, inclusive os clubes sociais, poderão ter redução até 100% (cem por cento) do Imposto Predial Territorial Urbano, relativamente aos imóveis de sua propriedade, cuja utilização seja viculada ás suas atividades essenciais, a título de incentivo, desde que comprovado o investimento em esporte e no social, conforme disposto neste artigo e em regulamento. (Regulamentado pelo Decreto nº 426/2002 nº 824/2003)~~
 
-**Art. 87** As entidades civis sem fins lucrativos, inclusive os clubes sociais, poderão ter redução até 100% (cem por cento) do Imposto Predial Territorial Urbano, relativamente aos imóveis de sua propriedade, cuja utilização seja vinculada ás suas atividades essenciais, a título de incentivo, desde que comprovado o investimento em esporte, no social e na cultura, conforme disposto neste artigo e em regulamento. (Redação dada pela Lei Complementar nº 91/2014)
+~~**Art. 87** As entidades civis sem fins lucrativos, inclusive os clubes sociais, poderão ter redução até 100% (cem por cento) do Imposto Predial Territorial Urbano, relativamente aos imóveis de sua propriedade, cuja utilização seja vinculada ás suas atividades essenciais, a título de incentivo, desde que comprovado o investimento em esporte, no social e na cultura, conforme disposto neste artigo e em regulamento. (Redação dada pela Lei Complementar nº 91/2014)~~
 
 **Art. 87** As entidades civis sem fins lucrativos, inclusive os clubes sociais, poderão ter redução até 100% (cem por cento) do Imposto Predial Territorial Urbano, relativamente aos imóveis de sua propriedade, cuja utilização seja vinculada ás suas atividades essenciais, a título de incentivo, desde que comprovado o investimento em esporte e no social, conforme disposto neste artigo e em regulamento. (Redação dada pela Lei Complementar nº 93/2015)
 
@@ -1632,9 +1632,9 @@ VI - 01 (um) representante do Sindicato dos Clubes Esportivos de Cultura Física
 
 VII - 02 (dois) representantes da AFEDAP - Associação das Federações Desportivas Amadoras do Paraná. (Redação acrescida pela Lei Complementar nº 55/2005)
 
-**§ 2º.** O incentivo dar-se-á mediante a dedução de R$ 3, 00 (três reais) do imposto para casa R$ 1, 00 (um real) pago ao autor ou autores de projetos esportivos, devidamente aprovados pela comissão criada pelo parágrafio anterior.
+~~**§ 2º.** O incentivo dar-se-á mediante a dedução de R$ 3, 00 (três reais) do imposto para casa R$ 1, 00 (um real) pago ao autor ou autores de projetos esportivos, devidamente aprovados pela comissão criada pelo parágrafio anterior.~~
 
-**§ 2º** O incentivo dar-se-á mediante a dedução de R$ 1, 00 (um real) do imposto para cada R$ 1, 00 (um real) pago ao autor ou autores de projetos esportivos e culturais, devidamente aprovados. (Redação dada pela Lei Complementar nº 91/2014)
+~~**§ 2º** O incentivo dar-se-á mediante a dedução de R$ 1, 00 (um real) do imposto para cada R$ 1, 00 (um real) pago ao autor ou autores de projetos esportivos e culturais, devidamente aprovados. (Redação dada pela Lei Complementar nº 91/2014)~~
 
 **§ 2º** O incentivo dar-se-á mediante a dedução de R$ 3, 00 (três reais) do imposto para casa R$ 1, 00 (um real) pago ao autor ou autores de projetos esportivos, devidamente aprovados pela comissão criada pelo parágrafo anterior. (Redação dada pela Lei Complementar nº 93/2015)
 
@@ -1642,7 +1642,7 @@ VII - 02 (dois) representantes da AFEDAP - Associação das Federações Desport
 
 **§ 4º.** Os atletas beneficiados ficarão obrigados a divulgar o município de Curitiba e/ou prestar orientação a crianças carentes de acordo com critérios a serem definidos pela Comissão de Incentivo ao Esporte.
 
-**§ 5º** Os artistas beneficiados ficarão obrigados divulgar o município de Curitiba e a prestar orientação a crianças carentes. (Redação acrescida pela Lei Complementar nº 91/2014) (Revogado pela Lei Complementar nº 93/2015)
+~~**§ 5º** Os artistas beneficiados ficarão obrigados divulgar o município de Curitiba e a prestar orientação a crianças carentes. (Redação acrescida pela Lei Complementar nº 91/2014)~~ (Revogado pela Lei Complementar nº 93/2015)
 
 **Art. 88.** Para os imóveis considerados como Patrimônio Histórico Cultural, poderá ser concedida redução de até 100% (cem por cento) do Imposto Predial e Territorial Urbano, com relação à área de interesse de preservação. (Vide regulamentação dada - Decreto nº 662/2002)
 
@@ -1660,11 +1660,11 @@ IV - para imóveis em precário estado de conservação, descaracterizado, em ru
 
 **Art. 89.** São isentos do pagamento das Taxas de Licença para Execução de Obras e de Vistoria de Conclusão de Obras, os beneficiários que cumprirem os requisitos para a obtenção de Alvará de Construção Classe "D".
 
-**Art. 90** São isentos do pagamento da Taxa de Vigilância Sanitária os prestadores dos serviços previstos nos itens 01, 02 e 03 da lista constante do Anexo I, em razão dos serviços prestados ao Sistema Único de Saúde - SUS.
+~~**Art. 90** São isentos do pagamento da Taxa de Vigilância Sanitária os prestadores dos serviços previstos nos itens 01, 02 e 03 da lista constante do Anexo I, em razão dos serviços prestados ao Sistema Único de Saúde - SUS.~~
 
 **Art. 90.** São isentos do pagamento da Taxa de Vigilância Sanitária os prestadores dos serviços previstos nos subitens 4.02, 4.03 e 4.19 da lista constante do Anexo I, em razão dos serviços prestados ao Sistema Único de Saúde - SUS. (Redação dada pela Lei Complementar nº 48/2003)
 
-**Art. 91** Os proprietários dos imóveis imunes ou isentos totalmente do Imposto Predial e Territorial Urbano ficam, a partir da publicação desta lei, isentos do pagamento de taxas de serviços e de Contribuição de Melhoria, relativamente aos mesmos.
+~~**Art. 91** Os proprietários dos imóveis imunes ou isentos totalmente do Imposto Predial e Territorial Urbano ficam, a partir da publicação desta lei, isentos do pagamento de taxas de serviços e de Contribuição de Melhoria, relativamente aos mesmos.~~
 
 **Art. 91** Os proprietários dos imóveis imunes ou isentos totalmente do Imposto Predial e Territorial Urbano ficam, a partir da publicação desta lei, isentos do pagamento de taxas de expediente e de Contribuição de Melhoria, relativamente aos mesmos.
 
@@ -1672,7 +1672,7 @@ IV - para imóveis em precário estado de conservação, descaracterizado, em ru
 
 **§ 2º** Além das isenções previstas no caput deste artigo, as pessoas jurídicas integrantes da Administração Autárquica, Fundacional e Sociedades de Economia Mista do Município de Curitiba ficarão isentas também do recolhimento da Taxa de Coleta de Lixo. (Redação acrescida pela Lei Complementar nº 107/2017)
 
-**Art. 91-A** São isentas das taxas pelo Poder de Polícia, as entidades sem fins lucrativos que forem declaradas de utilidade pública, por lei. (Redação acrescida pela Lei Complementar nº 48/2003)
+~~**Art. 91-A** São isentas das taxas pelo Poder de Polícia, as entidades sem fins lucrativos que forem declaradas de utilidade pública, por lei. (Redação acrescida pela Lei Complementar nº 48/2003)~~
 
 **Art. 91-A** São isentas as entidades sem fins lucrativos das taxas pelo Poder de Polícia incidentes para obtenção do primeiro alvará de localização e funcionamento.
 
@@ -1716,9 +1716,9 @@ SEÇÃO III
 
 DO JULGAMENTO EM PRIMEIRA INSTÂNCIA
 
-**Art. 96** A decisão de primeira instância compete aos Julgadores Tributários.
+~~**Art. 96** A decisão de primeira instância compete aos Julgadores Tributários.~~
 
-Parágrafo Único. A Procuradoria de Julgamento Tributário será composta por integrantes do quadro de Procuradores do Município de Curitiba e será organizada por decreto.
+~~Parágrafo Único. A Procuradoria de Julgamento Tributário será composta por integrantes do quadro de Procuradores do Município de Curitiba e será organizada por decreto.~~
 
 **Art. 96** A decisão de primeira instância é de competência da Junta de Julgamento Tributário - JJT, vinculada à Secretaria Municipal de Finanças.
 
@@ -1728,13 +1728,13 @@ Parágrafo Único. A Procuradoria de Julgamento Tributário será composta por i
 
 **§ 3º** As decisões da Junta de Julgamento Tributário serão tomadas de forma colegiada. (Redação dada pela Lei Complementar nº 107/2017)
 
-**Art. 97** Os Julgadores Tributários não conhecerão da impugnação apresentada nos casos previstos no art. 94 desta lei.
+~~**Art. 97** Os Julgadores Tributários não conhecerão da impugnação apresentada nos casos previstos no art. 94 desta lei.~~
 
 **Art. 97** A Junta de Julgamento Tributário não conhecerá da impugnação apresentada nos casos previstos no art. 94 desta lei. (Redação dada pela Lei Complementar nº 107/2017)
 
 **Art. 98.** Da decisão caberá recurso voluntário, com efeito suspensivo e devolutivo, dentro dos 30 (trinta) dias seguintes à ciência por parte do sujeito passivo.
 
-**Art. 99** Os Julgadores Tributários submeterão a decisão prolatada à reexame necessário pela instância superior, sempre que exonerar o sujeito passivo do pagamento de tributo ou penalidade, em valor atualizado superior a R$ 10.000, 00 (dez mil reais).
+~~**Art. 99** Os Julgadores Tributários submeterão a decisão prolatada à reexame necessário pela instância superior, sempre que exonerar o sujeito passivo do pagamento de tributo ou penalidade, em valor atualizado superior a R$ 10.000, 00 (dez mil reais).~~
 
 **Art. 99** A Junta de Julgamento Tributário submeterá a decisão prolatada à reexame necessário pela instância superior sempre que exonerar o sujeito passivo do pagamento de tributo ou penalidade, em valor atualizado superior a R$ 25.000, 00 (vinte e cinco mil reais) para créditos de ISS e de R$ 10.000, 00 (dez mil reais) para os demais tributos e multas. (Redação dada pela Lei Complementar nº 107/2017)
 
@@ -1744,13 +1744,13 @@ SEÇÃO IV
 
 DO JULGAMENTO EM SEGUNDA INSTÂNCIA
 
-**Art. 101.** O julgamento de segunda instância compete à Junta de Recursos Administrativos-Tributários ao Conselho Municipal de Contribuintes . (Denominação alterada pela Lei Complementar nº 45/2002)
+**Art. 101.** O julgamento de segunda instância compete ~~à Junta de Recursos Administrativos-Tributários~~ ao Conselho Municipal de Contribuintes . (Denominação alterada pela Lei Complementar nº 45/2002)
 
-**§ 1º.** A Junta de Recursos Administrativos-Tributários O Conselho Municipal de Contribuintes será constituída de forma paritária com conselheiros indicados pelo Procurador Geral do Município, desde que advogados e integrantes dos quadros funcionais da Prefeitura, e com conselheiros indicados por entidades representativas dos contribuintes, conforme dispuser o regulamento, que serão nomeados pelo Chefe do Poder Executivo.
+**§ 1º.**~~ A Junta de Recursos Administrativos-Tributários O Conselho Municipal de Contribuintes será constituída de forma paritária com conselheiros indicados pelo Procurador Geral do Município, desde que advogados e integrantes dos quadros funcionais da Prefeitura, e com conselheiros indicados por entidades representativas dos contribuintes, conforme dispuser o regulamento, que serão nomeados pelo Chefe do Poder Executivo.~~
 
 **§ 1º** O Conselho Municipal de Contribuintes será constituído de forma paritária por conselheiros representantes do Município de Curitiba e de entidades representativas dos contribuintes, conforme dispuser o regulamento, que serão nomeados pelo Chefe do Poder Executivo; (Redação alterada através da Lei Complementar nº 119/2020).
 
-**§ 2º.** A Junta de Recursos Administrativos-Tributários O Conselho Municipal de Contribuintes poderá ser composta por Câmaras de Julgamento, conforme dispuser o regulamento e aprovará seu próprio regimento.
+**§ 2º.**~~ A Junta de Recursos Administrativos-Tributários~~ O Conselho Municipal de Contribuintes poderá ser composta por Câmaras de Julgamento, conforme dispuser o regulamento e aprovará seu próprio regimento.
 
 **§ 3º** Os representantes do Município serão indicados, em igual número, pelo Procurador Geral do Município dentre os membros ativos e inativos da carreira de Procuradores e pelo Secretário Municipal de Finanças, dentre os membros ativos e inativos da carreira de Auditores Fiscais de Tributos Municipais;(Texto acrescido através da Lei Complementar nº 119/2020).
 
@@ -1762,7 +1762,7 @@ DO JULGAMENTO EM SEGUNDA INSTÂNCIA
 
 **Art. 103.** Quando a decisão de primeira instância não conhecer da impugnação apresentada, o recurso voluntário limitar-se-á a argüir, exclusivamente, as causas que motivaram o não conhecimento.
 
-**§ 1º.** Ocorrendo a hipótese prevista neste artigo, à Junta de Recursos Administrativos-Tributários ao Conselho Municipal de Contribuintes competirá, tão somente, julgar se o sujeito passivo detém ou não o direito à decisão de mérito.
+**§ 1º.** Ocorrendo a hipótese prevista neste artigo, ~~à Junta de Recursos Administrativos-Tributários~~ ao Conselho Municipal de Contribuintes competirá, tão somente, julgar se o sujeito passivo detém ou não o direito à decisão de mérito.
 
 **§ 2º.** A modificação da decisão de primeira instância, para o reconhecimento do direito do sujeito passivo ao julgamento do mérito da questão, implicará na devolução do processo àquela instância, para que assim o proceda.
 
@@ -1784,7 +1784,7 @@ SEÇÃO V
 
 DO JULGAMENTO EM INSTÂNCIA ESPECIAL
 
-**Art. 105.** Os representantes da Fazenda junto à Junta de Recursos Administrativos-Tributários ao Conselho Municipal de Contribuintes , integrantes do quadro de Procuradores do Município de Curitiba, incumbidos da sua defesa, poderão recorrer no prazo de 30 (trinta) dias, contado da publicação da ementa de decisão não unânime, quando a entenderem contrária à lei ou à evidência das provas.
+~~**Art. 105.** Os representantes da Fazenda junto à Junta de Recursos Administrativos-Tributários ao Conselho Municipal de Contribuintes , integrantes do quadro de Procuradores do Município de Curitiba, incumbidos da sua defesa, poderão recorrer no prazo de 30 (trinta) dias, contado da publicação da ementa de decisão não unânime, quando a entenderem contrária à lei ou à evidência das provas.~~
 
 **Art. 105.** Os representantes da Fazenda junto ao Conselho Municipal de Contribuintes, integrantes do quadro de Procuradores do Município de Curitiba e de Auditores Fiscais de Tributos, incumbidos da sua defesa, poderão recorrer no prazo de 30 (trinta) dias, contado da publicação da ementa de decisão não unânime, quando a entenderem contrária à lei ou à evidência das provas; (Redação alterada através da Lei Complementar nº 119/2020).???
 
@@ -1792,7 +1792,7 @@ Parágrafo Único. Do recurso previsto no "caput" será intimado o contribuinte 
 
 **Art. 106.** Será também objeto do recurso mencionado no artigo anterior a aprovação de ementa que não reflita com precisão, os fundamentos da decisão, devendo o mesmo ser interposto no prazo de 30 (trinta) dias, contado da data de sua publicação.
 
-**Art. 107.** O julgamento em instância especial será de competência da Comissão de Recursos Tributários, integrada pelo Procurador Geral do Município, Secretário Municipal de Finanças e pelo Presidente da Junta de Recursos Administrativos-Tributrários do Conselho Municipal de Contribuintes podendo ser indicados suplentes. (Regulamentado pelo Decreto nº 824/2002)
+**Art. 107.** O julgamento em instância especial será de competência da Comissão de Recursos Tributários, integrada pelo Procurador Geral do Município, Secretário Municipal de Finanças e pelo Presidente ~~da Junta de Recursos Administrativos-Tributrários~~ do Conselho Municipal de Contribuintes podendo ser indicados suplentes. (Regulamentado pelo Decreto nº 824/2002)
 
 SEÇÃO VI
 
@@ -1800,7 +1800,7 @@ DAS DISPOSIÇÕES GERAIS
 
 **Art. 108.** Compete ao departamento responsável pelo lançamento do tributo cientificar o sujeito passivo das decisões proferidas em primeira e segunda instâncias e em instância especial.
 
-**Art. 109.** As decisões por eqüidade são da competência da Comissão de Recursos Tributários, mediante proposta do Conselho Municipal de Contribuintes do Conselho Municipal de Contribuintes , e restringem-se à dispensa, total ou parcial, dos acréscimos legais, exclusive a atualização monetária.
+**Art. 109.** As decisões por eqüidade são da competência da Comissão de Recursos Tributários, mediante proposta ~~do Conselho Municipal de Contribuintes~~ do Conselho Municipal de Contribuintes , e restringem-se à dispensa, total ou parcial, dos acréscimos legais, exclusive a atualização monetária.
 
 **Art. 110.** Com observância das regras estabelecidas nesta lei, o Poder Executivo regulará o procedimento administrativo de determinação e exigência dos tributos e multas.
 

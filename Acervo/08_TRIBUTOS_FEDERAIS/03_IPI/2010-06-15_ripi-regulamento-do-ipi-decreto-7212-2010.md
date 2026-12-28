@@ -21,7 +21,7 @@ palavras_chave:
 
 # Decreto nº 7.212 de 15/06/2010
 
-> **Texto riscado sem marca.** A página original risca cerca de 27 palavras que aqui ainda aparecem sem marca, como se valessem: em geral é redação antiga ou revogada. Antes de usar qualquer artigo, confira na página (endereço em `fonte`). Verificado em 27/12/2026.
+> **Texto riscado.** As redações que a página original risca foram retiradas quando o texto foi baixado e não estão aqui.
 
 DECRETO Nº 7.212, DE 15 DE JUNHO DE 2010.
 (Vide Decreto nº 6.006, de 2006)

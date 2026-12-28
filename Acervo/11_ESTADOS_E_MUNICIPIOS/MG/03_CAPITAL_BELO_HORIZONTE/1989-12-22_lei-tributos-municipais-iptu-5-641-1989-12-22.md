@@ -21,7 +21,7 @@ palavras_chave:
 
 # Lei (tributos municipais; IPTU) nº 5.641, de 1989-12-22 (belo-horizonte-mg)
 
-> **Texto riscado sem marca.** A página original risca cerca de 8.100 palavras que aqui ainda aparecem sem marca, como se valessem: em geral é redação antiga ou revogada. Antes de usar qualquer artigo, confira na página (endereço em `fonte`). Verificado em 27/12/2026.
+> **Texto riscado.** O que a página original risca foi retirado e não vale; aqui aparece ~~assim~~. Marcado em 28/12/2026 comparando com o original.
 
 Legislação Consolidada e Consultas Formais
 
@@ -75,19 +75,19 @@ II - Autorizar seu pagamento em parcelas mensais, limitadas ao número de presta
 
 **§ 1°** - O pagamento parcelado far-se-á nas mesmas condições estabelecidas para o IPTU.
 
-**§ 2°** - O Executivo poderá autorizar o pagamento das taxas não cobradas com o IPTU em até 2 (duas) parcelas, na forma e prazo previstos em regulamento, com incidência de correção monetária pós-fixada sobre a segunda parcela.
+~~**§ 2°** - O Executivo poderá autorizar o pagamento das taxas não cobradas com o IPTU em até 2 (duas) parcelas, na forma e prazo previstos em regulamento, com incidência de correção monetária pós-fixada sobre a segunda parcela.~~
 
 **§ 2°** - O Executivo poderá autorizar o pagamento das taxas não cobradas com o IPTU em até 4 (quatro) parcelas, na forma e no prazo regulamentares, com incidência de correção monetária pós-fixada a partir da segunda parcela.
 
 **§ 2º** com redação dada pela Lei nº 5.747, de 3/7/1990 (Art. 5º)
 
-**Art. 7°** - As taxas cobradas pelo Município serão calculadas com base na UFPBH (Unidade Fiscal Padrão da Prefeitura de Belo Horizonte), exceto a taxa de iluminação pública que será calculada com base na Tarifa Equalizada Convencional do Subgrupo B4 - Classe de Iluminação Pública, fixada para consumo em MWH, estabelecida pelo DNAEE.
+~~**Art. 7°** - As taxas cobradas pelo Município serão calculadas com base na UFPBH (Unidade Fiscal Padrão da Prefeitura de Belo Horizonte), exceto a taxa de iluminação pública que será calculada com base na Tarifa Equalizada Convencional do Subgrupo B4 - Classe de Iluminação Pública, fixada para consumo em MWH, estabelecida pelo DNAEE.~~
 
 ADI nº 1711555-22.2000.8.13.0000, do Tribunal de Justiça de Minas Gerais  PROCEDÊNCIA DO PEDIDO  Art. 7º DECLARADO INCONSTITUCIONAL
 
 **Art. 8°** - Integram o sistema tributário municipal as seguintes taxas:
 
-I - Taxa de Fiscalização de Anúncios;
+~~I - Taxa de Fiscalização de Anúncios;~~
 
 I - Taxa de Fiscalização de Engenhos de Publicidade;
 
@@ -101,7 +101,7 @@ IV - Taxa de Fiscalização de Obras Particulares;
 
 V - Taxa de Fiscalização Sanitária;
 
-VI - Taxa de Iluminação Pública;
+~~VI - Taxa de Iluminação Pública;~~
 
 Inciso VI revogado pela Lei nº 8.468, de 30/12/2002 (Art. 8º)
 
@@ -109,7 +109,7 @@ Lei nº 8.468/02 DECLARADA INCONSTITUCIONAL conforme ADI nº 1.0000.04.405153-0/
 
 ADI nº 1711555-22.2000.8.13.0000, do Tribunal de Justiça de Minas Gerais  PROCEDÊNCIA DO PEDIDO  Inciso VI do Art. 8º DECLARADO INCONSTITUCIONAL
 
-VII - Taxa de Limpeza Pública;
+~~VII - Taxa de Limpeza Pública;~~
 
 Inciso VII revogado pela Lei nº 8.147, de 29/12/2000 (Art. 34, I)
 
@@ -123,7 +123,7 @@ IX - Taxa de Análise, Licenciamento e Fiscalização de Infraestruturas de Tele
 
 Inciso IX acrescentado pela lei nº 11.382, de 3/8/2022 (art. 22)
 
-**Art. 9°** - A Taxa de Fiscalização de Anúncios (TFA), fundada no poder de polícia do Município, concernente à utilização de seus bens públicos de uso comum, à estética urbana, à segurança e à tranqüilidade públicas, tem como fato gerador a fiscalização exercida pelo Município sobre a utilização e a exploração de anúncio, em observância à legislação municipal específica.
+~~**Art. 9°** - A Taxa de Fiscalização de Anúncios (TFA), fundada no poder de polícia do Município, concernente à utilização de seus bens públicos de uso comum, à estética urbana, à segurança e à tranqüilidade públicas, tem como fato gerador a fiscalização exercida pelo Município sobre a utilização e a exploração de anúncio, em observância à legislação municipal específica.~~
 
 **Art. 9º** - A Taxa de Fiscalização de Engenhos de Publicidade - TFEP -, fundada no poder de polícia do Município, concernente à utilização de seus bens públicos de uso comum, à proteção da paisagem e da estética urbana, à saúde, à segurança e à tranqüilidade públicas, tem como fato gerador a fiscalização exercida pelo Município sobre a instalação e a manutenção de engenho de publicidade em cumprimento da legislação municipal específica.
 
@@ -133,7 +133,7 @@ Inciso IX acrescentado pela lei nº 11.382, de 3/8/2022 (art. 22)
 
 **Parágrafo único** acrescentado pela Lei nº 9.334, de 6/2/2007 (Art. 9º)
 
-**Art. 10** - A TFA incidirá sobre todos os anúncios discriminados na tabela I, anexa a esta Lei, instalados nas vias e logradouros públicos do Município, bem como em locais visíveis deste, ou em quaisquer recintos de acesso ao público.
+~~**Art. 10** - A TFA incidirá sobre todos os anúncios discriminados na tabela I, anexa a esta Lei, instalados nas vias e logradouros públicos do Município, bem como em locais visíveis deste, ou em quaisquer recintos de acesso ao público.~~
 
 **Art. 10** - A TFEP incide sobre o engenho exposto na paisagem urbana e visível de qualquer ponto do espaço público.
 
@@ -155,7 +155,7 @@ V - Exigidos pela legislação específica e afixados nos canteiros de obras de 
 
 VI - Indicativos de nomes de edifícios ou prédios, sejam residenciais ou comerciais.
 
-**Art. 12** - Contribuinte da Taxa é a pessoa física ou jurídica proprietária do veículo de divulgação.
+~~**Art. 12** - Contribuinte da Taxa é a pessoa física ou jurídica proprietária do veículo de divulgação.~~
 
 **Art. 12** - O contribuinte da TFEP é a pessoa física ou jurídica proprietária do engenho.
 
@@ -181,21 +181,21 @@ IX - o promotor do evento realizado em logradouro público, em se tratando de en
 
 **Art. 12** com redação dada pela Lei nº 8.725, de 30/12/2003 (Art. 36)
 
-**Art. 13** - A TFA será calculada de conformidade com a Tabela I anexa a esta Lei, e será exigida na forma e prazos previstos em regulamento.
+~~**Art. 13** - A TFA será calculada de conformidade com a Tabela I anexa a esta Lei, e será exigida na forma e prazos previstos em regulamento.~~
 
 **Art. 13** - A TFEP será lançada anualmente tomando-se, como base, as características do engenho, no primeiro dia de cada exercício, e o valor constante do item V da Tabela I desta Lei.
 
 **§ 1º** - Em caso de haver, em um único engenho de publicidade, espaço destinado a diversas mensagens publicitárias, a TFEP será calculada com base no somatório das áreas das mesmas.
 
-**§ 2º** - Em caso de haver diferenciação de fachada para compor o engenho de publicidade, o lançamento da taxa será feito com base na área total da fachada diferenciada.
+~~**§ 2º** - Em caso de haver diferenciação de fachada para compor o engenho de publicidade, o lançamento da taxa será feito com base na área total da fachada diferenciada.~~
 
 **§ 2º** revogado pela Lei nº 9.799, de 30/12/2009 (Art. 23)
 
-**§ 3º** - Considera-se fachada diferenciada aquela caracterizada por alteração de cor, revestimento, acabamento, iluminação e por outros recursos que visam a destacar ou a compor o engenho.
+~~**§ 3º** - Considera-se fachada diferenciada aquela caracterizada por alteração de cor, revestimento, acabamento, iluminação e por outros recursos que visam a destacar ou a compor o engenho.~~
 
 **§ 3º** revogado pela Lei nº 9.799, de 30/12/2009 (Art. 23)
 
-**§ 4º** - Quando a instalação do engenho ocorrer após a data do vencimento anual da taxa, o lançamento será feito com base nas características do engenho na data do cadastramento e o valor do ISSQN será cobrado integralmente, vedado o seu fracionamento em função da data de instalação.
+~~**§ 4º** - Quando a instalação do engenho ocorrer após a data do vencimento anual da taxa, o lançamento será feito com base nas características do engenho na data do cadastramento e o valor do ISSQN será cobrado integralmente, vedado o seu fracionamento em função da data de instalação.~~
 
 **§ 4º** - Quando a instalação ou reinstalação do engenho ocorrer após o primeiro dia do exercício, o lançamento será feito com base nas características do engenho na data do cadastramento, e o valor da TFEP será cobrado integralmente, vedado o seu fracionamento em função da data de instalação.
 
@@ -209,13 +209,13 @@ IX - o promotor do evento realizado em logradouro público, em se tratando de en
 
 **Art. 13-A** acrescentado pela Lei nº 9.799, de 30/12/2009 (Art. 19)
 
-**Art. 14** - Os contribuintes da TFA são obrigados a se inscreverem no CADAN-BH (Cadastro de Anúncios de Belo Horizonte) nas condições, forma e prazos estabelecidos em regulamento.
+~~**Art. 14** - Os contribuintes da TFA são obrigados a se inscreverem no CADAN-BH (Cadastro de Anúncios de Belo Horizonte) nas condições, forma e prazos estabelecidos em regulamento.~~
 
-**Parágrafo único** - O descumprimento da obrigação prevista neste artigo sujeitará o infrator às seguintes penalidades:
+~~**Parágrafo único** - O descumprimento da obrigação prevista neste artigo sujeitará o infrator às seguintes penalidades:~~
 
-I - Pessoa física; 1 (uma) UFPBH por anúncio;
+~~I - Pessoa física; 1 (uma) UFPBH por anúncio;~~
 
-II - Pessoa jurídica: 2 (duas) UFPBH por anúncio.
+~~II - Pessoa jurídica: 2 (duas) UFPBH por anúncio.~~
 
 **Art. 14** - A incidência da TFEP independe de:
 
@@ -247,9 +247,9 @@ II - Os profissionais autônomos.
 
 **Art. 20** - Contribuinte da Taxa de Fiscalização de Localização e Funcionamento é a pessoa física ou jurídica titular dos estabelecimentos mencionados no artigo 18.
 
-**Art. 21** - A Taxa de Fiscalização de Localização e Funcionamento será calculada de conformidade com a Tabela I anexa a esta Lei, na forma e prazos regulamentares.
+~~**Art. 21** - A Taxa de Fiscalização de Localização e Funcionamento será calculada de conformidade com a Tabela I anexa a esta Lei, na forma e prazos regulamentares.~~
 
-**Parágrafo único** - A Taxa de que trata o artigo será devida integral e anualmente, independentemente da data da abertura do estabelecimento, transferência do local ou qualquer alteração contratual ou estatutária.
+~~**Parágrafo único** - A Taxa de que trata o artigo será devida integral e anualmente, independentemente da data da abertura do estabelecimento, transferência do local ou qualquer alteração contratual ou estatutária.~~
 
 **Parágrafo único** retificado em 07/03/1990
 
@@ -257,7 +257,7 @@ II - Os profissionais autônomos.
 
 **§ 1°** - A Taxa de que trata o artigo será devida por estabelecimento e será exigida anual e integralmente, vedado o seu fracionamento em função da data de abertura do estabelecimento, transferência de local ou qualquer alteração contratual ou estatutária.
 
-**§ 2°** - Havendo mudança de endereço ou alteração de atividades, a taxa será exigida tantas vezes quantas forem as modificações.
+~~**§ 2°** - Havendo mudança de endereço ou alteração de atividades, a taxa será exigida tantas vezes quantas forem as modificações.~~
 
 **§ 2º** revogado pela Lei nº 7.541, de 24/6/1998 (Art. 2º)
 
@@ -265,13 +265,13 @@ II - Os profissionais autônomos.
 
 **Art. 22** - A Taxa de Fiscalização de Obras Particulares, fundada no poder de polícia do Município, quanto à disciplina do uso do solo urbano, à tranqüilidade e bem estar da população, tem como fato gerador a fiscalização por ele exercida sobre a execução de obras particulares dentro da zona urbana e de expansão urbana do Município, concernentes à construção e reforma de prédios e execução de loteamentos de terrenos, em observância à legislação específica.
 
-**Art. 23** - Não incidirá a Taxa de Fiscalização de Obras Particulares sobre:
+~~**Art. 23** - Não incidirá a Taxa de Fiscalização de Obras Particulares sobre:~~
 
-I - Limpeza ou pintura externa ou interna de prédios;
+~~I - Limpeza ou pintura externa ou interna de prédios;~~
 
-II - Construção de muros e passeios;
+~~II - Construção de muros e passeios;~~
 
-III - Construção de barracões destinados à guarda de materiais para obras.
+~~III - Construção de barracões destinados à guarda de materiais para obras.~~
 
 **Art. 23** revogado pela Lei nº 5.839, de 28/12/1990 (Art. 16)
 
@@ -279,7 +279,7 @@ III - Construção de barracões destinados à guarda de materiais para obras.
 
 **Art. 25** - A Taxa de Fiscalização de Obras Particulares será calculada de acordo com a tabela I anexa a esta Lei, e será exigida na forma e prazos regulamentares.
 
-**Art. 26** - A Taxa de Fiscalização Sanitária, fundada no poder de polícia do Município, concernente ao controle da saúde pública e bem-estar da população, tem como fato gerador a fiscalização por ele exercida sobre locais e instalações onde são fabricados, produzidos, manipulados, acondicionados, conservados, depositados, armazenados, transportados, distribuídos, vendidos ou consumidos alimentos, bem como o exercício de outras atividades pertinentes à saúde pública em observância às normas sanitárias vigentes.
+~~**Art. 26** - A Taxa de Fiscalização Sanitária, fundada no poder de polícia do Município, concernente ao controle da saúde pública e bem-estar da população, tem como fato gerador a fiscalização por ele exercida sobre locais e instalações onde são fabricados, produzidos, manipulados, acondicionados, conservados, depositados, armazenados, transportados, distribuídos, vendidos ou consumidos alimentos, bem como o exercício de outras atividades pertinentes à saúde pública em observância às normas sanitárias vigentes.~~
 
 **Art. 26** - A Taxa de Fiscalização Sanitária, fundada no poder de polícia do Município, concernente ao controle da saúde pública e bem-estar da população, tem como fato gerador a fiscalização por ele exercida sobre produto, embalagem, utensílio, equipamento, serviço, atividade, unidade e estabelecimento pertinentes à saúde pública municipal, em observância às normas sanitárias vigentes.
 
@@ -287,7 +287,7 @@ III - Construção de barracões destinados à guarda de materiais para obras.
 
 **Art. 27** - São isentas da Taxa de Fiscalização Sanitária as instituições imunes.
 
-**Art. 28** - Contribuinte da Taxa de Fiscalização Sanitária é a pessoa física ou jurídica, titular de estabelecimento que exerça as atividades previstas no artigo 26.
+~~**Art. 28** - Contribuinte da Taxa de Fiscalização Sanitária é a pessoa física ou jurídica, titular de estabelecimento que exerça as atividades previstas no artigo 26.~~
 
 **Art. 28** - Contribuinte da Taxa de Fiscalização Sanitária é a pessoa física ou jurídica, titular de produto, de embalagem, de utensílio, de equipamento, de atividade, de unidade ou de estabelecimento sujeito à fiscalização sanitária prevista no art. 26.
 
@@ -349,27 +349,27 @@ II - acima de 1m³ (um metro cúbico), no valor de R$15.000,00 (quinze mil reais
 
 **Art. 29-B** acrescentado pela Lei nº 11.382, de 3/8/2022
 
-**Art. 30** - A Taxa de Limpeza Pública tem como fato gerador a utilização efetiva ou potencial de pelo menos um dos seguintes serviços prestados pelo Município, diretamente ou através de concessionários:
+~~**Art. 30** - A Taxa de Limpeza Pública tem como fato gerador a utilização efetiva ou potencial de pelo menos um dos seguintes serviços prestados pelo Município, diretamente ou através de concessionários:~~
 
-I - Coleta e remoção de lixo domiciliar;
+~~I - Coleta e remoção de lixo domiciliar;~~
 
-II - Varrição de vias públicas, limpeza de bueiros, de bocas-de-lobo e de galerias de águas pluviais;
+~~II - Varrição de vias públicas, limpeza de bueiros, de bocas-de-lobo e de galerias de águas pluviais;~~
 
-III - Capina periódica, manual, mecânica ou química;
+~~III - Capina periódica, manual, mecânica ou química;~~
 
-IV - Desinfecção de vias e logradouros públicos.
+~~IV - Desinfecção de vias e logradouros públicos.~~
 
 **Art. 30** revogado pela Lei nº 8.147, de 29/12/2000 (Art. 34, II)
 
-**Art. 31** - Contribuinte da Taxa de Limpeza Pública é o proprietário, o titular do domínio útil ou o possuidor de imóvel, edificado ou não, localizado em logradouro beneficiado por pelo menos um dos serviços enumerados no artigo anterior.
+~~**Art. 31** - Contribuinte da Taxa de Limpeza Pública é o proprietário, o titular do domínio útil ou o possuidor de imóvel, edificado ou não, localizado em logradouro beneficiado por pelo menos um dos serviços enumerados no artigo anterior.~~
 
 **Art. 31** revogado pela Lei nº 8.147, de 29/12/2000 (Art. 34, II)
 
-**Art. 32** - A Taxa de Limpeza Pública será calculada de conformidade com a tabela I anexa a esta Lei, e será lançada junto com o IPTU ou na forma e prazos previstos em regulamento.
+~~**Art. 32** - A Taxa de Limpeza Pública será calculada de conformidade com a tabela I anexa a esta Lei, e será lançada junto com o IPTU ou na forma e prazos previstos em regulamento.~~
 
 **Art. 32** revogado pela Lei nº 8.147, de 29/12/2000 (Art. 34, II)
 
-**Art. 33** - A Taxa de Iluminação Pública tem como fato gerador a utilização efetiva ou potencial dos serviços de iluminação pública prestados pelo Município, diretamente ou através de concessionários.
+~~**Art. 33** - A Taxa de Iluminação Pública tem como fato gerador a utilização efetiva ou potencial dos serviços de iluminação pública prestados pelo Município, diretamente ou através de concessionários.~~
 
 **Art. 33** revogado pela Lei nº 8.468, de 30/12/2002 (Art. 8º)
 
@@ -377,7 +377,7 @@ Lei nº 8.468/02 DECLARADA INCONSTITUCIONAL conforme ADI nº 1.0000.04.405153-0/
 
 ADIN nº 1711555-22.2000.8.13.0000, do Tribunal de Justiça de Minas Gerais  PROCEDÊNCIA DO PEDIDO  Art. 33 DECLARADO INCONSTITUCIONAL
 
-**Art. 34** - Contribuinte da Taxa de Iluminação Pública é o proprietário, o titular do domínio útil ou o possuidor de imóvel, edificado ou não, situado em logradouro servido por iluminação pública.
+~~**Art. 34** - Contribuinte da Taxa de Iluminação Pública é o proprietário, o titular do domínio útil ou o possuidor de imóvel, edificado ou não, situado em logradouro servido por iluminação pública.~~
 
 **Art. 34** revogado pela Lei nº 8.468, de 30/12/2002 (Art. 8º)
 
@@ -385,17 +385,17 @@ Lei nº 8.468/02 DECLARADA INCONSTITUCIONAL conforme ADI nº 1.0000.04.405153-0/
 
 ADIN nº 1711555-22.2000.8.13.0000, do Tribunal de Justiça de Minas Gerais  PROCEDÊNCIA DO PEDIDO  Art. 34 DECLARADO INCONSTITUCIONAL
 
-**Art. 35** - Ficam isentas do pagamento da Taxa de Iluminação Pública as economias residenciais, cujo consumo de energia elétrica for igual ou inferior a 30 KWH.
+~~**Art. 35** - Ficam isentas do pagamento da Taxa de Iluminação Pública as economias residenciais, cujo consumo de energia elétrica for igual ou inferior a 30 KWH.~~
 
 **Art. 35** revogado pela Lei nº 8.468, de 30/12/2002 (Art. 8º)
 
 Lei nº 8.468/02 DECLARADA INCONSTITUCIONAL conforme ADI nº 1.0000.04.405153-0/000
 
-**Art. 36** - A Taxa de Iluminação Pública, em se tratando de imóveis não edificados, será lançada anualmente, junto com o IPTU ou na forma e prazos previstos em regulamento.
+~~**Art. 36** - A Taxa de Iluminação Pública, em se tratando de imóveis não edificados, será lançada anualmente, junto com o IPTU ou na forma e prazos previstos em regulamento.~~
 
 ADIN nº 1711555-22.2000.8.13.0000, do Tribunal de Justiça de Minas Gerais  PROCEDÊNCIA DO PEDIDO  Art. 36 DECLARADO INCONSTITUCIONAL
 
-**Parágrafo único** - Em se tratando de imóveis construídos, a Taxa será lançada mensalmente e cobrada nas contas de consumo de energia elétrica.
+~~**Parágrafo único** - Em se tratando de imóveis construídos, a Taxa será lançada mensalmente e cobrada nas contas de consumo de energia elétrica.~~
 
 **Art. 36** revogado pela Lei nº 8.468, de 30/12/2002 (Art. 8º)
 
@@ -403,7 +403,7 @@ Lei nº 8.468/02 DECLARADA INCONSTITUCIONAL conforme ADI nº 1.0000.04.405153-0/
 
 ADIN nº 1711555-22.2000.8.13.0000, do Tribunal de Justiça de Minas Gerais  PROCEDÊNCIA DO PEDIDO  Parágrafo Único do Art. 36 DECLARADO INCONSTITUCIONAL
 
-**Art. 37** - A Taxa de Iluminação Pública será calculada de acordo com a tabela I anexa a esta Lei, com base na Tarifa Equalizada Convencional do Subgrupo B4 - Classe de Iluminação Pública, fixada para consumo, em MWH, estabelecida pelo DNAEE, e será exigida na forma e prazos regulamentares.
+~~**Art. 37** - A Taxa de Iluminação Pública será calculada de acordo com a tabela I anexa a esta Lei, com base na Tarifa Equalizada Convencional do Subgrupo B4 - Classe de Iluminação Pública, fixada para consumo, em MWH, estabelecida pelo DNAEE, e será exigida na forma e prazos regulamentares.~~
 
 **Art. 37** revogado pela Lei nº 8.468, de 30/12/2002 (Art. 8º)
 
@@ -429,227 +429,227 @@ II - Pessoa jurídica: 2 UFPBH.
 
 DO IMPOSTO SOBRE SERVIÇOS DE QUALQUER NATUREZA
 
-**Art. 41** - O Imposto Sobre Serviços de Qualquer Natureza (ISSQN) tem como fato gerador a prestação, por empresa ou profissional autônomo, com ou sem estabelecimento fixo, dos serviços definidos em Lei Complementar.
+~~**Art. 41** - O Imposto Sobre Serviços de Qualquer Natureza (ISSQN) tem como fato gerador a prestação, por empresa ou profissional autônomo, com ou sem estabelecimento fixo, dos serviços definidos em Lei Complementar.~~
 
 **Art. 41** retificado em 07/03/1990
 
-**Parágrafo único** - Até que seja editada a nova lei complementar a que se refere o inciso III do art. 156 da Constituição Federal e nos termos do § 5º, do art. 34 do Ato das Disposições Constitucionais Transitórias, o ISSQN incidirá sobre os serviços constantes da Tabela II anexa a esta Lei.
+~~**Parágrafo único** - Até que seja editada a nova lei complementar a que se refere o inciso III do art. 156 da Constituição Federal e nos termos do § 5º, do art. 34 do Ato das Disposições Constitucionais Transitórias, o ISSQN incidirá sobre os serviços constantes da Tabela II anexa a esta Lei.~~
 
 **Parágrafo único** acrescentado pela Lei nº 8.464, de 20/12/2002 (Art. 1º)
 
 **Art. 41** revogado pela Lei nº 8.725, de 30/12/2003 (Art. 44, inciso I)
 
-**Art. 42** - O contribuinte que exercer mais de uma das atividades relacionadas na Tabela referida no artigo anterior, ficará sujeito à incidência do imposto sobre todas elas, inclusive quando se tratar de profissional autônomo.
+~~**Art. 42** - O contribuinte que exercer mais de uma das atividades relacionadas na Tabela referida no artigo anterior, ficará sujeito à incidência do imposto sobre todas elas, inclusive quando se tratar de profissional autônomo.~~
 
 **Art. 42** retificado em 07/03/1990
 
 **Art. 42** revogado pela Lei nº 8.725, de 30/12/2003 (Art. 44, inciso I)
 
-**Art. 43** - A incidência do imposto independe:
+~~**Art. 43** - A incidência do imposto independe:~~
 
-I - Da existência de estabelecimento fixo;
+~~I - Da existência de estabelecimento fixo;~~
 
 Inciso I retificado em 07/03/1990
 
-II - Do cumprimento de quaisquer exigências legais, regulamentares ou administrativas, relativas ao exercício da atividade, sem prejuízo das cominações cabíveis;
+~~II - Do cumprimento de quaisquer exigências legais, regulamentares ou administrativas, relativas ao exercício da atividade, sem prejuízo das cominações cabíveis;~~
 
 Inciso II retificado em 07/03/1990
 
-III - Do resultado financeiro obtido no exercício da atividade.
+~~III - Do resultado financeiro obtido no exercício da atividade.~~
 
 **Art. 43** revogado pela Lei nº 8.725, de 30/12/2003 (Art. 44, inciso I)
 
-**Art. 44** - Contribuinte do imposto é o prestador do serviço.
+~~**Art. 44** - Contribuinte do imposto é o prestador do serviço.~~
 
-**Parágrafo único** - Prestador do serviço é o profissional autônomo ou a empresa que preste qualquer dos serviços definidos em Lei Complementar.
+~~**Parágrafo único** - Prestador do serviço é o profissional autônomo ou a empresa que preste qualquer dos serviços definidos em Lei Complementar.~~
 
 **Art. 44** revogado pela Lei nº 8.725, de 30/12/2003 (Art. 44, inciso I)
 
-**Art. 45** - (VETADO)
+~~**Art. 45** - (VETADO)~~
 
 **Art. 45** revogado pela Lei nº 8.725, de 30/12/2003 (Art. 44, inciso I)
 
-**Art. 46** - Fica atribuída às empresas tomadoras de serviços a responsabilidade pela retenção e recolhimento do ISSQN, na forma e condições do regulamento, quando:
+~~**Art. 46** - Fica atribuída às empresas tomadoras de serviços a responsabilidade pela retenção e recolhimento do ISSQN, na forma e condições do regulamento, quando:~~
 
-I - O prestador do serviço não comprovar sua inscrição no cadastro mobiliário;
+~~I - O prestador do serviço não comprovar sua inscrição no cadastro mobiliário;~~
 
-II - O prestador do serviço, obrigado à emissão da nota fiscal de serviço, deixar de fazê-lo;
+~~II - O prestador do serviço, obrigado à emissão da nota fiscal de serviço, deixar de fazê-lo;~~
 
-III - A execução de serviço de construção civil for efetuada por prestador não estabelecido no Município.
+~~III - A execução de serviço de construção civil for efetuada por prestador não estabelecido no Município.~~
 
-**§ 1°** - O não cumprimento no disposto no "caput" deste artigo obrigará o responsável ao recolhimento integral do tributo, acrescido de multa, juros e correção monetária, conforme disposto em regulamento.
+~~**§ 1°** - O não cumprimento no disposto no "caput" deste artigo obrigará o responsável ao recolhimento integral do tributo, acrescido de multa, juros e correção monetária, conforme disposto em regulamento.~~
 
-**§ 2°** - O disposto no "caput" deste artigo não exclui a responsabilidade supletiva do contribuinte, no caso de descumprimento, total ou parcial, da obrigação pelo responsável.
+~~**§ 2°** - O disposto no "caput" deste artigo não exclui a responsabilidade supletiva do contribuinte, no caso de descumprimento, total ou parcial, da obrigação pelo responsável.~~
 
-**§ 3°** - As alíquotas para retenção na fonte são as constantes da Tabela II anexa a esta Lei.
+~~**§ 3°** - As alíquotas para retenção na fonte são as constantes da Tabela II anexa a esta Lei.~~
 
-**§ 4°** - Quando se tratar de retenção decorrente de serviço prestado por profissional autônomo, serão aplicadas alíquotas constantes da Tabela II anexa a esta Lei, limitando-se cada retenção aos valores previstos no artigo 49 desta Lei.
+~~**§ 4°** - Quando se tratar de retenção decorrente de serviço prestado por profissional autônomo, serão aplicadas alíquotas constantes da Tabela II anexa a esta Lei, limitando-se cada retenção aos valores previstos no artigo 49 desta Lei.~~
 
-**§ 5°** - A responsabilidade, de que trata este artigo, é extensiva ao promotor ou patrocinador de espetáculos desportivos e de diversões públicas em geral e às instituições responsáveis por ginásios, estádios, teatros, salões e congêneres, em relação aos eventos realizados.
+~~**§ 5°** - A responsabilidade, de que trata este artigo, é extensiva ao promotor ou patrocinador de espetáculos desportivos e de diversões públicas em geral e às instituições responsáveis por ginásios, estádios, teatros, salões e congêneres, em relação aos eventos realizados.~~
 
 **Art. 46** retificado em 07/03/1990
 
-**Art. 46** - Fica atribuída às empresas tomadoras de serviços a responsabilidade pela retenção e recolhimento do ISSQN - Imposto Sobre Serviços de Qualquer Natureza -, na forma e condições do regulamento, quando:
+~~**Art. 46** - Fica atribuída às empresas tomadoras de serviços a responsabilidade pela retenção e recolhimento do ISSQN - Imposto Sobre Serviços de Qualquer Natureza -, na forma e condições do regulamento, quando:~~
 
-I - o prestador do serviço não comprovar sua inscrição no cadastro mobiliário;
+~~I - o prestador do serviço não comprovar sua inscrição no cadastro mobiliário;~~
 
-II - o prestador do serviço, obrigado a emissão de nota fiscal de serviço, deixar de fazê-lo;
+~~II - o prestador do serviço, obrigado a emissão de nota fiscal de serviço, deixar de fazê-lo;~~
 
-III - a execução de serviço de construção civil for efetuada por prestador não estabelecido no Município.
+~~III - a execução de serviço de construção civil for efetuada por prestador não estabelecido no Município.~~
 
-**§ 1°** - O descumprimento do disposto no caput deste
+~~**§ 1°** - O descumprimento do disposto no caput deste~~
 
-artigo obrigará o responsável ao recolhimento integral do tributo, acrescido de multa, juros e correção monetária, conforme disposto em regulamento.
+~~artigo obrigará o responsável ao recolhimento integral do tributo, acrescido de multa, juros e correção monetária, conforme disposto em regulamento.~~
 
-**§ 2°** - O disposto no caput deste artigo não exclui a responsabilidade supletiva do contribuinte, no caso de descumprimento, total ou parcial, da obrigação pelo responsável.
+~~**§ 2°** - O disposto no caput deste artigo não exclui a responsabilidade supletiva do contribuinte, no caso de descumprimento, total ou parcial, da obrigação pelo responsável.~~
 
-**§ 3°** - As alíquotas para retenção na fonte são as constantes da Tabela II anexa a esta Lei.
+~~**§ 3°** - As alíquotas para retenção na fonte são as constantes da Tabela II anexa a esta Lei.~~
 
-**§ 4°** - Quando se tratar de retenção decorrente de serviço prestado por profissional autônomo, serão aplicadas as alíquotas constantes da Tabela II anexa a esta Lei, limitando-se cada retenção aos valores previstos no artigo 49.
+~~**§ 4°** - Quando se tratar de retenção decorrente de serviço prestado por profissional autônomo, serão aplicadas as alíquotas constantes da Tabela II anexa a esta Lei, limitando-se cada retenção aos valores previstos no artigo 49.~~
 
-**§ 5°** - A responsabilidade de que trata este artigo é extensiva:
+~~**§ 5°** - A responsabilidade de que trata este artigo é extensiva:~~
 
-I - ao promotor ou patrocinador de espetáculos desportivos e de diversões públicas, em geral, em relação aos eventos realizados;
+~~I - ao promotor ou patrocinador de espetáculos desportivos e de diversões públicas, em geral, em relação aos eventos realizados;~~
 
-II - às instituições responsáveis por ginásios, estádios, teatros, salões e congêneres, em relação aos eventos realizados;
+~~II - às instituições responsáveis por ginásios, estádios, teatros, salões e congêneres, em relação aos eventos realizados;~~
 
-III - às empresas de seguro e de capitalização em relação aos serviços a elas prestados pelas empresas corretoras de seguro e de capitalização;
+~~III - às empresas de seguro e de capitalização em relação aos serviços a elas prestados pelas empresas corretoras de seguro e de capitalização;~~
 
-IV - às administradoras de loteria em relação aos serviços de distribuição e venda de bilhetes de loteria, cartões, poules ou cupons de apostas, sorteios ou prêmios a elas prestados por casas lotéricas;
+~~IV - às administradoras de loteria em relação aos serviços de distribuição e venda de bilhetes de loteria, cartões, poules ou cupons de apostas, sorteios ou prêmios a elas prestados por casas lotéricas;~~
 
-**§ 6°** - Fica o Município de Belo Horizonte autorizado a reter o ISSQN relativo aos serviços prestados aos órgãos da administração direta e às entidades de sua administração indireta, desde que o prestador não comprove a regularidade do recolhimento do imposto.
+~~**§ 6°** - Fica o Município de Belo Horizonte autorizado a reter o ISSQN relativo aos serviços prestados aos órgãos da administração direta e às entidades de sua administração indireta, desde que o prestador não comprove a regularidade do recolhimento do imposto.~~
 
 **Art. 46** com redação dada pela Lei nº 6.496, de 29/12/1993 (Art. 1º)
 
-**Art. 46** - Poderá ser atribuída às empresas, entidades e instituições tomadoras de serviço a responsabilidade pela retenção e pelo recolhimento do Imposto sobre Serviços de Qualquer Natureza - ISSQN - nos casos e condições fixados em regulamento próprio.
+~~**Art. 46** - Poderá ser atribuída às empresas, entidades e instituições tomadoras de serviço a responsabilidade pela retenção e pelo recolhimento do Imposto sobre Serviços de Qualquer Natureza - ISSQN - nos casos e condições fixados em regulamento próprio.~~
 
-**§ 1º** - Incluem-se entre os responsáveis pela retenção e pelo recolhimento do ISSQN, especialmente:
+~~**§ 1º** - Incluem-se entre os responsáveis pela retenção e pelo recolhimento do ISSQN, especialmente:~~
 
-I - a empresa ou entidade tomadora do serviço, quando o seu prestador descumprir a obrigação de emissão de nota fiscal ou não comprovar sua inscrição no Cadastro Mobiliário;
+~~I - a empresa ou entidade tomadora do serviço, quando o seu prestador descumprir a obrigação de emissão de nota fiscal ou não comprovar sua inscrição no Cadastro Mobiliário;~~
 
-II - a empresa executora de obra da construção civil e serviços a ela equiparados, quanto aos serviços ligados a esta, efetuados por prestador não estabelecido no Município;
+~~II - a empresa executora de obra da construção civil e serviços a ela equiparados, quanto aos serviços ligados a esta, efetuados por prestador não estabelecido no Município;~~
 
-III - o promotor ou o patrocinador de espetáculos desportivos e de diversões públicas, quanto aos eventos por ele promovidos ou patrocinados;
+~~III - o promotor ou o patrocinador de espetáculos desportivos e de diversões públicas, quanto aos eventos por ele promovidos ou patrocinados;~~
 
-IV - as instituições responsáveis por ginásios, estádios, teatros, salões e congêneres, quanto aos eventos neles realizados;
+~~IV - as instituições responsáveis por ginásios, estádios, teatros, salões e congêneres, quanto aos eventos neles realizados;~~
 
-V - as empresas de seguros e de capitalização, quanto aos serviços a ela prestados pelas empresas corretoras de seguros e de capitalização;
+~~V - as empresas de seguros e de capitalização, quanto aos serviços a ela prestados pelas empresas corretoras de seguros e de capitalização;~~
 
-VI - as empresas e as entidades que administrem ou explorem loterias e outros jogos permitidos, inclusive apostas, pelo imposto devido sobre as comissões pagas aos seus agentes, revendedores ou concessionários;
+~~VI - as empresas e as entidades que administrem ou explorem loterias e outros jogos permitidos, inclusive apostas, pelo imposto devido sobre as comissões pagas aos seus agentes, revendedores ou concessionários;~~
 
-VII - os órgãos da administração direta do Município, do Estado ou da União, e as entidades da administração indireta - fundação, autarquia e paraestatal  como fonte pagadora quanto aos serviços tomados.
+~~VII - os órgãos da administração direta do Município, do Estado ou da União, e as entidades da administração indireta - fundação, autarquia e paraestatal  como fonte pagadora quanto aos serviços tomados.~~
 
-**§ 2º** - As alíquotas para retenção na fonte são as constantes da Tabela II, anexa a esta Lei
+~~**§ 2º** - As alíquotas para retenção na fonte são as constantes da Tabela II, anexa a esta Lei~~
 
-**§ 3º** - Nos casos de retenção decorrente de serviço prestado por profissional autônomo não regularmente inscrito no Cadastro Mobiliário, as alíquotas para retenção na fonte são as constantes da Tabela II desta Lei, limitando-se cada retenção aos valores previstos nos incisos I e II do art. 49.
+~~**§ 3º** - Nos casos de retenção decorrente de serviço prestado por profissional autônomo não regularmente inscrito no Cadastro Mobiliário, as alíquotas para retenção na fonte são as constantes da Tabela II desta Lei, limitando-se cada retenção aos valores previstos nos incisos I e II do art. 49.~~
 
-**§ 4º** - O disposto no caput deste artigo não exclui a responsabilidade supletiva do prestador de serviços, no caso de descumprimento, total ou parcial, da obrigação pelo tomador.
+~~**§ 4º** - O disposto no caput deste artigo não exclui a responsabilidade supletiva do prestador de serviços, no caso de descumprimento, total ou parcial, da obrigação pelo tomador.~~
 
-**§ 5º** - O descumprimento do disposto no caput deste
+~~**§ 5º** - O descumprimento do disposto no caput deste~~
 
-artigo sujeita o responsável às penalidades cabíveis, além do recolhimento integral do tributo, acrescido de multa, juros e atualização monetária na forma da legislação municipal específica
+~~artigo sujeita o responsável às penalidades cabíveis, além do recolhimento integral do tributo, acrescido de multa, juros e atualização monetária na forma da legislação municipal específica~~
 
 **Art. 46** com redação dada pela Lei nº 7.541, de 24/6/1998 (Art. 1º)
 
-**Art. 46** - Fica atribuída ao tomador de serviço estabelecido neste Município, mesmo o que goze de isenção ou imunidade, a responsabilidade pela retenção e recolhimento do ISSQN, na forma e nas condições regulamentares, quando:
+~~**Art. 46** - Fica atribuída ao tomador de serviço estabelecido neste Município, mesmo o que goze de isenção ou imunidade, a responsabilidade pela retenção e recolhimento do ISSQN, na forma e nas condições regulamentares, quando:~~
 
-I - o prestador do serviço pessoa física não comprovar sua inscrição no Cadastro Mobiliário de Contribuintes de Tributos Municipais, por meio da exibição da Ficha de Inscrição Cadastral dentro do seu prazo de validade, bem como o recolhimento do ISSQN autônomo correspondente ao último trimestre imediatamente anterior à data do pagamento do serviço contratado;
+~~I - o prestador do serviço pessoa física não comprovar sua inscrição no Cadastro Mobiliário de Contribuintes de Tributos Municipais, por meio da exibição da Ficha de Inscrição Cadastral dentro do seu prazo de validade, bem como o recolhimento do ISSQN autônomo correspondente ao último trimestre imediatamente anterior à data do pagamento do serviço contratado;~~
 
-II - o prestador do serviço, obrigado a emissão de Nota Fiscal de Serviço ou documento equivalente, deixar de fazê-lo ao tomador;
+~~II - o prestador do serviço, obrigado a emissão de Nota Fiscal de Serviço ou documento equivalente, deixar de fazê-lo ao tomador;~~
 
-III - o prestador do serviço, estabelecido neste Município, emitir Nota Fiscal de Serviço autorizada por outro município;
+~~III - o prestador do serviço, estabelecido neste Município, emitir Nota Fiscal de Serviço autorizada por outro município;~~
 
-IV - a execução de serviço de construção civil ou a ela equiparado for efetuada por prestador não estabelecido no Município;
+~~IV - a execução de serviço de construção civil ou a ela equiparado for efetuada por prestador não estabelecido no Município;~~
 
-V - o prestador do serviço alegar e não comprovar a sua condição de imune ou isento do imposto.
+~~V - o prestador do serviço alegar e não comprovar a sua condição de imune ou isento do imposto.~~
 
-**§ 1°** - São também responsáveis pela retenção e pelo recolhimento do ISSQN:
+~~**§ 1°** - São também responsáveis pela retenção e pelo recolhimento do ISSQN:~~
 
-I - o promotor ou o patrocinador de espetáculo desportivo e de diversão pública, quanto a eventos por ele promovido ou patrocinado;
+~~I - o promotor ou o patrocinador de espetáculo desportivo e de diversão pública, quanto a eventos por ele promovido ou patrocinado;~~
 
-II - a instituição ou pessoa responsável por ginásio, estádio, teatro, salão e congênere, quanto a evento nele realizado;
+~~II - a instituição ou pessoa responsável por ginásio, estádio, teatro, salão e congênere, quanto a evento nele realizado;~~
 
-III - a empresa ou clube de seguro e capitalização, bem como seu representante, quanto a serviços a ela prestado por empresa corretora ou agenciadora de seguro e de capitalização estabelecida no Município;
+~~III - a empresa ou clube de seguro e capitalização, bem como seu representante, quanto a serviços a ela prestado por empresa corretora ou agenciadora de seguro e de capitalização estabelecida no Município;~~
 
-IV - a empresa ou entidade que administre ou explore loteria e outro jogo, aposta, sorteio, prêmio ou similar, pelo imposto devido sobre as comissões e demais valores pagos a qualquer título, aos seus agentes, revendedores ou concessionários, inclusive quando sob a forma de desconto sobre o valor de face do produto;
+~~IV - a empresa ou entidade que administre ou explore loteria e outro jogo, aposta, sorteio, prêmio ou similar, pelo imposto devido sobre as comissões e demais valores pagos a qualquer título, aos seus agentes, revendedores ou concessionários, inclusive quando sob a forma de desconto sobre o valor de face do produto;~~
 
-V - a empresa de plano de saúde, pelo imposto devido sobre as comissões e demais valores pagos aos seus agentes e representantes estabelecidos no Município;
+~~V - a empresa de plano de saúde, pelo imposto devido sobre as comissões e demais valores pagos aos seus agentes e representantes estabelecidos no Município;~~
 
-VI - a empresa concessionária de serviço público de fornecimento de energia elétrica, de água ou de telecomunicações, pelo imposto devido decorrente da prestação de serviço de cobrança ou recebimento de suas contas, prestado por agente estabelecido no Município, exceto as instituições financeiras;
+~~VI - a empresa concessionária de serviço público de fornecimento de energia elétrica, de água ou de telecomunicações, pelo imposto devido decorrente da prestação de serviço de cobrança ou recebimento de suas contas, prestado por agente estabelecido no Município, exceto as instituições financeiras;~~
 
-VII - a instituição financeira ou equiparada, pelo imposto devido por serviço a ela prestado por agente não financeiro estabelecido no Município, que desempenhe a função de correspondente;
+~~VII - a instituição financeira ou equiparada, pelo imposto devido por serviço a ela prestado por agente não financeiro estabelecido no Município, que desempenhe a função de correspondente;~~
 
-VIII - o órgão da administração direta ou indireta do Município, bem como suas empresas públicas, como fonte pagadora, quanto a serviço tomado;
+~~VIII - o órgão da administração direta ou indireta do Município, bem como suas empresas públicas, como fonte pagadora, quanto a serviço tomado;~~
 
-IX - o órgão da administração pública direta e a empresa ou entidade da administração pública indireta do Estado membro ou da União, na qualidade de fonte pagadora, pelo imposto devido em razão da prestação de serviço relacionado nos itens 2, 32, 33, 34 e 37 da Tabela II anexa a esta Lei, que lhe for prestado por pessoa jurídica estabelecida no Município;
+~~IX - o órgão da administração pública direta e a empresa ou entidade da administração pública indireta do Estado membro ou da União, na qualidade de fonte pagadora, pelo imposto devido em razão da prestação de serviço relacionado nos itens 2, 32, 33, 34 e 37 da Tabela II anexa a esta Lei, que lhe for prestado por pessoa jurídica estabelecida no Município;~~
 
-X - a companhia aérea ou seu representante, estabelecidos no Município, pelo imposto incidente sobre comissão paga a agência de viagem e operadora turística, relativa a venda de passagem aérea;
+~~X - a companhia aérea ou seu representante, estabelecidos no Município, pelo imposto incidente sobre comissão paga a agência de viagem e operadora turística, relativa a venda de passagem aérea;~~
 
-XI - a empresa de telecomunicações, pelo imposto incidente sobre comissão paga a seu agente ou revendedor, ainda que sob a forma de desconto sobre o valor de face do produto ou serviço distribuído ou agenciado;
+~~XI - a empresa de telecomunicações, pelo imposto incidente sobre comissão paga a seu agente ou revendedor, ainda que sob a forma de desconto sobre o valor de face do produto ou serviço distribuído ou agenciado;~~
 
-XII - o tomador de serviço relacionado nos itens 13, 14, 15, 16, 18, 19, 58 e 84 da Tabela II anexa a esta Lei, quando o prestador não estiver formalmente estabelecido no Município.
+~~XII - o tomador de serviço relacionado nos itens 13, 14, 15, 16, 18, 19, 58 e 84 da Tabela II anexa a esta Lei, quando o prestador não estiver formalmente estabelecido no Município.~~
 
-**§ 2º** - As alíquotas para retenção na fonte são as constantes do art. 47, limitando-se cada retenção, quando decorrente de serviço prestado por pessoa física, aos valores previstos nos incisos I e II do art. 49.
+~~**§ 2º** - As alíquotas para retenção na fonte são as constantes do art. 47, limitando-se cada retenção, quando decorrente de serviço prestado por pessoa física, aos valores previstos nos incisos I e II do art. 49.~~
 
-**§ 3°** - A responsabilidade de que trata este artigo é atribuída às pessoas nele referidas, compreendendo qualquer de seus estabelecimentos situados no Município, seja matriz, filial, agência, posto, sucursal ou escritório.
+~~**§ 3°** - A responsabilidade de que trata este artigo é atribuída às pessoas nele referidas, compreendendo qualquer de seus estabelecimentos situados no Município, seja matriz, filial, agência, posto, sucursal ou escritório.~~
 
-**§ 4º** - (VETADO)
+~~**§ 4º** - (VETADO)~~
 
-I - (VETADO)
+~~I - (VETADO)~~
 
-II - (VETADO)".
+~~II - (VETADO)".~~
 
 **Art. 46** com redação dada pela Lei nº 8.464, de 20/12/2002 (Art. 2º)
 
-**Art. 46** - Fica atribuída a tomador de serviço estabelecido neste Município, mesmo ao que goze de isenção ou imunidade, exceto pessoa física, a responsabilidade pela retenção e recolhimento do Imposto Sobre Serviços de Qualquer Natureza - ISSQN -, quando:
+~~**Art. 46** - Fica atribuída a tomador de serviço estabelecido neste Município, mesmo ao que goze de isenção ou imunidade, exceto pessoa física, a responsabilidade pela retenção e recolhimento do Imposto Sobre Serviços de Qualquer Natureza - ISSQN -, quando:~~
 
 ADIN nº 1.0000.04.410874-4 do Tribunal de Justiça do Estado de Minas Gerais, IMPROCEDÊNCIA DO PEDIDO  EXPRESSÃO VIGENTE.
 
-I - o prestador de serviço pessoa física não comprovar sua inscrição no Cadastro Mobiliário de Contribuintes de Tributos Municipais, por meio da exibição da Ficha de Inscrição Cadastral dentro do seu prazo de validade, bem como o recolhimento do ISSQN autônomo correspondente ao último trimestre imediatamente anterior à data do pagamento do serviço prestado;
+~~I - o prestador de serviço pessoa física não comprovar sua inscrição no Cadastro Mobiliário de Contribuintes de Tributos Municipais, por meio da exibição da Ficha de Inscrição Cadastral dentro do seu prazo de validade, bem como o recolhimento do ISSQN autônomo correspondente ao último trimestre imediatamente anterior à data do pagamento do serviço prestado;~~
 
-II - o prestador do serviço, obrigado a emissão de Nota Fiscal de Serviço ou documento equivalente, deixar de fazê-lo ao tomador;
+~~II - o prestador do serviço, obrigado a emissão de Nota Fiscal de Serviço ou documento equivalente, deixar de fazê-lo ao tomador;~~
 
-III - o prestador do serviço, estabelecido neste Município, emitir Nota Fiscal de Serviço autorizada por outro município;
+~~III - o prestador do serviço, estabelecido neste Município, emitir Nota Fiscal de Serviço autorizada por outro município;~~
 
-IV - a execução de serviço de construção civil, ou a ele equiparado nos termos da legislação municipal, for efetuada por prestador não estabelecido no Município;
+~~IV - a execução de serviço de construção civil, ou a ele equiparado nos termos da legislação municipal, for efetuada por prestador não estabelecido no Município;~~
 
-V - o prestador de serviço alegar e não comprovar a sua regular condição de imune ou isento do imposto, ou ainda de contribuinte sob o regime de estimativa.
+~~V - o prestador de serviço alegar e não comprovar a sua regular condição de imune ou isento do imposto, ou ainda de contribuinte sob o regime de estimativa.~~
 
-**§ 1º** - É também responsável pela retenção e pelo recolhimento do ISSQN:
+~~**§ 1º** - É também responsável pela retenção e pelo recolhimento do ISSQN:~~
 
-I - o promotor ou patrocinador de espetáculo desportivo e de diversão pública, quanto aos eventos por ele promovidos ou patrocinados;
+~~I - o promotor ou patrocinador de espetáculo desportivo e de diversão pública, quanto aos eventos por ele promovidos ou patrocinados;~~
 
-II - o responsável por ginásio, estádio, teatro, salão e congêneres, quanto aos eventos neles realizados;
+~~II - o responsável por ginásio, estádio, teatro, salão e congêneres, quanto aos eventos neles realizados;~~
 
-III - a empresa ou clube de seguro e de capitalização, bem como seu representante, quanto aos serviços a ela prestados por empresa corretora ou agenciadora de seguro e de capitalização estabelecidas no Município;
+~~III - a empresa ou clube de seguro e de capitalização, bem como seu representante, quanto aos serviços a ela prestados por empresa corretora ou agenciadora de seguro e de capitalização estabelecidas no Município;~~
 
-IV - a empresa ou entidade que administre ou explore loteria e outros jogos, aposta, sorteio, prêmio ou similares, pelo imposto devido sobre as comissões e demais valores pagos, a qualquer título, aos seus agentes, revendedores ou concessionários, inclusive, quando sob a forma de desconto sobre o valor de face do produto;
+~~IV - a empresa ou entidade que administre ou explore loteria e outros jogos, aposta, sorteio, prêmio ou similares, pelo imposto devido sobre as comissões e demais valores pagos, a qualquer título, aos seus agentes, revendedores ou concessionários, inclusive, quando sob a forma de desconto sobre o valor de face do produto;~~
 
-V - a empresa de plano de saúde, pelo imposto devido sobre as comissões e demais valores pagos aos seus agentes e representantes estabelecidos no Município;
+~~V - a empresa de plano de saúde, pelo imposto devido sobre as comissões e demais valores pagos aos seus agentes e representantes estabelecidos no Município;~~
 
-VI - a empresa concessionária de serviço público de fornecimento de energia elétrica, de água ou de telecomunicações, pelo imposto devido decorrente da prestação de serviços de cobrança ou recebimento de suas contas, prestados por agente estabelecido no Município, exceto as instituições financeiras;
+~~VI - a empresa concessionária de serviço público de fornecimento de energia elétrica, de água ou de telecomunicações, pelo imposto devido decorrente da prestação de serviços de cobrança ou recebimento de suas contas, prestados por agente estabelecido no Município, exceto as instituições financeiras;~~
 
-VII - a instituição financeira ou equiparada, pelo imposto devido pelos serviços a ela prestados por agente não financeiro estabelecido no Município, que desempenhe a função de correspondente;
+~~VII - a instituição financeira ou equiparada, pelo imposto devido pelos serviços a ela prestados por agente não financeiro estabelecido no Município, que desempenhe a função de correspondente;~~
 
-VIII - o órgão e entidade da administração direta e indireta do Município, bem como suas empresas públicas, na qualidade de fonte pagadora, quanto aos serviços tomados, exceto quando:
+~~VIII - o órgão e entidade da administração direta e indireta do Município, bem como suas empresas públicas, na qualidade de fonte pagadora, quanto aos serviços tomados, exceto quando:~~
 
-a) o prestador comprovar a sua regular condição de imune ou isento do imposto, ou ainda de contribuinte sob o regime de estimativa;
+~~a) o prestador comprovar a sua regular condição de imune ou isento do imposto, ou ainda de contribuinte sob o regime de estimativa;~~
 
-b) o prestador alegar a condição de sociedade de profissionais liberais e apresentar a guia de recolhimento do ISSQN, referente ao mês anterior ao da prestação do serviço, tendo como base de cálculo o número de profissionais habilitados;
+~~b) o prestador alegar a condição de sociedade de profissionais liberais e apresentar a guia de recolhimento do ISSQN, referente ao mês anterior ao da prestação do serviço, tendo como base de cálculo o número de profissionais habilitados;~~
 
-IX - o órgão e entidade da administração direta e indireta do Estado membro ou da União, na qualidade de fonte pagadora, pelo imposto devido em razão da prestação dos serviços relacionados nos itens 2, 32, 33, 34 e 37 da Tabela II anexa à Lei nº 5.641/89, que lhe forem prestados por pessoa jurídica estabelecida no Município;
+~~IX - o órgão e entidade da administração direta e indireta do Estado membro ou da União, na qualidade de fonte pagadora, pelo imposto devido em razão da prestação dos serviços relacionados nos itens 2, 32, 33, 34 e 37 da Tabela II anexa à Lei nº 5.641/89, que lhe forem prestados por pessoa jurídica estabelecida no Município;~~
 
-X - a companhia aérea ou seus representantes, estabelecida no Município, pelo imposto incidente sobre as comissões pagas a agência de viagem e a operadora turística, relativas à venda de passagem aérea;
+~~X - a companhia aérea ou seus representantes, estabelecida no Município, pelo imposto incidente sobre as comissões pagas a agência de viagem e a operadora turística, relativas à venda de passagem aérea;~~
 
-XI - a empresa de telecomunicação, pelo imposto incidente sobre as comissões pagas aos seus agentes ou revendedores, ainda que sob a forma de desconto sobre o valor de face do produto ou serviço distribuído ou agenciado;
+~~XI - a empresa de telecomunicação, pelo imposto incidente sobre as comissões pagas aos seus agentes ou revendedores, ainda que sob a forma de desconto sobre o valor de face do produto ou serviço distribuído ou agenciado;~~
 
-XII - o tomador, exceto pessoa física, dos serviços relacionados nos itens 13, 14, 15, 16, 18, 19, 58, 74, 75 e 84 da Tabela II anexa à Lei nº 5.641/89, quando o prestador não estiver formalmente estabelecido neste Município;
+~~XII - o tomador, exceto pessoa física, dos serviços relacionados nos itens 13, 14, 15, 16, 18, 19, 58, 74, 75 e 84 da Tabela II anexa à Lei nº 5.641/89, quando o prestador não estiver formalmente estabelecido neste Município;~~
 
-XIII - o tomador de serviço estabelecido no Município que despenda, com o pagamento de serviços de terceiros, valor anual igual ou superior a R$240.000,00 (duzentos e quarenta mil reais), apurado no exercício financeiro anterior, em relação aos serviços por eles tomados mensalmente.
+~~XIII - o tomador de serviço estabelecido no Município que despenda, com o pagamento de serviços de terceiros, valor anual igual ou superior a R$240.000,00 (duzentos e quarenta mil reais), apurado no exercício financeiro anterior, em relação aos serviços por eles tomados mensalmente.~~
 
-**§ 2º** - A responsabilidade de que trata este artigo é atribuída às pessoas nele referidas, compreendendo qualquer de seus estabelecimentos situados neste Município, seja matriz, filial, agência, posto, sucursal ou escritório.
+~~**§ 2º** - A responsabilidade de que trata este artigo é atribuída às pessoas nele referidas, compreendendo qualquer de seus estabelecimentos situados neste Município, seja matriz, filial, agência, posto, sucursal ou escritório.~~
 
-**§ 3º** - Em se tratando de serviço de publicidade e propaganda, a retenção a que se refere o inciso VIII do § 1º deste artigo incidirá sobre o valor total pago à agência de publicidade e propaganda, ainda que o serviço tenha sido prestado por terceiros, exceto quando se referir à veiculação de publicidade e propaganda em jornal, revista e periódico, rádio e televisão.
+~~**§ 3º** - Em se tratando de serviço de publicidade e propaganda, a retenção a que se refere o inciso VIII do § 1º deste artigo incidirá sobre o valor total pago à agência de publicidade e propaganda, ainda que o serviço tenha sido prestado por terceiros, exceto quando se referir à veiculação de publicidade e propaganda em jornal, revista e periódico, rádio e televisão.~~
 
 **Art. 46** com redação dada pela Lei nº 8.468, de 30/12/2002 (Art. 1º)
 
@@ -657,403 +657,403 @@ Lei nº 8.468/02 DECLARADA INCONSTITUCIONAL conforme ADI nº 1.0000.04.405153-0/
 
 **Art. 46** revogado pela Lei nº 8.725, de 30/12/2003 (Art. 44, inciso I)
 
-**Art. 47** - As alíquotas do imposto são as previstas na Tabela II anexa a esta Lei.
+~~**Art. 47** - As alíquotas do imposto são as previstas na Tabela II anexa a esta Lei.~~
 
-**§ 1°** - Para os serviços concernentes à cessão de direito de uso de programas de computador (software), desenvolvidos no Município e registrados no órgão federal competente por empresas sediadas em Belo Horizonte, a alíquota é de 0,5% (meio por cento).
+~~**§ 1°** - Para os serviços concernentes à cessão de direito de uso de programas de computador (software), desenvolvidos no Município e registrados no órgão federal competente por empresas sediadas em Belo Horizonte, a alíquota é de 0,5% (meio por cento).~~
 
 **§ 1º** acrescentado pela Lei nº 6.499, de 29/12/1993 (Art. 1º)
 
-**§ 1º** - Para os serviços concernentes à cessão de direito de uso de programas de computador (software), desenvolvidos no Município e registrados no órgão federal competente por empresas sediadas em Belo Horizonte, a alíquota é de 2% (dois por cento).
+~~**§ 1º** - Para os serviços concernentes à cessão de direito de uso de programas de computador (software), desenvolvidos no Município e registrados no órgão federal competente por empresas sediadas em Belo Horizonte, a alíquota é de 2% (dois por cento).~~
 
 **§ 1º** com redação dada pela Lei nº 8.433, de 31/10/2002 (Art. 3º)
 
-**§ 2º** - (VETADO)
+~~**§ 2º** - (VETADO)~~
 
 **§ 2º** acrescentado pela Lei nº 6.499, de 29/12/1993 (Art. 1º)
 
-**§ 3º** - (VETADO)
+~~**§ 3º** - (VETADO)~~
 
 **§ 3º** acrescentado pela Lei nº 6.499, de 29/12/1993 (Art. 1º)
 
-**§ 4º** - Para os serviços de representação comercial a alíquota é de 1,5% (um e meio por cento).
+~~**§ 4º** - Para os serviços de representação comercial a alíquota é de 1,5% (um e meio por cento).~~
 
 **§ 4º** acrescentado pela Lei nº 8.147, de 29/12/2000 (Art. 26)
 
-**§ 5º** - Para os serviços de transporte público urbano a alíquota é de 3,0% (três por cento). (NR)".
+~~**§ 5º** - Para os serviços de transporte público urbano a alíquota é de 3,0% (três por cento). (NR)".~~
 
 **§ 5º** acrescentado pela Lei nº 8.147, de 29/12/2000 (Art. 26)
 
-**§ 5º** - Para os serviços de transporte público urbano a alíquota é de 2,0% (dois por cento).
+~~**§ 5º** - Para os serviços de transporte público urbano a alíquota é de 2,0% (dois por cento).~~
 
 **§ 5º** com redação dada pela Lei nº 8.433, de 31/10/2002 (Art. 4º)
 
-**§ 6º** - Os serviços prestados por atendimento remoto, mediante o suporte de sistemas e telecomunicação, de promoção de vendas (telemarketing), monitoramento de devedores, solicitação de informações e serviços, esclarecimento de dúvidas e demandas em geral, aos clientes do tomador dos serviços de telecomunicações, sujeitar-se-ão à alíquota de 0,5% (meio por cento).
+~~**§ 6º** - Os serviços prestados por atendimento remoto, mediante o suporte de sistemas e telecomunicação, de promoção de vendas (telemarketing), monitoramento de devedores, solicitação de informações e serviços, esclarecimento de dúvidas e demandas em geral, aos clientes do tomador dos serviços de telecomunicações, sujeitar-se-ão à alíquota de 0,5% (meio por cento).~~
 
 **§ 6º** acrescentado pela Lei nº 8.226, de 28/9/2001 (Art. 1º)
 
-**§ 6º** - Os serviços prestados por atendimento remoto, mediante o suporte de sistemas e telecomunicação, de promoção de vendas (telemarketing), monitoramento de devedores, solicitação de informações e serviços, esclarecimento de dúvidas e demandas em geral, aos clientes do tomador dos serviços de telecomunicações, sujeitar-se-ão à alíquota de 2% (dois por cento).
+~~**§ 6º** - Os serviços prestados por atendimento remoto, mediante o suporte de sistemas e telecomunicação, de promoção de vendas (telemarketing), monitoramento de devedores, solicitação de informações e serviços, esclarecimento de dúvidas e demandas em geral, aos clientes do tomador dos serviços de telecomunicações, sujeitar-se-ão à alíquota de 2% (dois por cento).~~
 
 **§ 6º** com redação dada pela Lei nº 8.433, de 31/10/2002 (Art. 5º)
 
-**§ 7º** - Os serviços de habilitação de telefonia fixa sujeitar-se-ão à alíquota de 8,5% (oito e meio por cento).
+~~**§ 7º** - Os serviços de habilitação de telefonia fixa sujeitar-se-ão à alíquota de 8,5% (oito e meio por cento).~~
 
 **§ 7º** acrescentado pela Lei nº 8.226, de 28/9/2001 (Art. 1º)
 
-**Art. 47** - São as seguintes as alíquotas do ISSQN:
+~~**Art. 47** - São as seguintes as alíquotas do ISSQN:~~
 
-I - 2% (dois por cento) para serviço de:
+~~I - 2% (dois por cento) para serviço de:~~
 
-1) assistência à saúde humana prestada por meio de convênio ou contrato formalmente celebrado com o Sistema Único de Saúde - SUS -;
+~~1) assistência à saúde humana prestada por meio de convênio ou contrato formalmente celebrado com o Sistema Único de Saúde - SUS~~ -;
 
-2) análise clínica, eletricidade médica, radioterapia, ultra-sonografia, radiologia, tomografia e congênere;
+~~2) análise clínica, eletricidade médica, radioterapia, ultra-sonografia, radiologia, tomografia e congênere;~~
 
-3) atendimento a pessoa portadora de deficiência prestado por clínica especializada;
+~~3) atendimento a pessoa portadora de deficiência prestado por clínica especializada;~~
 
-4) varrição, coleta, remoção e incineração de lixo ou outro resíduo;
+~~4) varrição, coleta, remoção e incineração de lixo ou outro resíduo;~~
 
-5) limpeza e drenagem de porto, rio e canal;
+~~5) limpeza e drenagem de porto, rio e canal;~~
 
-6) limpeza, manutenção e conservação de imóvel, inclusive via pública, parque e jardim;
+~~6) limpeza, manutenção e conservação de imóvel, inclusive via pública, parque e jardim;~~
 
-7) limpeza de chaminé;
+~~7) limpeza de chaminé;~~
 
-8) desinfecção, imunização, higienização, desratização e congênere;
+~~8) desinfecção, imunização, higienização, desratização e congênere;~~
 
-9) controle e tratamento de efluente de qualquer natureza e de agente físico e biológico;
+~~9) controle e tratamento de efluente de qualquer natureza e de agente físico e biológico;~~
 
-10) saneamento ambiental e congênere;
+~~10) saneamento ambiental e congênere;~~
 
-11) análise de sistema, programação, implantação e manutenção de programa de computador (software);
+~~11) análise de sistema, programação, implantação e manutenção de programa de computador (software);~~
 
-12) processamento eletrônico de dados;
+~~12) processamento eletrônico de dados;~~
 
-13) central de telemarketing para atendimento remoto;
+~~13) central de telemarketing para atendimento remoto;~~
 
-14) construção civil e respectivo serviço de engenharia consultiva, inclusive projeto, cálculo, desenho, mapeamento, topografia e aerofotogrametria;
+~~14) construção civil e respectivo serviço de engenharia consultiva, inclusive projeto, cálculo, desenho, mapeamento, topografia e aerofotogrametria;~~
 
-15) administração de imóveis;
+~~15) administração de imóveis;~~
 
-16) demolição, reparação e reforma de imóvel;
+~~16) demolição, reparação e reforma de imóvel;~~
 
-17) pesquisa, perfuração, cimentação, perfilagem, estimulação e outro serviço relacionado com a exploração e explotação de petróleo e gás natural, escoramento e contenção de encosta, florestamento e reflorestamento, paisagismo, jardinagem e decoração;
+~~17) pesquisa, perfuração, cimentação, perfilagem, estimulação e outro serviço relacionado com a exploração e explotação de petróleo e gás natural, escoramento e contenção de encosta, florestamento e reflorestamento, paisagismo, jardinagem e decoração;~~
 
-18) raspagem, calafetação, polimento, lustração de piso, parede e divisória;
+~~18) raspagem, calafetação, polimento, lustração de piso, parede e divisória;~~
 
-19) ensino, instrução, treinamento, avaliação de conhecimento, de qualquer grau ou natureza;
+~~19) ensino, instrução, treinamento, avaliação de conhecimento, de qualquer grau ou natureza;~~
 
-20) agenciamento, corretagem, intermediação de qualquer natureza e representação comercial;
+~~20) agenciamento, corretagem, intermediação de qualquer natureza e representação comercial;~~
 
-21) organização, promoção e execução de programa de turismo, passeio, excursão, inclusive guia de turismo;
+~~21) organização, promoção e execução de programa de turismo, passeio, excursão, inclusive guia de turismo;~~
 
-22) vigilância ou segurança de pessoa e de bem;
+~~22) vigilância ou segurança de pessoa e de bem;~~
 
-23) diversão pública relativa a:
+~~23) diversão pública relativa a:~~
 
-a) boliche;
+~~a) boliche;~~
 
-b) exposição com cobrança de ingresso;
+~~b) exposição com cobrança de ingresso;~~
 
-c) competição esportiva ou de destreza física ou intelectual, com ou sem a participação de espectador, inclusive a venda de direito à transmissão por rádio ou televisão;
+~~c) competição esportiva ou de destreza física ou intelectual, com ou sem a participação de espectador, inclusive a venda de direito à transmissão por rádio ou televisão;~~
 
-d) concerto e recital de música erudita, espetáculo de balé e espetáculo folclórico;
+~~d) concerto e recital de música erudita, espetáculo de balé e espetáculo folclórico;~~
 
-e) execução de música, individualmente ou por conjunto;
+~~e) execução de música, individualmente ou por conjunto;~~
 
-24) locação de máquina, aparelho, equipamento e caçamba para a construção civil e veículo;
+~~24) locação de máquina, aparelho, equipamento e caçamba para a construção civil e veículo;~~
 
-25) locação de marca e patente (franquia empresarial) e arrendamento mercantil;
+~~25) locação de marca e patente (franquia empresarial) e arrendamento mercantil;~~
 
-26) recrutamento, agenciamento, seleção, colocação e fornecimento de mão-de-obra;
+~~26) recrutamento, agenciamento, seleção, colocação e fornecimento de mão-de-obra;~~
 
-27) propaganda e publicidade, inclusive promoção de venda, planejamento de campanha ou sistema de publicidade, elaboração de desenho, texto e outro material publicitário e sua veiculação e divulgação por qualquer meio;
+~~27) propaganda e publicidade, inclusive promoção de venda, planejamento de campanha ou sistema de publicidade, elaboração de desenho, texto e outro material publicitário e sua veiculação e divulgação por qualquer meio;~~
 
-28) composição gráfica, fotolitografia;
+~~28) composição gráfica, fotolitografia;~~
 
-29) transporte público urbano de pessoa;
+~~29) transporte público urbano de pessoa;~~
 
-30) administração de frota de veículo;
+~~30) administração de frota de veículo;~~
 
-31) relações públicas, assessoria ou consultoria de comunicação social e imprensa;
+~~31) relações públicas, assessoria ou consultoria de comunicação social e imprensa;~~
 
-II - 3% (três por cento) para serviço de:
+~~II - 3% (três por cento) para serviço de:~~
 
-a) hospital, clínica, sanatório, ambulatório, pronto-socorro, manicômio, casa de saúde, de repouso e de recuperação e congênere;
+~~a) hospital, clínica, sanatório, ambulatório, pronto-socorro, manicômio, casa de saúde, de repouso e de recuperação e congênere;~~
 
-b) bancos de sangue, leite, pele, olhos, sêmen e congênere;
+~~b) bancos de sangue, leite, pele, olhos, sêmen e congênere;~~
 
-c) assistência médica e congênere previsto nos itens 1, 2 e 3 da Tabela II anexa a esta Lei, prestados por meio de plano de medicina de grupo ou convênio, inclusive com empresa para assistência a empregados;
+~~c) assistência médica e congênere previsto nos itens 1, 2 e 3 da Tabela II anexa a esta Lei, prestados por meio de plano de medicina de grupo ou convênio, inclusive com empresa para assistência a empregados;~~
 
-d) plano de saúde, prestado por empresa que não esteja incluída na alínea "c" deste inciso e que se cumpra por meio de serviço prestado por terceiro, contratado pela empresa ou apenas pago por esta, mediante indicação do beneficiário do plano;
+~~d) plano de saúde, prestado por empresa que não esteja incluída na alínea "c" deste inciso e que se cumpra por meio de serviço prestado por terceiro, contratado pela empresa ou apenas pago por esta, mediante indicação do beneficiário do plano;~~
 
-e) diversão pública relativa a cinema, taxi dancing e congênere;
+~~e) diversão pública relativa a cinema, taxi dancing e congênere;~~
 
-f) distribuição e venda de bilhete de loteria, cartão, pule ou cupom de aposta, sorteio ou prêmio;
+~~f) distribuição e venda de bilhete de loteria, cartão, pule ou cupom de aposta, sorteio ou prêmio;~~
 
-III - 10% (dez por cento) para serviço de diversão pública relativa a jogo eletrônico;
+~~III - 10% (dez por cento) para serviço de diversão pública relativa a jogo eletrônico;~~
 
-IV - 5% (cinco por cento) para serviço não previsto nos incisos anteriores;
+~~IV - 5% (cinco por cento) para serviço não previsto nos incisos anteriores;~~
 
-V - 2% (dois por cento) para serviço prestado por sociedade constituída sob a forma de cooperativa de trabalho na forma da legislação específica, desde que atendidos os seguintes requisitos, mediante apuração da autoridade fiscal:
+~~V - 2% (dois por cento) para serviço prestado por sociedade constituída sob a forma de cooperativa de trabalho na forma da legislação específica, desde que atendidos os seguintes requisitos, mediante apuração da autoridade fiscal:~~
 
-a) inexistência de vínculo empregatício entre a cooperativa e seus associados;
+~~a) inexistência de vínculo empregatício entre a cooperativa e seus associados;~~
 
-b) impossibilidade de ingresso, em seu quadro social, de empresa que atue no mesmo ramo de prestação de serviço da cooperativa, bem como de pessoa física ou jurídica dela associada;
+~~b) impossibilidade de ingresso, em seu quadro social, de empresa que atue no mesmo ramo de prestação de serviço da cooperativa, bem como de pessoa física ou jurídica dela associada;~~
 
-c) posse dos seguintes livros: de Matrícula, de Atas das Assembléias Gerais, de Atas dos Órgãos de Administração, de Presença dos Associados nas Assembléias Gerais e de Atas do Conselho Fiscal;
+~~c) posse dos seguintes livros: de Matrícula, de Atas das Assembléias Gerais, de Atas dos Órgãos de Administração, de Presença dos Associados nas Assembléias Gerais e de Atas do Conselho Fiscal;~~
 
-d) realização de Assembléia Geral Ordinária, anualmente, com deliberação acerca da prestação de contas e respectivo parecer do Conselho Fiscal, destinação das sobras apuradas ou rateio das perdas, e eleição dos componentes dos órgãos de administração e do Conselho Fiscal;
+~~d) realização de Assembléia Geral Ordinária, anualmente, com deliberação acerca da prestação de contas e respectivo parecer do Conselho Fiscal, destinação das sobras apuradas ou rateio das perdas, e eleição dos componentes dos órgãos de administração e do Conselho Fiscal;~~
 
-e) administração a cargo de uma Diretoria ou Conselho de Administração, composto exclusivamente por associados eleitos em Assembléia Geral, com mandato de até 4 (quatro anos), e renovação de, no mínimo, 1/3 (um terço) do Conselho de Administração.
+~~e) administração a cargo de uma Diretoria ou Conselho de Administração, composto exclusivamente por associados eleitos em Assembléia Geral, com mandato de até 4 (quatro anos), e renovação de, no mínimo, 1/3 (um terço) do Conselho de Administração.~~
 
-**Parágrafo único** - O descumprimento dos requisitos exigidos no inciso V deste artigo, para a fruição da alíquota de 2% (dois por cento), sujeita a pessoa ao recolhimento do imposto pela aplicação da alíquota pertinente ao serviço efetivamente prestado.
+~~**Parágrafo único** - O descumprimento dos requisitos exigidos no inciso V deste artigo, para a fruição da alíquota de 2% (dois por cento), sujeita a pessoa ao recolhimento do imposto pela aplicação da alíquota pertinente ao serviço efetivamente prestado.~~
 
 **Art. 47** com redação dada pela Lei nº 8.464, de 20/12/2002 (Art. 3º)
 
 **Art. 47** revogado pela Lei nº 8.725, de 30/12/2003 (Art. 44, inciso I)
 
-**Art. 48** - A base de cálculo do imposto é o preço do serviço.
+~~**Art. 48** - A base de cálculo do imposto é o preço do serviço.~~
 
-**§ 1°** - Considera-se preço do serviço o valor total recebido ou devido em conseqüência da prestação do serviço, vedadas quaisquer deduções, exceto as expressamente autorizadas em Lei.
+~~**§ 1°** - Considera-se preço do serviço o valor total recebido ou devido em conseqüência da prestação do serviço, vedadas quaisquer deduções, exceto as expressamente autorizadas em Lei.~~
 
-**§ 2°** - Incorporam-se à base de cálculo do imposto:
+~~**§ 2°** - Incorporam-se à base de cálculo do imposto:~~
 
-I - Os valores acrescidos e os encargos de qualquer natureza;
+~~I - Os valores acrescidos e os encargos de qualquer natureza;~~
 
-II - Os descontos e abatimentos concedidos sob condição.
+~~II - Os descontos e abatimentos concedidos sob condição.~~
 
-**§ 3°** - Quando se tratar de contraprestações, sem prévio ajuste do preço, ou quando o pagamento do serviço for efetuado mediante o fornecimento de mercadorias, a base de cálculo do imposto será o preço do serviço corrente na praça.
+~~**§ 3°** - Quando se tratar de contraprestações, sem prévio ajuste do preço, ou quando o pagamento do serviço for efetuado mediante o fornecimento de mercadorias, a base de cálculo do imposto será o preço do serviço corrente na praça.~~
 
-**§ 4°** - Na prestação de serviços referidos no item 85 da Tabela II anexa a esta Lei, o imposto será calculado sobre o preço do serviço, deduzidos os valores correspondentes aos serviços prestados por terceiros, desde que devidamente comprovados.
+~~**§ 4°** - Na prestação de serviços referidos no item 85 da Tabela II anexa a esta Lei, o imposto será calculado sobre o preço do serviço, deduzidos os valores correspondentes aos serviços prestados por terceiros, desde que devidamente comprovados.~~
 
-**§ 5°** - Na prestação de serviços referidos no item 2 da lista constante da Tabela II anexa a esta Lei, o imposto será calculado sobre o preço do serviço, deduzidos os valores correspondentes a medicamentos e alimentação, que serão apropriados com base na escrituração contábil referente ao mês de compra, admitindo-se o diferimento para os meses subseqüentes quando o valor dessas despesas ultrapassar o valor da receita tributável.
+~~**§ 5°** - Na prestação de serviços referidos no item 2 da lista constante da Tabela II anexa a esta Lei, o imposto será calculado sobre o preço do serviço, deduzidos os valores correspondentes a medicamentos e alimentação, que serão apropriados com base na escrituração contábil referente ao mês de compra, admitindo-se o diferimento para os meses subseqüentes quando o valor dessas despesas ultrapassar o valor da receita tributável.~~
 
-**§ 6°** - Na prestação dos serviços de organização, promoção e execução de programas de turismo, passeios e excursões, o imposto será calculado sobre o preço dos serviços, deduzidos, desde que devidamente comprovados, os valores correspondentes às passagens aéreas, cuja comissão será tributada como agenciamento.
+~~**§ 6°** - Na prestação dos serviços de organização, promoção e execução de programas de turismo, passeios e excursões, o imposto será calculado sobre o preço dos serviços, deduzidos, desde que devidamente comprovados, os valores correspondentes às passagens aéreas, cuja comissão será tributada como agenciamento.~~
 
 **§ 6º** retificado em 07/03/1990
 
-**§ 7°** - Considera-se preço do serviço para efeito de cálculo do imposto, na execução de obra por administração, apenas o valor da comissão cobrada a título de taxa de administração.
+~~**§ 7°** - Considera-se preço do serviço para efeito de cálculo do imposto, na execução de obra por administração, apenas o valor da comissão cobrada a título de taxa de administração.~~
 
-**§ 8°** - Na prestação de serviços a que se referem os itens 31, 32 e 33 da lista constante da Tabela II, o imposto será calculado sobre o preço deduzido das parcelas correspondentes:
+~~**§ 8°** - Na prestação de serviços a que se referem os itens 31, 32 e 33 da lista constante da Tabela II, o imposto será calculado sobre o preço deduzido das parcelas correspondentes:~~
 
-a) ao valor dos materiais fornecidos pelo prestador de serviços;
+~~a) ao valor dos materiais fornecidos pelo prestador de serviços;~~
 
-b) ao valor das subempreitadas já tributadas pelo imposto.
+~~b) ao valor das subempreitadas já tributadas pelo imposto.~~
 
-**Art. 48** - A base de cálculo do imposto é o preço do serviço.
+~~**Art. 48** - A base de cálculo do imposto é o preço do serviço.~~
 
-**§ 1°** - Considera-se preço do serviço o valor total recebido ou devido em conseqüência da prestação do serviço, vedadas quaisquer deduções, exceto as expressamente autorizadas em lei.
+~~**§ 1°** - Considera-se preço do serviço o valor total recebido ou devido em conseqüência da prestação do serviço, vedadas quaisquer deduções, exceto as expressamente autorizadas em lei.~~
 
-**§ 2°** - Incorporam-se à base de cálculo do imposto:
+~~**§ 2°** - Incorporam-se à base de cálculo do imposto:~~
 
-I - os valores acrescidos e os encargos de qualquer natureza;
+~~I - os valores acrescidos e os encargos de qualquer natureza;~~
 
-II - os descontos e abatimentos concedidos sob condição.
+~~II - os descontos e abatimentos concedidos sob condição.~~
 
-**§ 3°** - Quando se tratar de contraprestações, sem prévio ajuste do preço, ou quando o pagamento do serviço for efetuado mediante o fornecimento de mercadorias, a base de cálculo do imposto será o preço do serviço corrente na praça.
+~~**§ 3°** - Quando se tratar de contraprestações, sem prévio ajuste do preço, ou quando o pagamento do serviço for efetuado mediante o fornecimento de mercadorias, a base de cálculo do imposto será o preço do serviço corrente na praça.~~
 
-**§ 4°** - Na prestação de serviços referidos no item 85 da lista constante da Tabela II, anexa a esta Lei, o imposto será calculado sobre o preço do serviço, deduzidos os valores correspondentes aos serviços prestados por terceiros, desde que devidamente comprovados.
+~~**§ 4°** - Na prestação de serviços referidos no item 85 da lista constante da Tabela II, anexa a esta Lei, o imposto será calculado sobre o preço do serviço, deduzidos os valores correspondentes aos serviços prestados por terceiros, desde que devidamente comprovados.~~
 
-**§ 5°** - Na prestação dos serviços referidos no item 2 da lista constante da Tabela II, anexa a esta Lei, o imposto será calculado sobre o preço do serviço, deduzido:
+~~**§ 5°** - Na prestação dos serviços referidos no item 2 da lista constante da Tabela II, anexa a esta Lei, o imposto será calculado sobre o preço do serviço, deduzido:~~
 
-I - de 80% (oitenta por cento) do seu valor, a título de medicamento e alimentação, quando se tratar de serviços prestados através do convênio ou contrato celebrados com o INAMPS;
+~~I - de 80% (oitenta por cento) do seu valor, a título de medicamento e alimentação, quando se tratar de serviços prestados através do convênio ou contrato celebrados com o INAMPS;~~
 
-II - de 40% (quarenta por cento) do seu valor, a título de medicamento e alimentação, nos demais casos.
+~~II - de 40% (quarenta por cento) do seu valor, a título de medicamento e alimentação, nos demais casos.~~
 
 **§ 5º** revogado pela Lei nº 7.541, de 24/6/1998 (Art. 2º)
 
-**§ 6°** - Na prestação dos serviços de organização, promoção e execução de programas de turismo, passeios e excursões, o imposto será calculado sobre o preço dos serviços, deduzidos, desde que devidamente comprovados, os valores correspondentes às passagens aéreas, cuja comissão será tributada como agenciamento.
+~~**§ 6°** - Na prestação dos serviços de organização, promoção e execução de programas de turismo, passeios e excursões, o imposto será calculado sobre o preço dos serviços, deduzidos, desde que devidamente comprovados, os valores correspondentes às passagens aéreas, cuja comissão será tributada como agenciamento.~~
 
-**§ 7°** - Considerar-se preço do serviço, para efeito de cálculo do imposto na execução de obra por administração, apenas o valor da comissão, cobrada a título de taxa de administração.
+~~**§ 7°** - Considerar-se preço do serviço, para efeito de cálculo do imposto na execução de obra por administração, apenas o valor da comissão, cobrada a título de taxa de administração.~~
 
 **Art. 48** com redação dada pela Lei nº 5.839, de 28/12/1990 (Art. 4º)
 
-**§ 8°** - Para fins de alíquota, equiparam-se aos serviços previstos no item 49 da Tabela II, anexa a esta Lei, a intermediação na venda de passagens aéreas, marítimas e terrestres, individuais ou coletivas, reservas de hotéis, contratação de guias de turismo e pacotes turísticos, excluída destes a locação de veículos.
+~~**§ 8°** - Para fins de alíquota, equiparam-se aos serviços previstos no item 49 da Tabela II, anexa a esta Lei, a intermediação na venda de passagens aéreas, marítimas e terrestres, individuais ou coletivas, reservas de hotéis, contratação de guias de turismo e pacotes turísticos, excluída destes a locação de veículos.~~
 
 **§ 8º** acrescentado pela Lei nº 6.295, de 23/12/1992 (Art. 1º)
 
-**§ 9º** - Ficam as sociedades organizadas sob a forma de cooperativas, nos termos da legislação específica, autorizadas a deduzir da base de cálculo do imposto os valores recebidos de terceiros e repassados aos seus cooperados e a credenciados para a prática de ato cooperativo auxiliar, a título de remuneração pela prestação dos serviços.
+~~**§ 9º** - Ficam as sociedades organizadas sob a forma de cooperativas, nos termos da legislação específica, autorizadas a deduzir da base de cálculo do imposto os valores recebidos de terceiros e repassados aos seus cooperados e a credenciados para a prática de ato cooperativo auxiliar, a título de remuneração pela prestação dos serviços.~~
 
 **§ 9º** acrescentado pela Lei nº 7.640, de 9/2/1999 (Art. 11)
 
-**§ 10** - Na prestação dos serviços de transporte coletivo urbano, o imposto devido será calculado sobre o preço do serviço, deduzido o valor correspondente à parcela paga à empresa gestora do transporte coletivo público, a título de gerenciamento operacional.
+~~**§ 10** - Na prestação dos serviços de transporte coletivo urbano, o imposto devido será calculado sobre o preço do serviço, deduzido o valor correspondente à parcela paga à empresa gestora do transporte coletivo público, a título de gerenciamento operacional.~~
 
 **§ 10** acrescentado pela Lei nº 8.147, de 29/12/2000 (Art. 13)
 
 **Art. 48** revogado pela Lei nº 8.725, de 30/12/2003 (Art. 44, inciso I)
 
-**Art. 49** - Quando prevista em Lei Complementar, forma exceptiva de cálculo do imposto incidente sobre serviços prestados sob a forma de trabalho pessoal do próprio contribuinte,o ISSQN será exigido anualmente à razão de:
+~~**Art. 49** - Quando prevista em Lei Complementar, forma exceptiva de cálculo do imposto incidente sobre serviços prestados sob a forma de trabalho pessoal do próprio contribuinte,o ISSQN será exigido anualmente à razão de:~~
 
-I - Profissionais de nível superior..... 3 UFPBH
+~~I - Profissionais de nível superior..... 3 UFPBH~~
 
-II - Demais profissionais.............: 1,5 UFPBH
+~~II - Demais profissionais.............: 1,5 UFPBH~~
 
-**§ 1°** - O Executivo poderá autorizar o pagamento do imposto, devido pelos profissionais de que trata este artigo, em até 3 (três) parcelas, na forma e prazos previstos em regulamento.
+~~**§ 1°** - O Executivo poderá autorizar o pagamento do imposto, devido pelos profissionais de que trata este artigo, em até 3 (três) parcelas, na forma e prazos previstos em regulamento.~~
 
-**§ 2°** - O pagamento parcelado far-se-á com incidência de correção monetária posfixada, a partir da 2ª parcela.
+~~**§ 2°** - O pagamento parcelado far-se-á com incidência de correção monetária posfixada, a partir da 2ª parcela.~~
 
-**Art. 49** - O Imposto Sobre Serviços de Qualquer Natureza - ISSQN - incidente sobre serviços prestados sob a forma de trabalho pessoal do próprio contribuinte será exigido trimestralmente à razão de:
+~~**Art. 49** - O Imposto Sobre Serviços de Qualquer Natureza - ISSQN - incidente sobre serviços prestados sob a forma de trabalho pessoal do próprio contribuinte será exigido trimestralmente à razão de:~~
 
-I - profissional autônomo de nível superior 3,0
+~~I - profissional autônomo de nível superior 3,0~~
 
-UFPBHs
+~~UFPBHs~~
 
-II - profissional autônomo de nível médio 1,5
+~~II - profissional autônomo de nível médio 1,5~~
 
-UFPBH
+~~UFPBH~~
 
-**§ 1°** - Entende-se por profissional autônomo a pessoa física que, sem vínculo empregatício, prestar serviços valendo-se de seu próprio esforço ou do auxílio de, no máximo, 3 (três) pessoas físicas, empregadas ou não, que não possuam habilitação profissional idêntica à sua.
+~~**§ 1°** - Entende-se por profissional autônomo a pessoa física que, sem vínculo empregatício, prestar serviços valendo-se de seu próprio esforço ou do auxílio de, no máximo, 3 (três) pessoas físicas, empregadas ou não, que não possuam habilitação profissional idêntica à sua.~~
 
-**§ 2°** - Para efeito de incidência do ISSQN, equiparam-se a empresa:
+~~**§ 2°** - Para efeito de incidência do ISSQN, equiparam-se a empresa:~~
 
-I - o profissional autônomo que, no exercício de sua atividade, valer-se do auxílio de mais de três pessoas físicas, empregadas ou não, ou de 1 (um) ou mais profissionais com habilitação idêntica à sua, empregados ou não;
+~~I - o profissional autônomo que, no exercício de sua atividade, valer-se do auxílio de mais de três pessoas físicas, empregadas ou não, ou de 1 (um) ou mais profissionais com habilitação idêntica à sua, empregados ou não;~~
 
-II - os profissionais autônomos, ainda que de formação distinta, que se agruparem para prestação de serviços em um único estabelecimento.
+~~II - os profissionais autônomos, ainda que de formação distinta, que se agruparem para prestação de serviços em um único estabelecimento.~~
 
 **Art. 49** com redação dada pela Lei nº 6.810, de 29/12/1994 (Art. 1º)
 
 **Art. 49** revogado pela Lei nº 8.725, de 30/12/2003 (Art. 44, inciso I)
 
-**Art. 50** - Quando prevista em Lei Complementar, forma exceptiva de cálculo do imposto incidente sobre os serviços prestados por sociedades, o ISSQN será exigido mensalmente à razão de 1 (uma) UFPBH, por profissional habilitado.
+~~**Art. 50** - Quando prevista em Lei Complementar, forma exceptiva de cálculo do imposto incidente sobre os serviços prestados por sociedades, o ISSQN será exigido mensalmente à razão de 1 (uma) UFPBH, por profissional habilitado.~~
 
 **Art. 50** revogado pela Lei nº 6.810, de 29/12/1994 (Art. 3º)
 
 **Art. 50** revogado pela Lei nº 8.725, de 30/12/2003 (Art. 44, inciso I)
 
-Art. 50A - Quando os serviços a que se referem os itens 1, 4, 8, 25, 52, 88, 89, 90, 91 e 92 da lista anexa ao Decreto-Lei nº 406, de 31 de dezembro de 1968, com a nova redação que lhe foi dada pela Lei Complementar nº 56, de 15 de dezembro de 1987, forem prestados por sociedades profissionais, o imposto devido será exigido mensalmente, calculado à razão de R$ 24,09 (vinte e quatro reais e nove centavos) por mês ou fração, em relação a cada profissional habilitado, sócio, empregado ou não, que preste serviço em nome da sociedade, embora assumindo responsabilidade pessoal nos termos da Lei aplicável.
+~~Art. 50A - Quando os serviços a que se referem os itens 1, 4, 8, 25, 52, 88, 89, 90, 91 e 92 da lista anexa ao Decreto-Lei nº 406, de 31 de dezembro de 1968, com a nova redação que lhe foi dada pela Lei Complementar nº 56, de 15 de dezembro de 1987, forem prestados por sociedades profissionais, o imposto devido será exigido mensalmente, calculado à razão de R$ 24,09 (vinte e quatro reais e nove centavos) por mês ou fração, em relação a cada profissional habilitado, sócio, empregado ou não, que preste serviço em nome da sociedade, embora assumindo responsabilidade pessoal nos termos da Lei aplicável.~~
 
-**Parágrafo único** - O disposto neste artigo não se aplica às sociedades que apresentem qualquer uma das seguintes características:
+~~**Parágrafo único** - O disposto neste artigo não se aplica às sociedades que apresentem qualquer uma das seguintes características:~~
 
-I - natureza comercial;
+~~I - natureza comercial;~~
 
-II - sócio pessoa jurídica;
+~~II - sócio pessoa jurídica;~~
 
-III - atividade diversa da habilitação profissional dos sócios;
+~~III - atividade diversa da habilitação profissional dos sócios;~~
 
-IV- sócio não habilitado ao exercício de atividade correspondente aos serviços prestados pela sociedade;
+~~IV- sócio não habilitado ao exercício de atividade correspondente aos serviços prestados pela sociedade;~~
 
-V - sócio que não preste serviços em nome da sociedade, nela figurando tão somente com aporte de capital;
+~~V - sócio que não preste serviços em nome da sociedade, nela figurando tão somente com aporte de capital;~~
 
-VI - caráter empresarial.
+~~VI - caráter empresarial.~~
 
 Art. 50A acrescentado pela Lei nº 8.147, de 29/12/2000 (Art. 9º)
 
 Art. 50A revogado pela Lei nº 8.725, de 30/12/2003 (Art. 44, inciso I)
 
-**Art. 51** - A apuração do valor do ISSQN será feita por períodos fixados em regulamento, sob a responsabilidade do contribuinte, através dos registros em sua escrita fiscal, e deverá ser recolhido na forma e condições regulamentares, sujeito a posterior homologação pela autoridade competente, exceto quando se tratar de profissional autônomo.
+~~**Art. 51** - A apuração do valor do ISSQN será feita por períodos fixados em regulamento, sob a responsabilidade do contribuinte, através dos registros em sua escrita fiscal, e deverá ser recolhido na forma e condições regulamentares, sujeito a posterior homologação pela autoridade competente, exceto quando se tratar de profissional autônomo.~~
 
 **Art. 51** revogado pela Lei nº 8.725, de 30/12/2003 (Art. 44, inciso I)
 
-**Art. 52** - Os sinais e adiantamentos recebidos pelo contribuinte, durante a prestação de serviço, integram o preço deste, no mês em que forem recebidos.
+~~**Art. 52** - Os sinais e adiantamentos recebidos pelo contribuinte, durante a prestação de serviço, integram o preço deste, no mês em que forem recebidos.~~
 
 **Art. 52** revogado pela Lei nº 8.725, de 30/12/2003 (Art. 44, inciso I)
 
-**Art. 53** - Quando a prestação do serviço for subdividida em partes, considera-se devido o ISSQN no mês em que for concluída qualquer etapa contratual a que estiver vinculada a exigibilidade do preço do serviço.
+~~**Art. 53** - Quando a prestação do serviço for subdividida em partes, considera-se devido o ISSQN no mês em que for concluída qualquer etapa contratual a que estiver vinculada a exigibilidade do preço do serviço.~~
 
 **Art. 53** revogado pela Lei nº 8.725, de 30/12/2003 (Art. 44, inciso I)
 
-**Art. 54** - As diferenças resultantes de reajustamento do preço dos serviços integrarão a receita tributável do mês em que sua fixação se tornar definitiva.
+~~**Art. 54** - As diferenças resultantes de reajustamento do preço dos serviços integrarão a receita tributável do mês em que sua fixação se tornar definitiva.~~
 
 **Art. 54** revogado pela Lei nº 8.725, de 30/12/2003 (Art. 44, inciso I)
 
-**Art. 55** - A base de cálculo do ISSQN será arbitrada pela autoridade fiscal competente, quando:
+~~**Art. 55** - A base de cálculo do ISSQN será arbitrada pela autoridade fiscal competente, quando:~~
 
-I - Não puder ser conhecido o valor efetivo do preço do serviço;
+~~I - Não puder ser conhecido o valor efetivo do preço do serviço;~~
 
-II - Os registros fiscais ou contábeis, bem como as declarações ou documentos fiscais exibidos pelo sujeito passivo ou pelo terceiro obrigado, forem insuficientes ou não merecerem fé;
+~~II - Os registros fiscais ou contábeis, bem como as declarações ou documentos fiscais exibidos pelo sujeito passivo ou pelo terceiro obrigado, forem insuficientes ou não merecerem fé;~~
 
-III - O contribuinte ou responsável recusar-se a exibir à fiscalização os elementos necessários à comprovação do valor dos serviços prestados;
+~~III - O contribuinte ou responsável recusar-se a exibir à fiscalização os elementos necessários à comprovação do valor dos serviços prestados;~~
 
-IV - For constatada a existência de fraude ou sonegação, pelo exame dos livros ou documentos fiscais ou comerciais exibidos pelo contribuinte, ou por qualquer outro meio direto ou indireto de verificação.
+~~IV - For constatada a existência de fraude ou sonegação, pelo exame dos livros ou documentos fiscais ou comerciais exibidos pelo contribuinte, ou por qualquer outro meio direto ou indireto de verificação.~~
 
-Parágrafo Único - (VETADO)
+~~Parágrafo Único - (VETADO)~~
 
 **Art. 55** revogado pela Lei nº 8.725, de 30/12/2003 (Art. 44, inciso I)
 
-**Art. 56** - A base de cálculo do ISSQN poderá ser fixada por estimativa, mediante requerimento do sujeito passivo, a critério da autoridade competente, quando:
+~~**Art. 56** - A base de cálculo do ISSQN poderá ser fixada por estimativa, mediante requerimento do sujeito passivo, a critério da autoridade competente, quando:~~
 
-I - A atividade for exercida em caráter provisório;
+~~I - A atividade for exercida em caráter provisório;~~
 
-II - A espécie, modalidade ou volume de negócios e de atividades do contribuinte aconselhem tratamento fiscal específico;
+~~II - A espécie, modalidade ou volume de negócios e de atividades do contribuinte aconselhem tratamento fiscal específico;~~
 
-III - O contribuinte não tiver condições de emitir documentos fiscais.
+~~III - O contribuinte não tiver condições de emitir documentos fiscais.~~
 
-Parágrafo Único - A estimativa será fixada de ofício, quando reiteradamente o sujeito passivo incorrer em descumprimento de obrigações, acessórias ou principais.
+~~Parágrafo Único - A estimativa será fixada de ofício, quando reiteradamente o sujeito passivo incorrer em descumprimento de obrigações, acessórias ou principais.~~
 
-**Art. 56** - A base de cálculo do ISSQN - Imposto Sobre Serviços de Qualquer Natureza - poderá ser fixada por estimativa, mediante iniciativa do fisco ou a requerimento do sujeito passivo, quando:
+~~**Art. 56** - A base de cálculo do ISSQN - Imposto Sobre Serviços de Qualquer Natureza - poderá ser fixada por estimativa, mediante iniciativa do fisco ou a requerimento do sujeito passivo, quando:~~
 
-I - a atividade for exercida em caráter provisório;
+~~I - a atividade for exercida em caráter provisório;~~
 
-II - a espécie, modalidade ou volume de negócios e de atividades do contribuinte aconselharem tratamento fiscal específico;
+~~II - a espécie, modalidade ou volume de negócios e de atividades do contribuinte aconselharem tratamento fiscal específico;~~
 
-III - o sujeito passivo não tiver condições de emitir documentos fiscais;
+~~III - o sujeito passivo não tiver condições de emitir documentos fiscais;~~
 
-IV - o sujeito passivo, reiteradamente, incorrer em descumprimento de obrigações principais.
+~~IV - o sujeito passivo, reiteradamente, incorrer em descumprimento de obrigações principais.~~
 
 **Art. 56** com redação dada pela Lei nº 6.494, de 29/12/1993 (Art. 2º)
 
 **Art. 56** revogado pela Lei nº 8.725, de 30/12/2003 (Art. 44, inciso I)
 
-**Art. 57** - Para fins de fixação, por estimativa, da base de cálculo do ISSQN, serão considerados os seguintes elementos:
+~~**Art. 57** - Para fins de fixação, por estimativa, da base de cálculo do ISSQN, serão considerados os seguintes elementos:~~
 
-I - O preço corrente do serviço, na praça;
+~~I - O preço corrente do serviço, na praça;~~
 
-II - O tempo de duração e a natureza específica da atividade;
+~~II - O tempo de duração e a natureza específica da atividade;~~
 
-III - O valor das despesas gerais do contribuinte durante o período considerado para o cálculo da estimativa.
+~~III - O valor das despesas gerais do contribuinte durante o período considerado para o cálculo da estimativa.~~
 
 **Art. 57** revogado pela Lei nº 8.725, de 30/12/2003 (Art. 44, inciso I)
 
-**Art. 58** - O regime de estimativa será deferido para um período de até 12 (doze) meses, e sua base de cálculo será atualizada monetariamente a cada mês, podendo a autoridade fiscal, a qualquer tempo, suspender sua aplicação, bem como rever os valores estimados, (VETADO).
+~~**Art. 58** - O regime de estimativa será deferido para um período de até 12 (doze) meses, e sua base de cálculo será atualizada monetariamente a cada mês, podendo a autoridade fiscal, a qualquer tempo, suspender sua aplicação, bem como rever os valores estimados, (VETADO).~~
 
 **Art. 58** revogado pela Lei nº 8.725, de 30/12/2003 (Art. 44, inciso I)
 
-**Art. 59** - O contribuinte que não concordar com o valor estimado poderá apresentar reclamação no prazo de 30(trinta) dias, a contar da data de publicação do despacho.
+~~**Art. 59** - O contribuinte que não concordar com o valor estimado poderá apresentar reclamação no prazo de 30(trinta) dias, a contar da data de publicação do despacho.~~
 
 **Art. 59** revogado pela Lei nº 8.725, de 30/12/2003 (Art. 44, inciso I)
 
-**Art. 60** - São obrigadas a se inscreverem no Cadastro Mobiliário as pessoas físicas ou jurídicas, cujas atividades estejam sujeitas à incidências de tributos municipais, inclusive as que gozem de imunidade ou isenção.
+~~**Art. 60** - São obrigadas a se inscreverem no Cadastro Mobiliário as pessoas físicas ou jurídicas, cujas atividades estejam sujeitas à incidências de tributos municipais, inclusive as que gozem de imunidade ou isenção.~~
 
-Parágrafo Único - Ficam dispensados da obrigação de que trata o artigo os profissionais autônomos isentos do ISSQN.
+~~Parágrafo Único - Ficam dispensados da obrigação de que trata o artigo os profissionais autônomos isentos do ISSQN.~~
 
-**§ 1º** - Ficam dispensados da obrigação de que trata o artigo os profissionais autônomos isentos do ISSQN.
+~~**§ 1º** - Ficam dispensados da obrigação de que trata o artigo os profissionais autônomos isentos do ISSQN.~~
 
 **Parágrafo único** renumerado como § 1º pela Lei nº 7.541, de 24/6/1998 (Art. 5º)
 
-**§ 2º** - A autoridade competente promoverá inserções, alterações e baixas em inscrições de pessoas físicas ou jurídicas sujeitas a obrigações tributárias."
+~~**§ 2º** - A autoridade competente promoverá inserções, alterações e baixas em inscrições de pessoas físicas ou jurídicas sujeitas a obrigações tributárias."~~
 
 **§ 2º** acrescentado pela Lei nº 7.541, de 24/6/1998 (Art. 5º)
 
 **Art. 60** revogado pela Lei nº 8.725, de 30/12/2003 (Art. 44, inciso I)
 
-**Art. 61** - As pessoas físicas ou jurídicas prestadoras de serviço emitirão e escriturarão, obrigatoriamente, os documentos e livros fiscais, na forma estabelecida em regulamento.
+~~**Art. 61** - As pessoas físicas ou jurídicas prestadoras de serviço emitirão e escriturarão, obrigatoriamente, os documentos e livros fiscais, na forma estabelecida em regulamento.~~
 
-Parágrafo Único - A dispensa da emissão dos documentos e da escrituração dos livros fiscais ocorrerá na forma e nas condições estabelecidas em regulamento.
+~~Parágrafo Único - A dispensa da emissão dos documentos e da escrituração dos livros fiscais ocorrerá na forma e nas condições estabelecidas em regulamento.~~
 
 **Art. 61** revogado pela Lei nº 8.725, de 30/12/2003 (Art. 44, inciso I)
 
-**Art. 62** - O Secretário Municipal da Fazenda, por despacho fundamentado, poderá:
+~~**Art. 62** - O Secretário Municipal da Fazenda, por despacho fundamentado, poderá:~~
 
-I - Conceder remissão total ou parcial do crédito tributário, atendendo:
+~~I - Conceder remissão total ou parcial do crédito tributário, atendendo:~~
 
-a) à situação econômica do sujeito passivo;
+~~a) à situação econômica do sujeito passivo;~~
 
-b) ao erro ou ignorância escusáveis do sujeito passivo, quanto à matéria de fato;
+~~b) ao erro ou ignorância escusáveis do sujeito passivo, quanto à matéria de fato;~~
 
-c) à diminuta importância do crédito tributário;
+~~c) à diminuta importância do crédito tributário;~~
 
-d) a considerações de eqüidade, em relação com as características pessoais ou materiais do caso;
+~~d) a considerações de eqüidade, em relação com as características pessoais ou materiais do caso;~~
 
-e) a condições peculiares a determinada região do território do Município.
+~~e) a condições peculiares a determinada região do território do Município.~~
 
-II - Cancelar administrativamente, de ofício, o crédito tributário, quando:
+~~II - Cancelar administrativamente, de ofício, o crédito tributário, quando:~~
 
 Inciso II retificado em 07/03/1990
 
-a) estiver prescrito;
+~~a) estiver prescrito;~~
 
-b) o sujeito passivo faleceu deixando unicamente bens que, por força da lei, sejam insusceptíveis de execução;
+~~b) o sujeito passivo faleceu deixando unicamente bens que, por força da lei, sejam insusceptíveis de execução;~~
 
-c) for de ínfimo valor, tornando a cobrança ou execução antieconômica.
+~~c) for de ínfimo valor, tornando a cobrança ou execução antieconômica.~~
 
 **Art. 62** revogado pela Lei nº 8.725, de 30/12/2003 (Art. 44, inciso I)
 
@@ -1075,7 +1075,7 @@ DO IMPOSTO SOBRE A PROPRIEDADE PREDIAL E TERRITORIAL URBANA
 
 **Art. 67** - É responsável pelo pagamento do IPTU e das taxas que com ele são cobradas:
 
-I - O adquirente, pelo débito do alienante;
+~~I - O adquirente, pelo débito do alienante;~~
 
 I - o adquirente, ainda que beneficiário de imunidade ou isenção, pelo débito do alienante;
 
@@ -1093,13 +1093,13 @@ III - O sucessor, a qualquer título, e o meeiro, pelo débito do espólio, até
 
 **Art. 69** - A base de cálculo do imposto é o valor venal do imóvel.
 
-**Parágrafo único** - Na determinação da base de cálculo não será considerado o valor dos bens móveis mantidos em caráter permanente ou temporário no imóvel, para efeito de sua utilização, exploração, aformoseamento ou comodidade.
+~~**Parágrafo único** - Na determinação da base de cálculo não será considerado o valor dos bens móveis mantidos em caráter permanente ou temporário no imóvel, para efeito de sua utilização, exploração, aformoseamento ou comodidade.~~
 
-**Parágrafo único** - Na determinação da base de cálculo, não se levará em consideração:
+~~**Parágrafo único** - Na determinação da base de cálculo, não se levará em consideração:~~
 
-I - o valor de bens móveis mantidos em caráter permanente ou temporário no imóvel, para efeito de sua utilização, exploração, aformoseamento ou comodidade;
+~~I - o valor de bens móveis mantidos em caráter permanente ou temporário no imóvel, para efeito de sua utilização, exploração, aformoseamento ou comodidade;~~
 
-II - materiais e equipamentos instalados no imóvel, destinados ao aquecimento de água com a utilização de energia solar, de gás liquefeito de petróleo - GLP - e de gás natural como critério determinante do padrão de acabamento da edificação.
+~~II - materiais e equipamentos instalados no imóvel, destinados ao aquecimento de água com a utilização de energia solar, de gás liquefeito de petróleo - GLP - e de gás natural como critério determinante do padrão de acabamento da edificação.~~
 
 **Parágrafo único** com redação dada pela Lei nº 9.415, de 25/7/2007 (Art. 3º)
 
@@ -1131,9 +1131,9 @@ c) o ano da construção;
 
 VI - custos de reprodução.
 
-**Art. 71** - O Executivo procederá, anualmente, de conformidade com os critérios estabelecidos nesta Lei, à avaliação dos imóveis para fins de apuração do valor venal.
+~~**Art. 71** - O Executivo procederá, anualmente, de conformidade com os critérios estabelecidos nesta Lei, à avaliação dos imóveis para fins de apuração do valor venal.~~
 
-**Parágrafo único** - O valor venal, de que trata o artigo, será o atribuído ao imóvel para o dia 1° de janeiro do exercício a que se referir o lançamento.
+~~**Parágrafo único** - O valor venal, de que trata o artigo, será o atribuído ao imóvel para o dia 1° de janeiro do exercício a que se referir o lançamento.~~
 
 **Art. 71** retificado em 07/03/1990
 
@@ -1143,55 +1143,55 @@ VI - custos de reprodução.
 
 **Parágrafo único** - Não sendo expedido o Mapa de Valores Genéricos, os valores venais dos imóveis serão atualizados com base nos índices oficiais de correção monetária divulgados pelo Governo Federal.
 
-**Art. 73** - A Listagem ou Planta de Valores de Terrenos e a Tabela de Preços de Construção fixarão respectivamente os valores unitários do metro quadrado de terreno e do metro quadrado de construção que serão atribuídos:
+~~**Art. 73** - A Listagem ou Planta de Valores de Terrenos e a Tabela de Preços de Construção fixarão respectivamente os valores unitários do metro quadrado de terreno e do metro quadrado de construção que serão atribuídos:~~
 
-I - A lotes, a quadras, a face de quadras, a logradouros ou a regiões determinadas, relativamente aos terrenos;
+~~I - A lotes, a quadras, a face de quadras, a logradouros ou a regiões determinadas, relativamente aos terrenos;~~
 
-II - A cada um dos padrões previstos para os tipos de edificação indicados na Tabela de Preços de Construção, relativamente às construções.
+~~II - A cada um dos padrões previstos para os tipos de edificação indicados na Tabela de Preços de Construção, relativamente às construções.~~
 
 **Art. 73** revogado pela Lei nº 9.795, de 28/12/2009 (Art. 24)
 
-**Art. 74** - O valor venal do terreno resultará da multiplicação de sua área total pelo correspondente valor unitário de metro quadrado de terreno e pelos fatores de correção, previsto no Mapa de Valores Genéricos, aplicáveis conforme as características do terreno.
+~~**Art. 74** - O valor venal do terreno resultará da multiplicação de sua área total pelo correspondente valor unitário de metro quadrado de terreno e pelos fatores de correção, previsto no Mapa de Valores Genéricos, aplicáveis conforme as características do terreno.~~
 
 **Art. 74** retificado em 07/03/1990
 
 **Art. 74** revogado pela Lei nº 9.795, de 28/12/2009 (Art. 24)
 
-**Art. 75** - No cálculo do valor venal de terreno, no qual exista prédio em condomínio, será considerada a fração ideal correspondente a cada unidade autônoma.
+~~**Art. 75** - No cálculo do valor venal de terreno, no qual exista prédio em condomínio, será considerada a fração ideal correspondente a cada unidade autônoma.~~
 
 **Art. 75** revogado pela Lei nº 9.795, de 28/12/2009 (Art. 24)
 
-**Art. 76** - O valor venal do imóvel construído será apurado pela soma do valor do terreno com o valor da construção, calculados na forma desta Lei.
+~~**Art. 76** - O valor venal do imóvel construído será apurado pela soma do valor do terreno com o valor da construção, calculados na forma desta Lei.~~
 
 **Art. 76** revogado pela Lei nº 9.795, de 28/12/2009 (Art. 24)
 
-**Art. 77** - O valor unitário do metro quadrado de construção será obtido pelo enquadramento da edificação em um dos tipos e padrões previstos na Tabela de Preços de Construção, mediante atribuição de pontos que serão fixados conforme as características predominantes da construção de maior área.
+~~**Art. 77** - O valor unitário do metro quadrado de construção será obtido pelo enquadramento da edificação em um dos tipos e padrões previstos na Tabela de Preços de Construção, mediante atribuição de pontos que serão fixados conforme as características predominantes da construção de maior área.~~
 
 **Art. 77** revogado pela Lei nº 9.795, de 28/12/2009 (Art. 24)
 
-**Art. 78** - O valor venal de construção resultará da multiplicação da área total edificada pelo valor unitário de metro quadrado de construção e pelos fatores de correção, aplicáveis conforme as características da construção.
+~~**Art. 78** - O valor venal de construção resultará da multiplicação da área total edificada pelo valor unitário de metro quadrado de construção e pelos fatores de correção, aplicáveis conforme as características da construção.~~
 
 **Art. 78** revogado pela Lei nº 9.795, de 28/12/2009 (Art. 24)
 
-**Art. 79** - A área total edificada será obtida através da medição dos contornos externos das paredes ou no caso de pilotis, da projeção do andar superior ou da cobertura, computando-se também a superfície das sacadas, cobertas ou descobertas de cada pavimento.
+~~**Art. 79** - A área total edificada será obtida através da medição dos contornos externos das paredes ou no caso de pilotis, da projeção do andar superior ou da cobertura, computando-se também a superfície das sacadas, cobertas ou descobertas de cada pavimento.~~
 
 **Art. 79** retificado em 07/03/1990
 
 **Art. 79** revogado pela Lei nº 9.795, de 28/12/2009 (Art. 24)
 
-**§ 1°** - Os porões, jiraus, terraços, mezaninos e piscinas serão computados na área construída, observadas as disposições regulamentares.
+~~**§ 1°** - Os porões, jiraus, terraços, mezaninos e piscinas serão computados na área construída, observadas as disposições regulamentares.~~
 
-**§ 2°** - No caso de coberturas de postos de serviços e assemelhados, será considerada como área construída a sua projeção sobre o terreno.
+~~**§ 2°** - No caso de coberturas de postos de serviços e assemelhados, será considerada como área construída a sua projeção sobre o terreno.~~
 
 **§ 2º** retificado em 07/03/1990
 
-**§ 3°** - Para os efeitos desta Lei, as obras paralisadas ou em andamento, as edificações condenadas ou em ruínas e as construções de natureza temporária não serão consideradas como área edificada.
+~~**§ 3°** - Para os efeitos desta Lei, as obras paralisadas ou em andamento, as edificações condenadas ou em ruínas e as construções de natureza temporária não serão consideradas como área edificada.~~
 
 **§ 3º** retificado em 07/03/1990
 
 **§ 3º** revogado pela Lei nº 7.633, de 30/12/1998 (Art. 4º)
 
-**Art. 80** - No cálculo da área total edificada das unidades autônomas de prédios em condomínios, será acrescentada, à área privativa de cada unidade, a parte correspondente das áreas comuns em função de sua quota-parte.
+~~**Art. 80** - No cálculo da área total edificada das unidades autônomas de prédios em condomínios, será acrescentada, à área privativa de cada unidade, a parte correspondente das áreas comuns em função de sua quota-parte.~~
 
 **Art. 80** revogado pela Lei nº 9.795, de 28/12/2009 (Art. 24)
 
@@ -1199,13 +1199,13 @@ II - A cada um dos padrões previstos para os tipos de edificação indicados na
 
 **Parágrafo único** - Para o arbitramento de que trata o artigo, serão tomadas como parâmetros os imóveis de características e dimensões semelhantes, situados na mesma quadra ou na mesma região em que se localizar o imóvel cujo valor venal estiver sendo arbitrado.
 
-**Art. 82** - Nos casos singulares de imóveis para os quais a aplicação dos procedimentos previstos nesta Lei possa conduzir a tributação manifestamente injusta ou inadequada, poderá o órgão competente rever os valores venais, adotando novos índices de correção.
+~~**Art. 82** - Nos casos singulares de imóveis para os quais a aplicação dos procedimentos previstos nesta Lei possa conduzir a tributação manifestamente injusta ou inadequada, poderá o órgão competente rever os valores venais, adotando novos índices de correção.~~
 
 **Art. 82** retificado em 07/03/1990
 
 **Art. 82** revogado pela Lei nº 9.795, de 28/12/2009 (Art. 24)
 
-**Art. 83** - As alíquotas do IPTU são as constantes da Tabela III anexa a esta Lei.
+~~**Art. 83** - As alíquotas do IPTU são as constantes da Tabela III anexa a esta Lei.~~
 
 ADIN nº 1982149-77.2000.8.13.000, do Tribunal de Justiça de Minas Gerais  PROCEDÊNCIA DO PEDIDO  Caput do Art. 83 DECLARADO INCONSTITUCIONAL
 
@@ -1213,7 +1213,7 @@ ADIN nº 1982149-77.2000.8.13.000, do Tribunal de Justiça de Minas Gerais  PR
 
 **§ 1º** acrescentado pela Lei nº 5.839, de 28/12/1990 (Art. 12)
 
-**§ 2°** - Para fazer jus ao disposto no parágrafo anterior, o contribuinte deverá requerer o benefício junto ao DRIFA - Departamento de Rendas Imobiliárias da Secretaria Municipal da Fazenda - no mês de janeiro de cada exercício, anexando o alvará de construção e a comunicação de início de obra.
+~~**§ 2°** - Para fazer jus ao disposto no parágrafo anterior, o contribuinte deverá requerer o benefício junto ao DRIFA - Departamento de Rendas Imobiliárias da Secretaria Municipal da Fazenda - no mês de janeiro de cada exercício, anexando o alvará de construção e a comunicação de início de obra.~~
 
 **§ 2º** acrescentado pela Lei nº 5.839, de 28/12/1990 (Art. 12)
 
@@ -1265,15 +1265,15 @@ III - A franquear ao agente do fisco, devidamente credenciado, as dependências 
 
 **Art. 90** - As pessoas físicas ou jurídicas que gozem de isenção ou imunidade ficam obrigadas a apresentar à Prefeitura o documento pertinente à venda de imóvel de sua propriedade, no prazo de 30 (trinta) dias, contados da expedição do documento.
 
-**Art. 91** - Nenhum processo, cujo objetivo seja a concessão de "Baixa e Habite-se", "Modificação ou Subdivisão de Terreno", será arquivado antes de sua remessa ao Departamento de Rendas Imobiliárias da Secretaria Municipal da Fazenda - DRIFA - para fins de atualização do Cadastro Imobiliário, sob pena de responsabilidade funcional.
+~~**Art. 91** - Nenhum processo, cujo objetivo seja a concessão de "Baixa e Habite-se", "Modificação ou Subdivisão de Terreno", será arquivado antes de sua remessa ao Departamento de Rendas Imobiliárias da Secretaria Municipal da Fazenda - DRIFA - para fins de atualização do Cadastro Imobiliário, sob pena de responsabilidade funcional.~~
 
-**Art. 91** - Nenhum processo, cujo objetivo seja a concessão de Baixa e Habite-se, modificação ou subdivisão de terreno, será arquivado antes de sua remessa ao órgão fazendário municipal responsável pela atualização do Cadastro Tributário Municipal, sob pena de responsabilidade funcional.
+~~**Art. 91** - Nenhum processo, cujo objetivo seja a concessão de Baixa e Habite-se, modificação ou subdivisão de terreno, será arquivado antes de sua remessa ao órgão fazendário municipal responsável pela atualização do Cadastro Tributário Municipal, sob pena de responsabilidade funcional.~~
 
 **Art. 91** com redação dada pela Lei nº 9.795, de 28/12/2009 (Art. 17)
 
-**§ 1º** - O disposto neste artigo aplica-se também aos processos de desapropriação efetivados por órgãos do Município integrantes da Administração Direta ou Indireta, os quais deverão remeter, mensalmente, ao órgão fazendário municipal a relação de imóveis desapropriados, quando pagos ou com depósito judicial realizado ou, ainda, imissão de posse deferida, com menção ao índice cadastral de cada imóvel, registrando a área objeto da desapropriação, bem como a área remanescente, quando a desapropriação for parcial.
+~~**§ 1º** - O disposto neste artigo aplica-se também aos processos de desapropriação efetivados por órgãos do Município integrantes da Administração Direta ou Indireta, os quais deverão remeter, mensalmente, ao órgão fazendário municipal a relação de imóveis desapropriados, quando pagos ou com depósito judicial realizado ou, ainda, imissão de posse deferida, com menção ao índice cadastral de cada imóvel, registrando a área objeto da desapropriação, bem como a área remanescente, quando a desapropriação for parcial.~~
 
-**§ 2º** - O disposto no § 1º deste artigo estende-se às desapropriações efetivadas pelo Estado ou pela União em relação aos imóveis situados no Município.
+~~**§ 2º** - O disposto no § 1º deste artigo estende-se às desapropriações efetivadas pelo Estado ou pela União em relação aos imóveis situados no Município.~~
 
 **Art. 91** - As informações relativas à concessão de baixa de construção, parcelamento ou modificação do parcelamento do solo deverão ser encaminhadas ao órgão fazendário municipal responsável pela atualização do Cadastro Imobiliário até o quinto dia útil do mês subsequente à data desses atos.
 
@@ -1319,11 +1319,11 @@ III - despacho de deferimento de imissão na posse.
 
 **Art. 97** - O recolhimento do IPTU, e das taxas que com ele são cobradas, será feito dentro do prazo e forma estabelecidos em regulamento.
 
-**Parágrafo único** - O recolhimento dos tributos fora do prazo acarretará a incidência de juros de mora de 1% ao mês ou fração, contados da data do vencimento, e correção monetária, nos termos da legislação federal específica, além das multas previstas nesta Lei.
+~~**Parágrafo único** - O recolhimento dos tributos fora do prazo acarretará a incidência de juros de mora de 1% ao mês ou fração, contados da data do vencimento, e correção monetária, nos termos da legislação federal específica, além das multas previstas nesta Lei.~~
 
 **Parágrafo único** retificado em 07/03/1990
 
-**Parágrafo único** - O recolhimento dos tributos fora do prazo acarretará a incidência de juros de mora de 1% ( um por cento) ao mês ou fração, contados da data do vencimento, e correção monetária, nos termos da legislação específica, além das multas previstas em Lei.
+~~**Parágrafo único** - O recolhimento dos tributos fora do prazo acarretará a incidência de juros de mora de 1% ( um por cento) ao mês ou fração, contados da data do vencimento, e correção monetária, nos termos da legislação específica, além das multas previstas em Lei.~~
 
 **Parágrafo único** com redação dada pela Lei nº 8.405, de 5/7/2002 (Art. 13)
 
@@ -1343,29 +1343,29 @@ Parágrafo
 
 **Parágrafo único** acrescentado pela Lei nº 11.315, de 7/10/2021 (Art. 4º combinado com vigência no art.20,I)
 
-**Art. 99** - O pagamento parcelado far-se-á com incidência de correção monetária posfixada, a partir da segunda parcela, apurada nos termos da legislação federal específica.
+~~**Art. 99** - O pagamento parcelado far-se-á com incidência de correção monetária posfixada, a partir da segunda parcela, apurada nos termos da legislação federal específica.~~
 
-**Parágrafo único** - O pagamento da parcela após o vencimento e dentro de exercício a que se referir o lançamento, acarretará a incidência de correção monetária e multas previstas nesta Lei.
+~~**Parágrafo único** - O pagamento da parcela após o vencimento e dentro de exercício a que se referir o lançamento, acarretará a incidência de correção monetária e multas previstas nesta Lei.~~
 
 **Art. 99** retificado em 07/03/1990
 
-**Art. 99** - O pagamento parcelado far-se-á com incidência de correção monetária pós-fixada, a partir da segunda parcela, apurada nos termos da legislação específica.
+~~**Art. 99** - O pagamento parcelado far-se-á com incidência de correção monetária pós-fixada, a partir da segunda parcela, apurada nos termos da legislação específica.~~
 
-**Parágrafo único** - O pagamento da parcela após o vencimento e dentro de exercício a que se referir o lançamento acarretará a incidência de correção monetária, juros de mora e multas previstas em Lei, a partir da data do vencimento da parcela.
+~~**Parágrafo único** - O pagamento da parcela após o vencimento e dentro de exercício a que se referir o lançamento acarretará a incidência de correção monetária, juros de mora e multas previstas em Lei, a partir da data do vencimento da parcela.~~
 
 **Art. 99** com redação dada pela Lei nº 8.405, de 5/7/2002 (Art. 13)
 
 **Art. 99** revogado pela Lei nº 11.315, de 7/10/2021 (Art. 19, II combinado com vigência no art.20, II)
 
-**Art. 100** - O IPTU, e as taxas que com ele são cobradas, não recolhidos no exercício a que se referir o lançamento, serão inscritos como Dívida Ativa.
+~~**Art. 100** - O IPTU, e as taxas que com ele são cobradas, não recolhidos no exercício a que se referir o lançamento, serão inscritos como Dívida Ativa.~~
 
-**Parágrafo único** - Havendo parcelas não quitadas, relativas ao parcelamento previsto no artigo 98, o crédito remanescente será inscrito pelo seu valor originário, apurado na proporção das parcelas não quitadas em relação ao número total de parcelas, sujeitando-se, quando do pagamento, à incidência de correção monetária, multa e juros calculados a partir da data de vencimento dos tributos.
+~~**Parágrafo único** - Havendo parcelas não quitadas, relativas ao parcelamento previsto no artigo 98, o crédito remanescente será inscrito pelo seu valor originário, apurado na proporção das parcelas não quitadas em relação ao número total de parcelas, sujeitando-se, quando do pagamento, à incidência de correção monetária, multa e juros calculados a partir da data de vencimento dos tributos.~~
 
 **Art. 100** retificado em 07/03/1990
 
-**Art. 100** - O IPTU e as taxas que com ele são cobradas, não recolhidos no exercício a que se referir o lançamento, serão inscritos em Dívida Ativa.
+~~**Art. 100** - O IPTU e as taxas que com ele são cobradas, não recolhidos no exercício a que se referir o lançamento, serão inscritos em Dívida Ativa.~~
 
-**Parágrafo único** - Havendo parcelas não quitadas, relativas ao parcelamento previsto no inciso II do art. 11 da Lei nº 5.839, de 28 de dezembro de 1990, o crédito remanescente será inscrito pelo seu valor originário, apurado na proporção das parcelas não quitadas em relação ao número total de parcelas, sujeitando-se, quando do pagamento, à incidência de correção monetária, multa e juros calculados a partir da data de vencimento dos tributos.
+~~**Parágrafo único** - Havendo parcelas não quitadas, relativas ao parcelamento previsto no inciso II do art. 11 da Lei nº 5.839, de 28 de dezembro de 1990, o crédito remanescente será inscrito pelo seu valor originário, apurado na proporção das parcelas não quitadas em relação ao número total de parcelas, sujeitando-se, quando do pagamento, à incidência de correção monetária, multa e juros calculados a partir da data de vencimento dos tributos.~~
 
 **Art. 100** com redação dada pela Lei nº 8.405, de 5/7/2002 (Art. 13)
 
@@ -1607,9 +1607,9 @@ IV - Multa punitiva, equivalente a 20 UFPBH, em caso de fraude, dolo ou simulaç
 
 DA UNIDADE FISCAL PADRÃO DA PREFEITURA DE BELO HORIZONTE
 
-**Art. 124** - A Unidade Fiscal Padrão da Prefeitura de Belo Horizonte - UFPBH - a partir de 1° de janeiro de 1990, terá o seu valor unitário corrigido monetariamente, mensalmente, segundo o índice de Preços ao Consumidor - IPC Nacional do IBGE - verificado no mês anterior ao que precede ao do reajustamento, ou outro índice que vier a substituí-lo para este fim.
+~~**Art. 124** - A Unidade Fiscal Padrão da Prefeitura de Belo Horizonte - UFPBH - a partir de 1° de janeiro de 1990, terá o seu valor unitário corrigido monetariamente, mensalmente, segundo o índice de Preços ao Consumidor - IPC Nacional do IBGE - verificado no mês anterior ao que precede ao do reajustamento, ou outro índice que vier a substituí-lo para este fim.~~
 
-**Parágrafo único** - O valor da UFPBH para o mês de janeiro de 1990 será igual ao valor da UFPBH vigente no mês de julho de 1989 (NCz$44,86), corrigido monetariamente pelo IPC Nacional do IBGE, acumulado de junho a novembro de 1989.
+~~**Parágrafo único** - O valor da UFPBH para o mês de janeiro de 1990 será igual ao valor da UFPBH vigente no mês de julho de 1989 (NCz$44,86), corrigido monetariamente pelo IPC Nacional do IBGE, acumulado de junho a novembro de 1989.~~
 
 **Art. 124** retificado em 07/03/1990
 
@@ -1621,23 +1621,23 @@ DAS DISPOSIÇÕES FINAIS
 
 **Art. 125** retificado em 07/03/1990
 
-**Art. 126** - O tributo não quitado até o seu vencimento, fica sujeito à incidência de:
+~~**Art. 126** - O tributo não quitado até o seu vencimento, fica sujeito à incidência de:~~
 
-I - Juros de mora de 1% (um por cento) ao mês ou fração, contados da data do vencimento;
+~~I - Juros de mora de 1% (um por cento) ao mês ou fração, contados da data do vencimento;~~
 
-II - Multa moratória:
+~~II - Multa moratória:~~
 
-1 - em se tratando de recolhimento espontâneo:
+~~1 - em se tratando de recolhimento espontâneo:~~
 
-a) de 5% (cinco por cento) do valor corrigido do tributo, se recolhido dentro de 30 (trinta) dias contados da data do vencimento;
+~~a) de 5% (cinco por cento) do valor corrigido do tributo, se recolhido dentro de 30 (trinta) dias contados da data do vencimento;~~
 
-b) de 20% (vinte por cento) do valor corrigido do tributo, se recolhido após 30 (trinta) dias contados da data do vencimento;
+~~b) de 20% (vinte por cento) do valor corrigido do tributo, se recolhido após 30 (trinta) dias contados da data do vencimento;~~
 
-2 - havendo ação fiscal, de 50% (cinqüenta por cento) do valor corrigido do tributo, com redução para 25% (vinte e cinco por cento), se recolhido dentro de 30 (trinta) dias contados da data da notificação do débito;
+~~2 - havendo ação fiscal, de 50% (cinqüenta por cento) do valor corrigido do tributo, com redução para 25% (vinte e cinco por cento), se recolhido dentro de 30 (trinta) dias contados da data da notificação do débito;~~
 
-III - Correção monetária, calculada da data do vencimento do tributo ou penalidade até o efetivo pagamento, nos termos da Legislação Federal específica.
+~~III - Correção monetária, calculada da data do vencimento do tributo ou penalidade até o efetivo pagamento, nos termos da Legislação Federal específica.~~
 
-**Parágrafo único** - Em se tratando de crédito tributário, cuja modalidade de lançamento não seja por homologação, o pagamento no prazo previsto na notificação do lançamento dispensa a incidência de juros e multa, sujeitando-se apenas à correção monetária.
+~~**Parágrafo único** - Em se tratando de crédito tributário, cuja modalidade de lançamento não seja por homologação, o pagamento no prazo previsto na notificação do lançamento dispensa a incidência de juros e multa, sujeitando-se apenas à correção monetária.~~
 
 **Art. 126** revogado pela Lei nº 11.315, de 7/10/2021 (Art. 19, II combinado com vigência no art.20, II)
 
@@ -1659,13 +1659,13 @@ II - Deva ser apreciado fato não conhecido ou não aprovado por ocasião do lan
 
 III - Se comprovar que, no lançamento anterior, ocorreu fraude ou falta funcional da autoridade que o efetuou ou omissão, pela mesma autoridade, de ato ou formalidade essencial.
 
-**Art. 132** - Os créditos tributários e fiscais decorrentes de penalidades aplicadas pelo descumprimento da legislação municipal ficam sujeitos à incidência de:
+~~**Art. 132** - Os créditos tributários e fiscais decorrentes de penalidades aplicadas pelo descumprimento da legislação municipal ficam sujeitos à incidência de:~~
 
-I - Juros de mora de 1% (um por cento) ao mês ou fração, contados da data do vencimento;
+~~I - Juros de mora de 1% (um por cento) ao mês ou fração, contados da data do vencimento;~~
 
-II - Correção monetária, calculada da data do vencimento do tributo ou penalidade até o efetivo pagamento, nos termos da Legislação Federal específica.
+~~II - Correção monetária, calculada da data do vencimento do tributo ou penalidade até o efetivo pagamento, nos termos da Legislação Federal específica.~~
 
-**Parágrafo único** - O valor da penalidade aplicada será reduzido em 50% (cinqüenta por cento), se recolhido dentro do prazo de 30 (trinta) dias contados da data da autuação.
+~~**Parágrafo único** - O valor da penalidade aplicada será reduzido em 50% (cinqüenta por cento), se recolhido dentro do prazo de 30 (trinta) dias contados da data da autuação.~~
 
 **Art. 132** - Os créditos tributários e fiscais decorrentes de penalidades aplicadas pelo descumprimento da legislação municipal ficam sujeitos à incidência dos acréscimos moratórios previstos na legislação municipal, calculados da data de vencimento da multa até o efetivo pagamento.
 

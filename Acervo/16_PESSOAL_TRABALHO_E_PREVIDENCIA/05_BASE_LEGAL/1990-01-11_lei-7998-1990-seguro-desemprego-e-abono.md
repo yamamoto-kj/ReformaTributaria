@@ -16,7 +16,7 @@ palavras_chave:
 
 # Lei nº 7.998/1990 (seguro-desemprego, abono salarial e FAT)
 
-> **Texto riscado sem marca.** A página original risca cerca de 48 palavras que aqui ainda aparecem sem marca, como se valessem: em geral é redação antiga ou revogada. Antes de usar qualquer artigo, confira na página (endereço em `fonte`). Verificado em 27/12/2026.
+> **Texto riscado.** As redações que a página original risca foram retiradas quando o texto foi baixado e não estão aqui.
 
 LEI nº 7.998, DE 11 DE JANEIRO DE 1990.
 
