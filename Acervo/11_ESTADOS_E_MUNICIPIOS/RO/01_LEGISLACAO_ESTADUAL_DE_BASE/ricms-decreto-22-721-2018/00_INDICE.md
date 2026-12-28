@@ -18,7 +18,7 @@ Estado RO. 17 arquivos, na ordem do regulamento (o número no início do nome do
 
 Nota da fonte: Parte do RICMS/RO publicada em arquivo proprio no Sistema de Legislacao
 
-1. `001-decreto-ricms-e-anexos-22-721-2018-04-05-p001-d18-22721-decreto-novo-ricms-consolid-ate-dec-3196.md`: Decreto (RICMS) e anexos nº 22.721, de 2018-04-05 (RO), parte 1: D18-22721 DECRETO NOVO RICMS - Consolid. ate Dec. 31965-26
+1. `001-decreto-ricms-e-anexos-22-721-2018-04-05-p001-d18-22721-decreto-novo-ricms-consolid-ate-dec-3196.md`: Decreto (RICMS) e anexos nº 22.721, de 2018-04-05 (RO), parte 1: D18-22721 DECRETO NOVO RICMS - Consolid. ate Dec. 32311-26
 2. `002-decreto-ricms-e-anexos-22-721-2018-04-05-p002-anexo-i-isencao-consolid-ate-dec-31657-26.md`: Decreto (RICMS) e anexos nº 22.721, de 2018-04-05 (RO), parte 2: ANEXO I - ISENCAO Consolid. ate Dec. 31657-26
 3. `003-decreto-ricms-e-anexos-22-721-2018-04-05-p003-anexo-ii-reducao-da-base-de-calculo-consolid-ate-d.md`: Decreto (RICMS) e anexos nº 22.721, de 2018-04-05 (RO), parte 3: ANEXO II - REDUCAO DA BASE DE CALCULO - Consolid. ate Dec. 31618-26
 4. `004-decreto-ricms-e-anexos-22-721-2018-04-05-p004-anexo-iii-diferimento-consolid-ate-dec-30728-25.md`: Decreto (RICMS) e anexos nº 22.721, de 2018-04-05 (RO), parte 4: ANEXO III - DIFERIMENTO - Consolid. ate Dec. 30728-25

@@ -323,7 +323,7 @@ Leis complementares do ICMS e do ISS, Decreto-Lei 406/1968 e resoluções do Sen
 | normas.leg.br | 12 | [link](https://normas.leg.br/?urn=urn:lex:br:federal:lei.complementar:1990-01-11;63) |
 | www2.camara.leg.br | 5 | [link](https://www2.camara.leg.br/legin/fed/ressen/1996/resolucao-95-13-dezembro-1996-394989-publicacaooriginal-1-pl.html) |
 
-### 11_ESTADOS_E_MUNICIPIOS (1553 arquivos)
+### 11_ESTADOS_E_MUNICIPIOS (1574 arquivos)
 
 Por UF: em 01_LEGISLACAO_ESTADUAL_DE_BASE, a legislação tributária estadual de base (lei do ICMS, RICMS e anexos, ITCMD, IPVA, processo administrativo); em 02_NORMAS_ESTADUAIS_DA_REFORMA, as normas estaduais da reforma; em 03_CAPITAL_<NOME>, a legislação municipal de base (código tributário, ISS, IPTU, ITBI) e as normas da reforma da capital. Regulamento em muitos arquivos fica em subpasta própria, na ordem do regulamento, com 00_INDICE.md
 
@@ -337,7 +337,7 @@ Por UF: em 01_LEGISLACAO_ESTADUAL_DE_BASE, a legislação tributária estadual d
 | appasp.economia.go.gov.br | 36 | [link](https://appasp.economia.go.gov.br/legislacao/arquivos/Rcte/Anexos/ANEXO_07_Margem_de_Lucro.htm) |
 | legislacao.sef.sc.gov.br | 28 | [link](https://legislacao.sef.sc.gov.br/html/regulamentos/icms/ricms_01_09.htm) |
 | sapl.joaopessoa.pb.leg.br | 24 | [link](https://sapl.joaopessoa.pb.leg.br/media/sapl/public/normajuridica/2026/22731/lc_179_-_23.04.26_-_altera__lc_53_codigo_tributario_-_disponto_sobre_transacoes.pdf) |
-| legislacao.sefin.ro.gov.br | 23 | [link](https://legislacao.sefin.ro.gov.br/documentos/2893) |
+| legislacao.sefin.ro.gov.br | 22 | [link](https://legislacao.sefin.ro.gov.br/documentos/2893) |
 | sistemas.vitoria.es.gov.br | 21 | [link](https://sistemas.vitoria.es.gov.br/atosnormativos/arquivos/agrupadas/1/D13314.PDF) |
 | legislacao.fazenda.sp.gov.br | 18 | [link](https://legislacao.fazenda.sp.gov.br/Paginas/textoricms.aspx) |
 | legisladocexterno.curitiba.pr.gov.br | 14 | [link](https://legisladocexterno.curitiba.pr.gov.br/DownloadAnexo.ashx?id=67766&tipo=pdf) |
@@ -350,7 +350,7 @@ Por UF: em 01_LEGISLACAO_ESTADUAL_DE_BASE, a legislação tributária estadual d
 | legislacaoonline.sefaz.se.gov.br | 20 | [link](https://legislacaoonline.sefaz.se.gov.br/ICMS/Leis/1996/lei3796-96.pdf) |
 | legislacao.prefeitura.sp.gov.br | 7 | [link](https://legislacao.prefeitura.sp.gov.br/instrucao-normativa-secretaria-municipal-da-fazenda-sf-surem-7-de-30-de-julho-de-2026) |
 | fazenda.pbh.gov.br | 7 | [link](https://fazenda.pbh.gov.br/legislacao/formkey.asp?key=542) |
-| sistemas.sefaz.am.gov.br | 14 | [link](https://sistemas.sefaz.am.gov.br/get/Normas.do?metodo=viewDoc&uuidDoc=ac5497ab-4fbd-4bc8-a51b-32405f61dc30) |
+| sistemas.sefaz.am.gov.br | 15 | [link](https://sistemas.sefaz.am.gov.br/get/Normas.do?metodo=viewDoc&uuidDoc=ac5497ab-4fbd-4bc8-a51b-32405f61dc30) |
 | sapl.cmm.am.gov.br | 6 | [link](https://sapl.cmm.am.gov.br/media/sapl/public/normajuridica/2021/3137/lei_n_2833_de_20_dez_2021.pdf) |
 | sapl.boavista.rr.leg.br | 6 | [link](https://sapl.boavista.rr.leg.br/media/sapl/public/normajuridica/2021/3571/lei_complementar_no019-2021-exe-_dom_5539.pdf) |
 | antigo.sefa.pa.gov.br | 6 | [link](https://antigo.sefa.pa.gov.br/legislacao/interna/lei/lp1996_06017.pdf) |
@@ -392,7 +392,7 @@ Por UF: em 01_LEGISLACAO_ESTADUAL_DE_BASE, a legislação tributária estadual d
 | www.sinj.df.gov.br | 7 | [link](https://www.sinj.df.gov.br/sinj/Diario/f9e8f12c-41e2-3963-943a-1618b28b8d80/DODF%20221%2024-11-2025%20INTEGRA.pdf) |
 | diario.imprensaoficial.al.gov.br | 30 | [link](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/52030) |
 | dool.egba.ba.gov.br | 1 | [link](https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/1376178) |
-| doe.sp.gov.br | 1 | [link](https://doe.sp.gov.br/executivo/decretos/decreto-n-71117-de-18-de-dezembro-de-2026-202612181182022373412) |
+| doe.sp.gov.br | 2 | [link](https://doe.sp.gov.br/executivo/decretos/decreto-n-71117-de-18-de-dezembro-de-2026-202612181182022373412) |
 | diof.ro.gov.br | 2 | [link](https://diof.ro.gov.br/data/uploads/2026/11/DOE-25-11-2026.pdf) |
 | www.sefanet.pr.gov.br | 2 | [link](https://www.sefanet.pr.gov.br/dados/SEFADOCUMENTOS/116202602026.pdf) |
 | www.legislacao.pr.gov.br | 2 | [link](https://www.legislacao.pr.gov.br/legislacao/pesquisarAto.do?action=exibirImpressao&codAto=372761) |
@@ -400,7 +400,7 @@ Por UF: em 01_LEGISLACAO_ESTADUAL_DE_BASE, a legislação tributária estadual d
 | sefaz.es.gov.br | 1 | [link](https://sefaz.es.gov.br/Media/GETRI/Informativo%20GETRI%20-%20014.pdf) |
 | www3.al.es.gov.br | 2 | [link](https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/LEC11552026.html) |
 | diariooficial.vitoria.es.gov.br | 1 | [link](https://diariooficial.vitoria.es.gov.br/ExibirArquivo.aspx?qs=nnmrXIDe5L4hR81FZwDXlD95Q%2FWHOCtXgeCw%2FnRIrFMxQA7S5mwuf0RM3mOCPGtiwqKwtsQd8WTWmli6Dukj2VKFMBBYZObELOM959GHZtPcJTCPzaSmA2cOKZZJNSMI) |
-| sefazlegis.sefaz.ce.gov.br | 3 | [link](https://sefazlegis.sefaz.ce.gov.br/api/openFile?id=aeff1beb-4ed8-4838-a490-d42366231da6) |
+| sefazlegis.sefaz.ce.gov.br | 4 | [link](https://sefazlegis.sefaz.ce.gov.br/api/openFile?id=aeff1beb-4ed8-4838-a490-d42366231da6) |
 | ibs.sefin.fortaleza.ce.gov.br | 1 | [link](https://ibs.sefin.fortaleza.ce.gov.br/upload/conteudo/3695/flffzfhyt.jqp1381.pdf) |
 | legislacao.fazenda.rj.gov.br | 1 | [link](https://legislacao.fazenda.rj.gov.br/portaria-supcief-no-27-de-13-de-novembro-de-2026/) |
 | diariooficial.palmas.to.gov.br | 1 | [link](https://diariooficial.palmas.to.gov.br/media/diario/3948-11-5-2026-22-52-15.pdf) |
@@ -425,10 +425,10 @@ Por UF: em 01_LEGISLACAO_ESTADUAL_DE_BASE, a legislação tributária estadual d
 | portaldalegislacao.sefaz.pi.gov.br | 12 | [link](https://portaldalegislacao.sefaz.pi.gov.br/Arquivos/ARQUIVOS_CHRONUS/ARQUIVO_PRINCIPAL_LEGISLACAO/2081/Lei_n_4.257_1989.pdf) |
 | www.diariooficial.ma.gov.br | 5 | [link](https://www.diariooficial.ma.gov.br/download.php?arq=EX20250313) |
 | portal-sgc.sefaz.ma.gov.br | 25 | [link](https://portal-sgc.sefaz.ma.gov.br/portal/legislacao) |
-| gcs2.sefaz.al.gov.br | 5 | [link](https://gcs2.sefaz.al.gov.br/visualizarDocumento.action?key=RpE0GBZ%2B1y8%3D) |
+| gcs2.sefaz.al.gov.br | 22 | [link](https://gcs2.sefaz.al.gov.br/visualizarDocumento.action?key=RpE0GBZ%2B1y8%3D) |
 | portal.fazenda.rj.gov.br | 1 | [link](https://portal.fazenda.rj.gov.br/dfe/wp-content/uploads/sites/17/2023/01/DF-e_NF-e.pdf) |
 | www.ioerj.com.br | 1 | [link](https://www.ioerj.com.br/portal/modules/conteudoonline/do_seleciona_edicao.php?data=MjAxNDAyMDc=) |
-| www.sefin.ro.gov.br | 2 | [link](https://www.sefin.ro.gov.br/portalsefin/anexos/IN25-9---Estabelece-prazos-para-opcao-de-adesao-ou-renuncia-ao-ROT-ST.pdf) |
+| www.sefin.ro.gov.br | 3 | [link](https://www.sefin.ro.gov.br/portalsefin/anexos/IN25-9---Estabelece-prazos-para-opcao-de-adesao-ou-renuncia-ao-ROT-ST.pdf) |
 
 ### 12_MATERIAL_DE_APOIO_OFICIAL (218 arquivos)
 
@@ -507,13 +507,13 @@ Leis federais alteradas ou revogadas pela reforma que não estão nas pastas 08 
 | www2.camara.leg.br | 1 | [link](https://www2.camara.leg.br/legin/fed/medpro/2001/medidaprovisoria-2158-35-24-agosto-2001-390566-normaatualizada-pe.html) |
 | www.planalto.gov.br | 2 | [link](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp224.htm) |
 
-### 16_PESSOAL_TRABALHO_E_PREVIDENCIA (117 arquivos)
+### 16_PESSOAL_TRABALHO_E_PREVIDENCIA (134 arquivos)
 
-Obrigações de pessoal: manuais, leiautes e schemas do eSocial, da DCTFWeb e da EFD-Reinf, imposto de renda na folha, FGTS Digital, consignado em folha, acesso digital à Receita, DET, transparência salarial, seguro-desemprego, Portaria 671 (registro de ponto) e demais atos do Ministério do Trabalho, 11 normas regulamentadoras de segurança e saúde, CLT e leis de base, e a Emenda Constitucional 141/2026 (jornada de 42 e 40 horas). Comece pelo [índice](Acervo/16_PESSOAL_TRABALHO_E_PREVIDENCIA/00_INDICE.md), que traz versão, vigência, fonte, o que muda em 2027 e o que ainda falta. Os prazos estão no [calendário](Acervo/05_DOCUMENTOS_FISCAIS_ELETRONICOS/03_TABELAS_E_ANEXOS_TECNICOS/2026-12-26_calendario-de-prazos-dos-documentos-fiscais-ate-2027-12.md#prazos-de-pessoal).
+Obrigações de pessoal: manuais, leiautes e schemas do eSocial, da DCTFWeb e da EFD-Reinf, imposto de renda na folha, FGTS Digital, consignado em folha, acesso digital à Receita, DET, transparência salarial, seguro-desemprego, Portaria 671 (registro de ponto) e demais atos do Ministério do Trabalho, 25 normas regulamentadoras de segurança e saúde, CLT e leis de base, e a Emenda Constitucional 141/2026 (jornada de 42 e 40 horas). Comece pelo [índice](Acervo/16_PESSOAL_TRABALHO_E_PREVIDENCIA/00_INDICE.md), que traz versão, vigência, fonte, o que muda em 2027 e o que ainda falta. Os prazos estão no [calendário](Acervo/05_DOCUMENTOS_FISCAIS_ELETRONICOS/03_TABELAS_E_ANEXOS_TECNICOS/2026-12-26_calendario-de-prazos-dos-documentos-fiscais-ate-2027-12.md#prazos-de-pessoal).
 
 | Origem | Arquivos | Exemplo |
 |---|---:|---|
-| www.gov.br | 63 | [link](https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/mos-s-1-3-consolidada-ate-a-no-s-1-3-13-2026.pdf) |
+| www.gov.br | 80 | [link](https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/mos-s-1-3-consolidada-ate-a-no-s-1-3-13-2026.pdf) |
 | www.planalto.gov.br | 23 | [link](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm) |
 | sped.rfb.gov.br | 11 | [link](http://sped.rfb.gov.br/arquivo/download/7894) |
 | www.in.gov.br | 12 | [link](https://www.in.gov.br/en/web/dou/-/portaria-mte-n-240-de-29-de-fevereiro-de-2024-546047596) |
@@ -547,7 +547,7 @@ O repositório guarda o `.md`. Os originais não são versionados, salvo os das 
 
 ## Figuras, fórmulas e tabelas
 
-O que nos originais é imagem (fluxo, fórmula, tabela colada, modelo de impressão, tela, página escaneada) está escrito em texto no próprio `.md`, no lugar da figura, entre `<!-- figura <id> -->` e o fim do bloco. São 2.806 figuras descritas; as 973 que são só enfeite não vão ao texto. A descrição é transcrição feita por IA a partir da imagem: antes de aplicar um valor lido de figura, confira o original.
+O que nos originais é imagem (fluxo, fórmula, tabela colada, modelo de impressão, tela, página escaneada) está escrito em texto no próprio `.md`, no lugar da figura, entre `<!-- figura <id> -->` e o fim do bloco. São 2.884 figuras descritas; as 973 que são só enfeite não vão ao texto. A descrição é transcrição feita por IA a partir da imagem: antes de aplicar um valor lido de figura, confira o original.
 
 As tabelas que a conversão antiga tinha desmanchado em linhas soltas foram refeitas a partir do PDF.
 
@@ -563,9 +563,9 @@ Em 27/12/2026 as 194 leis e decretos do acervo que têm página no Planalto fora
 
 ## Pendências conhecidas
 
-- 2472 de 2989 `.md` com URL têm original; faltam 517 (ver `status` no índice).
+- 2510 de 3026 `.md` com URL têm original; faltam 516 (ver `status` no índice).
 - Os `.md` ainda não foram comparados com o texto dos originais, e nem todas as páginas HTML baixadas foram conferidas.
-- Fora do acervo: anexos em PDF das INs RFB 1.234, 1.500, 1.585, 1.700, 2.161 e 2.345 e da Portaria MF 3.709; as regras do Ceará (Decreto 36.368/2024) sobre transferência entre lojas da mesma empresa, porque em 27/12/2026 o Diário Oficial do Ceará recusou o acesso; Portaria CGIBS 15/2026, que só nomeia a Comissão de Ética; LC 240/2026; Portarias RFB 555/2025 e 715/2026; Portaria CGSN 59/2026; RICMS de Alagoas (o portal da SEFAZ-AL só abre pelo navegador; entra em outro lote); Resolução GSEFAZ 9/2025 do Amazonas (o site não respondeu em 26/12/2026); 133 dos 141 anexos do RICMS do Maranhão; o texto do RICMS da Bahia até 31/12/2020, com as notas das alterações mais antigas ([PDF oficial](http://mbusca.sefaz.ba.gov.br/DITRI/normas_complementares/decretos/decreto_2012_13780_ricms_texto.pdf)); a Resolução SEFAZ-RJ 720/2014 consolidada, em página com captcha; Guia Prático da EFD 3.2.5.
+- Fora do acervo: anexos em PDF das INs RFB 1.234, 1.500, 1.585, 1.700, 2.161 e 2.345 e da Portaria MF 3.709; as regras do Ceará (Decreto 36.368/2024) sobre transferência entre lojas da mesma empresa, porque em 27/12/2026 o Diário Oficial do Ceará recusou o acesso; Portaria CGIBS 15/2026, que só nomeia a Comissão de Ética; LC 240/2026; Portarias RFB 555/2025 e 715/2026; Portaria CGSN 59/2026; Resolução GSEFAZ 9/2025 do Amazonas (o site não respondeu em 26/12/2026); 133 dos 141 anexos do RICMS do Maranhão; o texto do RICMS da Bahia até 31/12/2020, com as notas das alterações mais antigas ([PDF oficial](http://mbusca.sefaz.ba.gov.br/DITRI/normas_complementares/decretos/decreto_2012_13780_ricms_texto.pdf)); a Resolução SEFAZ-RJ 720/2014 consolidada, em página com captcha; Guia Prático da EFD 3.2.5.
 - O site de normas da Receita abre por programa em `https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/<número interno>/visao/original` (ou `/vigente`), e os anexos em `.../ato/<número interno>/anexo/<idArquivoBinario>`, número que vem na resposta da visão. O número interno não é o do ato. O DOU (in.gov.br) redireciona o acesso automático.
 - Imagens e anexos ainda sem texto: 12 modelos do Espírito Santo, que o site não entrega mais; os 323 documentos do site de Mato Grosso, que não abre por programa; os pacotes de 2006 a 2008 e o manual da SVAN, que só têm o original. As ementas do CARF vêm de planilha, sem as figuras do acórdão.
 - Em seis documentos de Diário Oficial em duas colunas, o texto ficou o da conversão antiga, porque refeito ele saía fora de ordem. Nos dois códigos de Teresina, as tabelas refeitas estão no fim do documento. Em cerca de 40 páginas, de 21 documentos (normas do CFC, apresentações da SEFAZ do Ceará e o manual da DCTFWeb, entre outros), a tabela continua em linhas soltas.
