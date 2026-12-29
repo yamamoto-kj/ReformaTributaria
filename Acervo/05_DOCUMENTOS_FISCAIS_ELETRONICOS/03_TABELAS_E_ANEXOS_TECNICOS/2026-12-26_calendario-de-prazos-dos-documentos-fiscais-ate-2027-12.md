@@ -34,7 +34,7 @@ palavras_chave:
 **Última conferência nos portais: 26/12/2026.** Atualizar a cada ronda dos portais.
 
 - **Entram:** notas técnicas e informes vigentes de NF-e (55), NFC-e (65), NFS-e, CT-e (57 e 67) e MDF-e (58); atos conjuntos RFB/CGIBS, ajustes SINIEF e convênios ICMS que mudam a emissão ou o conteúdo da nota.
-- **Ficam de fora:** normas estaduais e municipais (salvo o prazo do [desconhecimento da operação](#desconhecimento-da-operação-prazo-por-estado) e a [antecipação do ICMS em Sergipe](#antecipação-do-icms-na-entrada-sergipe)), DeRE, escriturações, recolhimento e o que já estava em produção em 26/12/2026. Exceção: o inventário do estoque para o crédito presumido da CBS, porque a data é única.
+- **Ficam de fora:** normas estaduais e municipais (salvo o prazo do [desconhecimento da operação](#desconhecimento-da-operação-prazo-por-estado) e a [antecipação do ICMS em Sergipe](#antecipação-do-icms-na-entrada-sergipe)), DeRE, escriturações, recolhimento (salvo o [vencimento do ICMS em 2027](#vencimento-do-icms-em-2027-por-estado)) e o que já estava em produção em 26/12/2026. Exceção: o inventário do estoque para o crédito presumido da CBS, porque a data é única.
 - **Pessoal** (folha, eSocial, FGTS e jornada) tem seção própria: [Prazos de pessoal](#prazos-de-pessoal).
 - **"Varejo"** é a loja que só revende: não fabrica, não importa e não vende combustível. "Em parte" quer dizer só na situação descrita.
 - **"Teste"** é o ambiente de homologação; "até" quer dizer que a SEFAZ pode ligar antes. **"RV"** é regra de validação e **"rej."** é o código da rejeição.
@@ -183,6 +183,29 @@ Os estados abaixo têm prazo, lista ou multa próprios. Prazo contado da autoriz
 - **AP:** o RICMS publicado hoje pela SEFAZ-AP ainda é o de 13/07/2021. Nos decretos de 2021 a 2026 da mesma página, nenhum muda este prazo.
 - **Demais estados:** a busca nos textos do acervo não achou prazo próprio. Não é prova de que não exista.
 
+## Vencimento do ICMS em 2027, por estado
+
+**Calendário anual de 2027: não publicado em 28/12/2026** nos 12 estados abaixo (busca na web; os Diários Oficiais não foram lidos um a um). Vale a regra permanente de cada regulamento. O dia é o do mês seguinte ao fato, salvo indicação. Há prazos próprios por setor que a tabela não traz (combustíveis, energia, regimes especiais).
+
+| UF | Apuração normal (comércio) | ST do substituto do próprio estado | Antecipação na entrada | Dia sem expediente | Fonte |
+| --- | --- | --- | --- | --- | --- |
+| RO | dia 20 | dia 9 | na entrada; quem atende o § 2º paga depois (inciso X: conforme a data da entrada) | prorroga só se não houver expediente bancário no município (§ 9º) | [RICMS, art. 57](../../11_ESTADOS_E_MUNICIPIOS/RO/01_LEGISLACAO_ESTADUAL_DE_BASE/ricms-decreto-22-721-2018/001-decreto-ricms-e-anexos-22-721-2018-04-05-p001-d18-22721-decreto-novo-ricms-consolid-ate-dec-3196.md) |
+| AM | dia 20 | dia 5 | contribuinte regular: dia 15 do 2º mês após o desembaraço; gado, carnes, frango e bebida alcoólica têm prazo próprio (§ 8º) | só vence em dia de expediente da repartição; no último dia do mês, vale o último dia útil | [RICMS, arts. 106 e 107](../../11_ESTADOS_E_MUNICIPIOS/AM/01_LEGISLACAO_ESTADUAL_DE_BASE/1999-12-28_decreto-ricms-20-686-1999-12-28.md) |
+| PA | dia 10 | dia 10 | dia 10 do mês seguinte (inciso VI); cesta básica e bebida alcoólica: no ato; antecipação especial: dia 10 do 2º mês | dia útil seguinte | [RICMS, arts. 108 e 114](../../11_ESTADOS_E_MUNICIPIOS/PA/01_LEGISLACAO_ESTADUAL_DE_BASE/2001-06-18_decreto-4-676-2001-06-18-p001-dc2001-c4676.md) |
+| AP | dia 10 | dia 10; no regime especial da IN 4/2026, dia 9 | ST interestadual: na entrada; no regime especial, dia 10 | dia útil seguinte | [RICMS, arts. 64 e 65, e Anexo III, art. 19](../../11_ESTADOS_E_MUNICIPIOS/AP/01_LEGISLACAO_ESTADUAL_DE_BASE/1998_decreto-ricms-2269-sd.md) (texto de 13/07/2021); [IN 4/2026](../../11_ESTADOS_E_MUNICIPIOS/AP/01_LEGISLACAO_ESTADUAL_DE_BASE/2026-08-13_instrucao-normativa-4-2026-prazo-especial-do-icms-st.md) |
+| MA | dia 20 | dia 20 | na passagem pelo primeiro posto fiscal; credenciado: dia 20 | dia útil seguinte | [RICMS, arts. 69, 71 e 380](../../11_ESTADOS_E_MUNICIPIOS/MA/01_LEGISLACAO_ESTADUAL_DE_BASE/2003-07-10_decreto-regulamento-do-icms-19-714-2003-07-10.md) |
+| PI | dia 15 | dia 15 (substituto de outra UF: dia 9) | no primeiro posto fiscal (inciso XVII); com diferimento: dia 15 | feriado sem rede arrecadadora: dia útil seguinte; o de 31/12 vem para o dia útil anterior | [RICMS, art. 83](../../11_ESTADOS_E_MUNICIPIOS/PI/01_LEGISLACAO_ESTADUAL_DE_BASE/ricms-decreto-21-866-2023/001-decreto-regulamento-do-icms-21-866-2023-03-06.md) |
+| CE | dia 20 | dia 20 | credenciado: dia 20; não credenciado: na entrada ou em até 15 dias, conforme a transportadora | feriado: dia útil seguinte; no último dia do mês, antecipa | [RICMS, arts. 86 e 88](../../11_ESTADOS_E_MUNICIPIOS/CE/01_LEGISLACAO_ESTADUAL_DE_BASE/2019-10-30_decreto-ricms-33-327-2019-10-30.md) (só o texto original) |
+| RN | dia 15; supermercados (CNAE 4711-3 e 4712-1): dia 20 | dia 15 (substituto de outra UF: dia 10) | na passagem pelo posto ou no recebimento da NF-e; credenciado: dia 25 | dia útil seguinte; se cair no mês seguinte, antecipa | [RICMS, arts. 58 e 59](../../11_ESTADOS_E_MUNICIPIOS/RN/01_LEGISLACAO_ESTADUAL_DE_BASE/ricms-decreto-31-825-2022/001-decreto-regulamento-do-icms-31-825-2022-08-18.md) |
+| AL | dia 9 | dia 9 | dia 20 do mês seguinte à entrada; microempresa e MEI: dia 20 do 2º mês | **antecipa** para o dia útil anterior | [RICMS, arts. 101 e 103](../../11_ESTADOS_E_MUNICIPIOS/AL/01_LEGISLACAO_ESTADUAL_DE_BASE/ricms-decreto-35-245-1991/001-decreto-regulamento-do-icms-35-245-1991-12-26.md); [Decreto 90.309, art. 25](../../11_ESTADOS_E_MUNICIPIOS/AL/01_LEGISLACAO_ESTADUAL_DE_BASE/2023-03-27_decreto-90-309-2023-substituicao-tributaria.md) |
+| SE | dia 9 | dia 5; trigo e bebidas também dia 5, combustíveis dia 10 | dia 25 do mês seguinte | dia útil seguinte; se mudar de mês, último dia útil | [Portaria 600/2023](../../11_ESTADOS_E_MUNICIPIOS/SE/01_LEGISLACAO_ESTADUAL_DE_BASE/2023-12-06_portaria-600-2023-prazos-de-pagamento-do-icms.md); [Portaria 279/2025](../../11_ESTADOS_E_MUNICIPIOS/SE/01_LEGISLACAO_ESTADUAL_DE_BASE/2025-10-06_portaria-279-2025-vencimento-em-dia-sem-expediente.md) |
+| BA | dia 9 | dia 15 | antes de entrar no estado; quem cumpre os requisitos: dia 25 (há mercadorias excluídas) | dia útil seguinte | [RICMS, arts. 332 e 491](../../11_ESTADOS_E_MUNICIPIOS/BA/01_LEGISLACAO_ESTADUAL_DE_BASE/ricms-decreto-13-780-2012/001-decreto-ricms-13-780-2012-03-16.md) |
+| SP | dia 20 (varejo em geral, CPR 1200; conferir o CNAE da loja) | dia 20 na regra geral | na entrada (art. 426-A); diferencial do Simples: último dia do 2º mês | dia útil seguinte | [RICMS, art. 112, Anexo IV e art. 596](../../11_ESTADOS_E_MUNICIPIOS/SP/01_LEGISLACAO_ESTADUAL_DE_BASE/2000-11-30_decreto-regulamento-do-icms-45-490-2000-11-30.md) |
+
+- **ICMS de dezembro/2026 parcelado em 2027:** [AL, três parcelas](../../11_ESTADOS_E_MUNICIPIOS/AL/01_LEGISLACAO_ESTADUAL_DE_BASE/2026-12-02_decreto-114-125-2026-icms-de-dezembro-em-tres-parcelas.md), [BA, duas](../../11_ESTADOS_E_MUNICIPIOS/BA/01_LEGISLACAO_ESTADUAL_DE_BASE/2026-12-17_decreto-25-018-2026-icms-de-dezembro-em-duas-parcelas.md) e [SP, duas](../../11_ESTADOS_E_MUNICIPIOS/SP/01_LEGISLACAO_ESTADUAL_DE_BASE/2026-12-18_decreto-71-117-2026-icms-de-dezembro-em-duas-parcelas.md). Cada decreto diz quem pode.
+- **Ceará:** a imprensa noticia decreto de 24/12/2026 que parcela o ICMS de dezembro do varejo. O Diário Oficial não abriu em 28/12: **não confirmado**.
+- **São Paulo:** a Agenda Tributária de janeiro/2027 ([Comunicado SRE 13/2026](../../11_ESTADOS_E_MUNICIPIOS/SP/01_LEGISLACAO_ESTADUAL_DE_BASE/2026-12-23_comunicado-sre-13-2026-agenda-tributaria-de-janeiro-de-2027.md)) saiu em 28/12: o dia muda com o CNAE (CPR 1200 no dia 20; CPR 1250 no dia 25).
+
 ## Antecipação do ICMS na entrada: Sergipe
 
 Imposto que a loja de Sergipe paga sobre a mercadoria comprada de outro estado. Vence no **dia 25 do mês seguinte** ao da entrada ([Portaria SEFAZ 600/2023][se600], Anexo Único, itens 13 e 14). Conferido em 27/12/2026.
@@ -194,6 +217,13 @@ Imposto que a loja de Sergipe paga sobre a mercadoria comprada de outro estado. 
 
 - Segue assim todo mês. Sem expediente bancário no dia, passa para o dia útil seguinte, desde que no mesmo mês; se não couber no mês, paga-se até o último dia útil dele (art. 1º, §§ 1º e 2º). Em 2027, o dia 25 cai em fim de semana em abril, julho, setembro e dezembro.
 - Só Sergipe está nesta seção. Os outros estados têm prazos próprios, que ainda não entraram aqui.
+
+## Outros prazos estaduais anotados
+
+| Data | UF | O que | Fonte |
+| --- | --- | --- | --- |
+| **30/12/2026** | CE | Refis 2026 (Lei 19.915, de 28/10/2026): pagamento à vista ou 1ª parcela. **Prorrogação não conferida** (Diário Oficial do Ceará recusou a conexão em 29/12) | [SEFAZ-CE, Refis 2026](https://www.ce.gov.br/sefaz/refis-2026/), lida em 29/12/2026 |
+| 01/01/2027 | RN | Novos valores de pauta (PMPF) da substituição tributária de cerveja, chope, refrigerante, isotônico e energético | Ato Homologatório 03/2026-GS/SEFAZ, de 22/12/2026, [Diário Oficial do RN 16.304, de 24/12/2026](https://sigdoe.diariooficial.rn.gov.br/api/public/edicoes/16.304/pdf) |
 
 ## Prazos de pessoal
 
